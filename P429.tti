@@ -1,7 +1,7 @@
 DE,3sat HD
 PN,42901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWintersportD 1/5
 OL,2,Q5]G                 Pistenbericht CH
@@ -23,7 +23,7 @@ OL,17,Gdu Midi
 OL,18,FChampex-Lac F  0/15 F  0/4 Fgut     Fzu
 OL,19,GCrans-Mon-  G 47/141G  8/24Ggut-fhrbGzu
 OL,20,Gtana
-OL,22,P5G                       18.12.26 17:30
+OL,22,P5G                       18.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42902
@@ -49,7 +49,7 @@ OL,16,FLes Marecot-F 18/26 F  4/4 Fgut     Fzu
 OL,17,Ftes Salvan
 OL,18,GLeukerbad   G  0/53 G  0/16Ggut     Gzu
 OL,19,FLoipe Goms  F  0/3  F  0/5 Fgeschl. F-
-OL,22,P5G                       18.12.26 17:30
+OL,22,P5G                       18.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42903
@@ -75,7 +75,7 @@ OL,16,FSaas Grund  F  0/26 F  0/8 Fgut     Fzu
 OL,17,GSaas-Fee    G 71/101G 21/23Ggut     Gok
 OL,18,FSt.Luc      F 42/60 F 14/15Fgut     Fok
 OL,19,F/Chandolin
-OL,22,P5G                       18.12.26 17:30
+OL,22,P5G                       18.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42904
@@ -101,18 +101,18 @@ OL,16,FVicheres-   F  0/15 F  0/5 Fk.Info  Fzu
 OL,17,FLiddes
 OL,18,GVispertermi-G  0/19 G  0/5 Ggeschl. Gzu
 OL,19,Gnen
-OL,22,P5G                       18.12.26 17:33
+OL,22,P5G                       18.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42905
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWintersportD 5/5
 OL,2,Q5]G                 Pistenbericht CH
 OL,3,             CPist.km CAnlagCPisten CTal
 OL,4,FZermatt     F  0/361F  1/33Fgut     Fzu
 OL,5,F-Matterhorn
-OL,22,P5G                       18.12.26 17:33
+OL,22,P5G                       18.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

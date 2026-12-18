@@ -5,24 +5,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis SamstagabendG
 OL,6,CTessin und EngadinG
-OL,7,GHeute bleibt es meistens bew|lkt und
-OL,8,Gverbreitet nass. Am meisten
-OL,9,GNiederschlag f{llt im Tessin, Misox,
-OL,10,GBergell und Puschlav. Schneefallgrenze
-OL,11,G1000 bis 1400 m. Besonders im
-OL,12,GUnterengadin gibt es sonnige
-OL,13,GAbschnitte. Morgen ist es wechselnd bis
-OL,14,Gstark bew|lkt. Besonders im
-OL,15,GUnterengadin sind l{ngere sonnige
-OL,16,GPhasen m|glich. Tags}ber nur ab und zu
-OL,17,GNiederschlag, gegen Abend aus S}den
-OL,18,Gwieder verbreitet nass.
-OL,19,GSchneefallgrenze 1000 bis 1500 m.
-OL,20,GH|chstwerte im Tessin jeweils um 6, im
-OL,21,GEngadin 1 bis 4 Grad.
+OL,7,GIn der Nacht ist es oft bew|lkt und
+OL,8,Gvielerorts nass. Tiefstwerte im Tessin
+OL,9,Gum 4 Grad, im Engadin -5 bis -2 Grad.
+OL,11,GAm Samstag ist es wechselnd bis stark
+OL,12,Gbew|lkt. Besonders im Unterengadin sind
+OL,13,Gl{ngere sonnige Phasen m|glich.
+OL,14,GTags}ber f{llt nur zeitweise
+OL,15,GNiederschlag, gegen Abend aus S}den
+OL,16,Gwieder verbreitet nass.
+OL,17,GSchneefallgrenze 1000 bis 1500 m.
+OL,19,GH|chstwerte im Tessin um 6 Grad, im
+OL,20,GEngadin 1 bis 4 Grad.
 OL,22,FTimothy Schwitter, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -32,21 +29,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Montag, 21. DezemberG
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAm Sonntag ist es meistens bew|lkt und
 OL,8,Gimmer wieder nass. Vor allem in der
 OL,9,GNacht auf Sonntag f{llt verbreitet
-OL,10,Gkr{ftiger Niederschlag. Am Nachmittag
-OL,11,Gist es nur noch stellenweise nass.
-OL,12,GSchneefallgrenze 1200 bis 1600 m.
-OL,13,GBesonders im Unterengadin sind kurze
-OL,14,Gsonnige Phasen m|glich. H|chstwerte im
-OL,15,GTessin um 6 Grad, im Engadin 0 bis 3
-OL,16,GGrad. Auf den Gipfeln teils starker
-OL,17,GS}dwind. Am Montag ist es meist trocken
-OL,18,Gund mit Nordwind ziemlich sonnig. Im
+OL,10,Gkr{ftiger Niederschlag, am Nachmittag
+OL,11,Gnur noch stellenweise. Schneefallgrenze
+OL,12,G1200 bis 1600 m.  Besonders im
+OL,13,GUnterengadin sind kurze sonnige Phasen
+OL,14,Gm|glich. H|chstwerte im Tessin um 6
+OL,15,GGrad, im Engadin 0 bis 3 Grad. Auf den
+OL,16,GGipfeln teils starker S}dwind. Am
+OL,17,GMontag ist es meist trocken und mit
+OL,18,GNordwind ziemlich sonnig. Im
 OL,19,GOberengadin bleiben die Wolken
 OL,20,Gzahlreicher. H|chstwerte im Tessin um
 OL,21,G10 Grad, im Engadin -1 bis 2 Grad.
@@ -59,7 +56,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 21.45)
+OL,4,G                 F21.30 (neu ca. 12.00)
 OL,5,CTrend bis Freitag, 25. DezemberG
 OL,6,CWeiterhin grauG
 OL,7,GVon Dienstag bis an Weihnachten bleiben

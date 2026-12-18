@@ -10,7 +10,7 @@ OL,4,CGraub}nden
 OL,5,GArosa             G 16/35    G 16/35 G*
 OL,6,FArosa Lenzer-     F 45/57    F 46/57 F*
 OL,7,Fheide
-OL,8,GBerguen Filisur   A  0/21    A  0/21 G
+OL,8,GBerguen Filisur   A  0/21    B  4/21 G
 OL,9,FBever/Engadin     B 53/254   B 62/259F
 OL,10,GBivio             B  9/12    G  9/12 G
 OL,11,FBrigels Bergbah-  B  7/9     B  7/9  F*
@@ -23,7 +23,7 @@ OL,17,FZernez
 OL,18,GEngadin St.       B  5/301   B  5/309G*
 OL,19,GMoritz
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 17:33
+OL,22,KJ                        18.12.26 19:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43402
@@ -50,7 +50,7 @@ OL,17,GSavognin          B  6/52    G  6/52 G
 OL,18,FSedrun Andermatt  B 48/48    B 47/47 F*
 OL,19,GSils/Engadin      B 53/254   B 62/259G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 17:33
+OL,22,KJ                        18.12.26 19:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43403
@@ -76,12 +76,12 @@ OL,18,FAmden             A  0/6     A  0/2  F
 OL,19,GBraunwald         B  3/4     B  3/4  G
 OL,20,FDegersheim        A  0/17    A  0/17 F
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 17:33
+OL,22,KJ                        18.12.26 19:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43404
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWintersportD 4/4
 OL,2,Q5]G                 Loipenbericht CH
@@ -90,6 +90,6 @@ OL,4,GElm               C 11/18    C 11/18 G
 OL,5,FFlumserberg       C  4/4     B 13/13 F
 OL,6,GToggenburg        A  0/71    A  0/68 G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 17:33
+OL,22,KJ                        18.12.26 19:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

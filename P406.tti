@@ -5,7 +5,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CGrosswetterlageG
 OL,6,CS}df|hnlageG
 OL,7,GAuf der Alpens}dseite staut sich bis
@@ -13,12 +13,12 @@ OL,8,GSonntag feuchte Luft und es muss mit
 OL,9,Ggr|sseren Regen- und Schneemengen
 OL,10,Ggerechnet werden. Im Norden erreichen
 OL,11,Guns aus S}dwesten nur schwache Fronten.
-OL,12,GDiese bringen Niederschlag vor allem
-OL,13,Gvon Samstagnachmittag bis
-OL,14,GSonntagmorgen. Am Montag dreht die
+OL,12,GDiese bringen vor allem von
+OL,13,GSamstagnachmittag bis Sonntagmorgen
+OL,14,GNiederschlag. Am Montag dreht die
 OL,15,GH|henstr|mung auf Nordwest.
 OL,17,CTops und Flops morgenG
-OL,18,GAm w{rmsten: Bad Ragaz/SG, 14 Grad
+OL,18,GAm w{rmsten: Bad Ragaz/SG, 15 Grad
 OL,19,GStarker Wind: Alpengipfel, bis 120 km/h
 OL,20,GAm meisten Niederschlag: Tessin
 OL,22,FTimothy Schwitter, SRF MeteoG
@@ -30,24 +30,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis SamstagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GIm Mittelland liegt gebietsweise Nebel,
-OL,8,Gder sich teils aufl|st. Obergrenze um
-OL,9,G500 m. Sonst gibt es einen Mix aus
-OL,10,GWolken und Sonne. Im Westen sind die
-OL,11,GWolken dichter und besonders in
-OL,12,GJuran{he ist gegen Abend Regen oder
-OL,13,Goberhalb von rund 1400 m Schnee
-OL,14,Gm|glich. H|chstwerte 6 bis 9 Grad, im
-OL,15,GNebel 3 Grad. Morgen ist es meist
-OL,16,Gbew|lkt. Tags}ber zieht aus Westen
-OL,17,GRegen auf, am meisten in Juran{he. Im
-OL,18,GOsten bleibt es lange trocken.
-OL,19,GSchneefallgrenze 1000 bis 1500 m.
-OL,20,GH|chstwerte 7 bis 10 Grad. Auf den
-OL,21,GJurah|hen kr{ftiger S}dwestwind.
+OL,7,GIn der Nacht ist es oft bew|lkt.
+OL,8,GTiefstwerte 0 bis 5 Grad.
+OL,10,GAm Samstag ist es meist bew|lkt und
+OL,11,Gstellenweise hat es Nebel. Am Morgen
+OL,12,Gund Vormittag zieht in Juran{he und am
+OL,13,GNordrand der Schweiz Regen auf. Im
+OL,14,GOsten bleibt es l{nger trocken.
+OL,15,GSchneefallgrenze 1200 bis 1600 m.
+OL,17,GH|chstwerte 6 bis 10 Grad. Auf den
+OL,18,GJurah|hen kr{ftiger S}dwestwind.
 OL,22,FTimothy Schwitter, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -57,24 +52,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis SamstagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GEntlang der Voralpen liegt gebietsweise
-OL,8,GNebel, der sich teils aufl|st.
-OL,9,GObergrenze um 600 m. Sonst gibt es
-OL,10,Geinen Mix aus Wolken und Sonne. Am
-OL,11,GAlpenhauptkamm sind die Wolken dichter
-OL,12,Gund es f{llt teils Schnee.
-OL,13,GMorgen ist es wechselnd bew|lkt, in den
-OL,14,GF|hngebieten gibt es sonnige
-OL,15,GAbschnitte. In den westlichen Alpen und
-OL,16,Gam Alpenhauptkamm f{llt teils Regen, ab
-OL,17,G1400 m Schnee.
-OL,18,GH|chstwerte jeweils um 8 Grad, mit
-OL,19,Gzeitweise kr{ftigem F|hn bis 15 Grad.
-OL,20,GAuf 2000 m 3 Grad. Auf den Gipfel
-OL,21,GOrkanb|en m|glich.
+OL,7,GIn der Nacht ist es teils bew|lkt, am
+OL,8,GAlpenhauptkamm ist etwas Schnee
+OL,9,Gm|glich. Tiefstwerte -1 bis 4 Grad, mit
+OL,10,GF|hn etwas h|her.
+OL,12,GAm Samstag ist es wechselnd bew|lkt, in
+OL,13,Gden F|hngebieten gibt es sonnige
+OL,14,GAbschnitte. In den westlichen Alpen und
+OL,15,Gam Alpenhauptkamm f{llt teils Regen, ab
+OL,16,G1400 m Schnee.
+OL,18,GH|chstwerte um 8 Grad, mit zeitweise
+OL,19,Gkr{ftigem F|hn bis 15 Grad. Auf 2000 m
+OL,20,G3 Grad. Auf den Gipfeln Orkanb|en
+OL,21,Gm|glich.
 OL,22,FTimothy Schwitter, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -84,20 +77,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Montag, 21. DezemberG
 OL,6,CAlpennordseite und WallisG
 OL,7,GAm Sonntag ist es wechselnd bew|lkt mit
-OL,8,Gl{ngeren sonnigen Phasen. Tags}ber nur
-OL,9,Gnoch stellenweise nass. Schnee ab rund
-OL,10,G1300 m. H|chstwerte 7 bis 10 Grad, auf
-OL,11,G2000 m 1 Grad. In den Alpen l{sst der
-OL,12,GF|hn allm{hlich nach.
-OL,14,GAm Montag ist es wechselnd bis stark
-OL,15,Gbew|lkt und zeitweise nass.
-OL,16,GSchneefallgrenze 800 bis 1200 m.
-OL,17,GH|chstwerte 5 bis 8 Grad. Es bl{st
-OL,18,Gm{ssiger S}dwestwind.
+OL,8,Gl{ngeren sonnigen Phasen.
+OL,9,GM|glicherweise hat es im Mittelland
+OL,10,GNebel. Tags}ber wird es nur noch
+OL,11,Gstellenweise nass. Schnee ab rund 1300
+OL,12,Gm. H|chstwerte 7 bis 10 Grad, auf 2000
+OL,13,Gm 1 Grad. In den Alpen l{sst der F|hn
+OL,14,Gallm{hlich nach.
+OL,16,GAm Montag ist es wechselnd bis stark
+OL,17,Gbew|lkt und zeitweise nass.
+OL,18,GSchneefallgrenze 800 bis 1200 m.
+OL,19,GH|chstwerte 5 bis 8 Grad. Es bl{st
+OL,20,Gm{ssiger S}dwestwind.
 OL,22,FTimothy Schwitter, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
