@@ -24,12 +24,12 @@ OL,18,GSoerenberg        B 29/42    B 29/42 G
 OL,19,FStoos             B  2/10    B  2/10 F
 OL,20,GStuden/SZ         A  0/27    A  0/27 G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43502
 SC,0002
-PS,8240
+PS,C248
 CT,8,T
 OL,1,Q5]G               ]AWintersportD 2/4
 OL,2,Q5]G                 Loipenbericht CH
@@ -52,7 +52,7 @@ OL,18,FJaunpass-Bolti-   B 11/15    B 11/15 F
 OL,19,Fgen
 OL,20,GKandersteg        B  3/64    B  3/64 G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:30
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43503
@@ -79,7 +79,7 @@ OL,18,CBern Region
 OL,19,GBumbach           A  0/10    A  0/10 G
 OL,20,GSchangnau
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:30
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43504
@@ -92,6 +92,6 @@ OL,3,                    CKlass.   CSkating
 OL,4,GGantrisch Rif-    G  0/3     G  0/3  G
 OL,5,Gfenmatt
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 13:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GFeldkirch (VBG 451m) ..........  16,8`C
-OL,7,GJenbach (TIR 539m) ............  15,6`C
-OL,8,GGolling (SBG 491m) ............  15,3`C
-OL,9,GInnsbruck/Univ. (TIR 579m) ....  14,5`C
-OL,10,GFraxern (VBG 809m) ............  14,4`C
-OL,11,GAbtenau (SBG 711m) ............  14,4`C
-OL,12,GInnsbruck Flugplatz (TIR 598m).  14,1`C
+OL,6,GGolling (SBG 491m) ............  15,6`C
+OL,7,GJenbach (TIR 539m) ............  14,4`C
+OL,8,GFeldkirch (VBG 451m) ..........  14,1`C
+OL,9,GAbtenau (SBG 711m) ............  13,8`C
+OL,10,GLofer/Ort (SBG 625m) ..........  13,1`C
+OL,11,GBad Radkersburg (STM 207m) ....  12,7`C
+OL,12,GBad Gleichenberg (STM 282m) ...  12,3`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GWolfsegg am Hausru. (OOE 619m).  -1,1`C
-OL,16,GAllentsteig (NOE 606m) ........  -0,6`C
-OL,17,GFrankenmarkt (OOE 571m) .......  -0,6`C
-OL,18,GLitschau (NOE 560m) ...........  -0,3`C
-OL,19,GWeitra (NOE 573m) .............  -0,2`C
-OL,20,GStift Zwettl (NOE 505m) .......  -0,1`C
-OL,21,GV|cklabruck (OOE 435m) ........  -0,1`C
+OL,15,GLiebenau-Gugu (OOE 845m) ......  -2,9`C
+OL,16,GSchwarzau im Freiw. (NOE 788m).  -2,0`C
+OL,17,GWolfsegg am Hausru. (OOE 619m).  -1,1`C
+OL,18,GRohrbach Ober|ster. (OOE 605m).  -0,7`C
+OL,19,GAllentsteig (NOE 606m) ........  -0,4`C
+OL,20,GWeitra (NOE 573m) .............  -0,3`C
+OL,21,GFrankenmarkt (OOE 571m) .......  -0,1`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -209,7 +209,7 @@ OL,7,C"Winterzauber f}r Babies"
 OL,8, Klassik cool!                   F10.30h
 OL,9,C"Frau Holle"
 OL,10, Klassik cool!                   F16.00h
-OL,12,FKonzerthaus (Berio-Saal"
+OL,12,FKonzerthaus (Berio-Saal)
 OL,13,C"Beschenkt & bejodelt"
 OL,14, Trompete, Fl}gelhorn: Philip Haas
 OL,15, Kontrabass, Harmonika: Johannes Eder
@@ -382,13 +382,12 @@ OL,9,FTunnelG(8., Florianig.39)
 OL,10, Major Shrimp & Subchor          F19.00h
 OL,12,FCafe CarinaG(8., U6 Josefst{dter Str.)
 OL,13, Kat Mohn / Kristianix & Friendz F20.00h
-OL,15,FChelseaG(8., U-Bahn-B|gen 29-31,
-OL,16, Lerchenfelder G}rtel)
-OL,17, Glazed Curtains                 F20.30h
-OL,19,FTivoliG(10.,B|hm.Prater/Laaer Wald 30c)
-OL,20,CWinterzauber
-OL,21, Gernot Kranner                  F15.00h
-OL,22, Michael J{ger                   F17.00h
+OL,15,FChelseaG(8., U-Bahn-B|gen 29-31)
+OL,16, Glazed Curtains                 F20.30h
+OL,18,FTivoliG(10.,B|hm.Prater/Laaer Wald 30c)
+OL,19,CWinterzauber
+OL,20, Gernot Kranner                  F15.00h
+OL,21, Michael J{ger                   F17.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53518

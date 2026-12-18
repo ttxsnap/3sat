@@ -23,7 +23,7 @@ OL,18,GLa Fouly          B  9/10    B  9/10 G
 OL,19,FLauchernalp/      F  0/9     F  0/9  F*
 OL,20,FLoetschental
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43602
@@ -50,7 +50,7 @@ OL,18,CGenferseegebiet
 OL,19,GGlacier 3000      G  0/7     G  0/7  G
 OL,20,FGstaad            B 34/110   B 34/112F
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43603
@@ -77,12 +77,12 @@ OL,18,GLes Genevez       A  0/19    A  0/19 G
 OL,19,FMont-Soleil       A  0/32    A  0/32 F
 OL,20,F/Mont-Crosin
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43604
 SC,0004
-PS,8240
+PS,C248
 CT,8,T
 OL,1,Q5]G               ]AWintersportD 4/4
 OL,2,Q5]G                 Loipenbericht CH
@@ -99,6 +99,6 @@ OL,12,GSagne
 OL,13,FVue des Alpes-    A  0/48    A  0/48 F
 OL,14,FTete de Ran
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -23,7 +23,7 @@ OL,17,FZernez
 OL,18,GEngadin St.       B  5/301   B  5/309G*
 OL,19,GMoritz
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43402
@@ -33,7 +33,7 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 2/4
 OL,2,Q5]G                 Loipenbericht CH
 OL,3,                    CKlass.   CSkating
-OL,4,FFlims Laax-       B 10/63    B 10/63 F
+OL,4,FFlims Laax-       B 18/63    B 18/63 F
 OL,5,FFalera
 OL,6,GGruesch-Danusa    G  0/4   G   k.InfoG
 OL,7,FKlosters          B 23/28    B 23/28 F
@@ -45,12 +45,12 @@ OL,12,Fdin
 OL,13,GS-chanf/Engadin   B 53/254   B 62/259G
 OL,14,FSamedan Engadin   B 53/254   B 62/259F
 OL,15,GSamnaun Ischgl    G  3/3     G  3/3  G
-OL,16,FSan Bernardino    F  0/28    A  0/29 F
+OL,16,FSan Bernardino    F  1/28    F  1/29 F
 OL,17,GSavognin          B  6/52    G  6/52 G
 OL,18,FSedrun Andermatt  B 48/48    B 47/47 F*
 OL,19,GSils/Engadin      B 53/254   B 62/259G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43403
@@ -70,26 +70,26 @@ OL,10,GZuoz/Engadin      B 53/254   B 62/259G
 OL,12,CZ}rich Region
 OL,13,GGibswil           A  0/34    A  0/28 G
 OL,15,COstschweiz / Liechtenstein
-OL,16,GAlt St.Johann     B  0/12    C  0/12 G
+OL,16,GAlt St.Johann     B 12/12    C 12/12 G
 OL,17,G-Toggenburg
 OL,18,FAmden             A  0/6     A  0/2  F
 OL,19,GBraunwald         B  3/4     B  3/4  G
 OL,20,FDegersheim        A  0/17    A  0/17 F
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43404
 SC,0004
-PS,8240
+PS,C248
 CT,8,T
 OL,1,Q5]G               ]AWintersportD 4/4
 OL,2,Q5]G                 Loipenbericht CH
 OL,3,                    CKlass.   CSkating
 OL,4,GElm               C 11/18    C 11/18 G
 OL,5,FFlumserberg       C  4/4     B 13/13 F
-OL,6,GToggenburg        G  0/71    G  0/68 G
+OL,6,GToggenburg        A  0/71    A  0/68 G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 13:33
+OL,22,KJ                        18.12.26 17:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

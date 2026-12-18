@@ -1,7 +1,7 @@
 DE,3sat HD
 PN,43901
 SC,0001
-PS,8240
+PS,C248
 CT,8,T
 OL,1,Q5]G               ]AWintersportD 1/6
 OL,2,Q5]G                 Wanderwege CH
@@ -22,19 +22,19 @@ OL,16,Fdin
 OL,17,GChur Bram-      G 10/10 Gkm G2  G`C
 OL,18,Gbruesch
 OL,19,FDavos           F 21/73 Fkm F-3 F`C
-OL,22,KJ                        18.12.26 13:30
+OL,22,KJ                        18.12.26 17:30
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43902
 SC,0002
-PS,8240
+PS,C248
 CT,8,T
 OL,1,Q5]G               ]AWintersportD 2/6
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
 OL,4,GDavos Jakobs-   G  0/9  Gkm G-2 G`C
 OL,5,Ghorn
-OL,6,FDavos Pischa    F  0/16 Fkm F0  F`C
+OL,6,FDavos Pischa    F  0/19 Fkm F0  F`C
 OL,7,GDavos Rinerhorn G  0/6  Gkm G-3 G`C
 OL,8,FDavos Schatzalp F  0/11 Fkm F0  F`C
 OL,9,GDavos/Klosters/ G  0/3  Gkm G-3 G`C
@@ -42,14 +42,14 @@ OL,10,GParsenn
 OL,11,FDisentis        F 41/41 Fkm F-4 F`C
 OL,12,GEngadin Scuol   G139/157Gkm G-2 G`C
 OL,13,GZernez
-OL,14,FEngadin St.     F253/349Fkm F-6 F`C
+OL,14,FEngadin St.     F287/379Fkm F-6 F`C
 OL,15,FMoritz
-OL,16,GFlims Laax-     G 57/78 Gkm G-4 G`C
+OL,16,GFlims Laax-     G 60/78 Gkm G-4 G`C
 OL,17,GFalera
 OL,18,FGruesch-Danusa  F  0/6  Fkm F4  F`C
 OL,19,GHeuberge        G  0/2  Gkm G-2 G`C
 OL,20,FKlosters        F 55/60 Fkm F-3 F`C
-OL,22,KJ                        18.12.26 13:30
+OL,22,KJ                        18.12.26 17:30
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43903
@@ -65,7 +65,7 @@ OL,6,FLa Punt Engadin F287/379Fkm F2  F`C
 OL,7,GMadulain Enga-  G287/379Gkm G0  G`C
 OL,8,Gdin
 OL,9,FMaloja Engadin  F287/379Fkm F1  F`C
-OL,10,GObersaxen       G117/127Gkm G0  G`C
+OL,10,GObersaxen       G127/127Gkm G0  G`C
 OL,11,G-Mundaun
 OL,12,FPontresina/     F287/379Fkm F-6 F`C
 OL,13,FEngadin
@@ -75,7 +75,7 @@ OL,16,GSamnaun Ischgl  G  3/3  Gkm G1  G`C
 OL,17,FSan Bernardino  F  0/20 Fkm F0  F`C
 OL,18,GSavognin        G 43/84 Gkm G-2 G`C
 OL,19,FSils/Engadin    F287/379Fkm F-7 F`C
-OL,22,KJ                        18.12.26 13:30
+OL,22,KJ                        18.12.26 17:30
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43904
@@ -85,22 +85,22 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 4/6
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
-OL,4,GSilvaplana/Cor- G287/379Gkm G-7 G`C
+OL,4,GSilvaplana/Cor- G235/300Gkm G-7 G`C
 OL,5,Gvatsch
-OL,6,FSt.Moritz       F287/379Fkm F-6 F`C
+OL,6,FSt.Moritz       F235/300Fkm F-6 F`C
 OL,7,GTschappina-     G  0/29 Gkm G2  G`C
 OL,8,GHeinzenberg
 OL,9,FTschiertschen   F  0/15 Fkm F-2 F`C
 OL,10,GVal Muestair    G  0/50 Gkm G-1 G`C
 OL,11,FVals            F  0/33 Fkm F-1 F`C
-OL,12,GZuoz/Engadin    G287/379Gkm G2  G`C
+OL,12,GZuoz/Engadin    G235/319Gkm G2  G`C
 OL,14,COstschweiz / Liechtenstein
 OL,15,GAlt St.Johann   G  1/19 Gkm G1  G`C
 OL,16,G-Toggenburg
 OL,17,FAmden           F  0/25 Fkm F7  F`C
 OL,18,GAtzmaennig        Gk.A.     G9  G`C
 OL,19,FBraunwald       F  9/15 Fkm F5  F`C
-OL,22,KJ                        18.12.26 13:30
+OL,22,KJ                        18.12.26 17:30
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43905
@@ -125,7 +125,7 @@ OL,15,GToggenburg      G 23/62 Gkm G2  G`C
 OL,16,FWeissenberge-   F  2/2  Fkm F6  F`C
 OL,17,FMatt
 OL,18,GWolzenalp       G  6/6  Gkm G8  G`C
-OL,22,KJ                        18.12.26 13:30
+OL,22,KJ                        18.12.26 17:30
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43906
@@ -138,6 +138,6 @@ OL,3,                Coffen/total CWetter
 OL,4,CTessin
 OL,5,GAirolo          G  0/11 Gkm G-3 G`C
 OL,6,FNara/Leontica   F  7/7  Fkm F-1 F`C
-OL,22,KJ                        18.12.26 13:30
+OL,22,KJ                        18.12.26 17:30
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

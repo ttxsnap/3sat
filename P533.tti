@@ -3,30 +3,7 @@ PN,53301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/8
-OL,2,Q5]G                 Theater A
-OL,3,P!G
-OL,4,FSo 13.12. bis So 20.12.
-OL,6,FGraz:
-OL,8,FOrpheum, Tel: 0316/8000
-OL,9, Gravity & Other Myths: Canon
-OL,10,                FFr/Sa 19.00h,FSo 17.00h
-OL,11, Kasperl und das Weihnachtsfest
-OL,12,              FSo 11.00 & 15.00 & 16.30h
-OL,14,FTheatercafe, Tel: 0316/82 53 65
-OL,15, Alexander Hechtl:
-OL,16, Die Hacklerkabaregelung      FFr 20.00h
-OL,17, Klemens Karch: P{dagogisch wertvoll
-OL,18,                              FSa 20.00h
-OL,19, Eddie Luis & Die Gnadenlosen: Konzert
-OL,20,                              FSo 17.00h
-OL,23,A]G525 <-           Konzerte AUT -> 535
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53302
-SC,0002
-PS,C248
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/8
+OL,1,Q5]G               ]AKultur     D 1/7
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 13.12. bis So 20.12.
@@ -46,11 +23,11 @@ OL,20, Magic Garage - Drag Me To Hell 3:
 OL,21,GUnderGThe Christmas Tree     FFr 20.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53303
-SC,0003
+PN,53302
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/8
+OL,1,Q5]G               ]AKultur     D 2/7
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 13.12. bis So 20.12.
@@ -67,11 +44,11 @@ OL,17, Die Zauberfl|te              FSa 19.30h
 OL,18, Der Nussknacker              FSo 16.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53304
-SC,0004
+PN,53303
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/8
+OL,1,Q5]G               ]AKultur     D 3/7
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 13.12. bis So 20.12.
@@ -89,11 +66,11 @@ OL,20, Munich Young Ballet: Der Nussknacker
 OL,21,                              FFr 18.30h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53305
-SC,0005
+PN,53304
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/8
+OL,1,Q5]G               ]AKultur     D 4/7
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 13.12. bis So 20.12.
@@ -107,31 +84,30 @@ OL,15, Rasposo: Hourvari
 OL,16,             F   Fr 18.30h,FSa/So 17.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53306
-SC,0006
+PN,53305
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/8
+OL,1,Q5]G               ]AKultur     D 5/7
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 13.12. bis So 20.12.
 OL,6,FKlagenfurt:
 OL,8,FStadttheater, Tel: 0463/52266
-OL,9, Rosa Riedl Schutzgespenst
-OL,10,        F           Fr 10.30h,FSo 15.00h
-OL,11, Cosi fan tutte               FFr 19.30h
-OL,12, Die lustigen Weiber von Windsor
-OL,13,                              FSa 19.30h
-OL,15,FVillach:
-OL,17,Fneuebuehnevillach, Tel: 04242/28 71 64
-OL,18, Oh mein Gott           F   Fr/Sa 20.00h
+OL,9, Cosi fan tutte               FFr 19.30h
+OL,10, Die lustigen Weiber von Windsor
+OL,11,                              FSa 19.30h
+OL,12, Rosa Riedl Schutzgespenst    FSo 15.00h
+OL,14,FVillach:
+OL,16,Fneuebuehnevillach, Tel: 04242/28 71 64
+OL,17, Oh mein Gott           F   Fr/Sa 20.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53307
-SC,0007
+PN,53306
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/8
+OL,1,Q5]G               ]AKultur     D 6/7
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 13.12. bis So 20.12.
@@ -149,11 +125,11 @@ OL,20, Das doppelte Lottchen     FFr/Sa 11.00h
 OL,21, Troublemakers                FSa 19.30h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53308
-SC,0008
+PN,53307
+SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 8/8
+OL,1,Q5]G               ]AKultur     D 7/7
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 13.12. bis So 20.12.

@@ -32,15 +32,15 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 Wetterwerte A
-OL,3,                                  13:00h
-OL,6,FWien/H. WarteC13h Gstark bew|lktF  3,6`
-OL,7,FEisenstadt   C13h Gstark bew|lktF 10,6`
-OL,8,FSt. P|lten   C13h Gstark bew|lktF  1,8`
-OL,10,FLinz         C13h Gstark bew|lktF  3,1`
-OL,11,FSalzburg     C13h G       heiterF  4,8`
-OL,12,FInnsbruck/Un.C13h G       heiterF 14,1`
-OL,14,FBregenz      C13h G       heiterF  7,1`
-OL,15,FGraz/Stra~ga.C13h G       heiterF  8,5`
-OL,16,FKlagenfurt/H.C13h G      l.RegenF  2,4`
+OL,3,                                  17:00h
+OL,6,FWien/H. WarteC17h G       wolkigF 10,0`
+OL,7,FEisenstadt   C17h G       heiterF 10,8`
+OL,8,FSt. P|lten   C17h Gstark bew|lktF  2,0`
+OL,10,FLinz         C17h Gstark bew|lktF  2,4`
+OL,11,FSalzburg     C17h Gstark bew|lktF  3,3`
+OL,12,FInnsbruck/Un.C17h G    wolkenlosF 10,9`
+OL,14,FBregenz      C17h Gstark bew|lktF  5,6`
+OL,15,FGraz/Stra~ga.C17h Gstark bew|lktF  6,5`
+OL,16,FKlagenfurt/H.C17h G      l.RegenF  1,9`
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte Europa -> 410

@@ -1,7 +1,7 @@
 DE,3sat HD
 PN,15001
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 1/10
 OL,2,Q5]G                 \sterreich
@@ -30,7 +30,7 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FDiese M{ngel sieht der VfGH
+OL,4,FM{ngel bei Software-Bestimmung
 OL,5,
 OL,6, Die Messenger-]berwachung dient
 OL,7, prinzipiell einem legitimen Ziel,
@@ -58,30 +58,33 @@ PN,15003
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/10
+OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
 OL,4,FReaktionen auf VfGH-Urteil
-OL,5, InnenministerFKarner (\VP)Gteilte mit,
-OL,6, dass "die aus Sicht des VfGH notwendi-
-OL,7, gen Adaptierungen" rasch mit den Koali-
-OL,8, tionspartnern besprochen und in der
-OL,9, Folge gesetzlich verankert w}rden. Die
-OL,10, RegierungsparteiFNEOSGwill das Gesetz
-OL,11, "in dieser Form" nicht weiterverfolgen.
-OL,12, "Das Erkenntnis best{tigt unsere ]ber-
-OL,13, zeugung, dass die Messenger-]berwachung
-OL,14, mit der Verfassung unvereinbar ist", so
-OL,15, dieFgr}ne Justizsprecherin Zadic.
-OL,17,FFP\-Chef KicklGsieht einen "guten Tag
-OL,18, f}r die Grund- und Freiheitsrechte der
-OL,19, \sterreicher". "\VP, SP\ und NEOS soll-
-OL,20, ten endlich auf das H|chstgericht h|ren
-OL,21, und den Bundestrojaner endg}ltig begra-
-OL,22, ben", fordert dieGDaten-NGOFepicenter.
+OL,5,
+OL,6, InnenministerFKarner (\VP)Gteilte mit,
+OL,7, dass "die aus Sicht des VfGH notwendi-
+OL,8, gen Adaptierungen" rasch mit den Koali-
+OL,9, tionspartnern besprochen und in der
+OL,10, Folge gesetzlich verankert w}rden. Auch
+OL,11, SP\-KlubobmannFLeichtfriedGspricht sich
+OL,12, f}r eine adaptierte Regelung aus.
+OL,13, Anders dieFNEOS:GSie wollen das Gesetz
+OL,14, "in dieser Form" nicht weiterverfolgen.
+OL,15,
+OL,16, "Das Erkenntnis best{tigt unsere ]ber-
+OL,17, zeugung, dass die Messenger-]berwachung
+OL,18, mit der Verfassung unvereinbar ist", so
+OL,19, dieGgr}ne JustizsprecherinFZadic.
+OL,20, FP\-ChefFKicklGsieht einen "guten Tag
+OL,21, f}r die Grund- und Freiheitsrechte der
+OL,22, \sterreicher".
 OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@nDCFOUoDIROUsd@AOUPOUyDN\OU{dFMOU
+OL,26,@oDCFOUpDIROU|DN\OU~dFMOU
+FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15004
 SC,0004
 PS,8240
@@ -89,25 +92,25 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FHitzeschutz in Schulen: Teils Skepsis
+OL,4,FEnergiekrisenbeitrag braucht Reparatur
 OL,5,
-OL,6, Die Stellungnahmen zum Hitzeschutz-
-OL,7, Gesetzespaket f}r die Schulen sind
-OL,8, positiv ausgefallen. Einzelne Ma~-
-OL,9, nahmen, wie etwa ein fr}herer Unter-
-OL,10, richtsbeginn, stie~en aber auf Skep-
-OL,11, sis. Das w{re etwa problematisch f}r
-OL,12, Sch}ler, die pendeln bzw Lehrpersonal
-OL,13, mit Betreuungspflichten, hie~ es.
-OL,14,
-OL,15, Auch die Fernunterricht-Option wurde
-OL,16, in vielen Stellungnahmen reserviert
-OL,17, aufgenommen. Nicht alle Kinder w}rden
-OL,18, daheim k}hlere R{ume vorfinden. 75 der
-OL,19, 500 AHS und BMHS sollen klimafit
-OL,20, gemacht werden - das sei zu wenig und
-OL,21, f}r Volks- und Mittelschulen gebe es
-OL,22, gar kein Programm, wurde kritisiert.
+OL,6, Stromerzeuger mussten laut Gesetz 2024
+OL,7, Einnahmen }ber 120 Euro je Megawatt-
+OL,8, stunde gro~teils an den Staat ablie-
+OL,9, fern. So ein "Energiekrisenbeitrag" ist
+OL,10, grunds{tzlich zul{ssig, urteilte der
+OL,11, Verfassungsgerichtshof (VfGH) heute.
+OL,12, Allerdings widerspreche es dem Gleich-
+OL,13, heitsgrundsatz, wenn f}r alle Strom-
+OL,14, erzeuger der gleiche Schwellenwert
+OL,15, gelte, unabh{ngig von ihren tats{ch-
+OL,16, lichen Kosten. Denn so bleibe Unter-
+OL,17, nehmen mit hohen Produktionskosten
+OL,18, weniger Geld f}r Investitionen }brig.
+OL,19,
+OL,20, Die Bestimmung wird daher mit 1.Oktober
+OL,21, 2027 aufgehoben - bis dahin hat die
+OL,22, Regierung Zeit f}r eine Reparatur.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -175,19 +178,20 @@ OL,1,Q5]G               ]ANachrichtenD 7/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
 OL,4, FDatenleck bei "J|"-Bonusclub
-OL,6, GIn der "J| App", einem |sterreich-
-OL,7, Gweiten Kundenbindungsprogramm, ist
-OL,8, Ges offenbar zu einer massiven Daten-
-OL,9, Gschutz-Panne gekommen. Nutzerinnen
-OL,10, Gund Nutzer berichten, dass sie auf
-OL,11, Gdas Kundenkonto von anderen Personen
-OL,12, Gzugreifen konnten und so Einblick auf
-OL,13, Gsensible Daten wie Adressen hatten.
-OL,15, GDer Bonusclub spricht von tempor{ren
-OL,16, GEinzelf{llen. Es gebe derzeit tech-
-OL,17, Gnische Probleme, man arbeite an einer
-OL,18, GL|sung. Die App kann derzeit nicht
-OL,19, Gbeim Einkauf genutzt werden.
+OL,5, GIn der "J| App", einem |sterreich-
+OL,6, Gweiten Kundenbindungsprogramm, ist
+OL,7, Ges offenbar zu einer massiven Daten-
+OL,8, Gschutz-Panne gekommen. Nutzerinnen
+OL,9, Gund Nutzer berichten, dass sie auf
+OL,10, Gdas Kundenkonto von anderen Personen
+OL,11, Gzugreifen konnten und so Einblick auf
+OL,12, Gsensible Daten wie Adressen hatten.
+OL,14, GBeim Bonusclub des REWE-Konzerns
+OL,15, Gspricht man von tempor{ren Einzel-
+OL,16, Gf{llen. Es gebe derzeit technische
+OL,17, GProbleme, man arbeite an einer
+OL,18, GL|sung. F}r einen Cyberangriff gebe
+OL,19, Ges keine Hinweise.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15008
@@ -197,25 +201,25 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FInteressent f}r RBI-Russlandgesch{ft
+OL,4,FWeniger und k}rzere Sommerurlaube
 OL,5,
-OL,6, Der kasachische Industriekonzern
-OL,7, Lavrentyev Group hat in diesem Jahr den
-OL,8, Kauf des Russlandgesch{fts der Raiff-
-OL,9, eisen Bank International (RBI) erwogen.
-OL,10, Das berichtet die Agentur Reuters unter
-OL,11, Berufung auf entsprechende Dokumente.
-OL,12,
-OL,13, Um bei den Verhandlungen nicht gegen
-OL,14, westliche Sanktionen zu versto~en,
-OL,15, habe die Gruppe die US-Anwaltskanzlei
-OL,16, Paul Hastings eingeschaltet. Ob die
-OL,17, Verhandlungen noch andauern und zu
-OL,18, einem Abschluss f}hren werden, lie~
-OL,19, sich zun{chst nicht ermitteln. Die RBI
-OL,20, wollte sich auf Anfrage nicht dazu
-OL,21, {u~ern.
-OL,22,
+OL,6, Im Sommerquartal 2026, also von Juli
+OL,7, bis September, haben die in \sterreich
+OL,8, lebenden Menschen weniger und k}rzer
+OL,9, Urlaub gemacht. Die Zahl der Urlaubs-
+OL,10, reisen von insgesamt 4,9 Mio. Personen
+OL,11, aus \sterreich (ab 15 Jahren) sank im
+OL,12, Vergleich zur Vorjahresperiode um 1,0
+OL,13, Prozent auf 9,29 Mio. Reisen. Laut
+OL,14, Statistik Austria ist das der
+OL,15, niedrigste Wert seit dem Sommer 2022.
+OL,16,
+OL,17, Die beliebtesten Reiseziele der
+OL,18, \sterreicherinnen und \sterreicher
+OL,19, waren Italien (13,1 Prozent aller
+OL,20, Reisen), Kroatien (9,6 Prozent), die
+OL,21, Steiermark (8,6 Prozent), K{rnten (6,5
+OL,22, Prozent) und Deutschland (6,3 Prozent).
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -223,7 +227,7 @@ OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15009
 SC,0009
-PS,8240
+PS,8248
 CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
