@@ -1,0 +1,88 @@
+DE,3sat HD
+PN,77801
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 1/4
+OL,2,Q5]G                 Audiodeskription
+OL,4,FInformationen zur Audiodeskription
+OL,6, Audiodeskription macht aus einem Film
+OL,7, einen blindengerechten H|rfilm. Akusti-
+OL,8, schen Untertiteln vergleichbar, be-
+OL,9, schreibt eine Audiodeskription in knap-
+OL,10, pen Worten zentrale Elemente der Hand-
+OL,11, lung sowie Gestik, Mimik und Dekors.
+OL,13, Die Bildbeschreibungen werden in den
+OL,14, Dialogpausen eingesprochen. In
+OL,15, Deutschland leben 155.000 blinde und
+OL,16, 500.000 sehbehinderte Menschen.
+OL,18, Sie nutzen Filme ebenso wie Sehende als
+OL,19, zentrales Unterhaltungsmedium. Audio-
+OL,20, deskription erm|glicht ihnen kulturelle
+OL,21, Teilhabe.
+OL,23,Q]GSendungen mit Audiodeskription: 779
+PN,77802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 2/4
+OL,2,Q5]G                 Audiodeskription
+OL,4,FInformationen zur Audiodeskription
+OL,6, 3sat strahlt schon seit vielen Jahren
+OL,7, Filme mit Audiodeskription aus und dies
+OL,8, nicht nur auf den digitalen Sendewegen,
+OL,9, sondern auch im analogen Bereich.
+OL,11, Nachfolgend haben wir Informationen zu-
+OL,12, sammengestellt, wie man die akustische
+OL,13, Bildbeschreibung (Audiodeskription) so-
+OL,14, zusagen "ausschalten" bzw. ausw{hlen
+OL,15, kann.
+OL,17, Denn bei korrekter Einstellung der Emp-
+OL,18, fangsanlage ist auch die Audiodeskrip-
+OL,19, tion eine Option wie die Videotextun-
+OL,20, tertitelung, deren Empfang der Zuschau-
+OL,21, er selbst steuern kann.
+OL,23,Q]GSendungen mit Audiodeskription: 779
+PN,77803
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 3/4
+OL,2,Q5]G                 Audiodeskription
+OL,4,FInformationen zur Audiodeskription
+OL,6, Bei analogem Empfang und der Tonstan-
+OL,7, dardeinstellung Stereo h|ren Sie auto-
+OL,8, matisch die Audiodeskriptionsfassung,
+OL,9, da sich die akustische Bildbeschreibung
+OL,10, auf der rechten Stereo-Tonspur befin-
+OL,11, det.
+OL,13, Sie m}ssen in diesem Fall also bewusst
+OL,14, eine Monoeinstellung ausw{hlen und auf
+OL,15, die linke Audiokanalfrequenz umschal-
+OL,16, ten, wenn Sie die Audiodeskription
+OL,17, nicht h|ren wollen (gilt genauso f}r
+OL,18, Zweikanalton mit Deutsch auf dem linken
+OL,19, Stereokanal und einer Fremdsprache auf
+OL,20, dem rechten Stereokanal).
+OL,23,Q]GSendungen mit Audiodeskription: 779
+PN,77804
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 4/4
+OL,2,Q5]G                 Audiodeskription
+OL,4,FInformationen zur Audiodeskription
+OL,6, Bei der digitalen Verbreitung unseres
+OL,7, Sendesignals wird der unterschiedliche
+OL,8, Ton (Stereo und Zweikanalton/Audiode-
+OL,9, skription) auf verschiedenen Tonkan{len
+OL,10, von uns gesendet.
+OL,12, Der Stereoton liegt auf der Audio-PID
+OL,13, 220 diese sollte standardm{~ig einge-
+OL,14, stellt sein) und die Audiodeskriptions-
+OL,15, fassung bzw. der Zweikanalton) liegt
+OL,16, auf der Audio-PID 221.
+OL,18, In diesem Fall m}ssen Sie den Audiode-
+OL,19, skriptionston im Audiomen} des Recei-
+OL,20, vers ausw{hlen.
+OL,23,Q]GSendungen mit Audiodeskription: 779

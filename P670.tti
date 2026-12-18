@@ -1,0 +1,30 @@
+DE,3sat HD
+PN,67000
+SC,0000
+PS,8240
+OL,1,Q5]G               ]ATV-Programm
+OL,2,Q5]G                 Symbole
+OL,3,
+OL,4,Cs/w   G= schwarz-wei~er Beitrag
+OL,5,C(1/7) F= Serie: 1. von 7 Teilen
+OL,6,C(Wh.) G= Wiederholung
+OL,7,EVPS   F= f}r Video-Programmier-System
+OL,8,Coo    G= Stereo empfangbar
+OL,9,C2K    F= ZweikanaltonC
+OL,10,CAD    G= Audiodeskriptiv (mit akusti-
+OL,11,G      G  scher Bildbeschreibung)
+OL,12,CD     F= deutscher Kommentar / Text
+OL,13,COmU   G= in Originalsprache mit
+OL,14,       G  deutschen Untertiteln
+OL,15,C16:9  F= Breitbildformat
+OL,16,CDS    G= Dolby Surround
+OL,17,C5.1   F= Dolby Digital 5.1
+OL,18,CGS    G= begleitet von Geb{rdensprache
+OL,19,CUT    F= Teletext-Untertitel
+OL,20,       C  (auf Seite 777)
+OL,21,
+OL,22,
+OL,23,A]G
+OL,24,
+OL,26,@
+FL,1FF,1FF,1FF,1FF,1FF,1FF

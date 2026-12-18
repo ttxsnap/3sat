@@ -1,0 +1,103 @@
+DE,3sat HD
+PN,27701
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/5
+OL,2,Q5]G                 Eishockey CH
+OL,4,CEISHOCKEY: NL/SL
+OL,5,CNL (18.12.)
+OL,6,FAjoie   -Kloten      FFR 19.45 Uhr
+OL,7,GBiel    -Ambri       GFR 19.45 Uhr
+OL,8,FFreiburg-Davos       FFR 19.45 Uhr
+OL,9,GLakers  -Genf        GFR 19.45 Uhr
+OL,10,FLugano  -Zug         FFR 19.45 Uhr
+OL,11,GSCL T.  -Lausanne    GFR 19.45 Uhr
+OL,12,FZSC L.  -Bern        FFR 19.45 Uhr
+OL,15,CSL (18.12.)
+OL,16,FBasel   -Arosa       FFR 19.45 Uhr
+OL,17,GChx-Fds -Visp        GFR 19.45 Uhr
+OL,18,FOlten   -Bellinz.    FFR 19.45 Uhr
+OL,19,GThurgau -GCK L.      GFR 19.45 Uhr
+OL,20,FChur    -Sierre      FFR 20.00 Uhr
+OL,22,CStand: 17.12.26 14:00
+OL,23,A]G200 <-           Eishockey D -> 278
+PN,27702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/5
+OL,2,Q5]G                 Eishockey CH
+OL,4,CEISHOCKEY: NL Klassement Qualifikation
+OL,5,G 1.ZSC L.    28 17  6  0  5 109: 68  63
+OL,6,G 2.Zug       25 17  1  3  4  93: 52  56
+OL,7,G 3.Bern      28 15  4  3  6  90: 74  56
+OL,8,G 4.SCL T.    30 14  1  4 11 104: 83  48
+OL,9,G 5.Ambri     29 13  3  3 10  92: 87  48
+OL,10,G 6.Genf      29 12  3  3 11  76: 90  45
+OL,11,C---------------------------------------
+OL,12,G 7.Lausanne  29 10  5  2 12  85: 93  42
+OL,13,G 8.Lugano    29 12  1  3 13  86: 86  41
+OL,14,G 9.Ajoie     29  7  8  2 12  86: 95  39
+OL,15,G10.Freiburg  27 10  2  3 12  81: 69  37
+OL,16,C---------------------------------------
+OL,17,G11.Lakers    29  7  2  6 14  75: 99  31
+OL,18,G12.Kloten    29  8  2  2 17  67:101  30
+OL,19,C---------------------------------------
+OL,20,G13.Davos     28  8  2  2 16  65: 87  30
+OL,21,G14.Biel      27  8  0  4 15  80:105  28
+OL,22,CStand: 18.12.26 04:15
+OL,23,A]G200 <-           Eishockey D -> 278
+PN,27703
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/5
+OL,2,Q5]G                 Eishockey CH
+OL,4,CEISHOCKEY: SL Klassement Qualifikation
+OL,6,G 1.Visp      24 17  2  3  2  88: 40  58
+OL,7,G 2.Sierre    25 16  4  0  5 109: 58  56
+OL,8,G 3.Basel     25 13  1  3  8  78: 72  44
+OL,9,G 4.Chx-Fds   25 13  2  1  9  96: 80  44
+OL,10,G 5.Thurgau   25 11  3  2  9  85: 76  41
+OL,11,G 6.Olten     25 11  1  1 12  93: 90  36
+OL,12,G 7.Chur      24 11  0  1 12  80: 77  34
+OL,13,G 8.Bellinz.  25  6  2  3 14  60: 91  25
+OL,14,C---------------------------------------
+OL,15,G 9.GCK L.    26  5  2  4 15  68: 96  23
+OL,16,G10.Arosa     24  3  1  0 20  38:115  11
+OL,22,CStand: 18.12.26 04:15
+OL,23,A]G200 <-           Eishockey D -> 278
+PN,27704
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 4/5
+OL,2,Q5]G                 Eishockey CH
+OL,4,CThurgau -GCK L.      FR 19.45 Uhr
+OL,6,FG}ttingersreuti
+OL,7,FSR:GWidmer, Staiger; H}sler, Pf|stl
+OL,22,CStand: 18.12.26 11:12
+OL,23,A]G200 <-           Eishockey D -> 278
+PN,27705
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 5/5
+OL,2,Q5]G                 Eishockey CH
+OL,4,CEISHOCKEY: NL/SL
+OL,5,CNL (19.12.)
+OL,6,FAmbri   -ZSC L.      FSA 19.45 Uhr
+OL,7,GBern    -Ajoie       GSA 19.45 Uhr
+OL,8,FDavos   -Lakers      FSA 19.45 Uhr
+OL,9,GGenf    -Freiburg    GSA 19.45 Uhr
+OL,10,FKloten  -Biel        FSA 19.45 Uhr
+OL,11,GLausanne-Lugano      GSA 19.45 Uhr
+OL,12,FZug     -SCL T.      FSA 19.45 Uhr
+OL,15,CSL (20.12.)
+OL,16,FGCK L.  -Basel       FSO 15.45 Uhr
+OL,17,GSierre  -Olten       GSO 16.00 Uhr
+OL,18,FBellinz.-Chx-Fds     FSO 17.00 Uhr
+OL,19,GVisp    -Chur        GSO 17.00 Uhr
+OL,22,CStand: 17.12.26 14:02
+OL,23,A]G200 <-           Eishockey D -> 278

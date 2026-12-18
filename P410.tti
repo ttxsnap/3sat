@@ -1,0 +1,244 @@
+DE,3sat HD
+PN,41001
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 1/9
+OL,2,Q5]G                 International
+OL,3,KJ
+OL,4,C       Ortszeit bei Messung
+OL,5,FAjaccio ..... 13:00 wolkig ......  18`C
+OL,6,GAlgier ...... 13:00 wolkig ......  20`C
+OL,7,FAmman ....... 14:00 wolkig ......  10`C
+OL,8,GAmsterdam ... 13:00 wolkig ......  11`C
+OL,9,FAnkara ...... 15:00 heiter ......   4`C
+OL,10,GAntalya ..... 15:00 wolkenlos ...  17`C
+OL,11,FAthen ....... 14:00 wolkig ......  16`C
+OL,12,GAuckland .... 01:00 wolkig ......  19`C
+OL,13,FBangkok ..... 16:00 stark bew|lkt  31`C
+OL,14,GBarcelona ... 13:00 l.Regen .....  12`C
+OL,15,FBeirut ...... 14:00 heiter ......  16`C
+OL,16,GBelfast ..... 12:00 wolkig ......   8`C
+OL,17,FBelgrad ..... 13:00 wolkenlos ...  12`C
+OL,18,GBerlin ...... 13:00 wolkenlos ...   4`C
+OL,19,FBern ........ 13:00 wolkig ......   4`C
+OL,20,GBodrum ...... 14:00 wolkenlos ...  18`C
+OL,21,FBordeaux .... 13:00 wolkig ......  11`C
+OL,22,KJ
+OL,23,A]G401 <-          Europawetter -> 411
+PN,41002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 2/9
+OL,2,Q5]G                 International
+OL,3,KJ
+OL,4,C       Ortszeit bei Messung
+OL,5,FBozen ....... 12:00 l.Regen .....   5`C
+OL,6,GBratislava .. 13:00 heiter ......  11`C
+OL,7,FBrisbane .... 22:00 Regenschauer   24`C
+OL,8,GBrno ........ 13:00 stark bew|lkt   5`C
+OL,9,FBr}ssel ..... 13:00 wolkig ......  11`C
+OL,10,GBudapest .... 13:00 wolkig ......   7`C
+OL,11,FBuenos Aires  09:00 wolkig ......  24`C
+OL,12,GBukarest .... 14:00 wolkenlos ...  11`C
+OL,13,FCampeche .... 06:00 stark bew|lkt  22`C
+OL,14,GCasablanca .. 12:00 wolkig ......  19`C
+OL,15,FChicago ..... 05:00 stark bew|lkt   1`C
+OL,16,GColombo ..... 17:00 stark bew|lkt  28`C
+OL,17,FDamaskus .... 14:00 wolkenlos ...  11`C
+OL,18,GDenver ...... 04:00 heiter ......  -7`C
+OL,19,FDjerba ...... 13:00 wolkenlos ...  19`C
+OL,20,GDresden ..... 13:00 heiter ......   3`C
+OL,21,FDubai ....... 16:00 heiter ......  26`C
+OL,22,KJ
+OL,23,A]G401 <-          Europawetter -> 411
+PN,41003
+SC,0003
+PS,C248
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 3/9
+OL,2,Q5]G                 International
+OL,3,KJ
+OL,4,C       Ortszeit bei Messung
+OL,5,FDublin ...... 12:00 wolkig ......   9`C
+OL,6,GDubrovnik ... 12:00 wolkig ......  15`C
+OL,7,FEdinburgh ... 11:00 stark bew|lkt   9`C
+OL,8,GEilat ....... 11:00 heiter ......  18`C
+OL,9,FFaro ........ 12:00 wolkig ......  18`C
+OL,10,GFlorenz ..... 13:00 wolkig ......  16`C
+OL,11,FFrankfurt/M . 13:00 wolkenlos ...   8`C
+OL,12,GFunchal ..... 11:00 wolkig ......  21`C
+OL,13,FGenf ........ 13:00 wolkig ......   6`C
+OL,14,GG|teborg .... 13:00 stark bew|lkt   4`C
+OL,15,FHamburg ..... 13:00 wolkenlos ...   8`C
+OL,16,GHanoi ....... 19:00 stark bew|lkt  18`C
+OL,17,FHavanna ..... 06:00 wolkig ......  22`C
+OL,18,GHelsinki .... 14:00 gefr.Nieseln    0`C
+OL,19,FHeraklion ... 14:00 wolkenlos ...  17`C
+OL,20,GHongkong .... 20:00 l.Regen .....  20`C
+OL,21,FHurghada .... 11:00 wolkenlos ...  20`C
+OL,22,KJ
+OL,23,A]G401 <-          Europawetter -> 411
+PN,41004
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 4/9
+OL,2,Q5]G                 International
+OL,3,KJ
+OL,4,C       Ortszeit bei Messung
+OL,5,FIstanbul .... 15:00 wolkenlos ...  11`C
+OL,6,GIzmir ....... 15:00 wolkenlos ...  15`C
+OL,7,FJakarta ..... 19:00 l.Regen .....  29`C
+OL,8,GJohannesburg  14:00 wolkig ......  29`C
+OL,9,FKairo ....... 14:00 wolkig ......  19`C
+OL,10,GKapstadt .... 14:00 wolkenlos ...  25`C
+OL,11,FKiew ........ 14:00 stark bew|lkt   2`C
+OL,12,GKopenhagen .. 13:00 wolkig ......   6`C
+OL,13,FKorfu ....... 14:00 wolkig ......  16`C
+OL,14,GKrakau ...... 13:00 heiter ......   2`C
+OL,15,FKuala Lumpur  20:00 wolkig ......  28`C
+OL,16,GLanzarote ... 12:00 wolkig ......  21`C
+OL,17,FLarnaca ..... 14:00 heiter ......  17`C
+OL,18,GLas Palmas .. 12:00 heiter ......  22`C
+OL,19,FLas Vegas ... 03:00 heiter ......   5`C
+OL,20,GLima ........ 07:00 stark bew|lkt  25`C
+OL,21,FLissabon .... 12:00 l.Regen .....  16`C
+OL,22,KJ
+OL,23,A]G401 <-          Europawetter -> 411
+PN,41005
+SC,0005
+PS,C248
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 5/9
+OL,2,Q5]G                 International
+OL,3,KJ
+OL,4,C       Ortszeit bei Messung
+OL,5,FLjubljana ... 13:00 gefr.Nieseln    9`C
+OL,6,GLondon ...... 12:00 heiter ......  10`C
+OL,7,FLos Angeles . 03:00 wolkenlos ...  14`C
+OL,8,GLuxemburg ... 13:00 wolkig ......   8`C
+OL,9,FMadrid ...... 13:00 wolkig ......  10`C
+OL,10,GMailand ..... 13:00 l.Regen .....   6`C
+OL,11,FMalaga ...... 13:00 wolkig ......  16`C
+OL,12,GMale ........ 17:00 heiter ......  30`C
+OL,13,FMallorca .... 13:00 wolkig ......  16`C
+OL,14,GMalta ....... 13:00 wolkig ......  17`C
+OL,15,FMaribor ..... 13:00 wolkig ......  12`C
+OL,16,GMaskat ...... 15:00 wolkenlos ...  27`C
+OL,17,FMauritius ... 16:00 l.Regensch. .  26`C
+OL,18,GMelbourne ... 23:00 stark bew|lkt  15`C
+OL,19,FMexico-Stadt  05:00 wolkenlos ...   5`C
+OL,20,GMiami ....... 06:00 l.Regen .....  22`C
+OL,21,FMinsk ....... 12:00 Nieseln .....   1`C
+OL,22,KJ
+OL,23,A]G401 <-          Europawetter -> 411
+PN,41006
+SC,0006
+PS,C248
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 6/9
+OL,2,Q5]G                 International
+OL,3,KJ
+OL,4,C       Ortszeit bei Messung
+OL,5,FMonastir .... 13:00 wolkenlos ...  19`C
+OL,6,GMontreal .... 07:00 wolkig ......  -2`C
+OL,7,FMoskau ...... 13:00 l.Schneeregen   2`C
+OL,8,GMumbai ...... 17:00 wolkenlos ...  29`C
+OL,9,FM}nchen ..... 13:00 stark bew|lkt   4`C
+OL,10,GNairobi ..... 15:00 wolkig ......  27`C
+OL,11,FNeapel ...... 13:00 wolkig ......  16`C
+OL,12,GNeu-Delhi ... 14:00 wolkig ......  21`C
+OL,13,FNew York .... 06:00 heiter ......   3`C
+OL,14,GNizza ....... 13:00 wolkig ......  12`C
+OL,15,FOlbia ....... 13:00 heiter ......  17`C
+OL,16,GOsaka ....... 21:00 wolkig ......  11`C
+OL,17,FOslo ........ 12:00 Regenschauer    2`C
+OL,18,GPalermo ..... 13:00 heiter ......  18`C
+OL,19,FParis ....... 13:00 wolkig ......  11`C
+OL,20,GPeking ...... 20:00 wolkig ......  -3`C
+OL,21,FPerth ....... 20:00 stark bew|lkt  28`C
+OL,22,KJ
+OL,23,A]G401 <-          Europawetter -> 411
+PN,41007
+SC,0007
+PS,C248
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 7/9
+OL,2,Q5]G                 International
+OL,3,KJ
+OL,4,C       Ortszeit bei Messung
+OL,5,FPhuket ...... 19:00 heiter ......  29`C
+OL,6,GPodgorica ... 12:00 stark bew|lkt   8`C
+OL,7,FPorto ....... 12:00 wolkig ......  16`C
+OL,8,GPrag ........ 13:00 stark bew|lkt   2`C
+OL,9,FPristina .... 13:00 wolkenlos ...   4`C
+OL,10,GPuerto Plata  08:00 wolkig ......  21`C
+OL,11,FPula ........ 13:00 wolkig ......  14`C
+OL,12,GReykjavik ... 12:00 wolkenlos ...  -3`C
+OL,13,FRhodos ...... 14:00 wolkenlos ...  18`C
+OL,14,GRiad ........ 15:00 wolkenlos ...  20`C
+OL,15,FRiga ........ 14:00 stark bew|lkt   4`C
+OL,16,GRijeka ...... 12:00 l.Regen .....  12`C
+OL,17,FRimini ...... 13:00 heiter ......  17`C
+OL,18,GRio ......... 10:00 wolkig ......  26`C
+OL,19,FRom ......... 13:00 heiter ......  17`C
+OL,20,GSan Francisco 03:00 wolkenlos ...   8`C
+OL,21,FSant.de Chile 09:00 wolkig ......  18`C
+OL,22,KJ
+OL,23,A]G401 <-          Europawetter -> 411
+PN,41008
+SC,0008
+PS,C248
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 8/9
+OL,2,Q5]G                 International
+OL,3,KJ
+OL,4,C       Ortszeit bei Messung
+OL,5,FSt.Petersburg 13:00 Nieseln .....   1`C
+OL,6,GSarajevo .... 12:00 stark bew|lkt  12`C
+OL,7,FSchanghai ... 20:00 Regen .......   7`C
+OL,8,GSharm el S. . 11:00 wolkenlos ...  19`C
+OL,9,FSingapur .... 20:00 wolkig ......  29`C
+OL,10,GSiofok ...... 13:00 wolkig ......   8`C
+OL,11,FSofia ....... 14:00 wolkenlos ...  -2`C
+OL,12,GStockholm ... 13:00 wolkig ......   2`C
+OL,13,FStra~burg ... 13:00 stark bew|lkt   7`C
+OL,14,GStuttgart ... 13:00 wolkig ......   6`C
+OL,15,FSydney ...... 23:00 l.Regensch. .  20`C
+OL,16,GTaipeh ...... 20:00 wolkig ......  21`C
+OL,17,FTallinn ..... 14:00 stark bew|lkt   2`C
+OL,18,GTeheran ..... 16:00 wolkig ......   6`C
+OL,19,FTel Aviv .... 14:00 wolkig ......  17`C
+OL,20,GTeneriffa S}d 12:00 heiter ......  22`C
+OL,21,FThessaloniki  14:00 wolkig ......   8`C
+OL,22,KJ
+OL,23,A]G401 <-          Europawetter -> 411
+PN,41009
+SC,0009
+PS,C248
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 9/9
+OL,2,Q5]G                 International
+OL,3,KJ
+OL,4,C       Ortszeit bei Messung
+OL,5,FTirana ...... 10:00 stark bew|lkt  10`C
+OL,6,GTobago ...... 08:00 wolkig ......  28`C
+OL,7,FTokio ....... 21:00 wolkig ......  12`C
+OL,8,GToronto ..... 07:00 l.Schneefall    2`C
+OL,9,FTunis ....... 13:00 heiter ......  19`C
+OL,10,GVaduz ....... 13:00 wolkig ......   8`C
+OL,11,FValencia .... 13:00 wolkig ......  14`C
+OL,12,GVancouver ... 04:00 stark bew|lkt   8`C
+OL,13,FVenedig ..... 13:00 l.Regen .....  10`C
+OL,14,GVilnius ..... 11:00 Nebel .......   1`C
+OL,15,FWarschau .... 13:00 Nebelschwaden   1`C
+OL,16,GWashington DC 06:00 wolkenlos ...  -3`C
+OL,17,FWien/Flugh. . 13:00 stark bew|lkt   9`C
+OL,18,GWindhoek .... 14:00 wolkig ......  30`C
+OL,19,FWladiwostok . 22:00 wolkenlos ... -19`C
+OL,20,GZagreb ...... 12:00 wolkig ......  12`C
+OL,21,FZ}rich ...... 13:00 wolkenlos ...   7`C
+OL,22,KJ
+OL,23,A]G401 <-          Europawetter -> 411

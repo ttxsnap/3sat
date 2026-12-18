@@ -1,0 +1,46 @@
+DE,3sat HD
+PN,40901
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 1/2
+OL,2,Q5]G                 Wetterwerte CH
+OL,3,F                  13:00 (neu ca. 19:35)
+OL,4,CWetterwerte Schweiz
+OL,5,C                              l/qm*  `C
+OL,6,GAltdorf... stark bew|lkt......  0.0  14
+OL,7,FBasel..... leicht bew|lkt.....  0.0   9
+OL,8,GBern...... bew|lkt............  0.0   5
+OL,9,FBiel...... stark bew|lkt......  0.0   4
+OL,10,GChur...... sch|n..............  0.0  14
+OL,11,FGenf...... stark bew|lkt......  0.0   6
+OL,12,GChx-de-Fds stark bew|lkt......  0.0   8
+OL,13,FLocarno... schwacher Regen....  1.1   5
+OL,14,GLuzern.... leicht bew|lkt.....  0.0   7
+OL,15,FSamedan... stark bew|lkt......  0.1   1
+OL,16,GS{ntis.... leicht bew|lkt.....  0.0  -3
+OL,17,FSitten.... stark bew|lkt......  0.0  12
+OL,18,GSt.Gallen. stark bew|lkt......  0.0   8
+OL,19,FZ}rich.... zum Teil bew|lkt...  0.0   7
+OL,20,C* Niederschlag letzte Stunde
+OL,21,CAutomat. Messstationen, L}cken m|glich
+OL,22,KJ
+OL,23,A]G401 <-    Wetterwerte Europa -> 410
+PN,40902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter     D 2/2
+OL,2,Q5]G                 Wetterwerte A
+OL,3,                                  13:00h
+OL,6,FWien/H. WarteC13h Gstark bew|lktF  3,6`
+OL,7,FEisenstadt   C13h Gstark bew|lktF 10,6`
+OL,8,FSt. P|lten   C13h Gstark bew|lktF  1,8`
+OL,10,FLinz         C13h Gstark bew|lktF  3,1`
+OL,11,FSalzburg     C13h G       heiterF  4,8`
+OL,12,FInnsbruck/Un.C13h G       heiterF 14,1`
+OL,14,FBregenz      C13h G       heiterF  7,1`
+OL,15,FGraz/Stra~ga.C13h G       heiterF  8,5`
+OL,16,FKlagenfurt/H.C13h G      l.RegenF  2,4`
+OL,22,KJ
+OL,23,A]G401 <-    Wetterwerte Europa -> 410

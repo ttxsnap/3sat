@@ -1,0 +1,60 @@
+DE,3sat HD
+PN,27901
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport AUT  D 1/3
+OL,2,Q5]G                       GEishockey
+OL,4,FViertelfinale, R}ckspiele
+OL,6,CDienstag                           F*
+OL,7,FPardubice  - BERLIN         7:4G   3:7
+OL,8,FSKELLEFTEA - Fribourg       4:0G   3:0
+OL,9,FK|ln       - FR\LUNDA     F 2:3G   2:6
+OL,10,FDavos      - MANNHEIM       2:3G   1:4
+OL,12,F* Hinspiele
+OL,14,FHalbfinale
+OL,16,C12./13. bzw. 19./20.J{nner
+OL,17, Mannheim   - Berlin
+OL,18, Fr|lunda   - Skelleftea
+OL,20,FFinale: G23.Februar
+OL,23,A]G200 <-          Gewinnzahlen -> 280
+PN,27902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport AUT  D 2/3
+OL,2,Q5]G                        Eishockey
+OL,4,CFreitag, 18.30h
+OL,5,FBudapest  - Pustertal   -:-G-:- -:- -:-
+OL,7,C19.15h
+OL,8,FVSV       - Bozen       -:-G-:- -:- -:-
+OL,9,FInnsbruck - KAC         -:-G-:- -:- -:-
+OL,10,FFehervar  - Vorarlberg  -:-G-:- -:- -:-
+OL,11,FSalzburg  - Linz        -:-G-:- -:- -:-
+OL,13,CSamstag, 17.00h
+OL,14,FMilano    - Graz        -:-G-:- -:- -:-
+OL,23,A]G200 <-          Gewinnzahlen -> 280
+PN,27903
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport AUT  D 3/3
+OL,2,Q5]G                       GEishockey
+OL,4,FGrunddurchgang
+OL,5,  1.Bozen S}dtirol Alp.  29 18 3 3 5  63
+OL,6,  2.Steinbach BW Linz    30 17 5 1 7  62
+OL,7,  3.Olimpija Ljubljana   32 18 3 0 11 60
+OL,8,  4.Falkensteiner Pust.  29 17 3 2 7  59
+OL,9,G 5.EC KAC               31 17 2 3 9  58
+OL,10,  6.Moser Medical 99ers  29 14 5 5 5  57
+OL,11,F 7.Red Bull Salzburg    30 13 2 3 12 46
+OL,12,F 8.Ferencvaros Budapest 28 12 3 2 11 44
+OL,13,F 9.iDM W{rmepumpen VSV  28  9 3 4 12 37
+OL,14,F10.HC Milano            29  9 1 7 12 36
+OL,15, 11.Vienna Capitals      29  9 3 2 15 35
+OL,16, 12.Hydro Fehervar AV    29  6 3 3 17 27
+OL,17, 13.TIWAG Innsbruck Haie 29  5 3 3 18 24
+OL,18, 14.Pioneers Vorarlberg  30  2 1 2 25 10
+OL,20,F1-6:G im Viertelfinale (best of 7)
+OL,22,F7-10:Gim Pre-Play-off (best of 3)
+OL,23,A]G200 <-          Gewinnzahlen -> 280

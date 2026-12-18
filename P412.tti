@@ -1,0 +1,53 @@
+DE,3sat HD
+PN,41201
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G                ]AWetter    D 1/2
+OL,2,Q5]G                  Extremwerte CH
+OL,3,F                  07:00 (neu ca. 20:30)
+OL,4,CDie vergangenen 24 Stunden
+OL,5,C             TempMax   TempMin Niedersl
+OL,6,GAltdorf.......... 15 .....   0 ...   0
+OL,7,FBasel............  7 .....   2 ...   0
+OL,8,GBern.............  5 .....  -1 ...   0
+OL,9,FChur............. 15 .....   3 ...   0
+OL,10,GDisentis.........  9 .....   4 ...   0
+OL,11,FGenf.............  8 .....  -1 ...   0
+OL,12,GJungfraujoch..... -6 ..... -12 ...   -
+OL,13,FLa-Chx-de-Fds....  8 .....  -1 ...   0
+OL,14,GLoc.-Magadino....  8 .....   5 ...  18
+OL,15,FLuzern...........  8 .....   1 ...   0
+OL,16,GNeuenburg........  4 .....   2 ...   0
+OL,17,FS{ntis...........  0 .....  -3 ...   0
+OL,18,GSamedan..........  4 .....  -2 ...   2
+OL,19,FSitten........... 10 .....  -1 ...   0
+OL,20,GSt. Gallen....... 12 .....   3 ...   0
+OL,21,FZ}rich...........  6 .....   1 ...   0
+OL,23,A]G401 <-          Extremwerte AUT >>>
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,41202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G                ]AWetter    D 2/2
+OL,2,Q5]G                 Extremwerte AUT
+OL,3,                           Stand: 13:00h
+OL,5,FH|chst-Temperaturen letzte Stunde
+OL,6,GFeldkirch (VBG 451m) ..........  16,8`C
+OL,7,GJenbach (TIR 539m) ............  15,6`C
+OL,8,GGolling (SBG 491m) ............  15,3`C
+OL,9,GInnsbruck/Univ. (TIR 579m) ....  14,5`C
+OL,10,GFraxern (VBG 809m) ............  14,4`C
+OL,11,GAbtenau (SBG 711m) ............  14,4`C
+OL,12,GInnsbruck Flugplatz (TIR 598m).  14,1`C
+OL,14,FTiefst-Temperaturen letzte Stunde
+OL,15,GWolfsegg am Hausru. (OOE 619m).  -1,1`C
+OL,16,GAllentsteig (NOE 606m) ........  -0,6`C
+OL,17,GFrankenmarkt (OOE 571m) .......  -0,6`C
+OL,18,GLitschau (NOE 560m) ...........  -0,3`C
+OL,19,GWeitra (NOE 573m) .............  -0,2`C
+OL,20,GStift Zwettl (NOE 505m) .......  -0,1`C
+OL,21,GV|cklabruck (OOE 435m) ........  -0,1`C
+OL,23,A]G401 <-      Reisewetter int. -> 413
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

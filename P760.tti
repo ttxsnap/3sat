@@ -1,0 +1,107 @@
+DE,3sat HD
+PN,76001
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 1/5
+OL,2,Q5]G                 3sat-Empfang
+OL,4,CEmpfang mit DVB-T2 HD
+OL,6,G3sat ist in Deutschland und \sterreich
+OL,7,Gdigitalterrestrisch zu empfangen.
+OL,9, MitFDVB-T2 HDG(Digital Video Broadcas-
+OL,10,Gting - Terrestrial) startete am 29.03.
+OL,11, 2017 eine neue [ra im digitalen Anten-
+OL,12, nenfernsehen.
+OL,14, Bis Mitte 2019 stellten alle Fernseh-
+OL,15, programmanbieter in Deutschland ihre
+OL,16, terrestrische Verbreitung von DVB-T auf
+OL,17, den Nachfolgestandard DVB-T2 HD um.
+OL,19, Seit 24. Oktober 2017 ist Antennenfern-
+OL,20, sehen in \sterreich nur noch via
+OL,21, simpliTV (DVB-T2) zu empfangen
+OL,23,A]G700 <-                          >>>
+PN,76002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 2/5
+OL,2,Q5]G                 3sat-Empfang
+OL,4,CEmpfang mit DVB-T2 HD
+OL,6, F}r den Empfang }ber DVB-T2 HD sind ge-
+OL,7, eignete Ger{te erforderlich. Empfangs-
+OL,8, ger{te (zum Beispiel Fernseher oder
+OL,9, Set-Top-Box), die in Deutschland einge-
+OL,10, setzt werden k|nnen, sind mit dem gr}-
+OL,11, nen DVB-T2 HD-Logo gekennzeichnet.
+OL,13, Informationen finden Sie hierf}r unter
+OL,15,Fwww.dvb-t2hd.de
+OL,17,Fwww.dvb-t.atG
+OL,19,Fwww.simplitv.at
+OL,23,A]G     Empfangsparameter DVB-S SD >>>
+PN,76003
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 3/5
+OL,2,Q5]G                 3sat-Empfang
+OL,4,CDigitaler Satellitenempfang in Europa
+OL,6, SD-Empfang (Standard Definition)
+OL,8,FASTRA 1N auf 19,2 Grad Ost
+OL,9, Transponder 1077
+OL,10, Frequenz: 11,954 Ghz
+OL,11, Polarisation: Horizontal
+OL,12, Symbolrate: 27,5 MS/s
+OL,13, Fehlerschutz: FEC 3/4
+OL,14, Modulation: DVB-S
+OL,15, Video PID:     210
+OL,16, Audio PID:     220
+OL,17,FAudiodeskription Zweikanalton
+OL,18, Audio PID:     221
+OL,19,FDolby-Digital-Ton (2.0 und 5.1):
+OL,20, Audio PID:     225
+OL,21,FTeletext PID:  230
+OL,22,FDVB-Subtitles: 231
+OL,23,A]G      DVB-S HD-Empfang von 3sat >>>
+PN,76004
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 4/5
+OL,2,Q5]G                 3sat-Empfang
+OL,4,CDigitaler Satellitenempfang in Europa
+OL,6, HD-Empfang (High Definition)
+OL,8,FAstra 1KR auf 19,2 Grad Ost
+OL,9, Transponder 1010 (ZDF HD-Transponder 2)
+OL,10, Frequenz: 11,347 GHz
+OL,11, Polarisation: Vertikal
+OL,12, Symbolrate: 22 MS/s
+OL,13, FehlFrschutz: FEC 2/3
+OL,14, Modulation: DVB-S2 (8PSK)
+OL,15, Roll Off Factor 0,35, 42,584484 Mbit/s
+OL,16,FService ID:    11150
+OL,17, Video PID:     6510
+OL,18,FAudio PIDs (Stereofernsehton, AC3 und
+OL,19,FAudiodeskription, Zweikanalton wenn
+OL,20,Fvorhanden):G   6520-6523
+OL,21,FTeletext PID:  6530
+OL,22,FDVB-Subtitles: 6531
+OL,23,A]G700 <-    Kabelempfang von 3sat >>>
+PN,76005
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 5/5
+OL,2,Q5]G                 3sat-Empfang
+OL,4,CKabelempfang
+OL,6, Neben dem Satellitendirektempfang }ber
+OL,7, DVB-S/S2 und dem terrestrischen Empfang
+OL,8, DVB-T2 ist 3sat auch in den Kabelnetzen
+OL,9, (DVB-C) als digitales SD- und vielfach
+OL,10, auch als HD-Signal zu empfangen.
+OL,12, Vereinzelt bieten die Kabelnetzbetrei-
+OL,13, ber auch noch ein selbst konfiguriertes
+OL,14, analoges Signal an.
+OL,16, F}r genauere Informationen wenden Sie
+OL,17, sich bitte an Ihren zust{ndigen Kabel-
+OL,18, netzbetreiber.
+OL,23,A]G700 <-    Untertitel-Empfang -> 775

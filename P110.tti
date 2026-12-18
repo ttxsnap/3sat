@@ -1,0 +1,32 @@
+DE,3sat HD
+PN,11001
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKontakt    D 1/2
+OL,2,Q5]G
+OL,4,FBei Fragen zum Programm, Lob, Kritik
+OL,5,Fund Anregungen
+OL,7,FE-MailG G info*3sat.de
+OL,9,FAnschriftG3sat
+OL,10,           55100 Mainz
+OL,12,FTelefonG  +49 6131 70-0      F
+OL,14,FTelefaxGG +49 6131 70-1 68 06
+OL,23,A]G102 <-                          >>>
+OL,26,@odGOP`
+PN,11002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKontakt    D 2/2
+OL,2,Q5]G
+OL,4,F3sat-Partnersender ORF, SRF, ARD
+OL,6,FE-MailG   3sat*orf.at
+OL,7,           3sat*srf.ch
+OL,8,           3sat*ard.de
+OL,10,FHomepagesGwww.zdf.de
+OL,11,           www.orf.at
+OL,12,           www.srf.ch
+OL,13,           www.ard.de
+OL,23,A]G102 <-           Nachrichten -> 112
+OL,26,@ndGOP`odGOP`pdGOP`
