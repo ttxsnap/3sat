@@ -1,7 +1,8 @@
 DE,3sat HD
-PN,21700
+PN,21701
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G                  Sport:FSkeleton
 OL,3,KJ
@@ -28,3 +29,28 @@ OL,23,A]G200 <-                       -> 218
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,21702
+SC,0000
+PS,8250
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                  Sport:FSkeleton
+OL,3,KJ
+OL,4,FWeltcup in Cortina d'Ampezzo
+OL,6,  1. Dan Zhao (CHN) ............ 1:55,63
+OL,7,  2. Janine Flock (AUT) ......... + 0,24
+OL,8,  3. Susanne Kreher (GER) ....... + 0,41
+OL,9,  4. Hannah Neise (GER) ......... + 0,50
+OL,10,  5. Corinna Leipold (GER) ...... + 0,52
+OL,11,  6. Kimberley Bos (NED) ........ + 0,79
+OL,13,FZhao erwischte den besten zweiten Lauf
+OL,14,Fund fuhr von Rang drei aus noch zum
+OL,15,FSieg. Olympiasiegerin Flock, die im
+OL,16,FFebruar vor Kreher triumphiert hatte,
+OL,17,Fund Neise fielen nach Platz eins und
+OL,18,Fzwei im ersten Durchgang noch zur}ck.
+OL,19,FViktoria Hansova wurde disqualifiziert.
+OL,20,FAm Samstag stehen noch die Rennen der
+OL,21,FM{nner und im Mixed-Team an.C>> 698
+OL,22,KJ
+OL,23,A]G200 <-                       -> 218

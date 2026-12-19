@@ -1,7 +1,8 @@
 DE,3sat HD
-PN,22400
+PN,22401
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G                 Sport:FEishockey
 OL,3,KJ
@@ -28,3 +29,54 @@ OL,23,A]G200 <-                       -> 225
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,22402
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                 Sport:FEishockey
+OL,3,KJ
+OL,4,FM}nchen-Serie gerissen, Berlin siegt
+OL,6, Die Siegesserie des EHC Red Bull M}n-
+OL,7, chen in der DEL ist gerissen. Nach
+OL,8, sechs Erfolgen in Folge verlor der Ta-
+OL,9, bellenf}hrer }berraschend deutlich mit
+OL,10, 3:6 in Iserlohn. Nutznie~er des Patzers
+OL,11, waren die Eisb{ren Berlin, die sich im
+OL,12, Verfolgerduell mit den N}rnberg Ice
+OL,13, Tigers mit 4:1 durchsetzten.
+OL,15, Berlin r}ckte damit bis auf f}nf Z{hler
+OL,16, an M}nchen heran, dahinter folgt N}rn-
+OL,17, berg. Vierter sind die Adler Mannheim,
+OL,18, die gegen Schlusslicht L|wen Frankfurt
+OL,19, nur mit M}he eine Niederlage verhinder-
+OL,20, ten. Beim 4:3 nach Verl{ngerung traf
+OL,21, Patrick Brown entscheidend.F>> 651
+OL,22,KJ
+OL,23,A]G200 <-                       -> 225
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,22403
+SC,0000
+PS,8250
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                 Sport:FEishockey
+OL,3,KJ
+OL,4,FM}nchen-Serie gerissen, Berlin siegt
+OL,6, Die Siegesserie des EHC Red Bull M}n-
+OL,7, chen in der DEL ist gerissen. Nach
+OL,8, sechs Erfolgen in Folge verlor der Ta-
+OL,9, bellenf}hrer }berraschend deutlich mit
+OL,10, 3:6 in Iserlohn. Nutznie~er des Patzers
+OL,11, waren die Eisb{ren Berlin, die sich im
+OL,12, Verfolgerduell mit den N}rnberg Ice
+OL,13, Tigers mit 4:1 durchsetzten.
+OL,15, Berlin r}ckte damit bis auf f}nf Z{hler
+OL,16, an M}nchen heran, dahinter folgt N}rn-
+OL,17, berg. Vierter sind die Adler Mannheim,
+OL,18, die gegen Schlusslicht L|wen Frankfurt
+OL,19, nur mit M}he eine Niederlage verhinder-
+OL,20, ten. Beim 4:3 nach Verl{ngerung traf
+OL,21,  Patrick Brown entscheidend.@       651
+OL,22,KJ
+OL,23,A]G200 <-                       -> 225

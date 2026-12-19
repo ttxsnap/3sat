@@ -3,7 +3,31 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/12
+OL,1,Q5]G               ]ANachrichtenD 1/13
+OL,2,Q5]G                 Schweiz
+OL,3,CCyberangriff auf Universit{t Basel
+OL,4,FBei einem Cyberangriff auf die Univer-
+OL,5,Fsit{t Basel sind rund 54'000 Personen-
+OL,6,Fdatens{tze gestohlen worden. Das hat
+OL,7,Fdie Uni Basel mitgeteilt.
+OL,9,GDer Cyberangriff sei am Donnerstag kurz
+OL,10,Gvor Mitternacht entdeckt worden. Be-
+OL,11,Gtroffen sei ein Forschungsportal. Unter
+OL,12,Gden Personendatens{tzen seien auch pri-
+OL,13,Gvate Telefonnummern und E-Mail-Adres-
+OL,14,Gsen.
+OL,16,FDas betroffene Portal sei sofort ge-
+OL,17,Fsperrt und eine Untersuchung sei einge-
+OL,18,Fleitet worden, so die Universit{t Ba-
+OL,19,Fsel. Wer hinter dem Angriff steht ist
+OL,20,Fnicht klar. Ausserdem ist unklar, ob
+OL,21,Fdie entwendeten Daten bereits ver|f-
+OL,22,Ffentlicht wurden.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/13
 OL,2,Q5]G                 Schweiz
 OL,3,CErbrecht soll moderner werden
 OL,4,FWer von den Eltern zu Lebzeiten Geld
@@ -24,11 +48,11 @@ OL,19,Gsch}tzt werden.
 OL,21,FDie Vorschl{ge zur Modernisierung des
 OL,22,FErbrechts sind bis Anfang April in der
 OL,23,FVernehmlassung.                     C>>
-PN,15102
-SC,0002
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/12
+OL,1,Q5]G               ]ANachrichtenD 3/13
 OL,2,Q5]G                 Schweiz
 OL,3,CErstmals Ziele f}r Gesundheitskosten
 OL,4,FDer Bundesrat will das Wachstum der Ge-
@@ -49,11 +73,11 @@ OL,20,Feingehalten werden, und bei Abweichun-
 OL,21,Fgen Massnahmen vorschlagen. Die Ziele
 OL,22,Fsind allerdings keine verbindlichen
 OL,23,FKostenobergrenzen.                  C>>
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/12
+OL,1,Q5]G               ]ANachrichtenD 4/13
 OL,2,Q5]G                 Schweiz
 OL,3,CAtomwaffenvertrag: Bundesrat sagt Nein
 OL,4,FDer Bundesrat lehnt die Volksinitiative
@@ -74,11 +98,11 @@ OL,20,FDas Initiativkomitee sieht das anders.
 OL,21,FEs ist der Meinung, dass ein Beitritt
 OL,22,Fdie Schweizer Neutralit{t und ihre
 OL,23,Fhumanit{re Tradition st{rken w}rde  C>>
-PN,15104
-SC,0004
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/12
+OL,1,Q5]G               ]ANachrichtenD 5/13
 OL,2,Q5]G                 Schweiz
 OL,3,CTempodrosselung bei Benzinmangel
 OL,4,FAuf Schweizer Autobahnen k|nnte k}nftig
@@ -99,11 +123,11 @@ OL,20,FTempo 80 w}rde aber nur vor}bergehend
 OL,21,Fgelten. Betroffen w{ren auch Elektro-
 OL,22,Fautos, damit sich die Regel einfach
 OL,23,Fumsetzen und kontrollieren l{sst.   C>>
-PN,15105
-SC,0005
+PN,15106
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/12
+OL,1,Q5]G               ]ANachrichtenD 6/13
 OL,2,Q5]G                 Schweiz
 OL,3,CNeue Regeln f}r Ewigkeitschemikalien
 OL,4,FDer Bundesrat schr{nkt den Einsatz von
@@ -124,11 +148,11 @@ OL,20,Fan der Sanierung belasteter Spielpl{tze
 OL,21,Fund privater G{rten. \ffentliche Spiel-
 OL,22,Fpl{tze, die saniert werden m}ssen, sol-
 OL,23,Flen bis dahin gesperrt bleiben.
-PN,15106
-SC,0006
+PN,15107
+SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/12
+OL,1,Q5]G               ]ANachrichtenD 7/13
 OL,2,Q5]G                 Schweiz
 OL,3,CKeine h|here MWST f}r die Armee
 OL,4,FDer Nationalrat lehnt eine Erh|hung der
@@ -149,11 +173,11 @@ OL,20,Fdesrat muss nun innerhalb eines Jahres
 OL,21,Feinen neuen Finanzierungsvorschlag vor-
 OL,22,Flegen. Gegen den R}stungsfonds kann zu-
 OL,23,Fdem das Referendum ergriffen werden.C>>
-PN,15107
-SC,0007
+PN,15108
+SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/12
+OL,1,Q5]G               ]ANachrichtenD 8/13
 OL,2,Q5]G                 Schweiz
 OL,3,CSession: Zehn Vorlagen verabschiedet
 OL,4,FDas eidgen|ssische Parlament hat die
@@ -174,11 +198,11 @@ OL,19,G[nderungen im Gesundheitswesen.
 OL,21,FDie meisten Beschl}sse treten erst in
 OL,22,FKraft, wenn niemand das Referendum da-
 OL,23,Fgegen ergreift.
-PN,15108
-SC,0008
+PN,15109
+SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 8/12
+OL,1,Q5]G               ]ANachrichtenD 9/13
 OL,2,Q5]G                 Schweiz
 OL,3,CZH: Gericht erkl{rt Spital f}r konkurs
 OL,4,FDas Spital Wetzikon/ZH ist konkurs. Das
@@ -199,11 +223,11 @@ OL,20,Fcen auf eine ]bernahme. Das Unternehmen
 OL,21,FInfracore will das Spitalgeb{ude f}r 70
 OL,22,FMillionen Franken kaufen, Swiss Medical
 OL,23,FNetwork den Betrieb weiterf}hren.   C>>
-PN,15109
-SC,0009
+PN,15110
+SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 9/12
+OL,1,Q5]G               ]ANachrichtenD10/13
 OL,2,Q5]G                 Schweiz
 OL,3,CRettungsplan f}r Spital gescheitert
 OL,4,BDas Spital Wetzikon steckt seit Jahren
@@ -224,11 +248,11 @@ OL,20,BMedical Network. Insgesamt warten 647
 OL,21,BGl{ubiger auf ihr Geld. Das Spital ver-
 OL,22,Bf}gt }ber rund 150 Betten und 900 Ange-
 OL,23,Bstellte.
-PN,15110
-SC,0010
+PN,15111
+SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD10/12
+OL,1,Q5]G               ]ANachrichtenD11/13
 OL,2,Q5]G                 Schweiz
 OL,3,CZermatt: Millionenbeute sichergestellt
 OL,4,FNach einer Einbruchserie in Zermatt/VS
@@ -249,11 +273,11 @@ OL,20,Ff}r zwei weitere Einbr}che in Zermatt
 OL,21,Fverantwortlich sein. Dabei wurden unter
 OL,22,Fanderem Luxusuhren im Wert von insge-
 OL,23,Fsamt }ber 150'000 Franken gestohlen.
-PN,15111
-SC,0011
+PN,15112
+SC,0012
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD11/12
+OL,1,Q5]G               ]ANachrichtenD12/13
 OL,2,Q5]G                 Schweiz
 OL,3,CGemeinden erwarten schwierigere Zeiten
 OL,4,FDie Schweizer Gemeinden stehen in fi-
@@ -274,11 +298,11 @@ OL,19,Gals gut oder eher gut.
 OL,21,FF}r den Bericht wurden Finanzverant-
 OL,22,Fwortliche von St{dten und Gemeinden mit
 OL,23,Fmehr als 5000 Einwohnenden befragt.
-PN,15112
-SC,0012
+PN,15113
+SC,0013
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD12/12
+OL,1,Q5]G               ]ANachrichtenD13/13
 OL,2,Q5]G                 Schweiz
 OL,3,CChristoph Blocher im Spital
 OL,4,FDer ehemalige SVP-Bundesrat Christoph

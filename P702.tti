@@ -3,20 +3,20 @@ PN,70201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 1/12
+OL,1,Q5]G               ]AService    D 1/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FFreitag, 18. Dezember
-OL,6, 51. Kalenderwoche / 352.Tag des Jahres
-OL,7, Noch 13 Tage bis zum Jahresende
+OL,4,FSamstag, 19. Dezember
+OL,6, 51. Kalenderwoche / 353.Tag des Jahres
+OL,7, Noch 12 Tage bis zum Jahresende
 OL,9,FSternzeichen:   GSch}tze
-OL,11,FNamenstag:      GEdgar, Philipp,
-OL,12,                  Gatian, Margarita,
-OL,13,                  Luise
+OL,11,FNamenstag:      GKuno, Benjamin, Peter,
+OL,12,                  Urban, Konny, Petra,
+OL,13,                  Susanne, Friedbert
 OL,15,FSonnenaufgang:  G08:23 Uhr
 OL,16,FSonnenuntergang:G16:15 Uhr
-OL,18,FMondaufgang:    G12:29 Uhr
-OL,19,FMonduntergang:  GMorgen 02:33 Uhr
+OL,18,FMondaufgang:    G12:44 Uhr
+OL,19,FMonduntergang:  GMorgen 03:57 Uhr
 OL,21,                  MEZ (Kassel)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
@@ -25,26 +25,26 @@ PN,70202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 2/12
+OL,1,Q5]G               ]AService    D 2/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 18.Dezember
-OL,6,C2001FBillie Eilish (S{ngerin)
-OL,7,      Mit nur 18 Jahren gewann die US-
-OL,8,      Amerikanerin 2020 alle vier Haupt-
-OL,9,      preise bei den Grammys. Einen 007-
-OL,10,      Titelsong schrieb sie auch schon
-OL,11,C1980FChristina Aguilera (S{ngerin)
-OL,12,      Sie oder Britney, das war in den
-OL,13,      1990ern wie die Frage, ob Cola
-OL,14,      oder Pepsi
-OL,15,C1971FArantxa Sanchez Vicario (Tenniss.)
-OL,16,      Die Steffi-Graf-Konkurrentin war
-OL,17,      zeitgleich im Einzel und Doppel
-OL,18,      die Nr.1 der Weltrangliste
-OL,19,C1963FBrad Pitt (Schauspieler)
-OL,20,      Er lebte "Sieben Jahre in Tibet" -
-OL,21,      und einige mit Angelina Jolie
+OL,4,FGeburtstage: 19.Dezember
+OL,6,C1966FAlberto Tomba (Skirennfahrer)
+OL,7,      "Tomba La Bomba" war mehr als zehn
+OL,8,      Jahre top im alpinen Rennzirkus,
+OL,9,      er verkaufte seine Slalomsiege gut
+OL,10,C1964FThomas Brussig (Schriftsteller)
+OL,11,      Er rief 2005 die Fu~ballnational-
+OL,12,      mannschaft der Autoren ins Leben
+OL,13,      und schrieb "Helden wie wir"
+OL,14,C1963FTil Schweiger (Schauspieler/Prod.)
+OL,15,      Die ersten Karriereschritte:
+OL,16,      "Lindenstra~e" und "Manta, Manta"
+OL,17,C1934FRudi Carrell (Moderator/S{nger)
+OL,18,      Ab 1965 unterhielt er die Deut-
+OL,19,      schen: Carrell-Show, Am laufenden
+OL,20,      Band, Herzblatt, Lass dich }berra-
+OL,21,      schen, 7 Tage 7 K|pfe (+7.7.2006)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -52,26 +52,23 @@ PN,70203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 3/12
+OL,1,Q5]G               ]AService    D 3/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 18.Dezember
-OL,6,C1953FDavid Chipperfield (Architekt)
-OL,7,      1984 machte der Brite sich selbst-
-OL,8,      st{ndig - der Entwurf eines Ladens
-OL,9,      f}r den Modedesigner Issey Miyake
-OL,10,      brachte ihm den Durchbruch
-OL,11,C1946FSteven Spielberg (Regisseur)
-OL,12,      "Der wei~e Hai", "E.T.- Der Au~er-
-OL,13,      irdische", "Indiana Jones" "Juras-
-OL,14,      sic Park", "Schindlers Liste"...
-OL,15,C1943FKeith Richards (Musiker)
-OL,16,      Die Liebe zur Musik entdeckte er
-OL,17,      im Knabenchor, mit dem er einmal
-OL,18,      vor der Queen auftrat. Den Nach-
-OL,19,      barsjungen Mick Jagger traf er zu-
-OL,20,      f{llig am Bahnhof wieder. Der Rest
-OL,21,      ist ("Rolling Stones"-)Geschichte
+OL,4,FGeburtstage: 19.Dezember
+OL,6,C1925FTankred Dorst (Dramatiker)
+OL,7,      Er thematisierte Fragen der
+OL,8,      menschlichen Existenz in }ber 50
+OL,9,      St}cken (+1.6.2017)
+OL,10,C1922FWalter H|llerer (Schriftsteller)
+OL,11,      Seine Zeitschrift "Akzente" (1954)
+OL,12,      gibt es bis heute. 1963 gr}ndete
+OL,13,      er in Berlin das "Literarische
+OL,14,      Colloquium" (+20.5.2003)
+OL,15,C1916FElisabeth Noelle-Neumann (Demosk.)
+OL,16,      Die "Pythia vom Bodensee" gr}ndete
+OL,17,      und f}hrte das Institut f}r Demo-
+OL,18,      skopie in Allensbach (+25.3.2010)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -79,26 +76,22 @@ PN,70204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 4/12
+OL,1,Q5]G               ]AService    D 4/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 18.Dezember
-OL,6,C1941FHorst Krause (Schauspieler)
-OL,7,      Seinen "Polizeiruf"-Dorfpolizisten
-OL,8,      nannte er mehr Volksfigur als
-OL,9,      Kunstfigur (+5.9.2025)
-OL,10,C1940FKlaus Wennemann (Schauspieler)
-OL,11,      Er war zehn Jahre lang "Der Fahn-
-OL,12,      der" in der ARD-Vorabendserie
-OL,13,      (+7.1.2000)
-OL,14,C1913FWilly Brandt (Politiker)
-OL,15,      Sein Vorname reichte: "Willy w{h-
-OL,16,      len!" war der Schlachtruf 1972.
-OL,17,      F}r seine Ostpolitik gab es den
-OL,18,      Friedensnobelpreis (+8.10.1992)
-OL,19,C1879FPaul Klee (Maler)
-OL,20,      Gemalt hat der Linksh{nder mit
-OL,21,      beiden H{nden (+29.6.1940)
+OL,4,FGeburtstage: 19.Dezember
+OL,6,C1915FEdith Piaf (S{ngerin)
+OL,7,      Privat gab es f}r den "Spatz von
+OL,8,      Paris" viele Aff{ren und wenig
+OL,9,      Gl}ck in der Liebe (+10.10.1963)
+OL,10,C1894FPaul Dessau (Komponist)
+OL,11,      Er schrieb die Musik zum "Kauka-
+OL,12,      sischen Kreidekreis" (+28.6.1979)
+OL,13,C1816FFranz Sacher (Konditor)
+OL,14,      Als 16-J{hriger kreierte er eine
+OL,15,      Schokotorte mit Aprikosenmarmelade
+OL,16,      und Glasur und bot sie F}rst Met-
+OL,17,      ternich als Dessert an(+11.3.1907)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -106,26 +99,26 @@ PN,70205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 5/12
+OL,1,Q5]G               ]AService    D 5/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 18.Dezember
-OL,6,C2016FZsa Zsa Gabor (Hollywood-Diva)
-OL,7,      Glaubt man der geb}rtigen Ungarin,
-OL,8,      lie~ sie John F.Kennedy, Elvis
-OL,9,      Presley und Henry Fonda abblitzen,
-OL,10,      hatte aber eine Aff{re mit Frank
-OL,11,      Sinatra (*6.2.1917 oder 1919)
-OL,12,C2013FRonnie Biggs (Krimineller)
-OL,13,      Mitglied der legend{ren R{uberban-
-OL,14,      de, die 1963 einen Postzug in Eng-
-OL,15,      land }berfiel. Die Millionenbeute
-OL,16,      wurde nie gefunden (*8.8.1929)
-OL,17,C2011FVaclav Havel (Schriftsteller)
-OL,18,      Der Mann der "Charta 77" war frei
-OL,19,      gew{hlter Pr{sident der Tschecho-
-OL,20,      slowakei - und der Tschechischen
-OL,21,      Republik  *5.10.1936
+OL,4,FTodestage: 19.Dezember
+OL,6,C2023FGunther Emmerlich (S{nger, Moder.)
+OL,7,      ]ber Jahrzehnte war sein sonorer
+OL,8,      Bass pr{sent in Konzert, Oper und
+OL,9,      Bildschirm. Seine DDR-Liveshow
+OL,10,      "Showkolade" war beliebt und wurde
+OL,11,      beobachtet (*18.9.1944)
+OL,12,C2017FLona Rietschel (Zeichnerin)
+OL,13,      Ab Mitte der 1970er-Jahre gab sie
+OL,14,      den Abrafaxen Abrax, Brabax und
+OL,15,      Califax Gestalt (*21.9.1933)
+OL,16,C2015FKurt Masur (Dirigent)
+OL,17,      Er gestaltete als Gewandhauska-
+OL,18,      pellmeister fast drei~ig Jahre das
+OL,19,      Leipziger Musikleben. Elektriker
+OL,20,      hatte er gelernt, ein Bastler
+OL,21,      blieb er zeitlebens (*18.7.1927)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -133,52 +126,51 @@ PN,70206
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 6/12
+OL,1,Q5]G               ]AService    D 6/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 18.Dezember
-OL,6,C2001FGilbert Becaud (S{nger, Komponist)
-OL,7,      Wegen seines Temperaments auf der
-OL,8,      B}hne hie~ er "Monsieur 100.000
-OL,9,      Volt". Er schw{rmte von einer Frau
-OL,10,      in Moskau: "Nathalie"(*24.10.1927)
-OL,11,C1995FKonrad Zuse (Ingenieur)
-OL,12,      Der Erfinder des Computers ver{n-
-OL,13,      derte die Welt. Wenig Gl}ck hatte
-OL,14,      er mit dem eigenen Unternehmen
-OL,15,      (*22.6.1910)
-OL,16,C1984FRudolf Platte (Schauspieler)
-OL,17,      Der gro~e, schlanke Mann spielte
-OL,18,      immer die kleinen Leute. Er war
-OL,19,      der erblindende Stra~enbahnfahrer
-OL,20,      im "Fenster zum Flur" (*12.2.1904)
+OL,4,FTodestage: 19.Dezember
+OL,6,C2012FPeter Struck (Politiker)
+OL,7,      2002 wurde der SPD-Mann Verteidi-
+OL,8,      gungsminister - das Amt gefiel dem
+OL,9,      Pfeifenraucher und Motorradfahrer
+OL,10,      }berraschend gut (*24.1.1943)
+OL,11,C2011FHorst-Eberhard Richter (Psychoan.)
+OL,12,      Er schrieb "Der Gotteskomplex" und
+OL,13,      wurde mit "Alle redeten vom Frie-
+OL,14,      den" 1981 zur Leitfigur der Frie-
+OL,15,      densbewegung (*28.4.1923)
+OL,16,C2008FTana Schanzara (Schauspielerin)
+OL,17,      Die "Ruhrpott-Duse" war }ber 50
+OL,18,      Jahre lang Ensemblemitglied des
+OL,19,      Bochumer Schauspielhauses und sang
+OL,20,      auch "Vatter, aufsteh'n"
+OL,21,      (*19.12.1925)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@ndGOrr
 PN,70207
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 7/12
+OL,1,Q5]G               ]AService    D 7/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 18.Dezember
-OL,6,C1876FLuise Hensel (Schriftstellerin)
-OL,7,      Sie wandte sich verst{rkt der re-
-OL,8,      ligi|sen Lyrik zu: "M}de bin ich,
-OL,9,      geh' zur Ruh, schlie~e beide [ug-
-OL,10,      lein zu..." (*30.3.1798)
-OL,11,C1803FJohann G.v.Herder (Schriftsteller)
-OL,12,      Der Ex-Hofprediger in B}ckeburg
-OL,13,      machte Weimar zusammen mit Goethe,
-OL,14,      Schiller und Wieland zum Zentrum
-OL,15,      der Klassik (*25.8.1744)
-OL,16,C1737FAntonio Stradivari (Geigenbauer)
-OL,17,      Seine Instrumente werden hoch ge-
-OL,18,      handelt und h{ufig gestohlen. An-
-OL,19,      ne-Sophie Mutter besitzt gleich
-OL,20,      zwei seiner Violinen (*um 1644)
+OL,4,FTodestage: 19.Dezember
+OL,6,C1996FMarcello Mastroianni (Schausp.)
+OL,7,      Der Rollentypus "begehrenswerter
+OL,8,      junger Liebhaber" gefiel ihm bald
+OL,9,      nicht mehr, er wurde stattdessen
+OL,10,      das k}nstlerische Alter ego von
+OL,11,      Federico Fellini (*28.9.1924)
+OL,12,C1915FAlois Alzheimer (Mediziner)
+OL,13,      Er beschrieb als erster die De-
+OL,14,      menzerkrankung bei seiner Patien-
+OL,15,      tin Auguste Deter (*14.6.1864)
+OL,16,C1848FEmily Bronte (Schriftstellerin)
+OL,17,      Catherine und Heathcliff: "Sturm-
+OL,18,      h|he" ist Brontes einziger Roman
+OL,19,      - und ein Klassiker (*30.7.1818)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -186,26 +178,26 @@ PN,70208
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 8/12
+OL,1,Q5]G               ]AService    D 8/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 18.Dezember
-OL,6,C2019GFiat Chrysler und PSA best{tigen
-OL,7,      ihre Fusion zum viertgr|~ten Au-
-OL,8,      tohersteller der Welt
-OL,9,C2017GMit 31 Jahren wird Sebastian Kurz
-OL,10,      als Bundeskanzler von \sterreich
-OL,11,      vereidigt / 2021 endet seine kome-
-OL,12,      tenhafte Politkarriere - vorerst
-OL,13,C2003GEx-DDR-Staats- und Parteichef Egon
-OL,14,      Krenz wird nach fast 4 Jahren Haft
-OL,15,      zur Bew{hrung entlassen
-OL,16,C2003GDas letzte Dampfschiff der Bundes-
-OL,17,      wehr wird au~er Dienst gestellt
-OL,18,C2001GIn einem der gr|~ten Betrugsf{lle
-OL,19,      der dt.Nachkriegsgeschichte werden
-OL,20,      vier Flowtex-Manager zu langen
-OL,21,      Haftstrafen verurteilt
+OL,4,FHistorische Daten: 19.Dezember
+OL,6,C2016GIslamistischerGAnschlag in Berlin
+OL,7,      mit 13 Todesopfern und dutzenden
+OL,8,      zum Teil schwer Verletzten: Der
+OL,9,      T{ter steuert einen Lkw in einen
+OL,10,      Weihnachtsmarkt. Er wird vier Tage
+OL,11,      sp{ter in Italien erschossen
+OL,12,C2008GEx-RAF-Terrorist Christian Klar
+OL,13,      vorzeitig aus der Haft entlassen
+OL,14,C2000GDas BVerfG spricht den Zeugen Je-
+OL,15,      hovas den Status einer "K|rper-
+OL,16,      schaft des |ffentlichen Rechts" zu
+OL,17,C1999GPortugal gibt Kolonie Macao nach
+OL,18,      etwa 400 Jahren an China zur}ck
+OL,19,C1998GDas US-Repr{sentantenhaus stimmt
+OL,20,      f}r eine Amtsenthebungsklage gegen
+OL,21,      Pr{sident Clinton wegen Meineids
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -213,26 +205,26 @@ PN,70209
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 9/12
+OL,1,Q5]G               ]AService    D 9/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 18.Dezember
-OL,6,C1996GDie EU beschlie~t die Zulassung
-OL,7,      von gentechnisch ver{ndertem Mais
-OL,8,C1988GG|teborg: Erstmals gewinnt ein
-OL,9,      deutsches Tennisteam den Davis Cup
-OL,10,C1979GDem in T}bingen lehrenden Theolo-
-OL,11,      gen Hans K}ng wird die katholische
-OL,12,      Lehrbefugnis entzogen
-OL,13,C1970GDer Contergan-Prozess gegen ein-
-OL,14,      zelne Angestellte der Firma Chemie
-OL,15,      Gr}nenthal GmbH wird ohne Urteil
-OL,16,      eingestellt
-OL,17,C1959GHamburg: DESY-Forschungszentrum
-OL,18,      f}r Elementarteilchen gegr}ndet
-OL,19,C1926GDas "Gesetz zur Bewahrung der Ju-
-OL,20,      gend vor Schund- und Schmutz-
-OL,21,      schriften" tritt in Kraft
+OL,4,FHistorische Daten: 19.Dezember
+OL,6,C1996GDie D}sseldorfer Vebacom erh{lt 1.
+OL,7,      bundesweite Telefonlizenz: Ab 1998
+OL,8,      darf sie der Dt.Telekom mit einem
+OL,9,      eigenen Netz Konkurrenz machen
+OL,10,C1983GDer Fu~ball-WM-Pokal "Jules Rimet"
+OL,11,      wird in Brasilien gestohlen und
+OL,12,      vermutlich eingeschmolzen
+OL,13,C1974GDer erste westeurop{ische Nach-
+OL,14,      richten-Satellit "Symphonie-1"
+OL,15,      wird in eine Umlaufbahn geschossen
+OL,16,C1961GDie portugiesischen Truppen ver-
+OL,17,      lassen Goa. Damit endet ihre }ber
+OL,18,      450-j{hrige Herrschaft an der
+OL,19,      indischen Westk}ste
+OL,20,C1956GDer Film "Sissi, die junge Kaise-
+OL,21,      rin" wird in M}nchen uraufgef}hrt
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -240,26 +232,26 @@ PN,70210
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D10/12
+OL,1,Q5]G               ]AService    D10/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 18.Dezember
-OL,6,C1918GM}nchen: Erste Ausstellung der
-OL,7,      K}nstlergruppe "Der blaue Reiter"
-OL,8,C1917GDer Konzern "Deutsche Universum
-OL,9,      Film AG" (Ufa) wird gegr}ndet
-OL,10,C1915GGr}ndung der "Genossenschaft zur
-OL,11,      Verwertung musikalischer Auff}h-
-OL,12,      rungsrechte" (Gema)
-OL,13,C1914G[gypten nun britisches Protektorat
-OL,14,C1901GBerlin: Das Pergamon-Museum wird
-OL,15,      der \ffentlichkeit }bergeben
-OL,16,C1892GSt.Petersburg: Das Ballett "Der
-OL,17,      Nussknacker" von Pjotr Tschai-
-OL,18,      kowski wird uraufgef}hrt
-OL,19,C1865GUSA: Sklaverei wird verboten
-OL,20,C1859GDer Priester Don Bosco gr}ndet die
-OL,21,      Ordensgemeinschaft der Salesianer
+OL,4,FHistorische Daten: 19.Dezember
+OL,6,C1946GIndochina-Krieg beginnt: Gefechte
+OL,7,      in Hanoi zwischen Viet Minh-
+OL,8,      K{mpfern und franz|sischen Truppen
+OL,9,C1932GDer Schnelltriebwagen "Fliegender
+OL,10,      Hamburger" absolviert die Strecke
+OL,11,      Berlin-Hamburg in 142 Minuten
+OL,12,C1924GSerienm|rder Fritz Haarmann wird
+OL,13,      in Hannover wegen 24-fachen Mordes
+OL,14,      zum Tod verurteilt
+OL,15,C1843GCharles Dickens ver|ffentlicht den
+OL,16,      Roman "A Christmas Carol"
+OL,17,C1705GIn Delft beginnt der Ingenieur
+OL,18,      Cruquius mit den weltweit ersten
+OL,19,      regelm{~igen Wetteraufzeichnungen
+OL,20,C1692GWelfenherzog Ernst August wird 1.
+OL,21,      Kurf}rst von Braunschweig-L}neburg
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -267,49 +259,24 @@ PN,70211
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D11/12
+OL,1,Q5]G               ]AService    D11/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGedenk- und Feiertage: 18.Dezember
-OL,6,FGedenken an die Opfer des V|lkermordes
-OL,7,Fan Sinti, Roma und Jenischen
-OL,9, In der letzten Sitzung des Bundesrates
-OL,10, im Jahr gedenkt die L{nderkammer der
-OL,11, Sinti, Roma und Jenischen, die von den
-OL,12, Nationalsozialisten verfolgt und
-OL,13, ermordet wurden.
-OL,15, Am 16.Dezember 1942 verf}gte SS-F}hrer
-OL,16, Heinrich Himmler mit dem "Auschwitz-
-OL,17, Erlass" die Deportation der letzten im
-OL,18, Deutschen Reich lebenden Sinti und Roma
-OL,19, nach Auschwitz. Europaweit wurden hun-
-OL,20, derttausende Angeh|rige der Minderheit
-OL,21, im Holocaust ermordet.
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70212
-SC,0012
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D12/12
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FGedenk- und Feiertage: 18.Dezember
-OL,6,FInternationaler Tag der Migranten
-OL,8, Die Vereinten Nationen rufen zum Schutz
-OL,9, der Rechte und W}rde von Menschen auf,
-OL,10, die ihre Heimat verlassen haben - frei-
-OL,11, willig oder gezwungenerma~en. Nach UN-
-OL,12, Sch{tzungen gibt es rund 304 Millionen
-OL,13, Migranten - 3,7 Prozent der Weltbe-
-OL,14, v|lkerung - Tendenz steigend.
-OL,16, Die meisten leben in den USA, mit gro-
-OL,17, ~em Abstand folgen Deutschland und
-OL,18, Saudi-Arabien. Die UN verweisen darauf,
-OL,19, dass viele Einwanderer die Ziell{nder
-OL,20, wirtschaftlich st{rken, beklagen aber
-OL,21, auch Diskriminierung und Ausbeuteung.
+OL,4,FGedenk- und Feiertage: 19.Dezember
+OL,6,FIndien: Befreiung von Goa
+OL,8, Als Indien nach dem 2.Weltkrieg die Un-
+OL,9, abh{ngigkeit von Gro~britannien erlang-
+OL,10, te, wuchs der Druck auf Portugal, auch
+OL,11, seine Kolonialgebiete dort aufzugeben,
+OL,12, das gr|~te war Goa an der Westk}ste.
+OL,14, Indiens Ministerpr{sident Jawaharlal
+OL,15, Nehru stellte dem Salazar-Regime ein
+OL,16, Ultimatum zum Abzug, was verstrich.
+OL,17, Daraufhin r}ckten indische Truppen,
+OL,18, unterst}tzt von Luftwaffe und Marine,
+OL,19, ein. Nach zwei Tagen Kampf mit hunder-
+OL,20, ten Toten kapitulierte der Gouverneur
+OL,21, von Goa am 19.Dezember 1961.
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

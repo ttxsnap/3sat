@@ -1,5 +1,33 @@
 DE,3sat HD
 PN,25501
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G              Fu~ball:FBundesliga
+OL,3,KJ
+OL,4,C        Bay.M}nchen - Werder Bremen
+OL,5, Tore         F    2G-F0
+OL,6, Torsch}sse   F   18G-F6
+OL,7, Exp. Goals   F1,996G-F0,662
+OL,8, P{sse        F  803G-F465
+OL,9, Ecken        F    8G-F1
+OL,10, Fouls        F    3G-F4
+OL,11, Laufstrecke  F126,0G-F125,2
+OL,12, in Kilometern
+OL,14, Meiste Sch}sse
+OL,15,F           Gnabry 5G-F1 F}llkrug
+OL,16, Meiste P{sse
+OL,17,F        Bischof 122G-F69 Reis
+OL,18, Schnellster Spieler (km/h)
+OL,19,F       Davies 33,72G-F33,66 Njinmah
+OL,20, Am weitesten gelaufen (km)
+OL,21,F      Bischof 13,35G-F13,02 Lynen
+OL,22,KJ
+OL,23,A]G200 <-                       -> 256
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,25502
 SC,0001
 PS,8240
 CT,8,T
@@ -25,7 +53,7 @@ OL,21, Urbig gl{nzend gegen Reis (80.).
 OL,22,KJ
 OL,23,A]G200 <-                       -> 256
 OL,26,@qdDIrt
-PN,25502
+PN,25503
 SC,0002
 PS,8240
 CT,8,T
@@ -39,7 +67,7 @@ OL,7, Exp. Goals   F1,996G-F0,662
 OL,8, P{sse        F  803G-F465
 OL,9, Ecken        F    8G-F1
 OL,10, Fouls        F    3G-F4
-OL,11, Laufstrecke  F126,0G-F125,4
+OL,11, Laufstrecke  F126,0G-F125,2
 OL,12, in Kilometern
 OL,14, Meiste Sch}sse
 OL,15,F           Gnabry 5G-F1 F}llkrug
@@ -48,6 +76,6 @@ OL,17,F        Bischof 122G-F69 Reis
 OL,18, Schnellster Spieler (km/h)
 OL,19,F       Davies 33,72G-F33,66 Njinmah
 OL,20, Am weitesten gelaufen (km)
-OL,21,F      Bischof 13,34G-F13,04 Lynen
+OL,21,F      Bischof 13,35G-F13,02 Lynen
 OL,22,KJ
 OL,23,A]G200 <-                       -> 256

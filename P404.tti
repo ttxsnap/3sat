@@ -6,22 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachtGin und um K{rnten Regen,
-OL,6,Gder langsam nachl{sst. Schneefall ab
-OL,7,Getwa 1400m H|he. Sonst trocken, teils
-OL,8,Gbew|lkt, teils klar und streckenweise
-OL,9,Gkr{ftiger S-Wind. Im Alpenvorland ein
-OL,10,Gpaar Nebelfelder. Tiefstwerte von -2
-OL,11,Gbis +10 Grad, +10 im windigen Osten.
-OL,12,FMorgenGweiterhin teils kr{ftiger und
-OL,13,Gf|hniger S-Wind. Im S}den vor allem
-OL,14,Gbis Mittag Regen, ab 1300 bis 1600m
-OL,15,GSchneefall. Sonst auch Sonnenfenster
-OL,16,Gund nur stellenweise den ganzen Tag
-OL,17,Gnebelig. Im Dauergrau vereinzelt nur
-OL,18,G3, in den windigen Regionen 9 bis 16
-OL,19,GGrad. In 2000m H|he -2 bis +4 Grad.
-OL,22,F                             ORF 16:00h
+OL,5,FHeuteGweiterhin teils kr{ftiger und
+OL,6,Gf|hniger S-Wind. Im S}den vor allem
+OL,7,Gbis Mittag Regen, ab 1300 bis 1600m
+OL,8,GSchneefall. Sonst auch Sonnenfenster
+OL,9,Gund nur stellenweise lange nebelig.
+OL,10,GIm Dauergrau 3, mit Wind 9 bis 16,
+OL,11,Gund in 2000m H|he -2 bis +4 Grad.
+OL,12,FMorgenGauf den Bergen st}rmischer, in
+OL,13,Gden T{lern und im Osten kr{ftiger und
+OL,14,Gf|hniger S-Wind. Nur ab und zu Sonne.
+OL,15,GVon Vorarlberg sowie den Tauern bis
+OL,16,GK{rnten zeitweise Regen, der intensiv
+OL,17,Gsein kann. Schneefall auf 1900 bis
+OL,18,G1400m H|he. Dazu meist 4 bis 12, mit
+OL,19,GF|hn und Richtung Ungarn bis 16 Grad.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -31,22 +31,19 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FSo:GAuf den Bergen wieder st}rmischer
-OL,6,Gund in den T{lern und im Osten teils
-OL,7,Gkr{ftiger, f|hniger S-Wind. Nur zwi-
-OL,8,Gschendurch Sonne und von Vorarlberg
-OL,9,Gund den Niederen Tauern bis K{rnten
-OL,10,Gzeitweise Regen, der intensiv sein
-OL,11,Gkann. Schneefall auf 1900 bis 1400m
-OL,12,GH|he. Dazu meist 4 bis 12, mit F|hn
-OL,13,Gund in Richtung Ungarn bis 16 Grad.
-OL,15,FMo:GNicht mehr f|hnig, weiterhin aber
-OL,16,Gdichte Wolken und stellenweise Nebel.
-OL,17,GBesonders im Bergland sowie im Osten
-OL,18,Gzeitweise Regen oder Schneefall. Die
-OL,19,GSchneefallgrenze: 900 bis 1300m H|he.
-OL,20,GH|chstens 1 bis 8, im O etwa 10 Grad.
-OL,21,F                             ORF 16:00h
+OL,5,FMo:GNicht mehr f|hnig, weiterhin aber
+OL,6,Gdichte Wolken und stellenweise Nebel.
+OL,7,GBesonders im Bergland sowie im Osten
+OL,8,Gzeitweise Regen oder Schneefall. Die
+OL,9,GSchneefallgrenze: 900 bis 1300m H|he.
+OL,10,GH|chstens 1 bis 8, im O etwa 10 Grad.
+OL,12,FDi:GAm ehesten nach Osten zu am Vor-
+OL,13,Gmittag noch viele Wolken samt etwas
+OL,14,GRegen oder Schneefall. Abseits davon
+OL,15,Gzwischen den Wolken auch Sonne. Dazu
+OL,16,GH|chsttemperaturen von 1 bis 9 Grad.
+OL,17,GAuf manchen Bergen lebhafter S-Wind.
+OL,21,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -56,19 +53,13 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FDi:GAm ehesten nach Osten zu am Vor-
-OL,6,Gmittag noch viele Wolken samt etwas
-OL,7,GRegen oder Schneefall. Abseits davon
-OL,8,Gzwischen den Wolken auch Sonne. Dazu
-OL,9,GH|chsttemperaturen von 1 bis 9 Grad.
-OL,10,GAuf manchen Bergen lebhafter S-Wind.
-OL,12,FMi:GVon Vorarlberg bis Nieder|ster-
-OL,13,Greich einiges an Wolken, Nebel oder
-OL,14,GHochnebel, stellenweise etwas Regen
-OL,15,Gund ab rund 600m Schneefall. S}dlich
-OL,16,Gdes Alpenhauptkamms dagegen zeitweise
-OL,17,Gsonnig. H|chstwerte: -1 bis +7 Grad.
-OL,18,GSchwacher bis m{~iger W- bis NW-Wind.
-OL,21,F                             ORF 16:00h
+OL,5,FMi:GVon Vorarlberg bis Nieder|ster-
+OL,6,Greich einiges an Wolken, Nebel oder
+OL,7,GHochnebel, stellenweise etwas Regen
+OL,8,Gund ab rund 600m Schneefall. S}dlich
+OL,9,Gdes Alpenhauptkamms dagegen zeitweise
+OL,10,Gsonnig. H|chstwerte: -1 bis +7 Grad.
+OL,11,GSchwacher bis m{~iger W- bis NW-Wind.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
