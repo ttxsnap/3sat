@@ -3,13 +3,38 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/13
+OL,1,Q5]G               ]ANachrichtenD 1/12
+OL,2,Q5]G                 Schweiz
+OL,3,CBudliger: Bundesanwaltschaft im Spiel
+OL,4,FF}r die Chefin des Staatssekretariats
+OL,5,Ff}r Wirtschaft Seco, Helene Budliger
+OL,6,FArtieda, k|nnte das Vorgehen im Zoll-
+OL,7,Fstreit mit den USA rechtliche Folgen
+OL,8,Fhaben. Der Bundesrat hat Kontakt mit
+OL,9,Fder Bundesanwaltschaft aufgenommen.
+OL,11,GDie Sprecherin des Bundesrats hat dies
+OL,12,Ggegen}ber der Zeitung "Schweiz am Wo-
+OL,13,Gchenende" best{tigt. Zuvor hatte die
+OL,14,GGesch{ftspr}fungskommission des St{nde-
+OL,15,Grats der Seco-Chefin unter anderem vor-
+OL,16,Ggeworfen, sie habe bei den Zollverhand-
+OL,17,Glungen mit den USA vertrauliche Doku-
+OL,18,Gmente und Informationen an verschiedene
+OL,19,GWirtschaftsvertreter weitergegeben.
+OL,21,FSeco-Chefin Helene Budliger Artieda
+OL,22,Fhatte vor drei Monaten ihren R}cktritt
+OL,23,Fauf Ende M{rz angek}ndigt.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/12
 OL,2,Q5]G                 Schweiz
 OL,3,CCyberangriff auf Universit{t Basel
 OL,4,FBei einem Cyberangriff auf die Univer-
 OL,5,Fsit{t Basel sind rund 54'000 Personen-
 OL,6,Fdatens{tze gestohlen worden. Das hat
-OL,7,Fdie Uni Basel mitgeteilt.
+OL,7,Fdie Universit{t mitgeteilt.
 OL,9,GDer Cyberangriff sei am Donnerstag kurz
 OL,10,Gvor Mitternacht entdeckt worden. Be-
 OL,11,Gtroffen sei ein Forschungsportal. Unter
@@ -17,17 +42,17 @@ OL,12,Gden Personendatens{tzen seien auch pri-
 OL,13,Gvate Telefonnummern und E-Mail-Adres-
 OL,14,Gsen.
 OL,16,FDas betroffene Portal sei sofort ge-
-OL,17,Fsperrt und eine Untersuchung sei einge-
-OL,18,Fleitet worden, so die Universit{t Ba-
-OL,19,Fsel. Wer hinter dem Angriff steht ist
-OL,20,Fnicht klar. Ausserdem ist unklar, ob
-OL,21,Fdie entwendeten Daten bereits ver|f-
-OL,22,Ffentlicht wurden.
-PN,15102
-SC,0002
+OL,17,Fsperrt und eine Untersuchung eingelei-
+OL,18,Ftet worden, so die Universit{t Basel.
+OL,19,FWer hinter dem Angriff steht, ist nicht
+OL,20,Fklar. Ausserdem ist unklar, ob die ent-
+OL,21,Fwendeten Daten bereits ver|ffentlicht
+OL,22,Fworden sind.
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/13
+OL,1,Q5]G               ]ANachrichtenD 3/12
 OL,2,Q5]G                 Schweiz
 OL,3,CErbrecht soll moderner werden
 OL,4,FWer von den Eltern zu Lebzeiten Geld
@@ -48,11 +73,11 @@ OL,19,Gsch}tzt werden.
 OL,21,FDie Vorschl{ge zur Modernisierung des
 OL,22,FErbrechts sind bis Anfang April in der
 OL,23,FVernehmlassung.                     C>>
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/13
+OL,1,Q5]G               ]ANachrichtenD 4/12
 OL,2,Q5]G                 Schweiz
 OL,3,CErstmals Ziele f}r Gesundheitskosten
 OL,4,FDer Bundesrat will das Wachstum der Ge-
@@ -73,11 +98,11 @@ OL,20,Feingehalten werden, und bei Abweichun-
 OL,21,Fgen Massnahmen vorschlagen. Die Ziele
 OL,22,Fsind allerdings keine verbindlichen
 OL,23,FKostenobergrenzen.                  C>>
-PN,15104
-SC,0004
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/13
+OL,1,Q5]G               ]ANachrichtenD 5/12
 OL,2,Q5]G                 Schweiz
 OL,3,CAtomwaffenvertrag: Bundesrat sagt Nein
 OL,4,FDer Bundesrat lehnt die Volksinitiative
@@ -98,11 +123,11 @@ OL,20,FDas Initiativkomitee sieht das anders.
 OL,21,FEs ist der Meinung, dass ein Beitritt
 OL,22,Fdie Schweizer Neutralit{t und ihre
 OL,23,Fhumanit{re Tradition st{rken w}rde  C>>
-PN,15105
-SC,0005
+PN,15106
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/13
+OL,1,Q5]G               ]ANachrichtenD 6/12
 OL,2,Q5]G                 Schweiz
 OL,3,CTempodrosselung bei Benzinmangel
 OL,4,FAuf Schweizer Autobahnen k|nnte k}nftig
@@ -123,11 +148,11 @@ OL,20,FTempo 80 w}rde aber nur vor}bergehend
 OL,21,Fgelten. Betroffen w{ren auch Elektro-
 OL,22,Fautos, damit sich die Regel einfach
 OL,23,Fumsetzen und kontrollieren l{sst.   C>>
-PN,15106
-SC,0006
+PN,15107
+SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/13
+OL,1,Q5]G               ]ANachrichtenD 7/12
 OL,2,Q5]G                 Schweiz
 OL,3,CNeue Regeln f}r Ewigkeitschemikalien
 OL,4,FDer Bundesrat schr{nkt den Einsatz von
@@ -148,61 +173,11 @@ OL,20,Fan der Sanierung belasteter Spielpl{tze
 OL,21,Fund privater G{rten. \ffentliche Spiel-
 OL,22,Fpl{tze, die saniert werden m}ssen, sol-
 OL,23,Flen bis dahin gesperrt bleiben.
-PN,15107
-SC,0007
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/13
-OL,2,Q5]G                 Schweiz
-OL,3,CKeine h|here MWST f}r die Armee
-OL,4,FDer Nationalrat lehnt eine Erh|hung der
-OL,5,FMehrwertsteuer zugunsten der Armee ab.
-OL,6,FIn der Schlussabstimmung sprach sich
-OL,7,Feine deutliche Mehrheit dagegen aus.
-OL,8,FNeben SVP und FDP stimmten auch SP und
-OL,9,FGr}ne gegen die Steuererh|hung.
-OL,11,GGr}nes Licht gibt es hingegen f}r den
-OL,12,Ggeplanten R}stungsfonds. Beide Parla-
-OL,13,Gmentskammern haben dessen Schaffung zu-
-OL,14,Ggestimmt. Urspr}nglich sollte der Fonds
-OL,15,G}ber die h|here Mehrwertsteuer finan-
-OL,16,Gziert werden.
-OL,18,FDas Parlament hat die beiden Vorlagen
-OL,19,Faber voneinander entkoppelt. Der Bun-
-OL,20,Fdesrat muss nun innerhalb eines Jahres
-OL,21,Feinen neuen Finanzierungsvorschlag vor-
-OL,22,Flegen. Gegen den R}stungsfonds kann zu-
-OL,23,Fdem das Referendum ergriffen werden.C>>
 PN,15108
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 8/13
-OL,2,Q5]G                 Schweiz
-OL,3,CSession: Zehn Vorlagen verabschiedet
-OL,4,FDas eidgen|ssische Parlament hat die
-OL,5,FWintersession abgeschlossen. In den
-OL,6,FSchlussabstimmungen am Freitag haben
-OL,7,FNational- und St{nderat insgesamt zehn
-OL,8,FVorlagen unter Dach und Fach gebracht.
-OL,10,GSo sollen AHV- und IV-Versicherte ihre
-OL,11,GRenten k}nftig selbst provisorisch be-
-OL,12,Grechnen und m|gliche Beitragsl}cken
-OL,13,G}berpr}fen k|nnen. Zudem wird der Zu-
-OL,14,Ggang zum Arbeitsmarkt f}r bestimmte Ge-
-OL,15,Gfl}chtete erleichtert. Gr}nes Licht gab
-OL,16,Ges von beiden Parlamentskammern auch
-OL,17,Gf}r ein Schweizer Raumfahrtgesetz, neue
-OL,18,GRegeln bei der Wohnraumf|rderung und
-OL,19,G[nderungen im Gesundheitswesen.
-OL,21,FDie meisten Beschl}sse treten erst in
-OL,22,FKraft, wenn niemand das Referendum da-
-OL,23,Fgegen ergreift.
-PN,15109
-SC,0009
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 9/13
+OL,1,Q5]G               ]ANachrichtenD 8/12
 OL,2,Q5]G                 Schweiz
 OL,3,CZH: Gericht erkl{rt Spital f}r konkurs
 OL,4,FDas Spital Wetzikon/ZH ist konkurs. Das
@@ -223,11 +198,11 @@ OL,20,Fcen auf eine ]bernahme. Das Unternehmen
 OL,21,FInfracore will das Spitalgeb{ude f}r 70
 OL,22,FMillionen Franken kaufen, Swiss Medical
 OL,23,FNetwork den Betrieb weiterf}hren.   C>>
-PN,15110
-SC,0010
+PN,15109
+SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD10/13
+OL,1,Q5]G               ]ANachrichtenD 9/12
 OL,2,Q5]G                 Schweiz
 OL,3,CRettungsplan f}r Spital gescheitert
 OL,4,BDas Spital Wetzikon steckt seit Jahren
@@ -248,61 +223,35 @@ OL,20,BMedical Network. Insgesamt warten 647
 OL,21,BGl{ubiger auf ihr Geld. Das Spital ver-
 OL,22,Bf}gt }ber rund 150 Betten und 900 Ange-
 OL,23,Bstellte.
+PN,15110
+SC,0010
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD10/12
+OL,2,Q5]G                 Schweiz
+OL,3,C22-J{hriger stirbt bei Arbeitsunfall
+OL,4,FBei einem Unfall auf einer Baustelle in
+OL,5,FGossau/SG ist ein 22-j{hriger Lastwa-
+OL,6,Fgenfahrer ums Leben gekommen.
+OL,8,GDer junge Mann sei auf eine Baustelle
+OL,9,Ggefahren und habe sich an den Rand
+OL,10,Geiner Baugrube hinter seinen Lastwagen
+OL,11,Gbegeben, schreibt die St. Galler Kan-
+OL,12,Gtonspolizei. Dort sei er zwischen dem
+OL,13,GHeck eines Baggers und dem Lastwagen
+OL,14,Geingeklemmt worden. Arbeitskollegen und
+OL,15,GRettungskr{fte h{tten versucht, den
+OL,16,GMann wiederzubeleben. Er sei aber noch
+OL,17,Gauf der Baustelle verstorben.
+OL,19,FWie es zum Unfall gekommen ist, ist
+OL,20,Fnoch nicht gekl{rt. Polizei und Staats-
+OL,21,Fanwaltschaft haben die Ermittlungen
+OL,22,Fdazu aufgenommen.
 PN,15111
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD11/13
-OL,2,Q5]G                 Schweiz
-OL,3,CZermatt: Millionenbeute sichergestellt
-OL,4,FNach einer Einbruchserie in Zermatt/VS
-OL,5,Fhat die Polizei 14 gestohlene Gem{lde
-OL,6,Fim Wert von rund 50 Millionen Euro si-
-OL,7,Fchergestellt. Zudem wurden f}nf Tatver-
-OL,8,Fd{chtige festgenommen, wie die Walliser
-OL,9,FKantonspolizei mitteilt.
-OL,11,GDie Kunstwerke waren im Herbst 2025 aus
-OL,12,Geiner Luxus-Chalet-]berbauung gestohlen
-OL,13,Gund nach Polen gebracht worden. Dort
-OL,14,Gstellte die Polizei 13 Gem{lde sicher,
-OL,15,Geines wurde in der Schweiz gefunden.
-OL,17,FDie f}nf Verd{chtigen wurden im Sommer
-OL,18,F2026 im Ausland festgenommen. Sie stam-
-OL,19,Fmen aus Polen und Rum{nien und sollen
-OL,20,Ff}r zwei weitere Einbr}che in Zermatt
-OL,21,Fverantwortlich sein. Dabei wurden unter
-OL,22,Fanderem Luxusuhren im Wert von insge-
-OL,23,Fsamt }ber 150'000 Franken gestohlen.
-PN,15112
-SC,0012
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD12/13
-OL,2,Q5]G                 Schweiz
-OL,3,CGemeinden erwarten schwierigere Zeiten
-OL,4,FDie Schweizer Gemeinden stehen in fi-
-OL,5,Fnanzieller Sicht vor herausfordernden
-OL,6,FJahren. Das schreibt die Z}rcher Hoch-
-OL,7,Fschule f}r Angewandte Wissenschaften.
-OL,8,FSie hat gr|ssere Gemeinden und St{dte
-OL,9,Fnach ihren Erwartungen gefragt.
-OL,11,GDrei Viertel der befragten Gemeinden
-OL,12,Grechnen damit, dass sie in den n{chsten
-OL,13,Gf}nf Jahren finanziell weniger Spiel-
-OL,14,Graum haben werden. Als gr|sste Heraus-
-OL,15,Gforderungen nennen sie den hohen Inves-
-OL,16,Gtitionsbedarf und Ausgaben, die bereits
-OL,17,Gfeststehen. Ebenfalls drei Viertel be-
-OL,18,Gurteilen ihre aktuelle finanzielle Lage
-OL,19,Gals gut oder eher gut.
-OL,21,FF}r den Bericht wurden Finanzverant-
-OL,22,Fwortliche von St{dten und Gemeinden mit
-OL,23,Fmehr als 5000 Einwohnenden befragt.
-PN,15113
-SC,0013
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD13/13
+OL,1,Q5]G               ]ANachrichtenD11/12
 OL,2,Q5]G                 Schweiz
 OL,3,CChristoph Blocher im Spital
 OL,4,FDer ehemalige SVP-Bundesrat Christoph
@@ -324,3 +273,29 @@ OL,20,Gaktuell Botschafter in Israel ist.
 OL,21,GSeine neue Stelle als rangh|chster
 OL,22,GDiplomat der Schweiz tritt Geissb}hler
 OL,23,Gvor dem n{chsten Sommer an.
+PN,15112
+SC,0012
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD12/12
+OL,2,Q5]G                 Schweiz
+OL,3,CLastwagenbrand auf der Autobahn A1
+OL,4,FWeil ein Lastwagen in Brand geraten
+OL,5,Fist, war die Autobahn A1 zwischen Aven-
+OL,6,Fches und Payerne in der Neuenburgersee-
+OL,7,FRegion am Samstagmorgen in beide Rich-
+OL,8,Ftungen gesperrt. Bei dem Unfall sei
+OL,9,Fniemand verletzt worden, sagt die Poli-
+OL,10,Fzei. In Richtung Bern ist die Strecke
+OL,11,Fwieder offen. Ab Mittag sollte sie in
+OL,12,Fbeide Richtungen befahrbar sein.
+OL,14,C]ber 4 Millionen f}r "Gib es H{rz"
+OL,15,GBei der Solidarit{tskampagne der
+OL,16,GGl}ckskette und der SRG sind bis am
+OL,17,GFreitagabend }ber vier Millionen Fran-
+OL,18,Gken zusammengekommen. Mit den Spenden
+OL,19,Gaus der Aktion "Gib es H{rz" unter-
+OL,20,Gst}tzt die Gl}ckskette Projekte in der
+OL,21,GSchweiz, die junge Menschen bei psychi-
+OL,22,Gschen Belastungen, Gewalt, Mobbing oder
+OL,23,GEinsamkeit unterst}tzen.

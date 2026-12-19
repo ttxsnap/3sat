@@ -23,7 +23,7 @@ OL,18,GLa Fouly          B  9/10    B  9/10 G
 OL,19,FLauchernalp/      F  0/9     F  0/9  F*
 OL,20,FLoetschental
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 19:33
+OL,22,KJ                        19.12.26 11:30
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43602
@@ -33,7 +33,7 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 2/4
 OL,2,Q5]G                 Loipenbericht CH
 OL,3,                    CKlass.   CSkating
-OL,4,GLeukerbad         G  0/34    G  0/34 G
+OL,4,GLeukerbad         A 15/34    A 15/34 G
 OL,5,FLoipe Goms        B 86/103   B 89/103F
 OL,6,GMoosalpregion     G  0/12    G  0/16 G
 OL,7,FNax/Mont-Noble    A  0/3     A  0/3  F
@@ -50,7 +50,7 @@ OL,18,CGenferseegebiet
 OL,19,GGlacier 3000      G  0/7     G  0/7  G
 OL,20,FGstaad            B 34/110   B 34/112F
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 19:33
+OL,22,KJ                        19.12.26 11:30
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43603
@@ -77,10 +77,37 @@ OL,18,GLes Genevez       A  0/19    A  0/19 G
 OL,19,FMont-Soleil       A  0/32    A  0/32 F
 OL,20,F/Mont-Crosin
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 19:33
+OL,22,KJ                        19.12.26 11:30
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43604
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWintersportD 1/8
+OL,2,Q5]G                 Rodelbericht CH
+OL,3,                CAnz CL{ngeCPZustandCGrd
+OL,4,CGraub}nden
+OL,5,GArosa        G  4/6 G 18kmGgeschl. Gms
+OL,6,FArosa Lenzer-F  2/5 F 13kmFk.Info  F-
+OL,7,Fheide
+OL,8,GBergbahnen   G  1/5 G 15kmGgut-fhrbGms
+OL,9,GSpluegen
+OL,10,FBerguen Fili-F  2/2 F 10kmFgut-fhrbFm
+OL,11,Fsur
+OL,12,GBever-EngadinG  0/1 G  3kmGk.Info  G-
+OL,13,FBivio        F  1/2 F  2kmFgut     Fl
+OL,14,GBrigels Berg-G  7/7 G 12kmGgut-fhrbG-
+OL,15,Gbahnen
+OL,16,FChur Bram-   F  1/1 F  5kmFfhrb-gutF-
+OL,17,Fbruesch
+OL,18,GDavos        G  0/8 G 23kmGk.Info  G-
+OL,19,FDavos Riner- F  0/1 F  3kmFS.ende  F-
+OL,20,Fhorn
+OL,22,KJ                        19.12.26 11:00
+OL,23,A]G420 <-       Rodelbericht CH -> 438
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,43605
 SC,0004
 PS,8240
 CT,8,T
@@ -99,6 +126,6 @@ OL,12,GSagne
 OL,13,FVue des Alpes-    A  0/48    A  0/48 F
 OL,14,FTete de Ran
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        18.12.26 19:33
+OL,22,KJ                        19.12.26 11:03
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

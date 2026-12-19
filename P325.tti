@@ -1,31 +1,47 @@
 DE,3sat HD
-PN,32500
-SC,0000
+PN,32501
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GFreitag, 18. Dezember
-OL,3,                       EX1D107X181226Xss
-OL,4,  13:32 - 14:03 Uhr          EEVPSE1330G
-OL,5,FFWintergen}sse in der K}cheCUT
-OL,6,
-OL,7, Es duftet nach Punsch, Wildschwein-Bur-
-OL,8, ger und Bratwurst: Es ist Winterzeit in
-OL,9, der K}che im Gasthof Linde in L|f-
-OL,10, fingen. In der G{stestube wird t}chtig
-OL,11, geheizt.
-OL,12,
-OL,13,FGourmetkoch Michael Messmer r{uchert
-OL,14,Fsogar selbst und kreiert ausgefallene
-OL,15,FGerichte mit Mohn. Jetzt ist er unter-
-OL,16,Fwegs zu seinen regionalen Erzeugern. In
-OL,17,Fder Balttertm}hle wird gebacken wie zu
-OL,18,FGro~mutters Zeiten.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GSamstag, 19. Dezember
+OL,3,                       EX1D107X191226Xss
+OL,4,  17:30 - 19:00 Uhr          EXVPSX1730G
+OL,5,FFFr}hling - Weihnachtsgr}~e aus dem
+OL,6,FFHimmelCUT AD
+OL,7,FFFamilienfilm D/2021
+OL,9, Es weihnachtet sehr: In Fr}hling findet
+OL,10, ein Weihnachtsmarkt statt, auf dem auch
+OL,11, Dorfhelferin Katja Baumann und Pfarrer
+OL,12, Sonnleitner mit einem Stand f}r wohlt{-
+OL,13, tige Zwecke vertreten sind.
+OL,15,FNebenan verkauft Familie Brennmayer
+OL,16,FZuckerwatte und andere K|stlichkeiten.
+OL,17,FKatja merkt schnell, dass in der Fami-
+OL,18,Flie etwas im Argen liegt. Sie wird Zeu-
+OL,19,Fgin eines v{terlichen Wutanfalls, als
+OL,20,Fder Sohn in Frauenkleidern am Stand
+OL,21,Fauftaucht.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GSamstag, 19. Dezember
+OL,3,                       EX1D107X191226Xss
+OL,4,  17:30 - 19:00 Uhr          EXVPSX1730G
+OL,5,FFFr}hling - Weihnachtsgr}~e aus dem
+OL,6,FFHimmelCUT AD
+OL,7,FFFamilienfilm D/2021
+OL,9, Katja Baumann ..... Simone Thomalla
+OL,10, Adrian Steinmann .. Kristo Ferkic
+OL,11, Lilly Engel ....... Julia Beautx
+OL,12, Pfarrer Sonnleitner J. Herrschmann
+OL,13, Dr. Schneiderhan .. Caroline Ebner
+OL,14, Lisa Brennmayer ... Marisa Growaldt
+OL,16,FRegie: Dirk Pientka
+OL,17,FBuch/Autor: Natalie Scharf
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

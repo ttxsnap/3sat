@@ -3,7 +3,7 @@ PN,70201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 1/11
+OL,1,Q5]G               ]AService    D 1/5
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FSamstag, 19. Dezember
@@ -25,7 +25,7 @@ PN,70202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 2/11
+OL,1,Q5]G               ]AService    D 2/5
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FGeburtstage: 19.Dezember
@@ -52,54 +52,7 @@ PN,70203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 3/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FGeburtstage: 19.Dezember
-OL,6,C1925FTankred Dorst (Dramatiker)
-OL,7,      Er thematisierte Fragen der
-OL,8,      menschlichen Existenz in }ber 50
-OL,9,      St}cken (+1.6.2017)
-OL,10,C1922FWalter H|llerer (Schriftsteller)
-OL,11,      Seine Zeitschrift "Akzente" (1954)
-OL,12,      gibt es bis heute. 1963 gr}ndete
-OL,13,      er in Berlin das "Literarische
-OL,14,      Colloquium" (+20.5.2003)
-OL,15,C1916FElisabeth Noelle-Neumann (Demosk.)
-OL,16,      Die "Pythia vom Bodensee" gr}ndete
-OL,17,      und f}hrte das Institut f}r Demo-
-OL,18,      skopie in Allensbach (+25.3.2010)
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70204
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D 4/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FGeburtstage: 19.Dezember
-OL,6,C1915FEdith Piaf (S{ngerin)
-OL,7,      Privat gab es f}r den "Spatz von
-OL,8,      Paris" viele Aff{ren und wenig
-OL,9,      Gl}ck in der Liebe (+10.10.1963)
-OL,10,C1894FPaul Dessau (Komponist)
-OL,11,      Er schrieb die Musik zum "Kauka-
-OL,12,      sischen Kreidekreis" (+28.6.1979)
-OL,13,C1816FFranz Sacher (Konditor)
-OL,14,      Als 16-J{hriger kreierte er eine
-OL,15,      Schokotorte mit Aprikosenmarmelade
-OL,16,      und Glasur und bot sie F}rst Met-
-OL,17,      ternich als Dessert an(+11.3.1907)
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70205
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D 5/11
+OL,1,Q5]G               ]AService    D 3/5
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FTodestage: 19.Dezember
@@ -122,63 +75,11 @@ OL,21,      blieb er zeitlebens (*18.7.1927)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70206
-SC,0006
+PN,70204
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 6/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FTodestage: 19.Dezember
-OL,6,C2012FPeter Struck (Politiker)
-OL,7,      2002 wurde der SPD-Mann Verteidi-
-OL,8,      gungsminister - das Amt gefiel dem
-OL,9,      Pfeifenraucher und Motorradfahrer
-OL,10,      }berraschend gut (*24.1.1943)
-OL,11,C2011FHorst-Eberhard Richter (Psychoan.)
-OL,12,      Er schrieb "Der Gotteskomplex" und
-OL,13,      wurde mit "Alle redeten vom Frie-
-OL,14,      den" 1981 zur Leitfigur der Frie-
-OL,15,      densbewegung (*28.4.1923)
-OL,16,C2008FTana Schanzara (Schauspielerin)
-OL,17,      Die "Ruhrpott-Duse" war }ber 50
-OL,18,      Jahre lang Ensemblemitglied des
-OL,19,      Bochumer Schauspielhauses und sang
-OL,20,      auch "Vatter, aufsteh'n"
-OL,21,      (*19.12.1925)
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70207
-SC,0007
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D 7/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FTodestage: 19.Dezember
-OL,6,C1996FMarcello Mastroianni (Schausp.)
-OL,7,      Der Rollentypus "begehrenswerter
-OL,8,      junger Liebhaber" gefiel ihm bald
-OL,9,      nicht mehr, er wurde stattdessen
-OL,10,      das k}nstlerische Alter ego von
-OL,11,      Federico Fellini (*28.9.1924)
-OL,12,C1915FAlois Alzheimer (Mediziner)
-OL,13,      Er beschrieb als erster die De-
-OL,14,      menzerkrankung bei seiner Patien-
-OL,15,      tin Auguste Deter (*14.6.1864)
-OL,16,C1848FEmily Bronte (Schriftstellerin)
-OL,17,      Catherine und Heathcliff: "Sturm-
-OL,18,      h|he" ist Brontes einziger Roman
-OL,19,      - und ein Klassiker (*30.7.1818)
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70208
-SC,0008
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D 8/11
+OL,1,Q5]G               ]AService    D 4/5
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FHistorische Daten: 19.Dezember
@@ -201,65 +102,11 @@ OL,21,      Pr{sident Clinton wegen Meineids
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70209
-SC,0009
+PN,70205
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 9/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FHistorische Daten: 19.Dezember
-OL,6,C1996GDie D}sseldorfer Vebacom erh{lt 1.
-OL,7,      bundesweite Telefonlizenz: Ab 1998
-OL,8,      darf sie der Dt.Telekom mit einem
-OL,9,      eigenen Netz Konkurrenz machen
-OL,10,C1983GDer Fu~ball-WM-Pokal "Jules Rimet"
-OL,11,      wird in Brasilien gestohlen und
-OL,12,      vermutlich eingeschmolzen
-OL,13,C1974GDer erste westeurop{ische Nach-
-OL,14,      richten-Satellit "Symphonie-1"
-OL,15,      wird in eine Umlaufbahn geschossen
-OL,16,C1961GDie portugiesischen Truppen ver-
-OL,17,      lassen Goa. Damit endet ihre }ber
-OL,18,      450-j{hrige Herrschaft an der
-OL,19,      indischen Westk}ste
-OL,20,C1956GDer Film "Sissi, die junge Kaise-
-OL,21,      rin" wird in M}nchen uraufgef}hrt
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70210
-SC,0010
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D10/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FHistorische Daten: 19.Dezember
-OL,6,C1946GIndochina-Krieg beginnt: Gefechte
-OL,7,      in Hanoi zwischen Viet Minh-
-OL,8,      K{mpfern und franz|sischen Truppen
-OL,9,C1932GDer Schnelltriebwagen "Fliegender
-OL,10,      Hamburger" absolviert die Strecke
-OL,11,      Berlin-Hamburg in 142 Minuten
-OL,12,C1924GSerienm|rder Fritz Haarmann wird
-OL,13,      in Hannover wegen 24-fachen Mordes
-OL,14,      zum Tod verurteilt
-OL,15,C1843GCharles Dickens ver|ffentlicht den
-OL,16,      Roman "A Christmas Carol"
-OL,17,C1705GIn Delft beginnt der Ingenieur
-OL,18,      Cruquius mit den weltweit ersten
-OL,19,      regelm{~igen Wetteraufzeichnungen
-OL,20,C1692GWelfenherzog Ernst August wird 1.
-OL,21,      Kurf}rst von Braunschweig-L}neburg
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70211
-SC,0011
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D11/11
+OL,1,Q5]G               ]AService    D 5/5
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FGedenk- und Feiertage: 19.Dezember

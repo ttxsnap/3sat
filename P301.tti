@@ -1,31 +1,54 @@
 DE,3sat HD
-PN,30100
+PN,30101
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]GProgramm       ]AHeute in 3sat
-OL,2,Q5]GFreitag, 18. Dezember
+OL,2,Q5]GSamstag, 19. Dezember
 OL,3,
-OL,4, 05:22  Wintersportparadies Are in
-OL,5,        SchwedenCUTG................G305
-OL,6,F06:27  Das Geheimnis der Meister:
-OL,7,       FCaspar David Friedrich .....F306
-OL,8, 07:04  Magische Weihnachten: St. P|lten
-OL,9,       CUTG.........................G307
-OL,10,F07:30  Alpenpanorama ..............F308
-OL,11, 08:00  ZIBCUTG.....................G309
-OL,12,F08:08  Alpenpanorama ..............F310
-OL,13, 08:30  ZIBCUTG.....................G314
-OL,14,F08:32  Alpenpanorama ..............F315
-OL,15, 09:00  ZIBCUTG.....................G316
-OL,16,F09:09  Das Geheimnis der Meister:
-OL,17,       FCaspar David Friedrich .....F317
-OL,18, 09:48  Notizen aus dem Ausland
-OL,19,        Anja und ihre Schlittenhunde in
-OL,20,        Alaska
+OL,4, 05:39  O Tannenbaum - Die Christb{ume
+OL,5,        vom JauerlingCUTG...........G305
+OL,6,F06:06  Berg und See in Eis und
+OL,7,       FSchnee .....................F306
+OL,8, 06:20  DACH-Bodenfund - Unterwelt
+OL,9,F06:25  Das Geheimnis der Meister: Lucas
+OL,10,       FCranach ....................F307
+OL,11, 07:03  Jetzt fangen wir zum Singen an -
+OL,12,        Adventsingen in Salzburg ...G308
+OL,13,F07:30  Alpenpanorama ..............F310
+OL,14, 09:00  ZIBCUTG.....................G312
+OL,15,F09:05  Kulturplatz ................F313
+OL,16, 09:36  Bilder aus S}dtirol ........G314
+OL,17,F09:56  Das Weihnachtsfest von 1888 -
+OL,18,       FFranz-Joseph, RudolfCUTF....F315
+OL,19,
+OL,20,
 OL,21,
 OL,22,
-OL,23,A]G300 <-          ab 09:55 Uhr -> 302
+OL,23,A]G300 <-          ab 10:38 Uhr -> 302
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@lDN\z`
+OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30102
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute in 3sat
+OL,2,Q5]GSamstag, 19. Dezember
+OL,4, 10:38  Barocke WeihnachtenCUTG.....G316
+OL,5,C11:23  Wei~ wie Schnee ............C317
+OL,6, 12:15  S}~e Weihnachten in WienCUT G318
+OL,7,F13:00  ZIBCUTF.....................F319
+OL,8, 13:16  Notizen aus dem Ausland ....G320
+OL,9,        Au~endienst - Imkern bei
+OL,10,        Brasiliens Killerbienen
+OL,11,F13:23  Magische Weihnachten: An der
+OL,12,       FMoststra~eCUTF..............F321
+OL,13, 13:48  So feiern wir Weihnachten -
+OL,14,        Geschichten ................G322
+OL,15,F14:31  Mona & Marie ...............F323
+OL,16,       FFamilienkom|die D/2021CUT AD
+OL,23,A]G300 <-          ab 16:01 Uhr -> 303
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qDJTOh

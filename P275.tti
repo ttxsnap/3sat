@@ -1,27 +1,5 @@
 DE,3sat HD
 PN,27501
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Fu~ball / Schweiz
-OL,3,KJ
-OL,4,  1.FC Lugano       17 13  3  1 43:20 42
-OL,5,  2.YB Bern         17 12  4  1 51:28 40
-OL,6,  3.FC Sion         17 10  3  4 36:23 33
-OL,7,  4.FC St.Gallen    17  8  2  7 30:29 26
-OL,8,  5.FC Z}rich       17  6  7  4 32:33 25
-OL,9,  6.FC Luzern       17  5  6  6 32:35 21
-OL,10, F7.Servette Genf   17  5  4  8 20:23 19
-OL,11, F8.FC Thun         17  5  3  9 35:45 18
-OL,12, F9.FC Basel        17  4  4  9 25:33 16
-OL,13,F10.FC Vaduz        17  4  3 10 30:35 15
-OL,14,F11.Grasshoppers    17  3  6  8 22:37 15
-OL,15,F12.FC Lausanne     17  1  7  9 17:32 10
-OL,22,KJ
-OL,23,A]G200 <-         FB \sterreich -> 276
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,27502
 SC,0001
 PS,8240
 CT,8,T
@@ -39,7 +17,7 @@ OL,11, FC Thun - FC Sion ........... -:- (-:-)
 OL,12, Servette Genf - YB Bern ..... -:- (-:-)
 OL,22,KJ
 OL,23,A]G200 <-         FB \sterreich -> 276
-PN,27503
+PN,27502
 SC,0002
 PS,8240
 CT,8,T

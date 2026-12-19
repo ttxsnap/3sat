@@ -1,45 +1,31 @@
 DE,3sat HD
-PN,33601
-SC,0001
+PN,33600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 1/2
-OL,2,Q5]GFreitag, 18. Dezember
-OL,3,                       EX1D107X181226Xss
-OL,4,  22:28 - 00:32 Uhr          EEVPSE2225G
-OL,5,FFJames Bond 007 - In t|dlicher Mission
-OL,6,CCUT AD 2K
-OL,7,FFAgententhriller GB/1981
-OL,9, James Bond soll den "Automatic Targe-
-OL,10, ting Attack Communicator" (ATAC) si-
-OL,11, cherstellen, ein modernes Raketensteue-
-OL,12, rungssystem an Bord des gesunkenen bri-
-OL,13, tischen Spionageschiffs St. Georges.
-OL,15,FAls der Meeresarch{ologe Sir Timothy
-OL,16,FHavelock, der heimlich bei der Suche
-OL,17,Fnach dem Wrack hilft, gemeinsam mit
-OL,18,Fseiner Frau ermordet wird, reist Bond
-OL,19,Fnach Spanien, um den Anschlag aufzukl{-
-OL,20,Fren.
+OL,1,Q5]GProgramm       ]AHeute
+OL,2,Q5]GSamstag, 19. Dezember
+OL,3,                       EX1D107X201226Xss
+OL,4,  04:24 - 05:08 Uhr          EEVPSE0425G
+OL,5,FFBarocke WeihnachtenCUT
+OL,6,
+OL,7, Die Dokumentation l{sst mit Spielszenen
+OL,8, in historischen Gew{ndern auf Schloss
+OL,9, Hof und Schloss Niederweiden im nieder-
+OL,10, |sterreichischen Marchfeld die barocken
+OL,11, Weihnachtstraditionen wieder aufleben.
+OL,12,
+OL,13,FDazu z{hlen auch kulinarische Besonder-
+OL,14,Fheiten. Am Tag der Heiligen Katharina,
+OL,15,Fdem 25. November, wird mit dem Ka-
+OL,16,Fthreinstanz der Advent eingeleitet.
+OL,17,FDann m}ssen die Bauern ihre Abgaben an
+OL,18,Fdie Gutsbesitzer leisten - zum Teil in
+OL,19,FNaturalien wie etwa Gefl}gel oder Eier.
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,33602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 2/2
-OL,2,Q5]GFreitag, 18. Dezember
-OL,3,                       EX1D107X181226Xss
-OL,4,  22:28 - 00:32 Uhr          EEVPSE2225G
-OL,5,FFJames Bond 007 - In t|dlicher Mission
-OL,6,CCUT AD 2K
-OL,7,FFAgententhriller GB/1981
-OL,9, James Bond ........ Roger Moore
-OL,10, Melina Havelock ... Carole Bouquet
-OL,11, A. Kristatos ...... Julian Glover
-OL,12, Milos Columbo ..... Chaim Topol
-OL,13, Bibi Dahl ......... Lynn Holly Johnson
-OL,14, Miss Moneypenny ... Lois Maxwell
-OL,16,FRegie: John Glen
-OL,23,Q]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
