@@ -7,19 +7,19 @@ OL,1,Q5]G               ]ASport      D 1/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL/SL
 OL,5,CNL (19.12.)
-OL,6,FAmbri   -ZSC L.      FSA 19.45 Uhr
-OL,7,GBern    -Ajoie       GSA 19.45 Uhr
-OL,8,FDavos   -Lakers      FSA 19.45 Uhr
-OL,9,GGenf    -Freiburg    GSA 19.45 Uhr
-OL,10,FKloten  -Biel        FSA 19.45 Uhr
-OL,11,GLausanne-Lugano      GSA 19.45 Uhr
-OL,12,FZug     -SCL T.      FSA 19.45 Uhr
+OL,6,FAmbri   -ZSC L.  BnVFI6:5 (1:0 1:2 3:3)
+OL,7,GBern    -Ajoie      GI5:3 (1:2 1:1 3:0)
+OL,8,FDavos   -Lakers  BnPFI3:2 (1:1 0:0 1:1)
+OL,9,GGenf    -Freiburg   GI2:1 (1:1 1:0 0:0)
+OL,10,FKloten  -Biel       FI6:3 (2:0 0:2 4:1)
+OL,11,GZug     -SCL T.     GI4:2 (0:1 1:1 3:0)
+OL,12,FLausanne-Lugano     FI5:2 (2:1 0:1 3:0)
 OL,15,CSL (20.12.)
 OL,16,FGCK L.  -Basel       FSO 15.45 Uhr
 OL,17,GSierre  -Olten       GSO 16.00 Uhr
 OL,18,FBellinz.-Chx-Fds     FSO 17.00 Uhr
 OL,19,GVisp    -Chur        GSO 17.00 Uhr
-OL,22,CStand: 19.12.26 12:44
+OL,22,CStand: 19.12.26 22:26
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27702
 SC,0002
@@ -28,24 +28,24 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 2/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL Klassement Qualifikation
-OL,5,G 1.ZSC L.    29 17  6  1  5 111: 71  64
-OL,6,G 2.Bern      29 15  5  3  6  93: 76  58
-OL,7,G 3.Zug       26 17  1  3  5  96: 56  56
-OL,8,G 4.SCL T.    31 15  1  4 11 107: 84  51
-OL,9,G 5.Ambri     30 14  3  3 10  98: 91  51
-OL,10,G 6.Genf      30 12  3  3 12  77: 92  45
+OL,5,G 1.ZSC L.    30 17  6  2  5 116: 77  65
+OL,6,G 2.Bern      30 16  5  3  6  98: 79  61
+OL,7,G 3.Zug       27 18  1  3  5 100: 58  59
+OL,8,G 4.Ambri     31 14  4  3 10 104: 96  53
+OL,9,G 5.SCL T.    32 15  1  4 12 109: 88  51
+OL,10,G 6.Genf      31 13  3  3 12  79: 93  48
 OL,11,C---------------------------------------
-OL,12,G 7.Lugano    30 13  1  3 13  90: 89  44
-OL,13,G 8.Ajoie     30  8  8  2 12  93: 99  42
-OL,14,G 9.Lausanne  30 10  5  2 13  86: 96  42
-OL,15,G10.Freiburg  28 11  2  3 12  83: 70  40
+OL,12,G 7.Lausanne  31 11  5  2 13  91: 98  45
+OL,13,G 8.Lugano    31 13  1  3 14  92: 94  44
+OL,14,G 9.Ajoie     31  8  8  2 13  96:104  42
+OL,15,G10.Freiburg  29 11  2  3 13  84: 72  40
 OL,16,C---------------------------------------
-OL,17,G11.Lakers    30  8  2  6 14  77:100  34
-OL,18,G12.Kloten    30  8  2  2 18  71:108  30
+OL,17,G11.Lakers    31  8  2  7 14  79:103  35
+OL,18,G12.Kloten    31  9  2  2 18  77:111  33
 OL,19,C---------------------------------------
-OL,20,G13.Davos     29  8  2  2 17  66: 89  30
-OL,21,G14.Biel      28  8  0  4 16  84:111  28
-OL,22,CStand: 19.12.26 12:44
+OL,20,G13.Davos     30  8  3  2 17  69: 91  32
+OL,21,G14.Biel      29  8  0  4 17  87:117  28
+OL,22,CStand: 19.12.26 22:26
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27703
 SC,0003

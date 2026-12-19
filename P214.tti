@@ -1,81 +1,30 @@
 DE,3sat HD
-PN,21401
+PN,21400
 SC,0000
 PS,8240
-CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                  Sport:FSkeleton
+OL,2,Q5]G                  Sport:FHandball
 OL,3,KJ
-OL,4,FWeltcup in Cortina d'Ampezzo
+OL,4,FDHB-Frauen: Alle fit vor EM-Finale
 OL,5,
-OL,6,FM{nner, Einer
-OL,7,  1. Jung Seunggi (KOR) ........ 1:53,34
-OL,8,  2. Amedeo Bagnis (ITA) ........ + 0,01
-OL,9,  3. Felix Keisinger (GER) ...... + 0,02
-OL,10,  4. Axel Jungk (GER) ........... + 0,12
-OL,11,  5. Lukas Nydegger (GER) ....... + 0,20
-OL,12,  6. Samuel Maier (AUT) ......... + 0,38
-OL,13,  9. Felix Seibel (GER) ......... + 0,61
-OL,14,
-OL,15,FKeisinger vom WSV K|nigssee stand damit
-OL,16,Fbei jedem Weltcup dieser Saison auf dem
-OL,17,FPodium. Auf der Olympiabahn von Cortina
-OL,18,Fbelegte Jungk zum dritten Mal im vier-
-OL,19,Ften Rennen Platz vier. In der Gesamt-
-OL,20,Fwertung zog Bagnis an Keisinger und
-OL,21,F@@@Jungk vorbei.@Weltcupstand        69
+OL,6, Die DHB-Frauen k|nnen im EM-Finale in
+OL,7, Bestbesetzung antreten. Alle Spiele-
+OL,8, rinnen seien fit. "Stand jetzt habe ich
+OL,9, nichts geh|rt", sagte Bundestrainer
+OL,10, Markus Gaugisch in Kattowitz. Auch die
+OL,11, zuletzt angeschlagene R}ckraumspielerin
+OL,12, Emily Vogel ist voll einsatzbereit.
+OL,13,
+OL,14, Am Sonntag wollen die deutschen Hand-
+OL,15, ballerinnen den m{rchenhaften Siegeszug
+OL,16, mit dem ersten EM-Titel kr|nen. "Jetzt
+OL,17, wollen wir auch die Goldene", sagte
+OL,18, Torfrau Katharina Filter vor dem Finale
+OL,19, gegen Frankreich (18 h/ARD). Die letz-
+OL,20, ten vier Duelle gewann das DHB-Team,
+OL,21, darunter auch das Hauptrundenmatch.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 215
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,21402
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                  Sport:FSkeleton
-OL,3,KJ
-OL,4,FWeltcup in Cortina d'Ampezzo
-OL,6,FM{nner, Einer
-OL,7,  1. Jung Seunggi (KOR) ........ 1:53,34
-OL,8,  2. Amedeo Bagnis (ITA) ........ + 0,01
-OL,9,  3. Felix Keisinger (GER) ...... + 0,02
-OL,10,  4. Axel Jungk (GER) ........... + 0,12
-OL,11,  5. Lukas Nydegger (GER) ....... + 0,20
-OL,12,  6. Samuel Maier (AUT) ......... + 0,38
-OL,13,  9. Felix Seibel (GER) ......... + 0,61
-OL,15,FKeisinger vom WSV K|nigssee stand damit
-OL,16,Fbei jedem Weltcup dieser Saison auf dem
-OL,17,FPodium. Auf der Olympiabahn von Cortina
-OL,18,Fbelegte Jungk zum dritten Mal im vier-
-OL,19,Ften Rennen Platz vier. In der Gesamt-
-OL,20,Fwertung zog Bagnis an Keisinger und
-OL,21,FJungk vorbei.CWeltcupstand >> 696
-OL,22,KJ
-OL,23,A]G200 <-                       -> 215
-PN,21403
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                  Sport:FSkeleton
-OL,3,KJ
-OL,4,FWeltcup in Cortina d'Ampezzo
-OL,6,FM{nner, Einer
-OL,7,  1. Jung Seunggi (KOR) ........ 1:53,34
-OL,8,  2. Amedeo Bagnis (ITA) ........ + 0,01
-OL,9,  3. Felix Keisinger (GER) ...... + 0,02
-OL,10,  4. Axel Jungk (GER) ........... + 0,12
-OL,11,  5. Lukas Nydegger (GER) ....... + 0,20
-OL,12,  6. Samuel Maier (AUT) ......... + 0,38
-OL,13,  9. Felix Seibel (GER) ......... + 0,61
-OL,15,FKeisinger vom WSV K|nigssee stand damit
-OL,16,Fbei jedem Weltcup dieser Saison auf dem
-OL,17,FPodium. Auf der Olympiabahn von Cortina
-OL,18,Fbelegte Jungk zum dritten Mal im vier-
-OL,19,Ften Rennen Platz vier. In der Gesamt-
-OL,20,Fwertung zog Bagnis an Keisinger und
-OL,21,F@Jungk vorbei.@Weltcupstand        696
-OL,22,KJ
-OL,23,A]G200 <-                       -> 215

@@ -1,30 +1,106 @@
 DE,3sat HD
-PN,20800
+PN,20801
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G               Sport:FSkispringen
+OL,2,Q5]G                    Sport:FRodeln
 OL,3,KJ
-OL,4,FRussland-R}ckkehr: Nur Nasarow weiter
+OL,4,FFr{bel gewinnt auf Olympiabahn
+OL,6,FWeltcup in Yanqing (CHN)
+OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
+OL,8,  2. Ashley Farquharson (USA) .. + 0,175
+OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
+OL,10,  4. Julia Taubitz (GER) ....... + 0,518
+OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
+OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
+OL,13, 10. Anka J{nicke (GER) ........ + 1,401
+OL,14, 13. Anna Berreiter (GER) ...... + 1,737
+OL,16,FDie 23-j{hrige Fr{bel feierte damit den
+OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
+OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
+OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
+OL,20,Fverpasste sie erstmals in diesem Winter
+OL,21,F@@@@das Podium.@Weltcupstand        696
+OL,22,KJ
+OL,23,A]G200 <-                       -> 209
+PN,20802
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                    Sport:FRodeln
+OL,3,KJ
+OL,4,FFr{bel gewinnt auf Olympiabahn
 OL,5,
-OL,6, Unter neutraler Flagge, ohne politische
-OL,7, Statements und mit }berschaubarem Er-
-OL,8, folg sind die russischen Skispringer in
-OL,9, den Weltcup zur}ckgekehrt. Beim ersten
-OL,10, Auftritt nach knapp f}nf Jahren Pause
-OL,11, in Engelberg (SUI) qualifizierte sich
-OL,12, von den f}nf Athleten nur Michail Nasa-
-OL,13, row f}r die Einzelspringen heute (16
-OL,14, Uhr/ARD) und am Sonntag (16 Uhr/ARD).
+OL,6,FWeltcup in Yanqing (CHN)
+OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
+OL,8,  2. Ashley Farquharson (USA) .. + 0,175
+OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
+OL,10,  4. Julia Taubitz (GER) ....... + 0,518
+OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
+OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
+OL,13, 10. Anka J{nicke (GER) ........ + 1,401
+OL,14, 13. Anna Berreiter (GER) ...... + 1,737
 OL,15,
-OL,16, Quali-Bester war Marius Lindvik (NOR),
-OL,17, Luca Roth }berzeugte als 9. und bester
-OL,18, Deutscher. Philipp Raimund (25.), Pius
-OL,19, Paschke (35.), Felix Hoffmann (36.) und
-OL,20, Karl Geiger (44.) sowie Andreas Wellin-
-OL,21, ger (48.) sind ebenfalls dabei.
+OL,16,FDie 23-j{hrige Fr{bel feierte damit den
+OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
+OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
+OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
+OL,20,Fverpasste sie erstmals in diesem Winter
+OL,21,F@@@@@das Podium.@Weltcupstand        69
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,20803
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                    Sport:FRodeln
+OL,3,KJ
+OL,4,FFr{bel gewinnt auf Olympiabahn
+OL,6,FWeltcup in Yanqing (CHN)
+OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
+OL,8,  2. Ashley Farquharson (USA) .. + 0,175
+OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
+OL,10,  4. Julia Taubitz (GER) ....... + 0,518
+OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
+OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
+OL,13, 10. Anka J{nicke (GER) ........ + 1,401
+OL,14, 13. Anna Berreiter (GER) ...... + 1,737
+OL,16,FDie 23-j{hrige Fr{bel feierte damit den
+OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
+OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
+OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
+OL,20,Fverpasste sie erstmals in diesem Winter
+OL,21,Fdas Podium.CWeltcupstand >> 696
+OL,22,KJ
+OL,23,A]G200 <-                       -> 209
+PN,20804
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                    Sport:FRodeln
+OL,3,KJ
+OL,4,FFr{bel gewinnt auf Olympiabahn
+OL,6,FWeltcup in Yanqing (CHN)
+OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
+OL,8,  2. Ashley Farquharson (USA) .. + 0,175
+OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
+OL,10,  4. Julia Taubitz (GER) ....... + 0,518
+OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
+OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
+OL,13, 10. Anka J{nicke (GER) ........ + 1,401
+OL,14, 13. Anna Berreiter (GER) ...... + 1,737
+OL,16,FDie 23-j{hrige Fr{bel feierte damit den
+OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
+OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
+OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
+OL,20,Fverpasste sie erstmals in diesem Winter
+OL,21,F@@das Podium.@Weltcupstand        696
+OL,22,KJ
+OL,23,A]G200 <-                       -> 209

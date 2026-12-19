@@ -6,20 +6,23 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FElversberg - Hamburg
-OL,5,                          E1:1F(0:0)
-OL,6,F17:18, 88. Minute
-OL,7, Beide Trainer sch|pfen ihr Wechselkon-
-OL,8, tingent noch vollst{ndig aus. Beim HSV
-OL,9, kommt mit Poulsen eine frische Offen-
-OL,10, sivkraft f}r Vuskovic, der sich bei
-OL,11, seinem Foul scheinbar selbst leicht
-OL,12, verletzt hat und nicht weitermachen
-OL,13, kann. Bei der SVE Schnellbacher und
-OL,14, Darvich.
-OL,16,F17:16, 88. Minute
-OL,17, Auswechslung bei SV 07 Elversberg:
-OL,18, Francis Onyeka
+OL,4,C      SV Elversberg - Hamburger SV
+OL,5, Tore         F    1G-F1
+OL,6, Torsch}sse   F   20G-F4
+OL,7, Exp. Goals   F2,717G-F0,908
+OL,8, P{sse        F  488G-F293
+OL,9, Ecken        F    6G-F5
+OL,10, Fouls        F    7G-F17
+OL,11, Laufstrecke  F110,5G-F114,1
+OL,12, in Kilometern
+OL,14, Meiste Sch}sse
+OL,15,F          G}nther 4G-F1 Bornauw
+OL,16, Meiste P{sse
+OL,17,F            Rohr 83G-F38 Tangvik
+OL,18, Schnellster Spieler (km/h)
+OL,19,F       Petkov 34,08G-F34,39 Taboas
+OL,20, Am weitesten gelaufen (km)
+OL,21,F       Keidel 11,56G-F11,40 Taboas
 OL,22,KJ
 OL,23,A]G262 <-                       -> 264
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -31,23 +34,22 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 1/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,C      SV Elversberg - Hamburger SV
-OL,5, Tore         F    1G-F1
-OL,6, Torsch}sse   F   20G-F4
-OL,7, Exp. Goals   F2,717G-F0,908
-OL,8, P{sse        F  488G-F293
-OL,9, Ecken        F    6G-F5
-OL,10, Fouls        F    7G-F17
-OL,11, Laufstrecke  F106,8G-F110,5
-OL,12, in Kilometern
-OL,14, Meiste Sch}sse
-OL,15,F          G}nther 4G-F1 Bornauw
-OL,16, Meiste P{sse
-OL,17,F            Rohr 83G-F38 Tangvik
-OL,18, Schnellster Spieler (km/h)
-OL,19,F       Petkov 34,08G-F34,39 Taboas
-OL,20, Am weitesten gelaufen (km)
-OL,21,F       Keidel 11,17G-F11,08 Taboas
+OL,4,FSV Elversberg - Hamburger SV  1:1 (0:0)
+OL,6, Die Saarl{nder starteten dominant. Fut-
+OL,7, keu tauchte allein vor dem Tor auf,
+OL,8, Tangvik parierte als Stellvertreter des
+OL,9, erkrankten Heuer Fernandes gl{nzend
+OL,10, (5.). Die Elversberger }berrollten den
+OL,11, HSV mit ihrem Tempofu~ball, nur die
+OL,12, Chancenverwertung passte nicht. Onyeka
+OL,13, k|pfte vorbei (11.), Futkeu scheiterte
+OL,14, erneut freistehend vor Tangvik (13.).
+OL,16, Nach dem Wechsel traf Gr|nbaek mit dem
+OL,17, ersten HSV-Torschuss. Doch Onyeka ant-
+OL,18, wortete keine 180 Sekunden sp{ter mit
+OL,19, einem Abpraller nach einer Ecke. F}r
+OL,20, den HSV vergab Stange (67.), f}r die
+OL,21, SVE Krattenmacher (89.) den Sieg.
 OL,22,KJ
 OL,23,A]G262 <-                       -> 264
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -58,22 +60,23 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 2/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FElversberg - Hamburg
-OL,5,                          F1:1F(0:0)
-OL,6,F17:24, 90. Minute
-OL,7, Spielende
-OL,9,F17:22, 90. Minute
-OL,10, Gelbe Karte f}r Zakaria El Ouahdi (Ham-
-OL,11, burger SV) Jetzt will Raif Adam kon-
-OL,12, tern, kassiert allerdings einen hefti-
-OL,13, gen Tritt gegen den Fu~ von Zakaria El
-OL,14, Ouahdi. Auch das ist eine glasklare
-OL,15, Gelbe Karte.
-OL,17,F17:21, 90. Minute
-OL,18, Gelbe Karte f}r Otto Stange (Hamburger
-OL,19, SV) Stange greift im Zentrum gegen
-OL,20, Sirch zum taktischen Foul. Unstrittige
-OL,21, Gelbe Karte.
+OL,4,C      SV Elversberg - Hamburger SV
+OL,5, Tore         F    1G-F1
+OL,6, Torsch}sse   F   20G-F4
+OL,7, Exp. Goals   F2,717G-F0,908
+OL,8, P{sse        F  488G-F293
+OL,9, Ecken        F    6G-F5
+OL,10, Fouls        F    7G-F17
+OL,11, Laufstrecke  F110,5G-F114,1
+OL,12, in Kilometern
+OL,14, Meiste Sch}sse
+OL,15,F          G}nther 4G-F1 Bornauw
+OL,16, Meiste P{sse
+OL,17,F            Rohr 83G-F38 Tangvik
+OL,18, Schnellster Spieler (km/h)
+OL,19,F       Petkov 34,08G-F34,39 Taboas
+OL,20, Am weitesten gelaufen (km)
+OL,21,F       Keidel 11,56G-F11,40 Taboas
 OL,22,KJ
 OL,23,A]G262 <-                       -> 264
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

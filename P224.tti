@@ -4,53 +4,75 @@ SC,0000
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
+OL,2,Q5]G              Sport:FEiskunstlauf
 OL,3,KJ
-OL,4,FN{chste EL-Pleite f}r Bayern
-OL,5,
-OL,6, Die Basketballer des FC Bayern haben in
-OL,7, der EuroLeague den n{chsten R}ckschlag
-OL,8, kassiert. Keine 72 Stunden nach dem
-OL,9, Coup bei Spaniens Rekordmeister Real
-OL,10, Madrid (100:99) verloren die M}nchner
-OL,11, vor heimischem Publikum mit 70:85
-OL,12, (35:46) gegen das Spitzenteam Panathi-
-OL,13, naikos Athen um den deutschen Welt- und
-OL,14, Europameister Isaac Bonga.
-OL,15,
-OL,16, Duane Washington war mit 23 Punkten
-OL,17, Topscorer f}r den deutschen Vizemeis-
-OL,18, ter, der nur magere 19 Prozent seiner
-OL,19, Dreierversuche traf. Bonga dagegen
-OL,20, verwandelte alle seine f}nf tiefen
-OL,21,  W}rfe und kam auf 15 Punkte.@       65
+OL,4,FWM: Spiele der Deutschen
+OL,6,F1.Runde
+OL,7,CFreitag, 18.Dezember
+OL,8, Martin Schindler (GER/12) -
+OL,9,  Mario Vandenbogaerde (BEL) ....... 3:1
+OL,10, Leon Weber (GER) -
+OL,11,  Ryan Joyce (ENG/27) .............. 2:3
+OL,12,FWeber kam gut ins Spiel und holte sich
+OL,13,Fden 1.Satz. Er zeigte profitierte
+OL,14,Fdavon, dass Joyce viele Chancen liegen
+OL,15,Flie~. Doch der Engl{nder siegte dank
+OL,16,Feiner Aufholjagd mit dem 1.Matchdart.
+OL,18,F1.Runde
+OL,19,CSamstag, 19.Dezember
+OL,20, Ricardo Pietreczko (GER) -
+OL,21,  Daniel Klose (GER) ............... 3:0
 OL,22,KJ
 OL,23,A]G200 <-                       -> 225
-OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
 PN,22402
-SC,0000
+SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
+OL,1,Q5]G               ]ASport      D 1/2
+OL,2,Q5]G              Sport:FEiskunstlauf
 OL,3,KJ
-OL,4,FN{chste EL-Pleite f}r Bayern
-OL,6, Die Basketballer des FC Bayern haben in
-OL,7, der EuroLeague den n{chsten R}ckschlag
-OL,8, kassiert. Keine 72 Stunden nach dem
-OL,9, Coup bei Spaniens Rekordmeister Real
-OL,10, Madrid (100:99) verloren die M}nchner
-OL,11, vor heimischem Publikum mit 70:85
-OL,12, (35:46) gegen das Spitzenteam Panathi-
-OL,13, naikos Athen um den deutschen Welt- und
-OL,14, Europameister Isaac Bonga.
-OL,16, Duane Washington war mit 23 Punkten
-OL,17, Topscorer f}r den deutschen Vizemeis-
-OL,18, ter, der nur magere 19 Prozent seiner
-OL,19, Dreierversuche traf. Bonga dagegen
-OL,20, verwandelte alle seine f}nf tiefen
-OL,21, W}rfe und kam auf 15 Punkte.F>> 657
+OL,4,FWM: Spiele der Deutschen
+OL,6,F1.Runde
+OL,7,CFreitag, 18.Dezember
+OL,8, Martin Schindler (GER/12) -
+OL,9,  Mario Vandenbogaerde (BEL) ....... 3:1
+OL,10, Leon Weber (GER) -
+OL,11,  Ryan Joyce (ENG/27) .............. 2:3
+OL,12,FWeber kam gut ins Spiel und holte sich
+OL,13,Fden 1.Satz. Er zeigte profitierte
+OL,14,Fdavon, dass Joyce viele Chancen liegen
+OL,15,Flie~. Doch der Engl{nder siegte dank
+OL,16,Feiner Aufholjagd mit dem 1.Matchdart.
+OL,18,F1.Runde
+OL,19,CSamstag, 19.Dezember
+OL,20, Ricardo Pietreczko (GER) -
+OL,21,  Daniel Klose (GER) ............... 3:0
+OL,22,KJ
+OL,23,A]G200 <-                       -> 225
+PN,22403
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/2
+OL,2,Q5]G              Sport:FEiskunstlauf
+OL,3,KJ
+OL,4,FWM: Spiele der Deutschen
+OL,6,F2.Runde
+OL,7,CSonntag, 20.Dezember
+OL,8, Beau Greaves (ENG) -
+OL,9,  Gabriel Clemens (GER) ............ -:-
+OL,11,CMontag, 21.Dezember
+OL,12, Martin Schindler (GER/12) -
+OL,13,  Karel Sedlacek (CZE) ............. -:-
+OL,14, Lukas Wenig (GER) -
+OL,15,  Stephen Bunting (ENG) ............ -:-
+OL,16, Niko Springer (GER) -
+OL,17,  Ryuta Arihara (JPN) .............. -:-
+OL,18, Wessel Nijman (NED/11) -
+OL,19,  Max Hopp (GER) ................... -:-
+OL,20, Rob Cross (ENG) -
+OL,21,  Ricardo Pietreczko (GER) ......... -:-
 OL,22,KJ
 OL,23,A]G200 <-                       -> 225

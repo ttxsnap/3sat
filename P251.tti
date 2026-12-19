@@ -5,23 +5,26 @@ PS,8240
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FSamstag, 19.Dezember, 15.30 Uhr
-OL,5, B.Leverkusen - E.Frankfurt .. 4:1 (1:0)
-OL,6,F                              . 256-257
-OL,7, FC Augsburg - SC Paderborn .. 3:2 (0:1)
-OL,8,F                              . 258-259
-OL,9, 1.FSV Mainz 05 - 1.FC K|ln .. 2:2 (2:1)
-OL,10,F                              . 260-261
-OL,11, SV Elversberg - Hamburger SV  1:1 (0:0)
-OL,12,F                              . 262-263
-OL,14,FSamstag, 19.Dezember, 18.30 Uhr
-OL,15, RB Leipzig - Bor.Dortmund ... -:- (-:-)
-OL,16,F                              . 264-265
-OL,18,CDer komplette SpieltagG............F252
-OL,19,CLive-TabelleG......................F253
-OL,20,CStatistiken, Daten, TickerG....F254-271
-OL,21,CKonferenzticker zum SpieltagG......F272
+OL,4,FBVB verliert Tabellenspitze an Bayer
+OL,5,
+OL,6, Borussia Dortmund hat die Tabellen-
+OL,7, spitze an Bayer Leverkusen verloren.
+OL,8, Der BVB unterlag im Spitzenspiel bei RB
+OL,9, Leipzig 0:2. Zwei Dortmunder sahen die
+OL,10, Rote Karte. Bayer hatte zuvor gegen
+OL,11, Eintracht Frankfurt 4:1 gewonnen.
+OL,12,
+OL,13, Auf einem starken 7.Platz steht mit 20
+OL,14, Punkten die SV Elversberg, die gegen
+OL,15, den HSV zu einem 1:1 kam. FSV Mainz
+OL,16, konnte seine Heimschw{che nicht ablegen
+OL,17, und musste sich mit einem 2:2 gegen den
+OL,18, 1.FC K|ln begn}gen. Augsburg drehte das
+OL,19, Spiel gegen Paderborn und gewann 3:2.
+OL,20,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,21, Der Spieltag ..F252G Tabelle ......F253
 OL,22,KJ
 OL,23,A]G200 <-                       -> 252
+OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

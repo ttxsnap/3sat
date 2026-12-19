@@ -6,25 +6,57 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FAugsburg - Paderborn
-OL,5,                          E3:2F(0:1)
-OL,6,F17:18, 90. Minute
-OL,7, Nachspielzeit: Es werden 4 Minuten
-OL,8, nachgespielt.
-OL,10,F17:17, 89. Minute
-OL,11, Paderborn wirft jetzt nochmal alles
-OL,12, nach vorne und macht ordentlich Druck.
-OL,13, Zu einer gef{hrlichen Chance kommen sie
-OL,14, dabei aber noch nicht. Deshalb l{uft
-OL,15, ihnen so langsam die zeit davon.
+OL,4,C        FC Augsburg - SC Paderborn 07
+OL,5, Tore         F    3G-F2
+OL,6, Torsch}sse   F   17G-F9
+OL,7, Exp. Goals   F1,626G-F0,965
+OL,8, P{sse        F  466G-F509
+OL,9, Ecken        F    6G-F0
+OL,10, Fouls        F    4G-F13
+OL,11, Laufstrecke  F124,0G-F124,3
+OL,12, in Kilometern
+OL,14, Meiste Sch}sse
+OL,15,F      Gregoritsch 5G-F3 Pieringer
+OL,16, Meiste P{sse
+OL,17,F          Rieder 53G-F68 Scheller
+OL,18, Schnellster Spieler (km/h)
+OL,19,F     Massengo 33,48G-F33,07 ter Horst
+OL,20, Am weitesten gelaufen (km)
+OL,21,F      Behrens 12,25G-F12,18 Castaneda
 OL,22,KJ
 OL,23,A]G200 <-                       -> 260
+OL,26,@}DQbTw
 FL,5FF,5FF,5FF,5FF,5FF,5FF
 PN,25902
 SC,0001
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport      D 1/2
+OL,2,Q5]G              Fu~ball:FBundesliga
+OL,3,KJ
+OL,4,FFC Augsburg - SC Paderborn .. 3:2 (0:1)
+OL,6, Paderborn reichte ein Ballgewinn von
+OL,7, Tigges in der gegnerischen H{lfte zur
+OL,8, F}hrung: Er passte auf Zeitler, der an
+OL,9, Torwart Dahmen scheiterte. Den Abpral-
+OL,10, ler verwandelte Tigges dann. Augsburgs
+OL,11, St}rmer Gregoritsch lie~ gleich zwei
+OL,12, Chancen freistehend aus - einmal wurde
+OL,13, sein Schuss geblockt (24.), dann ging
+OL,14, der Ball an die Latte (44.).
+OL,16, Nach Wiederanpfiff dr{ngte der FCA auf
+OL,17, den Ausgleich. Kade scheiterte noch an
+OL,18, Noll (49.). Dann aber war Gregoritsch
+OL,19, nach Flanke von Claude-Maurice per Kopf
+OL,20, zu Stelle: Das war der Auftakt zu Augs-
+OL,21, burgs Siegeszug.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 260
+PN,25903
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
 OL,4,C        FC Augsburg - SC Paderborn 07
@@ -47,27 +79,3 @@ OL,21,F      Behrens 12,25G-F12,18 Castaneda
 OL,22,KJ
 OL,23,A]G200 <-                       -> 260
 OL,26,@}DQbTw
-PN,25903
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,FAugsburg - Paderborn
-OL,5,                          F3:2F(0:1)
-OL,6,F17:22, 90. Minute
-OL,7, Spielende
-OL,9,F17:22, 90. Minute
-OL,10, Augsburg bekommt nach einem weiten SCP-
-OL,11, Einwurf einen Freisto~ im eigenen Sech-
-OL,12, zehner zugesprochen. Das k|nnte bereits
-OL,13, die letzte Aktion gewesen sein.
-OL,15,F17:21, 90. Minute
-OL,16, Den Fuggerst{dtern gelingt es fast
-OL,17, nicht mehr f}r Entlastung zu sorgen.
-OL,18, Sie schaffen es aber weiter konzen-
-OL,19, triert zu verteidigen und den SCP weit
-OL,20, genug vom Tor fernzuhalten.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 260

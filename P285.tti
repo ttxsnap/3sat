@@ -6,16 +6,16 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]AToto       D 1/5
 OL,2,Q5]G                 \sterreich
 OL,3,KJ
-OL,4,CTOTO-Runde 51  vom 19.12. - 20.12.
-OL,6,GEs wartet ein Sechsfachjackpot mit
-OL,7,G33.000 Euro.
-OL,9,FAnnahmeschluss: Samstag, 15.20 Uhr
+OL,4,CTOTO-Runde 52  vom 26.12. - 27.12.
+OL,6,GGarantie13er - es warten garantierte
+OL,7,G100.000 EUR im 1.Rang.
+OL,9,FAnnahmeschluss: Samstag, 13.20 Uhr
 OL,12,CPaarungen/TendenzFFixspiele    C1  2  X
-OL,14,F 1 RB Leipzig   - Dortmund     43 33 24
-OL,15,F 2 Elversberg   - Hamburger SV 46 29 25
-OL,16,F 3 SC Freiburg  - VfB Stuttg.  45 30 25
-OL,17,F 4 Union Berlin - Hoffenheim   27 49 24
-OL,18,F 5 Schalke 04   - Gladbach     41 33 26
+OL,14,F 1 Aston Villa  - Leeds United 41 31 28
+OL,15,F 2 Manch. Utd.  - Nottingham   45 29 26
+OL,16,F 3 Tottenham    - Bournemouth  44 29 27
+OL,17,F 4 FC Fulham    - Brighton     27 47 26
+OL,18,F 5 Sheffield U. - Middlesbr.   36 36 28
 OL,21,GWahlspiele >725.2
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
 PN,28502
@@ -25,22 +25,22 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]AToto       D 2/5
 OL,2,Q5]G                 \sterreich
 OL,3,KJ
-OL,4,CTOTO-Runde 51  vom 19.12. - 20.12.
+OL,4,CTOTO-Runde 52  vom 26.12. - 27.12.
 OL,6,CPaarungen/TendenzGWahlspiele   C1  2  X
-OL,8,G 6 VfL Bochum   - FC Magdeburg 35 37 28
-OL,9,G 7 Darmstadt    - Gr. F}rth    45 29 26
-OL,10,G 8 Hannover 96  - Kaiserslaute 42 31 27
-OL,11,G 9 Sunderland   - Cr. Palace   45 26 29
-OL,12,G10 Nottingham   - Everton      46 26 28
-OL,13,G11 FC Valencia  - Espanyol Bar 44 28 28
-OL,14,G12 CA Osasuna   - Villarreal   34 40 26
-OL,15,G13 Getafe CF    - Levante UD   42 30 28
-OL,16,G14 AC Milan     - Como Calcio  35 38 27
-OL,17,G15 Fiorentina   - Bologna FC   40 32 28
-OL,18,G16 Venezia FC   - AC Monza     42 31 27
-OL,19,G17 FC Torino    - Cagliari     45 26 29
-OL,20,G18 Atalanta BC  - SSC Napoli   32 43 25
-OL,22,FErsatzziehung: Samstag, 15.30 Uhr
+OL,8,G 6 Blackburn    - Birmingham   36 36 28
+OL,9,G 7 West Ham     - Norwich City 45 28 27
+OL,10,G 8 Preston N.E. - Derby County 41 30 29
+OL,11,G 9 Lincoln City - West Brom    27 45 28
+OL,12,G10 Charlton A.  - Southampton  33 39 28
+OL,13,G11 Cardiff City - FC Millwall  43 29 28
+OL,14,G12 Johnstone    - FC Aberdeen  40 34 26
+OL,15,G13 FC Falkirk   - Dundee Utd.  34 40 26
+OL,16,G14 FC Dundee    - St.Mirren    41 33 26
+OL,17,G15 FC Modena    - Palermo FC   40 31 29
+OL,18,G16 FC S}dtirol  - Carrarese    42 30 28
+OL,19,G17 US Cremonese - Ascoli FC    37 33 30
+OL,20,G18 AC Cesena    - SC Pisa      37 33 30
+OL,22,FErsatzziehung: Samstag, 13.30 Uhr
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
 PN,28503
 SC,0003
@@ -49,13 +49,13 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]AToto       D 3/5
 OL,2,Q5]G                 \sterreich
 OL,3,KJ
-OL,4,CTOTO-Runde 50B vom 12.12. - 13.12.
+OL,4,CTOTO-Runde 51  vom 19.12. - 20.12.
 OL,12,CErgebnisseFFixspiele / Torwette
-OL,14,F 1 WSG Tirol    - SCR Altach  G 0:+ F 2
-OL,15,F 2 Gladbach     - E. FrankfurtG 2:2 F X
-OL,16,F 3 FSV Mainz 05 - SC Freiburg G 1:+ F 2
-OL,17,F 4 W. Bremen    - Leverkusen  G 0:+ F 2
-OL,18,F 5 SC Paderborn - Elversberg  G 1:+ F 2
+OL,14,F 1 RB Leipzig   - Dortmund    G 2:0 F 1
+OL,15,F 2 Elversberg   - Hamburger SVG 1:1 F X
+OL,16,F 3 SC Freiburg  - VfB Stuttg. G     CSo
+OL,17,F 4 Union Berlin - Hoffenheim  G     CSo
+OL,18,F 5 Schalke 04   - Gladbach    G     CSo
 OL,21,GWahlspiele >725.4
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
 PN,28504
@@ -65,21 +65,21 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]AToto       D 4/5
 OL,2,Q5]G                 \sterreich
 OL,3,KJ
-OL,4,CTOTO-Runde 50B vom 12.12. - 13.12.
+OL,4,CTOTO-Runde 51  vom 19.12. - 20.12.
 OL,6,CErgebnisseGWahlspiele
-OL,8,G 6 Osnabr}ck    - FC St. Pauli      G X
-OL,9,G 7 VfL Bochum   - Heidenheim        G 1
-OL,10,G 8 Ipswich Town - Newcastle U.      G 2
-OL,11,G 9 FC Fulham    - FC Brentford      G 2
-OL,12,G10 Sunderland   - Nottingham        G X
-OL,13,G11 Cr. Palace   - Manch. Utd.       G 1
-OL,14,G12 La Coruna    - Athl. Bilbao      G X
-OL,15,G13 Lazio Rom    - AS Roma           G 1
-OL,16,G14 SSC Napoli   - AC Milan          G X
-OL,17,G15 OGC Nizza    - RC Lens           G 2
-OL,18,G16 FC Lorient   - Lille OSC         G 1
-OL,19,G17 Stade Rennes - AS Monaco         G 1
-OL,20,G18 Ol. Lyon     - O.Marseille       G 2
+OL,8,G 6 VfL Bochum   - FC Magdeburg      G 2
+OL,9,G 7 Darmstadt    - Gr. F}rth         CSo
+OL,10,G 8 Hannover 96  - Kaiserslaute      CSo
+OL,11,G 9 Sunderland   - Cr. Palace        CSo
+OL,12,G10 Nottingham   - Everton           CSo
+OL,13,G11 FC Valencia  - Espanyol Bar      G 2
+OL,14,G12 CA Osasuna   - Villarreal        G 2
+OL,15,G13 Getafe CF    - Levante UD        CSo
+OL,16,G14 AC Milan     - Como Calcio       G X
+OL,17,G15 Fiorentina   - Bologna FC        CSo
+OL,18,G16 Venezia FC   - AC Monza          CSo
+OL,19,G17 FC Torino    - Cagliari          CSo
+OL,20,G18 Atalanta BC  - SSC Napoli        CSo
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
 PN,28505
 SC,0005

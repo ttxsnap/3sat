@@ -6,26 +6,24 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,C          FSV Mainz - 1.FC K|ln
-OL,5, Tore         F    2G-F2
-OL,6, Torsch}sse   F   17G-F7
-OL,7, Exp. Goals   F1,779G-F0,535
-OL,8, P{sse        F  433G-F452
-OL,9, Ecken        F   11G-F4
-OL,10, Fouls        F   10G-F7
-OL,11, Laufstrecke  F85,55G-F80,10
-OL,12, in Kilometern
-OL,14, Meiste Sch}sse
-OL,15,F            Tietz 3G-F2 El Mala
-OL,16, Meiste P{sse
-OL,17,F           Amiri 67G-F71 Simpson-Pusey
-OL,18, Schnellster Spieler (km/h)
-OL,19,F       Gruber 33,63G-F35,74 El Mala
-OL,20, Am weitesten gelaufen (km)
-OL,21,F        Martel 9,00G-F9,31 Johannesson
+OL,4,F1.FSV Mainz 05 - 1.FC K|ln .. 2:2 (2:1)
+OL,6, Im Duell der Karnevalshochburgen jubel-
+OL,7, te Mainz 05 zuerst. Mwene stocherte im
+OL,8, Liegen den Ball zu Tietz, der Torj{ger
+OL,9, schoss diesen durch die Beine von Simp-
+OL,10, son-Pusey ins Tor. Die Rheinhessen ver-
+OL,11, werteten auch ihre zweite Gelegenheit:
+OL,12, Posch reagierte schneller als die FC-
+OL,13, Abwehr und traf ins linke Eck. Immer-
+OL,14, hin, auch der FC nutzte seine erste
+OL,15, Chance. Said El Malas Schuss war noch
+OL,16, abgef{lscht.
+OL,18, Nach der Pause dr}ckte der FSV, aber
+OL,19, Sebulonson tanzte sich durch den Straf-
+OL,20, raum und glich aus. Said El Mala hatte
+OL,21, noch zwei Chancen,lie~ sie aber liegen.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 262
-OL,26,@}dN]rw
 FL,5FF,5FF,5FF,5FF,5FF,5FF
 PN,26102
 SC,0001
@@ -34,26 +32,24 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 1/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,C          FSV Mainz - 1.FC K|ln
-OL,5, Tore         F    2G-F2
-OL,6, Torsch}sse   F   18G-F8
-OL,7, Exp. Goals   F1,960G-F0,625
-OL,8, P{sse        F  442G-F478
-OL,9, Ecken        F   11G-F4
-OL,10, Fouls        F   11G-F7
-OL,11, Laufstrecke  F119,5G-F112,9
-OL,12, in Kilometern
-OL,14, Meiste Sch}sse
-OL,15,F            Tietz 4G-F2 El Mala
-OL,16, Meiste P{sse
-OL,17,F           Amiri 68G-F74 Simpson-Pusey
-OL,18, Schnellster Spieler (km/h)
-OL,19,F       Gruber 33,63G-F35,74 El Mala
-OL,20, Am weitesten gelaufen (km)
-OL,21,F       Martel 12,43G-F13,01 Johannesson
+OL,4,F1.FSV Mainz 05 - 1.FC K|ln .. 2:2 (2:1)
+OL,6, Im Duell der Karnevalshochburgen jubel-
+OL,7, te Mainz 05 zuerst. Mwene stocherte im
+OL,8, Liegen den Ball zu Tietz, der Torj{ger
+OL,9, schoss diesen durch die Beine von Simp-
+OL,10, son-Pusey ins Tor. Die Rheinhessen ver-
+OL,11, werteten auch ihre zweite Gelegenheit:
+OL,12, Posch reagierte schneller als die FC-
+OL,13, Abwehr und traf ins linke Eck. Immer-
+OL,14, hin, auch der FC nutzte seine erste
+OL,15, Chance. Said El Malas Schuss war noch
+OL,16, abgef{lscht.
+OL,18, Nach der Pause dr}ckte der FSV, aber
+OL,19, Sebulonson tanzte sich durch den Straf-
+OL,20, raum und glich aus. Said El Mala hatte
+OL,21, noch zwei Chancen,lie~ sie aber liegen.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 262
-OL,26,@}DO^rw
 PN,26103
 SC,0002
 PS,8240
@@ -61,22 +57,23 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 2/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FMainz - K|ln
-OL,5,                          F2:2F(2:1)
-OL,6,F17:24, 90. Minute
-OL,7, Fazit: Der 1. FSV Mainz 05 und der 1.
-OL,8, FC K|ln gehen am 14. Spieltag der Bun-
-OL,9, desliga mit einem 2:2-Unentschieden
-OL,10, auseinander und }berwintern mit jeweils
-OL,11, 17 Punkten im Tabellenmittelfeld. Nach
-OL,12, dem auf Treffern Tietz' (4.), Poschs
-OL,13, (11.) und El Malas (21.) beruhenden
-OL,14, 2:1-Pausenstand lie~ der FSV durch
-OL,15, Tietz, der von der rechten Strafraum-
-OL,16, seite an Zieler scheiterte, die erste
-OL,17, Chance des zweiten Abschnitts ungenutzt
-OL,18, (52.).
-OL,20,F17:22, 90. Minute
-OL,21, Spielende
+OL,4,C          FSV Mainz - 1.FC K|ln
+OL,5, Tore         F    2G-F2
+OL,6, Torsch}sse   F   18G-F8
+OL,7, Exp. Goals   F1,960G-F0,625
+OL,8, P{sse        F  441G-F479
+OL,9, Ecken        F   11G-F4
+OL,10, Fouls        F   11G-F7
+OL,11, Laufstrecke  F119,4G-F113,0
+OL,12, in Kilometern
+OL,14, Meiste Sch}sse
+OL,15,F            Tietz 4G-F2 El Mala
+OL,16, Meiste P{sse
+OL,17,F           Amiri 69G-F75 Okon-Engstler
+OL,18, Schnellster Spieler (km/h)
+OL,19,F       Gruber 33,63G-F35,74 El Mala
+OL,20, Am weitesten gelaufen (km)
+OL,21,F       Martel 12,40G-F13,01 Johannesson
 OL,22,KJ
 OL,23,A]G200 <-                       -> 262
+OL,26,@}DO^rw

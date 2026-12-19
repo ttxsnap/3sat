@@ -1,30 +1,57 @@
 DE,3sat HD
-PN,21900
+PN,21901
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                  Sport:FHandball
+OL,2,Q5]G                   Sport:FFu~ball
 OL,3,KJ
-OL,4,FEM: K.o.-Runde
+OL,4,FBremen verliert Europacup aus den Augen
 OL,5,
-OL,6,CHalbfinale in Kattowitz
-OL,7,FFreitag, 18.Dezember
-OL,8, Deutschland - Ungarn ............ 29:25
-OL,9, Norwegen - Frankreich ...... n.V. 32:33
-OL,10,
-OL,11,CFinaleG
-OL,12,FSonntag, 20.Dezember
-OL,13, Deutschland - Frankreich C18.00 Uhr/ARD
-OL,14,
-OL,15,CSpiel um Platz drei
-OL,16,FSonntag, 20.Dezember
-OL,17, Ungarn - Norwegen C15.15 Uhr/ARD-Stream
+OL,6, F}r Werder Bremen sind in der Bundesli-
+OL,7, ga der Frauen die drei Europacup-Pl{tze
+OL,8, vorerst au~er Sichtweite geraten. Das
+OL,9, Team von Friederike Kromp blieb durch
+OL,10, ein 1:2 bei Abstiegskandidat 1.FC N}rn-
+OL,11, berg zum dritten Mal in Serie sieglos
+OL,12, und }berwintert mit neun Punkten R}ck-
+OL,13, stand auf den Tabellendritten Frank-
+OL,14, furt. Nastassja Lein (33.) und Emoke
+OL,15, Papai (74.) nutzten die Schw{chen der
+OL,16, Norddeutschen. Bremens Anschlusstreffer
+OL,17, durch Elena Dhont (79.) kam zu sp{t.
 OL,18,
-OL,19,
-OL,20,FSpiel um Platz f}nf in Kattowitz
-OL,21, D{nemark - Niederlande .......... 29:28
+OL,19, Der 1.FC K|ln festigte unterdessen mit
+OL,20, einem 2:0 gegen den VfB seinen Rang in
+OL,21,  der erweiterten Spitzengruppe.@
 OL,22,KJ
 OL,23,A]G200 <-                       -> 220
 OL,24,
-OL,26,@
+OL,26,@wDABrp
 FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,21902
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
+OL,3,KJ
+OL,4,FBremen verliert Europacup aus den Augen
+OL,6, F}r Werder Bremen sind in der Bundesli-
+OL,7, ga der Frauen die drei Europacup-Pl{tze
+OL,8, vorerst au~er Sichtweite geraten. Das
+OL,9, Team von Friederike Kromp blieb durch
+OL,10, ein 1:2 bei Abstiegskandidat 1.FC N}rn-
+OL,11, berg zum dritten Mal in Serie sieglos
+OL,12, und }berwintert mit neun Punkten R}ck-
+OL,13, stand auf den Tabellendritten Frank-
+OL,14, furt. Nastassja Lein (33.) und Emoke
+OL,15, Papai (74.) nutzten die Schw{chen der
+OL,16, Norddeutschen. Bremens Anschlusstreffer
+OL,17, durch Elena Dhont (79.) kam zu sp{t.
+OL,19, Der 1.FC K|ln festigte unterdessen mit
+OL,20, einem 2:0 gegen den VfB seinen Rang in
+OL,21, der erweiterten Spitzengruppe.F>> 507
+OL,22,KJ
+OL,23,A]G200 <-                       -> 220
+OL,26,@wDABrp

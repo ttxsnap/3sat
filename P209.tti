@@ -1,28 +1,54 @@
 DE,3sat HD
-PN,20900
+PN,20901
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G          Sport:FNord.Kombination
+OL,2,Q5]G                    Sport:FRodeln
 OL,3,KJ
-OL,4,FRettenegger siegt weiter, Schmid 6.
+OL,4,FFehler kostet Wendl/Arlt den Sieg
+OL,6, Tobias Wendl und Tobias Arlt warten
+OL,7, weiter auf das erste Podium der Saison.
+OL,8, Das Rodel-Duo lag im Eiskanal von Yan-
+OL,9, qing auf Siegkurs, doch ein Fahrfehler
+OL,10, vor dem t}ckischen Kreisel warf die
+OL,11, Altmeister auf Rang 8 zur}ck. Thomas
+OL,12, Steu/Wolfgang Kindl (AUT) gewannen in
+OL,13, China knapp vor den Italienern Ivan
+OL,14, Nagler/Fabian Malleier (+0,003 s) und
+OL,15, Yannick M}ller/Armin Frauscher (AUT).
+OL,17, Im Frauen-Doppelsitzer mit nur sechs
+OL,18, Schlitten am Start siegten Andrea V|t-
+OL,19, ter/Marion Oberhofer (ITA). Elisa-Marie
+OL,20, Storch und Pauline Patz feierten mit
+OL,21, Platz zwei den 2.Podestplatz.F>>F696
+OL,22,KJ
+OL,23,A]G200 <-                       -> 210
+PN,20902
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                    Sport:FRodeln
+OL,3,KJ
+OL,4,FFehler kostet Wendl/Arlt den Sieg
 OL,5,
-OL,6, Die deutschen Kombinierer haben sich
-OL,7, ohne weiteren Podestplatz verabschie-
-OL,8, det. Beim letzten Rennen vor Weihnchten
-OL,9, musste sich Julian Schmid in Ramsau/AUT
-OL,10, mit Platz sechs begn}gen. Mit seinem
-OL,11, f}nften Saisonsieg unterstrich der \s-
-OL,12, terreicher Stefan Rettenegger seine
-OL,13, Ausnahmestellung.CGesamtstand >> 695
-OL,14,
-OL,15, Schmid, der als 5. nach dem Springen
-OL,16, ins Rennen gegangen war, k{mpfte am
-OL,17, Samstag lange um seinen 3.Podestplatz.
-OL,18, Im Finale fehlten dem Allg{uer, der 58
-OL,19, Sekunden hinter Rettenegger lag, dann
-OL,20, aber die Kr{fte. Jens Luraas Oftebro
-OL,21, wurde Dritter vor Thomas Rettenegger.
+OL,6, Tobias Wendl und Tobias Arlt warten
+OL,7, weiter auf das erste Podium der Saison.
+OL,8, Das Rodel-Duo lag im Eiskanal von Yan-
+OL,9, qing auf Siegkurs, doch ein Fahrfehler
+OL,10, vor dem t}ckischen Kreisel warf die
+OL,11, Altmeister auf Rang 8 zur}ck. Thomas
+OL,12, Steu/Wolfgang Kindl (AUT) gewannen in
+OL,13, China knapp vor den Italienern Ivan
+OL,14, Nagler/Fabian Malleier (+0,003 s) und
+OL,15, Yannick M}ller/Armin Frauscher (AUT).
+OL,16,
+OL,17, Im Frauen-Doppelsitzer mit nur sechs
+OL,18, Schlitten am Start siegten Andrea V|t-
+OL,19, ter/Marion Oberhofer (ITA). Elisa-Marie
+OL,20, Storch und Pauline Patz feierten mit
+OL,21,  Platz zwei den 2.Podestplatz.@      @6
 OL,22,KJ
 OL,23,A]G200 <-                       -> 210
 OL,24,

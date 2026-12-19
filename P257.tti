@@ -6,20 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FLeverkusen - E. Frankfurt
-OL,5,                          E3:0F(1:0)
-OL,6,F17:17, 89. Minute
-OL,7, Einwechslung bei Bayer Leverkusen: Na-
-OL,8, than Tella
-OL,10,F17:17, 89. Minute
-OL,11, Auswechslung bei Bayer Leverkusen:
-OL,12, Afonso Moreira
-OL,14,F17:17, 89. Minute
-OL,15, Auswechslung bei Bayer Leverkusen: Mi-
-OL,16, guel Gutierrez
-OL,18,F17:17, 89. Minute
-OL,19, Einwechslung bei Bayer Leverkusen: Gue-
-OL,20, la Doue
+OL,4,FB.Leverkusen - E.Frankfurt .. 4:1 (1:0)
+OL,6, Die Gastgeber aus Leverkusen starteten
+OL,7, mit breiter Brust. Schick kam per Kopf
+OL,8, zur ersten Chance (5.). Frankfurts
+OL,9, Schlussmann Santos parierte stark. Die
+OL,10, Werkself bestimmte weiter die Partie
+OL,11, und ging durch Moreira in F}hrung. Die
+OL,12, Eintracht war um eine Antwort bem}ht:
+OL,13, Uzun versuchte es per Fernschuss (35.).
+OL,15, Die G{ste aus Frankfurt kamen besser
+OL,16, aus der Kabine. Dann brach Schick durch
+OL,17, die Frankfurter Abwehr, Baum zog die
+OL,18, Notbremse und sah die Rote Karte (63.).
+OL,19, Schick traf verwandelte eiskalt. Morei-
+OL,20, ra schn}rte einen Doppelpack, Pimpong
+OL,21, sorgte f}r den Ehrentreffer.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 258
 FL,5FF,5FF,5FF,5FF,5FF,5FF
@@ -30,11 +32,36 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 1/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
+OL,4,FB.Leverkusen - E.Frankfurt .. 4:1 (1:0)
+OL,6, Die Gastgeber aus Leverkusen starteten
+OL,7, mit breiter Brust. Schick kam per Kopf
+OL,8, zur ersten Chance (5.). Frankfurts
+OL,9, Schlussmann Santos parierte stark. Die
+OL,10, Werkself bestimmte weiter die Partie
+OL,11, und ging durch Moreira in F}hrung. Die
+OL,12, Eintracht war um eine Antwort bem}ht:
+OL,13, Uzun versuchte es per Fernschuss (35.).
+OL,15, Die G{ste aus Frankfurt kamen besser
+OL,16, aus der Kabine. Dann brach Schick durch
+OL,17, die Frankfurter Abwehr, Baum zog die
+OL,18, Notbremse und sah die Rote Karte (63.).
+OL,19, Schick traf verwandelte eiskalt. Morei-
+OL,20, ra schn}rte einen Doppelpack, Pimpong
+OL,21, sorgte f}r den Ehrentreffer.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 258
+PN,25703
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/2
+OL,2,Q5]G              Fu~ball:FBundesliga
+OL,3,KJ
 OL,4,C       B.Leverkusen - Ein.Frankfurt
 OL,5, Tore         F    4G-F1
 OL,6, Torsch}sse   F   15G-F17
 OL,7, Exp. Goals   F2,644G-F1,133
-OL,8, P{sse        F  425G-F436
+OL,8, P{sse        F  426G-F437
 OL,9, Ecken        F    6G-F5
 OL,10, Fouls        F    5G-F10
 OL,11, Laufstrecke  F115,1G-F113,5
@@ -50,29 +77,3 @@ OL,21,F     Carballo 11,91G-F12,41 Uzun
 OL,22,KJ
 OL,23,A]G200 <-                       -> 258
 OL,26,@ydCGrt
-PN,25703
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,FLeverkusen - E. Frankfurt
-OL,5,                          F4:1F(1:0)
-OL,6,F17:27, 90. Minute
-OL,7, Fazit: Bayer Leverkusen verabschiedet
-OL,8, sich mit einem 4:1-Heimsieg gegen Ein-
-OL,9, tracht Frankfurt in die Weihnachtspause
-OL,10, und springt zumindest vor}bergehend an
-OL,11, die Tabellenspitze! Dabei war die Par-
-OL,12, tie lange Zeit deutlich enger, als es
-OL,13, das Endergebnis vermuten l{sst. Nach
-OL,14, dem fr}hen F}hrungstreffer von Afonso
-OL,15, Moreira (11.) }berlie~ die Werkself den
-OL,16, Hessen zunehmend den Ball und be-
-OL,17, schr{nkte sich auf ihre gef{hrlichen
-OL,18, Konter.
-OL,20,F17:26, 90. Minute
-OL,21, Spielende
-OL,22,KJ
-OL,23,A]G200 <-                       -> 258
