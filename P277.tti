@@ -3,30 +3,29 @@ PN,27701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 1/5
+OL,1,Q5]G               ]ASport      D 1/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL/SL
-OL,5,CNL (18.12.)
-OL,6,FAjoie   -Kloten     FI7:4 (1:1 3:1 3:2)
-OL,7,GBiel    -Ambri      GI4:6 (2:3 2:1 0:2)
-OL,8,FFreiburg-Davos      FI2:1 (0:1 1:0 1:0)
-OL,9,GLakers  -Genf       GI2:1 (1:0 1:0 0:1)
-OL,10,FLugano  -Zug        FI4:3 (2:0 0:2 2:1)
-OL,11,GSCL T.  -Lausanne   GI3:1 (1:1 0:0 2:0)
-OL,12,FZSC L.  -Bern    BnVFI2:3 (1:0 0:1 1:1)
-OL,15,CSL (18.12.)
-OL,16,FBasel   -Arosa      FI8:2 (1:1 2:0 5:1)
-OL,17,GChx-Fds -Visp       GI4:1 (1:1 1:0 2:0)
-OL,18,FOlten   -Bellinz.   FI3:5 (1:1 0:3 2:1)
-OL,19,GThurgau -GCK L.     GI4:1 (1:0 3:1 0:0)
-OL,20,FChur    -Sierre     FI3:8 (0:2 2:4 1:2)
-OL,22,CStand: 18.12.26 22:31
+OL,5,CNL (19.12.)
+OL,6,FAmbri   -ZSC L.      FSA 19.45 Uhr
+OL,7,GBern    -Ajoie       GSA 19.45 Uhr
+OL,8,FDavos   -Lakers      FSA 19.45 Uhr
+OL,9,GGenf    -Freiburg    GSA 19.45 Uhr
+OL,10,FKloten  -Biel        FSA 19.45 Uhr
+OL,11,GLausanne-Lugano      GSA 19.45 Uhr
+OL,12,FZug     -SCL T.      FSA 19.45 Uhr
+OL,15,CSL (20.12.)
+OL,16,FGCK L.  -Basel       FSO 15.45 Uhr
+OL,17,GSierre  -Olten       GSO 16.00 Uhr
+OL,18,FBellinz.-Chx-Fds     FSO 17.00 Uhr
+OL,19,GVisp    -Chur        GSO 17.00 Uhr
+OL,22,CStand: 19.12.26 12:44
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 2/5
+OL,1,Q5]G               ]ASport      D 2/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL Klassement Qualifikation
 OL,5,G 1.ZSC L.    29 17  6  1  5 111: 71  64
@@ -46,13 +45,13 @@ OL,18,G12.Kloten    30  8  2  2 18  71:108  30
 OL,19,C---------------------------------------
 OL,20,G13.Davos     29  8  2  2 17  66: 89  30
 OL,21,G14.Biel      28  8  0  4 16  84:111  28
-OL,22,CStand: 19.12.26 04:16
+OL,22,CStand: 19.12.26 12:44
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 3/5
+OL,1,Q5]G               ]ASport      D 3/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: SL Klassement Qualifikation
 OL,6,G 1.Sierre    26 17  4  0  5 117: 61  59
@@ -66,45 +65,27 @@ OL,13,G 8.Bellinz.  26  7  2  3 14  65: 94  28
 OL,14,C---------------------------------------
 OL,15,G 9.GCK L.    27  5  2  4 16  69:100  23
 OL,16,G10.Arosa     25  3  1  0 21  40:123  11
-OL,22,CStand: 19.12.26 04:16
+OL,22,CStand: 19.12.26 12:44
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 4/5
-OL,2,Q5]G                 Eishockey CH
-OL,4,CThurgau -GCK L.     CI4:1 (1:0 3:1 0:0)
-OL,5,G3'Haas (K}hni, Embacher) 1:0,
-OL,6,G21'Truog (Okabe, Ljunggren) 2:0,
-OL,7,G25'Ljunggren (Villa) 3:0,
-OL,8,G31'Marchand (B|hler, Derungs) 4:0,
-OL,9,G37'Sejejs (Holzer, Haag) 4:1.
-OL,11,FG}ttingersreuti:G1881 Zuschauer
-OL,12,FSR:GWidmer, Staiger; H}sler, Pf|stl
-OL,13,FStr. (T):G2x2'
-OL,14,FStr. (G):G4x2'
-OL,22,CStand: 19.12.26 00:20
-OL,23,A]G200 <-           Eishockey D -> 278
-PN,27705
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 5/5
+OL,1,Q5]G               ]ASport      D 4/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL/SL
-OL,5,CNL (19.12.)
-OL,6,FAmbri   -ZSC L.      FSA 19.45 Uhr
-OL,7,GBern    -Ajoie       GSA 19.45 Uhr
-OL,8,FDavos   -Lakers      FSA 19.45 Uhr
-OL,9,GGenf    -Freiburg    GSA 19.45 Uhr
-OL,10,FKloten  -Biel        FSA 19.45 Uhr
-OL,11,GLausanne-Lugano      GSA 19.45 Uhr
-OL,12,FZug     -SCL T.      FSA 19.45 Uhr
-OL,15,CSL (20.12.)
-OL,16,FGCK L.  -Basel       FSO 15.45 Uhr
-OL,17,GSierre  -Olten       GSO 16.00 Uhr
-OL,18,FBellinz.-Chx-Fds     FSO 17.00 Uhr
-OL,19,GVisp    -Chur        GSO 17.00 Uhr
-OL,22,CStand: 17.12.26 14:02
+OL,5,CNL (21.-22.12.)
+OL,6,FFreiburg-SCL T.      FMO 19.45 Uhr
+OL,7,GAjoie   -Lakers      GDI 19.45 Uhr
+OL,8,FDavos   -Biel        FDI 19.45 Uhr
+OL,9,GKloten  -ZSC L.      GDI 19.45 Uhr
+OL,10,FLugano  -Ambri       FDI 19.45 Uhr
+OL,11,GZug     -Bern        GDI 19.45 Uhr
+OL,15,CSL (22.-23.12.)
+OL,16,FChx-Fds -Sierre      FDI 19.45 Uhr
+OL,17,GOlten   -Arosa       GDI 19.45 Uhr
+OL,18,FChur    -GCK L.      FDI 20.00 Uhr
+OL,19,GBasel   -Bellinz.    GMI 19.45 Uhr
+OL,20,FThurgau -Visp        FMI 19.45 Uhr
+OL,22,CStand: 19.12.26 12:44
 OL,23,A]G200 <-           Eishockey D -> 278

@@ -24,7 +24,7 @@ OL,18,GSoerenberg        B 34/42    B 34/42 G
 OL,19,FStoos             B  2/10    B  2/10 F
 OL,20,GStuden/SZ         A  0/27    A  0/27 G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:03
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43502
@@ -52,7 +52,7 @@ OL,18,FJaunpass-Bolti-   B 11/15    B 11/15 F
 OL,19,Fgen
 OL,20,GKandersteg        B  1/64    B  1/64 G*
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:03
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43503
@@ -65,9 +65,9 @@ OL,3,                    CKlass.   CSkating
 OL,4,FKiental           F  0/2     F  0/2  F
 OL,5,GLauterbrunnen     A  0/12    A  0/12 G
 OL,6,G-Stechelberg
-OL,7,FLenk im Simmen-   B  0/35    B  0/35 F
+OL,7,FLenk im Simmen-   B  6/35    B  6/35 F
 OL,8,Ftal
-OL,9,GMeiringen-Hasli-  A  0/1     A  0/1  G
+OL,9,GMeiringen-Hasli-  B  1/1     B  1/1  G
 OL,10,Gberg
 OL,11,FSchwanden-Sig-    A  0/3     A  0/3  F
 OL,12,Friswil
@@ -79,7 +79,7 @@ OL,18,CBern Region
 OL,19,GBumbach           A  0/10    A  0/10 G
 OL,20,GSchangnau
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:03
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43504
@@ -92,6 +92,6 @@ OL,3,                    CKlass.   CSkating
 OL,4,GGantrisch Rif-    G  0/3     G  0/3  G
 OL,5,Gfenmatt
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:03
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

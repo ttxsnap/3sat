@@ -1,5 +1,36 @@
 DE,3sat HD
 PN,40301
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter
+OL,2,Q5]G                 D Aussichten
+OL,3,KJ
+OL,4,FDeutschland morgen
+OL,5,
+OL,6, zwar unter Tiefdruckeinfluss, doch ge-
+OL,7, rade in der Westh{lfte ist der gar
+OL,8, nicht mal so unfreundlich: Nicht nur,
+OL,9, dass es weitgehend trocken bleibt und
+OL,10, erst gegen Abend im Saarland sowie in
+OL,11, Rheinland-Pfalz wieder Regen fallen
+OL,12, kann, es scheint neben Wolken sogar |f-
+OL,13, ter die Sonne. Die sonnigsten Regionen
+OL,14, d}rften jene von Niedersachsen bis nach
+OL,15, Hessen hinein werden mit bis zu 6 Son-
+OL,16, nenstunden. Richtung S}den und Osten
+OL,17, bleibt es dagegen meistens wolkenver-
+OL,18, hangen und es regnet |fter, am nasse-
+OL,19, sten wird es mit 10 bis 20 Litern pro
+OL,20, Quadratmeter vom n|rdlichen Brandenburg
+OL,21, bis Mecklenburg-Vorpommern. Es bleibt
+OL,22,KJ
+OL,23,A]G401 <-     Wetter \sterreich -> 404
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,40302
 SC,0001
 PS,8240
 CT,8,T
@@ -7,25 +38,25 @@ OL,1,Q5]G               ]AWetter     D 1/2
 OL,2,Q5]G                 D Aussichten
 OL,3,KJ
 OL,4,FDeutschland morgen
-OL,6, In derFNachtGzum Sonntag f{llt im S}den
-OL,7, regional Regen, gegen Morgen dann auch
-OL,8, im Osten. Im S}dosten ist |rtlich ge-
-OL,9, frierender Regen m|glich. Sonst sind
-OL,10, vor allem in der ersten Nachth{lfte
-OL,11, noch ein paar Schauer unterwegs, oft
-OL,12, ist es aber trocken. Im Westen und
-OL,13, Nordwesten klart der Himmel zum Teil
-OL,14, auf. Die Tiefstwerte liegen zwischen 8
-OL,15, Grad im Ruhrgebiet und -3 Grad im Baye-
-OL,16, rischen Wald.
-OL,18, AmFSonntagGist es wechselhaft mit dich-
-OL,19, ten Wolken und einigen Schauern; am
-OL,20, ehesten nass wird es von Bayern und Ba-
-OL,21, den-W}rttemberg bis zur Oder und Nei~e
+OL,6, In derFNachtGzum Sonntag bleibt es von
+OL,7, Brandenburg bis nach Ostbayern weitge-
+OL,8, hend trocken mit zum Teil gr|~eren Wol-
+OL,9, kenl}cken, sp{ter bildet sich aber
+OL,10, teilweise wieder Nebel. Sonst regnet es
+OL,11, gebietsweise, vor allem von Baden-W}rt-
+OL,12, temberg und Westbayern bis nach Th}rin-
+OL,13, gen sowie in der ersten Nachth{lfte
+OL,14, auch im Westen und Nordwesten. Doch ge-
+OL,15, nau dort, n{mlich im Westen und Nordwe-
+OL,16, sten, lockert und klart der Himmel sp{-
+OL,17, ter l{nger auf. Dazu gibt es Tiefsttem-
+OL,18, peraturen von 8 Grad im Ruhrgebiet und
+OL,19, -3 Grad im Bayerischen Wald.
+OL,21, Am 4. Adventssonntag liegt Deutschland
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40302
+PN,40303
 SC,0002
 PS,8240
 CT,8,T
@@ -33,11 +64,22 @@ OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 D Aussichten
 OL,3,KJ
 OL,4,FDeutschland morgen
-OL,6, sowie dann noch zwischen Nordsee und
-OL,7, Saarland. In den Regionen dazwischen
-OL,8, ist zeitweise die Sonne zu sehen.
-OL,9, H|chstwerte von |rtlich nur 1 Grad in
-OL,10, Niederbayern bis 13 Grad am Oberrhein.
+OL,6, zwar unter Tiefdruckeinfluss, doch ge-
+OL,7, rade in der Westh{lfte ist der gar
+OL,8, nicht mal so unfreundlich: Nicht nur,
+OL,9, dass es weitgehend trocken bleibt und
+OL,10, erst gegen Abend im Saarland sowie in
+OL,11, Rheinland-Pfalz wieder Regen fallen
+OL,12, kann, es scheint neben Wolken sogar |f-
+OL,13, ter die Sonne. Die sonnigsten Regionen
+OL,14, d}rften jene von Niedersachsen bis nach
+OL,15, Hessen hinein werden mit bis zu 6 Son-
+OL,16, nenstunden. Richtung S}den und Osten
+OL,17, bleibt es dagegen meistens wolkenver-
+OL,18, hangen und es regnet |fter, am nasse-
+OL,19, sten wird es mit 10 bis 20 Litern pro
+OL,20, Quadratmeter vom n|rdlichen Brandenburg
+OL,21, bis Mecklenburg-Vorpommern. Es bleibt
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

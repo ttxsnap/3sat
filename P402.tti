@@ -1,5 +1,36 @@
 DE,3sat HD
 PN,40201
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter
+OL,2,Q5]G                 D aktuell
+OL,3,KJ
+OL,4,FDeutschland heute
+OL,5,
+OL,6, AmFSamstagGkann in den |stlichen und
+OL,7, nord|stlichen Landesteilen zeitweise
+OL,8, die Sonne scheinen, am h{ufigsten Rich-
+OL,9, tung Ostsee. Von Westen und S}dwesten
+OL,10, her breiten sich aber dichte Wolken mit
+OL,11, Regen aus. Von den Alpen }ber Sachsen
+OL,12, bis nach Vorpommern bleibt es bis zum
+OL,13, Abend oft trocken. Am Nachmittag sind
+OL,14, im Westen und S}dwesten wieder ein paar
+OL,15, Auflockerungen m|glich, meist bleibt es
+OL,16, aber stark bew|lkt und gebietsweise
+OL,17, regnet oder schauert es. Vom Westen bis
+OL,18, zur Mitte ist es windig. Die H|chstwer-
+OL,19, te reichen von 1 Grad bei neblig-tr}bem
+OL,20, Wetter im S}dosten bis 13 Grad im
+OL,21, Breisgau. Der Wind kommt am Samstag aus
+OL,22,KJ
+OL,23,A]G401 <-            Aussichten -> 403
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,40202
 SC,0001
 PS,8240
 CT,8,T
@@ -26,7 +57,7 @@ OL,21, Breisgau. Der Wind kommt am Samstag aus
 OL,22,KJ
 OL,23,A]G401 <-            Aussichten -> 403
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40202
+PN,40203
 SC,0002
 PS,8240
 CT,8,T

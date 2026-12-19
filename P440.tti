@@ -22,7 +22,7 @@ OL,16,Falp
 OL,17,GIbergeregg      G  0/10 Gkm G6  G`C
 OL,18,FKlewenalp-      F  4/51 Fkm F5  F`C
 OL,19,FStockhuette
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:00
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44002
@@ -47,7 +47,7 @@ OL,15,GStoos           G 16/17 Gkm G3  G`C
 OL,16,FStuden/SZ       F 20/20 Fkm F11 F`C
 OL,18,CBerner Oberland
 OL,19,GAdelboden       G103/115Gkm G8  G`C
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:00
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44003
@@ -68,13 +68,13 @@ OL,11,FEngstligenalp   F  0/6  Fkm F2  F`C
 OL,12,GEriz            G  0/20 Gkm G7  G`C
 OL,13,FGrindelwald     F 31/105Fkm F1  F`C
 OL,14,FWengen
-OL,15,GGstaad          G 64/196Gkm G6  G`C
+OL,15,GGstaad          G 68/196Gkm G6  G`C
 OL,16,FHabkern         F 15/15 Fkm F7  F`C
 OL,17,GJaunpass-Bolti- G 11/11 Gkm G6  G`C
 OL,18,Ggen
 OL,19,FKandersteg      F  0/15 Fkm F6  F`C
 OL,20,GLauterbrunnen   G  0/16 Gkm G-1 G`C
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:00
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44004
@@ -88,7 +88,7 @@ OL,4,FLenk im Simmen- F 12/63 Fkm F2  F`C
 OL,5,Ftal
 OL,6,GMeiringen Gr.   G  0/3  Gkm G1  G`C
 OL,7,GScheidegg
-OL,8,FMeiringen-Has-  F 34/34 Fkm F-3 F`C
+OL,8,FMeiringen-Has-  F 33/34 Fkm F-3 F`C
 OL,9,Fliberg
 OL,10,GSchwanden-Sig-  G  0/9  Gkm G4  G`C
 OL,11,Griswil
@@ -98,7 +98,7 @@ OL,14,GWengen          G 10/105Gkm G-1 G`C
 OL,15,FWiriehorn       F  0/8  Fkm F8  F`C
 OL,16,GZweisimmen-Spa- G 14/14 Gkm G8  G`C
 OL,17,Grenmoos
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:00
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44005
@@ -115,6 +115,6 @@ OL,7,FGantrisch Rif-  F  0/3  Fkm F7  F`C
 OL,8,Ffenmatt
 OL,10,CZ}rich Region
 OL,11,GMettmen           Gk.A.     G5  G`C
-OL,22,KJ                        19.12.26 11:03
+OL,22,KJ                        19.12.26 17:00
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

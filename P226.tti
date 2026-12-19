@@ -1,30 +1,75 @@
 DE,3sat HD
-PN,22600
+PN,22601
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G           Sport:FKurznachrichten
+OL,2,Q5]G                     Sport:FDarts
 OL,3,KJ
-OL,4,FFinal Four: F}chse gegen Flensburg
-OL,5, Titelverteidiger F}chse Berlin trifft
-OL,6, im Halbfinale des DHB-Pokals im April
-OL,7, auf Flensburg-Handewitt. Das ergab die
-OL,8, Auslosung in K|ln. Im zweiten Semifina-
-OL,9, le spielt Meister SC Magdeburg gegen
-OL,10, Melsungen oder Kiel. Aktuell l{uft ein
-OL,11, MT-Einspruch gegen die Wertung der
-OL,12, 26:27-Viertelfinaleniederlage. Melsun-
-OL,13, gen bezieht sich auf ein nicht gegebe-
-OL,14, nes Tor am Ende von Halbzeit eins.
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
+OL,4,FWM: Spiele der Deutschen
+OL,6,F1.Runde
+OL,7,CFreitag, 18.Dezember
+OL,8, Martin Schindler (GER/12) -
+OL,9,  Mario Vandenbogaerde (BEL) ....... 3:1
+OL,10, Leon Weber (GER) -
+OL,11,  Ryan Joyce (ENG/27) .............. 2:3
+OL,12,FWeber kam gut ins Spiel und holte sich
+OL,13,Fden 1.Satz. Er zeigte profitierte
+OL,14,Fdavon, dass Joyce viele Chancen liegen
+OL,15,Flie~. Doch der Engl{nder siegte dank
+OL,16,Feiner Aufholjagd mit dem 1.Matchdart.
+OL,18,F1.Runde
+OL,19,CSamstag, 19.Dezember
+OL,20, Ricardo Pietreczko (GER) -
+OL,21,  Daniel Klose (GER) ............... -:-
 OL,22,KJ
 OL,23,A]G200 <-                       -> 227
-OL,24,
-OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,22602
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/2
+OL,2,Q5]G                     Sport:FDarts
+OL,3,KJ
+OL,4,FWM: Spiele der Deutschen
+OL,6,F1.Runde
+OL,7,CFreitag, 18.Dezember
+OL,8, Martin Schindler (GER/12) -
+OL,9,  Mario Vandenbogaerde (BEL) ....... 3:1
+OL,10, Leon Weber (GER) -
+OL,11,  Ryan Joyce (ENG/27) .............. 2:3
+OL,12,FWeber kam gut ins Spiel und holte sich
+OL,13,Fden 1.Satz. Er zeigte profitierte
+OL,14,Fdavon, dass Joyce viele Chancen liegen
+OL,15,Flie~. Doch der Engl{nder siegte dank
+OL,16,Feiner Aufholjagd mit dem 1.Matchdart.
+OL,18,F1.Runde
+OL,19,CSamstag, 19.Dezember
+OL,20, Ricardo Pietreczko (GER) -
+OL,21,  Daniel Klose (GER) ............... -:-
+OL,22,KJ
+OL,23,A]G200 <-                       -> 227
+PN,22603
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/2
+OL,2,Q5]G                     Sport:FDarts
+OL,3,KJ
+OL,4,FWM: Spiele der Deutschen
+OL,6,F2.Runde
+OL,7,CSonntag, 20.Dezember
+OL,8, Beau Greaves (ENG) -
+OL,9,  Gabriel Clemens (GER) ............ -:-
+OL,11,CMontag, 21.Dezember
+OL,12, Martin Schindler (GER/12) -
+OL,13,  Karel Sedlacek (CZE) ............. -:-
+OL,14, Lukas Wenig (GER) -
+OL,15,  Stephen Bunting (ENG) ............ -:-
+OL,16, Niko Springer (GER) -
+OL,17,  Ryuta Arihara (JPN) .............. -:-
+OL,18, Wessel Nijman (NED/11) -
+OL,19,  Max Hopp (GER) ................... -:-
+OL,22,KJ
+OL,23,A]G200 <-                       -> 227

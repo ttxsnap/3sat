@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GBerndorf (NOE 339m) ...........  13,9`C
-OL,7,GLunz/See (NOE 615m) ...........  13,9`C
-OL,8,GMooslandl (STM 470m) ..........  13,4`C
-OL,9,GAndau (BGL 122m) ..............  13,3`C
-OL,10,GPuchberg (NOE 582m) ...........  13,2`C
-OL,11,GBad V|slau (NOE 266m) .........  13,1`C
-OL,12,GPottschach (NOE 415m) .........  13,0`C
+OL,6,GWaidhofen an der Y. (NOE 378m).  14,3`C
+OL,7,GBludenz (VBG 571m) ............  13,9`C
+OL,8,GWeyer (OOE 409m) ..............  13,6`C
+OL,9,GJenbach (TIR 539m) ............  13,2`C
+OL,10,GWien/Innere Stadt (WIE 178m) ..  13,0`C
+OL,11,GPodersdorf (BGL 116m) .........  12,8`C
+OL,12,GEisenstadt/Nordost (BGL 192m) .  12,8`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GKirchdorf (TIR 637m) ..........  -4,1`C
-OL,16,GSeefeld (TIR 1182m) ...........  -4,0`C
-OL,17,GLiebenau-Gugu (OOE 845m) ......  -3,6`C
-OL,18,GK|ssen (TIR 589m) .............  -2,7`C
-OL,19,GOstermiething (OOE 412m) ......  -2,4`C
-OL,20,GTannheim (TIR 1101m) ..........  -1,9`C
-OL,21,GStift Zwettl (NOE 505m) .......  -1,2`C
+OL,15,GLiebenau-Gugu (OOE 845m) ......  -1,4`C
+OL,16,GAspach (OOE 431m) .............  -0,1`C
+OL,17,GStift Zwettl (NOE 505m) .......   0,0`C
+OL,18,GH|rsching (OOE 298m) ..........   0,4`C
+OL,19,GFriesach (KAE 644m) ...........   0,5`C
+OL,20,GSchwarzau im Freiw. (NOE 788m).   0,6`C
+OL,21,GRied/Innkreis (OOE 431m) ......   0,7`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

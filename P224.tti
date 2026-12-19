@@ -1,30 +1,56 @@
 DE,3sat HD
-PN,22400
+PN,22401
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                     Sport:FDarts
+OL,2,Q5]G                Sport:FBasketball
 OL,3,KJ
-OL,4,FWM: Schindler weiter, Weber raus
+OL,4,FN{chste EL-Pleite f}r Bayern
 OL,5,
-OL,6, Martin Schindler hat die Auftakth}rde
-OL,7, bei der Darts-WM im Londoner Alexandra
-OL,8, Palace letztlich souver{n genommen. Der
-OL,9, Vize-Europameister besiegte Au~enseiter
-OL,10, Mario Vandenbogaerde (BEL) 3:1, nach-
-OL,11, dem er im ersten Satz gepatzt hatte.
-OL,12, Zuvor hatte Leon Weber einen Coup ver-
-OL,13, passt: Der WM-Deb}tant vergab gegen
-OL,14, Ryan Joyce (NEG) zwei Matchdarts (2:3).
-OL,15, ]beraschend raus ist auch der zweimali-
-OL,16, ge Darts-Weltmeister Peter Wrigh nach
-OL,17, einem 1:3 gegen Henry Coates.
-OL,18,
-OL,19, Heute greifen in Ricardo Pietreczko und
-OL,20, Deb}tant Daniel Klose die letzten bei-
-OL,21, den der neun deutschen Starter ein.
+OL,6, Die Basketballer des FC Bayern haben in
+OL,7, der EuroLeague den n{chsten R}ckschlag
+OL,8, kassiert. Keine 72 Stunden nach dem
+OL,9, Coup bei Spaniens Rekordmeister Real
+OL,10, Madrid (100:99) verloren die M}nchner
+OL,11, vor heimischem Publikum mit 70:85
+OL,12, (35:46) gegen das Spitzenteam Panathi-
+OL,13, naikos Athen um den deutschen Welt- und
+OL,14, Europameister Isaac Bonga.
+OL,15,
+OL,16, Duane Washington war mit 23 Punkten
+OL,17, Topscorer f}r den deutschen Vizemeis-
+OL,18, ter, der nur magere 19 Prozent seiner
+OL,19, Dreierversuche traf. Bonga dagegen
+OL,20, verwandelte alle seine f}nf tiefen
+OL,21,  W}rfe und kam auf 15 Punkte.@       65
 OL,22,KJ
 OL,23,A]G200 <-                       -> 225
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,22402
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                Sport:FBasketball
+OL,3,KJ
+OL,4,FN{chste EL-Pleite f}r Bayern
+OL,6, Die Basketballer des FC Bayern haben in
+OL,7, der EuroLeague den n{chsten R}ckschlag
+OL,8, kassiert. Keine 72 Stunden nach dem
+OL,9, Coup bei Spaniens Rekordmeister Real
+OL,10, Madrid (100:99) verloren die M}nchner
+OL,11, vor heimischem Publikum mit 70:85
+OL,12, (35:46) gegen das Spitzenteam Panathi-
+OL,13, naikos Athen um den deutschen Welt- und
+OL,14, Europameister Isaac Bonga.
+OL,16, Duane Washington war mit 23 Punkten
+OL,17, Topscorer f}r den deutschen Vizemeis-
+OL,18, ter, der nur magere 19 Prozent seiner
+OL,19, Dreierversuche traf. Bonga dagegen
+OL,20, verwandelte alle seine f}nf tiefen
+OL,21, W}rfe und kam auf 15 Punkte.F>> 657
+OL,22,KJ
+OL,23,A]G200 <-                       -> 225

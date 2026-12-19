@@ -7,11 +7,11 @@ OL,1,Q5]G               ]AWintersportD 1/4
 OL,2,Q5]G                 Pistenbericht CH
 OL,3,             CPist.km CAnlagCPisten CTal
 OL,4,CLuzern - Vierwaldst{ttersee
-OL,5,GAndermatt-  G 52/103G 15/21Ggut     Gzu
+OL,5,GAndermatt-  G 56/103G 16/21Ggut     Gzu
 OL,6,GSedrun
 OL,7,FDallenwil   F  0/1  F  3/5 Fgeschl. F-
 OL,8,FWirzweli
-OL,9,GEngelberg-  G  1/6  G  6/7 Gfhrb-gutGzu
+OL,9,GEngelberg-  G  2/6  G  6/7 Gfhrb-gutGzu
 OL,10,GBrunni
 OL,11,FEngelberg-  F 10/62 F 13/30Fgut     Fok
 OL,12,FTitlis
@@ -22,7 +22,7 @@ OL,16,GKlewenalp-  G 13/21 G  9/15Ggut     Gzu
 OL,17,GStockhuette
 OL,18,FKuessnacht- F  0/5  F  0/2 FS.ende  Fzu
 OL,19,FSeebodenalp
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:03
 OL,23,A]G420 <-                       -> 426
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42502
@@ -34,19 +34,19 @@ OL,2,Q5]G                 Pistenbericht CH
 OL,3,             CPist.km CAnlagCPisten CTal
 OL,4,GMarbach Mar-G  0/8  G  0/4 Gk.Info  Gzu
 OL,5,Gbachegg
-OL,6,FMelchsee-   F 32/39 F 15/16Fgut     Fzu
+OL,6,FMelchsee-   F 27/39 F 16/16Fgut     Fzu
 OL,7,FFrutt
 OL,8,GMythenregionG 17/47 G 17/17Ggut     Gzu
-OL,9,FOberiberg/  F  0/10 F  4/4 Fgeschl. Fzu
+OL,9,FOberiberg/  F  3/10 F  4/4 Ffhrb-gutFzu
 OL,10,FYbrig
-OL,11,GRigi Bahnen G  0/10 G  6/10Gfhrb-gutGzu
+OL,11,GRigi Bahnen G  0/10 G  7/10Gfhrb-gutGzu
 OL,12,GAG
 OL,13,FRothenthurm F  0/10 F  0/3 FS.ende  Fzu
 OL,14,GSattel-     G  0/1  G  0/4 GS.ende  Gzu
 OL,15,GHochstuckli
 OL,16,FSoerenberg  F 20/42 F  7/12Fgut     F-
 OL,17,GStoos       G  5/35 G  5/8 Ggut     G-
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:03
 OL,23,A]G420 <-                       -> 426
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42503
@@ -67,13 +67,13 @@ OL,11,FToggenburg
 OL,12,GDegersheim  G  0/3  G  0/3 Ggeschl. Gzu
 OL,13,FEbenalp     F  1/10 F  3/7 Fgut     Fzu
 OL,14,F-Horn
-OL,15,GElm         G 33/40 G  4/6 Ggut     Gzu
+OL,15,GElm         G 33/40 G  3/6 Ggut     Gzu
 OL,16,FFlumserberg F 57/65 F 16/17Fgut     Fok
 OL,17,GMalbun-Steg G  0/22 G  3/6 Ggut     Gzu
 OL,18,GFL
 OL,19,FMollis-     F  0/12 F  0/3 Fk.Info  F-
 OL,20,FSchilt
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:03
 OL,23,A]G420 <-                       -> 426
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42504
@@ -83,7 +83,7 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 4/4
 OL,2,Q5]G                 Pistenbericht CH
 OL,3,             CPist.km CAnlagCPisten CTal
-OL,4,GPizol - Bad G 35/51 G  6/12Ggut     Gzu
+OL,4,GPizol - Bad G 35/51 G  8/12Ggut     Gzu
 OL,5,GRagaz -
 OL,6,GWangs
 OL,7,FToggenburg  F 26/64 F 19/21Fgut     Fzu
@@ -91,6 +91,6 @@ OL,8,GUrnaesch/AR G  0/0  G  0/2 Ggeschl. Gzu
 OL,9,FWildhaus    F 11/28 F  6/6 Fgut     Fzu
 OL,10,F-Gamserrugg
 OL,11,GWolzenalp   G  0/12 G  1/6 Ggeschl. Gzu
-OL,22,KJ                        19.12.26 11:30
+OL,22,KJ                        19.12.26 17:03
 OL,23,A]G420 <-                       -> 426
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

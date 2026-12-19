@@ -1,28 +1,104 @@
 DE,3sat HD
-PN,21100
+PN,21101
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G          Sport:FNord.Kombination
+OL,2,Q5]G                    Sport:FRodeln
 OL,3,KJ
-OL,4,FArmbruster mit guten Podest-Chancen
+OL,4,FFr{bel gewinnt auf Olympiabahn
+OL,6,FWeltcup in Yanqing (CHN)
+OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
+OL,8,  2. Ashley Farquharson (USA) .. + 0,175
+OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
+OL,10,  4. Julia Taubitz (GER) ....... + 0,518
+OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
+OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
+OL,13, 10. Anka J{nicke (GER) ........ + 1,401
+OL,14, 13. Anna Berreiter (GER) ...... + 1,737
+OL,16,FDie 23-j{hrige Fr{bel feierte damit den
+OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
+OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
+OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
+OL,20,Fverpasste sie erstmals in diesem Winter
+OL,21,Fdas Podium.CWeltcupstand >> 696
+OL,22,KJ
+OL,23,A]G200 <-                       -> 212
+PN,21102
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                    Sport:FRodeln
+OL,3,KJ
+OL,4,FFr{bel gewinnt auf Olympiabahn
+OL,6,FWeltcup in Yanqing (CHN)
+OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
+OL,8,  2. Ashley Farquharson (USA) .. + 0,175
+OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
+OL,10,  4. Julia Taubitz (GER) ....... + 0,518
+OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
+OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
+OL,13, 10. Anka J{nicke (GER) ........ + 1,401
+OL,14, 13. Anna Berreiter (GER) ...... + 1,737
+OL,16,FDie 23-j{hrige Fr{bel feierte damit den
+OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
+OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
+OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
+OL,20,Fverpasste sie erstmals in diesem Winter
+OL,21,F@das Podium.@Weltcupstand        696
+OL,22,KJ
+OL,23,A]G200 <-                       -> 212
+PN,21103
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                    Sport:FRodeln
+OL,3,KJ
+OL,4,FFr{bel gewinnt auf Olympiabahn
+OL,6,FWeltcup in Yanqing (CHN)
+OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
+OL,8,  2. Ashley Farquharson (USA) .. + 0,175
+OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
+OL,10,  4. Julia Taubitz (GER) ....... + 0,518
+OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
+OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
+OL,13, 10. Anka J{nicke (GER) ........ + 1,401
+OL,14, 13. Anna Berreiter (GER) ...... + 1,737
+OL,16,FDie 23-j{hrige Fr{bel feierte damit den
+OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
+OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
+OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
+OL,20,Fverpasste sie erstmals in diesem Winter
+OL,21,F@@@das Podium.@Weltcupstand        696
+OL,22,KJ
+OL,23,A]G200 <-                       -> 212
+PN,21104
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                    Sport:FRodeln
+OL,3,KJ
+OL,4,FFr{bel gewinnt auf Olympiabahn
 OL,5,
-OL,6, Nathalie Armbruster hat nach dem Kombi-
-OL,7, Springen in Ramsau gute Chancen auf das
-OL,8, Podest. Vor dem 5-km-Lauf (14.45/ARD)
-OL,9, liegt das deutsche Aush{ngeschild mit
-OL,10, 20 Sek. R}ckstand auf Spitzenreiterin
-OL,11, Claudia Purker (AUT) auf Rang vier. Die
-OL,12, eigentlich f}hrende, Alexa Brabec (USA)
-OL,13, wurden disqualifiziert (97,5 m).
-OL,14,
-OL,15, Auch Trine G|pfert hat aus DSV-Sicht
-OL,16, als Sechste gute Aussichten auf eine
-OL,17, Top-Platzierung. Die Gesamtweltcupf}h-
-OL,18, rende Ida Marie Hagen braucht dagegen
-OL,19, eine Aufholjagd. Die Norwegerin konnte
-OL,20, ihren Sprung auf 95,5 Meter nicht ste-
-OL,21, hen und hat +1:24 Min. R}ckstand (15.)
+OL,6,FWeltcup in Yanqing (CHN)
+OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
+OL,8,  2. Ashley Farquharson (USA) .. + 0,175
+OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
+OL,10,  4. Julia Taubitz (GER) ....... + 0,518
+OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
+OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
+OL,13, 10. Anka J{nicke (GER) ........ + 1,401
+OL,14, 13. Anna Berreiter (GER) ...... + 1,737
+OL,15,
+OL,16,FDie 23-j{hrige Fr{bel feierte damit den
+OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
+OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
+OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
+OL,20,Fverpasste sie erstmals in diesem Winter
+OL,21,F@@@@@das Podium.@Weltcupstand        69
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212
 OL,24,

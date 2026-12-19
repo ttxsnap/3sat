@@ -5,18 +5,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis SamstagabendG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis SonntagabendG
 OL,6,CTessin und EngadinG
-OL,7,GHeute ist es wechselnd bis stark
-OL,8,Gbew|lkt. Besonders im Unterengadin sind
-OL,9,Gsonnige Phasen m|glich. Tags}ber f{llt
-OL,10,Gnur zeitweise Niederschlag, gegen Abend
-OL,11,Gaus S}den wieder verbreitet nass.
-OL,12,GSchneefallgrenze 1000 bis 1500 m.
-OL,14,GH|chstwerte im Tessin um 6 Grad, im
-OL,15,GEngadin 1 bis 4 Grad.
-OL,22,FRoman Brogli, SRF MeteoG
+OL,7,GAm Nachmittag ist es oft bew|lkt.
+OL,8,GBesonders im Unterengadin sind sonnige
+OL,9,GPhasen m|glich. Tags}ber f{llt nur
+OL,10,Gzeitweise Niederschlag. Im Tessin um 6
+OL,11,GGrad, im Engadin 1 bis 4 Grad. Am Abend
+OL,12,Gund in der Nacht aus S}den wieder
+OL,13,Gverbreitet nass. Schneefallgrenze in
+OL,14,Gder intensivsten Phase vor}bergehend
+OL,15,Gauf 900 bis 700 m sinkend, sonst bei
+OL,16,G1000 bis 1600 m. Gl{ttegefahr an den
+OL,17,GS}dportalen! Morgen nachlassende
+OL,18,GNiederschl{ge, aber weiterhin oft
+OL,19,Gbew|lkt. Im Engadin am Nachmittag teils
+OL,20,Gl{ngere sonnige Abschnitte. H|chstwerte
+OL,21,Gim Tessin 7, im Engadin um 2 Grad.
+OL,22,FJan Eitel, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -25,25 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CAussichten bis Montag, 21. DezemberG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CAussichten bis Dienstag, 22. DezemberG
 OL,6,CAlpens}dseite und EngadinG
-OL,7,GAm Sonntag ist es meistens bew|lkt und
-OL,8,Gimmer wieder nass. Vor allem in der
-OL,9,GNacht auf Sonntag f{llt verbreitet
-OL,10,Gkr{ftiger Niederschlag.
-OL,11,GSchneefallgrenze 1200 bis 1600 m.
-OL,12,GBesonders im Unterengadin sind kurze
-OL,13,Gsonnige Phasen m|glich. H|chstwerte im
-OL,14,GTessin um 6 Grad, im Engadin 0 bis 3
-OL,15,GGrad. Auf den Gipfeln teils starker
-OL,16,GS}dwind. Am Montag ist es meist trocken
-OL,17,Gund mit Nordwind ziemlich sonnig. In
-OL,18,GS}db}nden bleiben die Wolken
-OL,19,Gzahlreicher und es schneit oder regnet
-OL,20,Gteilweise. H|chstwerte im Tessin um 10
-OL,21,GGrad, im Engadin -1 bis 2 Grad.
-OL,22,FRoman Brogli, SRF MeteoG
+OL,7,GAm Montag ist es meist trocken und mit
+OL,8,GNordwind tags}ber allm{hlich sonniger.
+OL,9,GIn S}db}nden bleiben die Wolken
+OL,10,Gzahlreicher und es schneit oder regnet
+OL,11,Gteilweise. H|chstwerte im Tessin um 10
+OL,12,GGrad, im Engadin um 0 Grad.
+OL,13,GAm Dienstag ist es trotz vieler Wolken
+OL,14,Gzeitweise sonnig und trocken. Am
+OL,15,Gh{ufigsten zeigt sich die Sonne
+OL,16,Gwahrscheinlich im Engadin. H|chstwerte
+OL,17,Gim Tessin bei 7 Grad, im Engadin
+OL,18,Gzwischen -3 und 0 Grad.
+OL,22,FJan Eitel, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703
@@ -52,22 +56,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F21.30 (neu ca. 12.00)
-OL,5,CTrend bis Freitag, 25. DezemberG
-OL,6,CWeiterhin grauG
-OL,7,GVon Dienstag bis an Weihnachten bleiben
-OL,8,Gdie Wolken im Norden zahlreich. Es
-OL,9,Gf{llt immer wieder stellenweise etwas
-OL,10,GRegen oder Schnee, nur am Mittwoch
-OL,11,Gbleibt es meist trocken.
-OL,12,GSchneefallgrenze 500 bis 1000 m. Die
-OL,13,GSonne zeigt sich selten. H|chstwerte
-OL,14,Gzwischen 2 und 6 Grad.
-OL,16,GIm S}den sind die Wolken vor allem am
-OL,17,GDienstag zahlreicher und es ist etwas
-OL,18,GNiederschlag m|glich. Sonst ist es
-OL,19,Gziemlich sonnig. H|chstwerte am
-OL,20,GDienstag um 7, danach um 10 Grad.
-OL,22,FTimothy Schwitter, SRF MeteoG
+OL,4,G                 F12.00 (neu ca. 21.45)
+OL,5,CTrend bis Samstag, 26. DezemberG
+OL,6,CViele Wolken und wenig NiederschlagG
+OL,7,GVon Mittwoch bis an Weihnachten bleiben
+OL,8,Gdie Wolken im Norden dominant, aber es
+OL,9,Gbleibt meist trocken. Am Mittwoch f{llt
+OL,10,Gam ehesten etwas Niederschlag auf der
+OL,11,GAlpennordseite, die Schneefallgrenze
+OL,12,Gliegt bei 500 bis 800 m. Beste Chancen
+OL,13,Gauf etwas Sonne gibt es an Heiligabend.
+OL,14,GH|chstwerte zwischen 2 und 6 Grad. Aus
+OL,15,Gheutiger Sicht wird der Stephanstag
+OL,16,Grecht sonnig und noch milder.
+OL,18,GIm S}den bleibt es }ber all die Tage
+OL,19,Gtrocken und ziemlich sonnig.
+OL,20,GH|chstwerte um 11 Grad.
+OL,22,FJan Eitel, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

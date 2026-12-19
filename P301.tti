@@ -1,8 +1,7 @@
 DE,3sat HD
-PN,30101
+PN,30100
 SC,0000
 PS,8240
-CT,8,T
 OL,1,Q5]GProgramm       ]AHeute in 3sat
 OL,2,Q5]GSamstag, 19. Dezember
 OL,3,
@@ -30,25 +29,3 @@ OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,30102
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute in 3sat
-OL,2,Q5]GSamstag, 19. Dezember
-OL,4, 10:38  Barocke WeihnachtenCUTG.....G316
-OL,5,C11:23  Wei~ wie Schnee ............C317
-OL,6, 12:15  S}~e Weihnachten in WienCUT G318
-OL,7,F13:00  ZIBCUTF.....................F319
-OL,8, 13:16  Notizen aus dem Ausland ....G320
-OL,9,        Au~endienst - Imkern bei
-OL,10,        Brasiliens Killerbienen
-OL,11,F13:23  Magische Weihnachten: An der
-OL,12,       FMoststra~eCUTF..............F321
-OL,13, 13:48  So feiern wir Weihnachten -
-OL,14,        Geschichten ................G322
-OL,15,F14:31  Mona & Marie ...............F323
-OL,16,       FFamilienkom|die D/2021CUT AD
-OL,23,A]G300 <-          ab 16:01 Uhr -> 303
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDJTOh
