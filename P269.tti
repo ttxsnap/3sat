@@ -6,23 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 1/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,C       Union Berlin - TSG Hoffenheim
-OL,5, Tore         F    0G-F0
-OL,6, Torsch}sse   F    0G-F0
-OL,7, Exp. Goals   F    0G-F0
-OL,8, P{sse        F    0G-F0
-OL,9, Ecken        F    0G-F0
-OL,10, Fouls        F    0G-F0
-OL,11, Laufstrecke  F    0G-F0
-OL,12, in Kilometern
-OL,14, Meiste Sch}sse
-OL,15,F                  0G-F0
-OL,16, Meiste P{sse
-OL,17,F                  0G-F0
-OL,18, Schnellster Spieler (km/h)
-OL,19,F                  0G-F0
-OL,20, Am weitesten gelaufen (km)
-OL,21,F                  0G-F0
+OL,4,FUnion Berlin - TSG Hoffenheim 1:5 (0:3)
+OL,6, Die TSG startete furios: R|nnow lenkte
+OL,7, einen Hlozek-Schuss an die Latte, Wim-
+OL,8, mers Nachschuss blockte Rothe, aber Da-
+OL,9, ghims schob den Ball ins Tor. Auch beim
+OL,10, 2:0 parierte der Union-Keeper zun{chst,
+OL,11, diesmal staubte Hlozek im F}nfmeterraum
+OL,12, ab. Danach kam die Heimelf etwas besser
+OL,13, ins Spiel, aber die Kopfb{lle von Latte
+OL,14, Lath (14.) und Ilic (27.) gingen nicht
+OL,15, rein. Daghim schoss stattdessen aus der
+OL,16, Distanz das vorentscheidende 3:0.
+OL,18, Nach der Pause dr}ckte Union, aber vorm
+OL,19, ersten eigenen Tor fiel das vierte der
+OL,20, TSG per direkt verwandelter Ecke. Tho-
+OL,21, rup hat nun alle drei Spiele verloren.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 270
 PN,26902
@@ -32,21 +31,22 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 2/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FUnion Berlin - Hoffenheim
-OL,5,                           -:-
-OL,6,F17:02
-OL,7, Mittlerweile wiegt die Last von f}nf
-OL,8, Niederlagen in Serie schwer, der einzi-
-OL,9, ge Saisonsieg datiert vom 10. Oktober
-OL,10, gegen die SV Elversberg. Selbst mit ei-
-OL,11, nem Heimdreier w}rden die Eisernen auf-
-OL,12, grund des Torverh{ltnisses die direkten
-OL,13, Abstiegsr{nge heute nicht verlassen,
-OL,14, k|nnten aber zumindest ein wichtiges
-OL,15, Zeichen vor der Winterpause setzen. Im
-OL,16, ung}nstigsten Fall droht hingegen noch
-OL,17, das Abrutschen ans Tabellenende, sollte
-OL,18, Borussia M|nchengladbach im sp{teren
-OL,19, Abendspiel gegen Schalke punkten.
+OL,4,C       Union Berlin - TSG Hoffenheim
+OL,5, Tore         F    1G-F5
+OL,6, Torsch}sse   F   13G-F18
+OL,7, Exp. Goals   F1,069G-F2,843
+OL,8, P{sse        F  315G-F568
+OL,9, Ecken        F    5G-F4
+OL,10, Fouls        F   18G-F6
+OL,11, Laufstrecke  F121,2G-F125,6
+OL,12, in Kilometern
+OL,14, Meiste Sch}sse
+OL,15,F             Ilic 3G-F5 Daghim
+OL,16, Meiste P{sse
+OL,17,F           Rothe 37G-F96 Avdullahu
+OL,18, Schnellster Spieler (km/h)
+OL,19,F        Burcu 33,75G-F35,68 Daghim
+OL,20, Am weitesten gelaufen (km)
+OL,21,F        Rothe 12,46G-F12,62 Rots
 OL,22,KJ
 OL,23,A]G200 <-                       -> 270

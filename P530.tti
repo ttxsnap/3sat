@@ -206,13 +206,13 @@ OL,1,Q5]G               ]AKultur     D12/13
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FVolkstheater:Dunkelkammer, Tel:01/52111
-OL,5,FSo 20.12. bis So 27.12.
-OL,7,FSo:   GPettersson und Fundus    F16.00h
-OL,10,FMo-Di:GKeine Vorstellung
-OL,13,FMi:   GDie kleine Hexe          F16.00h
-OL,16,FDo-Fr:GKeine Vorstellung
-OL,19,FSa:   GPettersson und Findus    F16.00h
-OL,22,FSo:   GDie kleine Hexe          F16.00h
+OL,5,FMo 21.12. bis Mo 28.12.
+OL,7,FMo-Di:GKeine Vorstellung
+OL,10,FMi:   GDie kleine Hexe          F16.00h
+OL,13,FDo-Fr:GKeine Vorstellung
+OL,16,FSa:   GPettersson und Findus    F16.00h
+OL,19,FSo:   GDie kleine Hexe          F16.00h
+OL,22,FMo:   GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53013
@@ -223,10 +223,10 @@ OL,1,Q5]G               ]AKultur     D13/13
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FVolkstheater: Rote Bar, Tel: 01/52111
-OL,5,FSo 20.12. bis So 27.12.
-OL,7,FSo:   GKeine Vorstellung
-OL,11,FMo:   GDas Monster              F20.00h
-OL,15,FDi:   G1000 Takte Tanz          F21.30h
-OL,19,FMi-So:GKeine Vorstellung
+OL,5,FMo 21.12. bis Mo 28.12.
+OL,7,FMo:   GDas Monster              F20.00h
+OL,11,FDi:   G1000 Takte Tanz          F21.30h
+OL,15,FMi-So:GKeine Vorstellung
+OL,19,FMo:   GTango Argentino          F20.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

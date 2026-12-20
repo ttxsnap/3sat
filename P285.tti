@@ -54,8 +54,8 @@ OL,12,CErgebnisseFFixspiele / Torwette
 OL,14,F 1 RB Leipzig   - Dortmund    G 2:0 F 1
 OL,15,F 2 Elversberg   - Hamburger SVG 1:1 F X
 OL,16,F 3 SC Freiburg  - VfB Stuttg. G 2:1 F 1
-OL,17,F 4 Union Berlin - Hoffenheim  G     CSo
-OL,18,F 5 Schalke 04   - Gladbach    G     CSo
+OL,17,F 4 Union Berlin - Hoffenheim  G 1:+ F 2
+OL,18,F 5 Schalke 04   - Gladbach    G 2:1 F 1
 OL,21,GWahlspiele >725.4
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
 PN,28504
@@ -74,12 +74,12 @@ OL,11,G 9 Sunderland   - Cr. Palace        G X
 OL,12,G10 Nottingham   - Everton           G 1
 OL,13,G11 FC Valencia  - Espanyol Bar      G 2
 OL,14,G12 CA Osasuna   - Villarreal        G 2
-OL,15,G13 Getafe CF    - Levante UD        CSo
+OL,15,G13 Getafe CF    - Levante UD        G 1
 OL,16,G14 AC Milan     - Como Calcio       G X
 OL,17,G15 Fiorentina   - Bologna FC        G 2
 OL,18,G16 Venezia FC   - AC Monza          G 2
 OL,19,G17 FC Torino    - Cagliari          G 1
-OL,20,G18 Atalanta BC  - SSC Napoli        CSo
+OL,20,G18 Atalanta BC  - SSC Napoli        G X
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
 PN,28505
 SC,0005
@@ -88,18 +88,18 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]AToto       D 5/5
 OL,2,Q5]G                 \sterreich
 OL,3,KJ
-OL,4,CTOTO-Runde 50B vom 12.12. - 13.12.
+OL,4,CTOTO-Runde 51  vom 19.12. - 20.12.
 OL,6,CRichtige Tipps, Gewinne und Quoten
-OL,8,F 2 X 2 2 2GX 1 2 2 X 1 X 1 X 2 1 1 2
-OL,10,GJACKPOT   13 Richtige         27.984,00
-OL,11,GJACKPOT   12 Richtige         15.111,30
-OL,12,G      1 x 11 Richtige            653,50
-OL,13,G     24 x 10 Richtige             54,40
-OL,14,G     60 x 5er Bonus                9,00
+OL,8,F 1 X 1 2 1G2 1 1 X 1 2 2 1 X 2 2 1 X
+OL,10,GJACKPOT   13 Richtige         36.227,30
+OL,11,G      5 x 12 Richtige          3.912,50
+OL,12,G    105 x 11 Richtige              9,40
+OL,13,G    581 x 10 Richtige              3,40
+OL,14,G    462 x 5er Bonus                1,70
 OL,15,G          Fixspiele richtig
-OL,17,CTorwette:F 0:+  2:2  1:+  0:+  1:+
-OL,19,GJACKPOT   5 Richtige          62.970,00
-OL,20,GJACKPOT   4 Richtige             741,40
-OL,21,G      3 x 3 Richtige             308,90
-OL,22,GJACKPOT   Hattrick           198.405,60
+OL,17,CTorwette:F 2:0  1:1  2:1  1:+  2:1
+OL,19,GJACKPOT   5 Richtige          64.998,40
+OL,20,G      5 x 4 Richtige             310,50
+OL,21,G    160 x 3 Richtige               6,30
+OL,22,GJACKPOT   Hattrick           198.608,40
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286

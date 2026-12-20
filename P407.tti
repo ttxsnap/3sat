@@ -5,24 +5,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis MontagabendG
 OL,6,CTessin und EngadinG
-OL,7,GHeute ist es meist stark bew|lkt. Neben
-OL,8,Gtrockenen Phasen ziehen immer wieder
-OL,9,GRegen- oder Schneeschauer vorbei. Die
-OL,10,GSchneefallgrenze liegt meist zwischen
-OL,11,G900 und 1400 m.
-OL,12,GH|chstwerte im Tessin um 7, im Engadin
-OL,13,Gum 2 Grad. Der starke S}dwind auf den
-OL,14,GGipfeln l{sst nach.
-OL,15,GMorgen ist es im Tessin meist trocken,
-OL,16,Gab dem Mittag wird es ziemlich sonnig.
-OL,17,GSonst bleibt es wechselnd bew|lkt und
-OL,18,Gvor allem am Vormittag gibt es zun{chst
-OL,19,Gnoch verbreitet Niederschlag, Schnee ab
-OL,20,Grund 900 m. Im Tessin bis 9 Grad, im
-OL,21,GEngadin -1 bis +2 Grad.
+OL,7,GIn der Nacht ist es stark bew|lkt und
+OL,8,Ges breitet sich Niederschlag aus. Die
+OL,9,GSchneefallgrenze sinkt auf 1200 bis
+OL,10,G1000 m, bei intensiven
+OL,11,GNiederschlagsphasen lokal auf 800 m.
+OL,12,GTiefstwerte im Tessin um 4, im Engadin
+OL,13,Gzwischen -6 und -1 Grad.
+OL,14,GAm Montag ist es im Tessin meist
+OL,15,Gtrocken, ab dem Mittag wird es
+OL,16,Gzunehmend sonnig. Sonst bleibt es
+OL,17,Gwechselnd bew|lkt, der Niederschlag
+OL,18,Gl{sst in den Morgenstunden nach. Vor
+OL,19,Gallem im Engadin und M}nstertal sind
+OL,20,Gganztags Flocken m|glich. Im Tessin um
+OL,21,G8 Grad, im Engadin -1 bis +2 Grad.
 OL,22,FJ}rg Ackermann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -32,7 +32,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis MittwochG
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAm Dienstag ist es trotz einigen Wolken
@@ -54,7 +54,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 21.45)
+OL,4,G                 F21.30 (neu ca. 12.00)
 OL,5,CTrend bis Sonntag, 27. DezemberG
 OL,6,CVer{nderliche WeihnachtstageG
 OL,7,GZwischen Heiligabend und Sonntag ist es

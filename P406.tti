@@ -5,14 +5,14 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CGrosswetterlageG
 OL,6,CS}dstaulage l{sst nachG
-OL,7,GHeute und in den n{chsten Tagen ist
-OL,8,Gunser Wetter durch mehrere
-OL,9,GTiefdruckgebiete und viel Feuchtigkeit
-OL,10,Ggepr{gt. Im S}den trocknet die Luft in
-OL,11,Gder neuen Woche ab.
+OL,7,GIn den n{chsten Tagen ist das Wetter im
+OL,8,GNorden durch mehrere Tiefdruckgebiete
+OL,9,Gbestimmt. Ab Mittwoch steigt der
+OL,10,GLuftdruck deutlich an. Im S}den
+OL,11,Gtrocknet die Luft am Montag ab.
 OL,17,CTops und Flops morgenG
 OL,18,GAm w{rmsten: S}dtessin, 9 Grad
 OL,19,GAm meisten Sonne: am Nachmittag im TI
@@ -26,24 +26,17 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis MontagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GHeute ist es wechselnd bis stark
-OL,8,Gbew|lkt. Im Westen, etwa bis in die
-OL,9,GRegionen Solothurn und Basel, gibt es
-OL,10,Gzeitweise Sonnenschein. Gebietsweise
-OL,11,Gregnet es, am h{ufigsten in den
-OL,12,G|stlichen Landesteilen. Gegen Abend
-OL,13,Gwird es in der Genferseeregion
-OL,14,Gstellenweise nass.
-OL,15,GMorgen ist es wechselhaft mit vielen
-OL,16,GWolken, die stellenweise kurze Schauer
-OL,17,Gbringen. Schneefallgrenze an beiden
-OL,18,GTagen zwischen 900 und 1300 m.
-OL,19,GH|chstwerte jeweils 5 bis 9 Grad. Dazu
-OL,20,Gschwacher, auf den Jurah|hen m{ssiger
-OL,21,GS}dwestwind.
+OL,7,GIn der Nacht und am Montag ist es
+OL,8,Gwechselnd bew|lkt. Stellenweise f{llt
+OL,9,Getwas Regen, im Jura oberhalb von rund
+OL,10,G1000 m etwas Schnee.
+OL,12,GTiefstwerte um 4 Grad, H|chstwerte
+OL,13,Gzwischen 5 und 8 Grad. Dazu weht
+OL,14,Gschwacher, auf den Juragipfeln teils
+OL,15,Gm{ssiger S}dwestwind.
 OL,22,FJ}rg Ackermann, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -53,24 +46,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis MontagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GHeute bleibt es von der Zentralschweiz
-OL,8,Gostw{rts meist bew|lkt und immer wieder
-OL,9,Gnass. Schneefallgrenze 1000 bis 1500 m.
-OL,10,G Im Wallis, Berner Oberland sowie
-OL,11,Gweiter im Westen zeigt sich zeitweise
-OL,12,Gdie Sonne.
-OL,13,GMorgen ist es wechselnd bis stark
-OL,14,Gbew|lkt. Sonnige Phasen gibt es vor
-OL,15,Gallem im Wallis. Stellenweise f{llt
-OL,16,Getwas Regen oder Schnee ab 800 bis 1100
-OL,17,Gm.
-OL,18,GH|chstwerte an beiden Tagen zwischen 5
-OL,19,Gund 8 Grad, auf 2000 m -3 Grad. Der
-OL,20,Gstarke S}dwind auf den Gipfeln l{sst
-OL,21,Gheute nach.
+OL,7,GIn der Nacht ist es ver{nderlich und
+OL,8,Gstellenweise nass. Etwas Schnee gibt es
+OL,9,Gab 900 bis 1200 m, am h{ufigsten
+OL,10,Gschneit es in Graub}nden. Tiefstwerte
+OL,11,Gzwischen 1 und 4, in den alpinen
+OL,12,GHocht{lern um -3 Grad.
+OL,14,GAm Montag dominieren viele Wolken,
+OL,15,Gsonnige Phasen gibt es vor allem im
+OL,16,GWallis. Stellenweise f{llt etwas Regen
+OL,17,Goder Schnee ab rund 1000 m.
+OL,18,GH|chstwerte zwischen 4 und 7 Grad, auf
+OL,19,G2000 m -4 Grad.
 OL,22,FJ}rg Ackermann, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -80,23 +70,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis MittwochG
 OL,6,CAlpennordseite und WallisG
 OL,7,GAm Dienstag hat es im Mittelland
-OL,8,GNebelfelder, sonst einige Wolken. Im
-OL,9,GOsten scheint zeitweise die Sonne, in
-OL,10,GGraub}nden ist es ziemlich sonnig. In
-OL,11,Gder Romandie f{llt stellenweise Regen
-OL,12,Goder ab etwa 600 bis 900 m Schnee.
-OL,13,GDer Mittwoch startet bew|lkt und
-OL,14,Gstellenweise nass, Schnee gibt es ab
-OL,15,Grund 900 m. Inneralpin bleibt es meist
-OL,16,Gtrocken mit sonnigen Phasen, im
-OL,17,GMittelland lockern die Wolken am
-OL,18,GNachmittag auf.
-OL,19,GH|chstwerte am Dienstag um 4, am
-OL,20,GMittwoch um 6 Grad.
+OL,8,GNebelfelder, sonst einige Wolken.
+OL,9,GBesonders im Osten scheint zeitweise
+OL,10,Gdie Sonne, in Graub}nden ist es
+OL,11,Gziemlich sonnig. In der Romandie f{llt
+OL,12,Gstellenweise Regen oder ab etwa 600 bis
+OL,13,G900 m Schnee.
+OL,14,GDer Mittwoch ist zun{chst stark bew|lkt
+OL,15,Gund stellenweise nass, Schnee gibt es
+OL,16,Gab rund 900 m. Inneralpin bleibt es
+OL,17,Gmeist trocken mit sonnigen Phasen.
+OL,18,GSonst lockern die Wolken vor allem im
+OL,19,Gwestlichen Mittelland am Nachmittag
+OL,20,Gauf. H|chstwerte am Dienstag um 4, am
+OL,21,GMittwoch um 6 Grad.
 OL,22,FJ}rg Ackermann, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

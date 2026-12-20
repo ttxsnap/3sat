@@ -11,19 +11,19 @@ OL,5,GArosa             G 16/35    G 16/35 G*
 OL,6,FArosa Lenzer-     F 45/57    F 46/57 F*
 OL,7,Fheide
 OL,8,GBerguen Filisur   A  0/21    B  4/21 G
-OL,9,FBever/Engadin     F  0/253   F  0/262F
+OL,9,FBever/Engadin     B 68/254   B 81/259F
 OL,10,GBivio             B 12/12    G 12/12 G
 OL,11,FBrigels Bergbah-  B  7/9     B  7/9  F*
 OL,12,Fnen
-OL,13,GCelerina Engadin  G  0/253   G  0/262G
-OL,14,FDavos             C 79/79    C 56/56 F
+OL,13,GCelerina Engadin  B 68/254   B 81/259G
+OL,14,FDavos             B 79/79    B 56/56 F
 OL,15,GDisentis          B  9/27    B  9/32 G
 OL,16,FEngadin Scuol     A 16/51    A 16/51 F*
 OL,17,FZernez
 OL,18,GEngadin St.       G  0/301   G  0/309G
 OL,19,GMoritz
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        20.12.26 17:03
+OL,22,KJ                        20.12.26 19:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43402
@@ -37,20 +37,20 @@ OL,4,FFlims Laax-       B 18/63    B 18/63 F
 OL,5,FFalera
 OL,6,GGruesch-Danusa    B  4/4   G      gutG
 OL,7,FKlosters          B 23/28    B 23/28 F
-OL,8,GLa Punt Engadin   G  0/253   G  0/262G
-OL,9,FMadulain Engadin  F  0/253   F  0/262F
-OL,10,GMaloja Engadin    G  0/253   G  0/262G
-OL,11,FPontresina/Enga-  F  0/253   F  0/262F
+OL,8,GLa Punt Engadin   B 68/254   B 81/259G
+OL,9,FMadulain Engadin  B 68/254   B 81/259F
+OL,10,GMaloja Engadin    B 68/254   B 81/259G
+OL,11,FPontresina/Enga-  B 68/254   B 81/259F
 OL,12,Fdin
-OL,13,GS-chanf/Engadin   G  0/253   G  0/262G
-OL,14,FSamedan Engadin   F  0/253   F  0/262F
+OL,13,GS-chanf/Engadin   B 68/254   B 81/259G
+OL,14,FSamedan Engadin   B 68/254   B 81/259F
 OL,15,GSamnaun Ischgl    G  3/3     G  3/3  G
 OL,16,FSan Bernardino    F  1/28    F  1/29 F
 OL,17,GSavognin          B 10/52    G 10/52 G
 OL,18,FSedrun Andermatt  B 38/48    B 37/47 F*
-OL,19,GSils/Engadin      G  0/253   G  0/262G
+OL,19,GSils/Engadin      B 68/254   B 81/259G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        20.12.26 17:03
+OL,22,KJ                        20.12.26 19:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43403
@@ -60,13 +60,13 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 3/4
 OL,2,Q5]G                 Loipenbericht CH
 OL,3,                    CKlass.   CSkating
-OL,4,FSilvaplana/Cor-   F  0/253   F  0/262F
+OL,4,FSilvaplana/Cor-   B 68/254   B 81/259F
 OL,5,Fvatsch
-OL,6,GSt.Moritz         G  0/253   G  0/262G
+OL,6,GSt.Moritz         B 68/254   B 81/259G
 OL,7,FTschiertschen     B  0/2     B  0/2  F
 OL,8,GVal Muestair      G  0/28    G  0/28 G
 OL,9,FVals              A  0/4     A  0/4  F
-OL,10,GZuoz/Engadin      G  0/253   G  0/262G
+OL,10,GZuoz/Engadin      B 68/254   B 81/259G
 OL,12,CZ}rich Region
 OL,13,GGibswil           A  0/34    A  0/28 G
 OL,15,COstschweiz / Liechtenstein
@@ -76,7 +76,7 @@ OL,18,FAmden             A  0/6     A  0/2  F
 OL,19,GBraunwald         B  4/4     B  4/4  G
 OL,20,FDegersheim        A  0/17    A  0/17 F
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        20.12.26 17:03
+OL,22,KJ                        20.12.26 19:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43404
@@ -90,6 +90,6 @@ OL,4,GElm               C 11/18    C 11/18 G
 OL,5,FFlumserberg       C  4/4     B 13/13 F
 OL,6,GToggenburg        C 12/71    C 12/68 G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        20.12.26 17:03
+OL,22,KJ                        20.12.26 19:33
 OL,23,A]G420 <-                       -> 435
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -1,67 +1,30 @@
 DE,3sat HD
-PN,20601
-SC,0001
+PN,20600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/3
+OL,1,Q5]G               ]ASport
 OL,2,Q5]G                  Sport:FHandball
 OL,3,KJ
-OL,4,FWas im EM-Finale auf dem Spiel steht
-OL,6, Deutschlands Handballerinnen k|nnen im
-OL,7, EM-Finale gleich mehrfach abr{umen.
-OL,9,FDas Olympia-Ticket:GMit einem Sieg ge-
-OL,10, gen Frankreich h{tten die DHB-Frauen
-OL,11, den Startplatz f}r die Olympischen
-OL,12, Spiele 2028 in Los Angeles sicher und
-OL,13, br{uchten keinen Umweg }ber ein nerven-
-OL,14, aufreibendes Quali-Turnier zu gehen.
-OL,16,FDas WM-Ticket:GAuch das direkte Ticket
-OL,17, f}r die WM '27 in Ungarn wird vergeben.
-OL,18, Da Titelverteidiger Norwegen und Gast-
-OL,19, geber Ungarn bereits qualifiziert sind,
-OL,20, l|st der EM-Sieger das Ticket f}r den
-OL,21, dritten europ{ischen Startplatz.
+OL,4,FEM: K.o.-Runde
+OL,5,
+OL,6,CFinale, Sonntag, 20.Dezember
+OL,7, Frankreich - Deutschland ........ 28:18
+OL,8,FDie Franz|sinnen sind damit zum zweiten
+OL,9,FMal Europameisterinnen.
+OL,10,
+OL,11,CSpiel um Platz drei
+OL,12, Norwegen - Ungarn .......... n.V. 38:41
+OL,13,FUngarn holte Bronze gegen die norwegi-
+OL,14,Fschen Seriensiegerinnen.
+OL,15,
+OL,16,CHalbfinale
+OL,17, Deutschland - Ungarn ............ 29:25
+OL,18, Norwegen - Frankreich ...... n.V. 32:33
+OL,19,
+OL,20,
+OL,21,
 OL,22,KJ
 OL,23,A]G200 <-                       -> 207
-PN,20602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/3
-OL,2,Q5]G                  Sport:FHandball
-OL,3,KJ
-OL,4,FWas im EM-Finale auf dem Spiel steht
-OL,6,FDas EM-Ticket:GDie Teilnahme an der
-OL,7, Europameisterschaft 2028 h{tten die
-OL,8, DHB-Frauen mit einem Titelgewinn eben-
-OL,9, falls sicher. Als amtierender Europa-
-OL,10, meister w{re Deutschland automatisch
-OL,11, f}r die n{chste Endrunde qualifiziert
-OL,12, und k|nnte sich damit auch die EM-Qua-
-OL,13, lifikation ersparen.
-OL,15,FDer historische Triumph:GNoch nie haben
-OL,16, Deutschlands Handballerinnen den Euro-
-OL,17, pameistertitel gewonnen. Bei der EM-
-OL,18, Premiere 1994 holte die deutsche Aus-
-OL,19, wahl Silber. Ein Triumph gegen Frank-
-OL,20, reich w{re zugleich der erste gro~e
-OL,21, Titel seit dem WM-Coup von 1993.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 207
-PN,20603
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/3
-OL,2,Q5]G                  Sport:FHandball
-OL,3,KJ
-OL,4,FWas im EM-Finale auf dem Spiel steht
-OL,6,FEin Schub f}r den Frauenhandball:GGe-
-OL,7, rade angesichts der finanziellen Sorgen
-OL,8, zahlreicher Bundesligisten k|nnte ein
-OL,9, EM-Titel dem deutschen Frauenhandball
-OL,10, zu mehr Aufmerksamkeit verhelfen, neue
-OL,11, Sponsoren anlocken und zus{tzliche Be-
-OL,12, geisterung bei jungen M{dchen wecken.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 207
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

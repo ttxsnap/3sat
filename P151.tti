@@ -3,7 +3,7 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/6
+OL,1,Q5]G               ]ANachrichtenD 1/7
 OL,2,Q5]G                 Schweiz
 OL,3,CCyberangriff auf Staatsangestellte/VS
 OL,4,FMehrere tausend Staatsangestellte sind
@@ -27,7 +27,7 @@ PN,15102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/6
+OL,1,Q5]G               ]ANachrichtenD 2/7
 OL,2,Q5]G                 Schweiz
 OL,3,CUni Basel und Rolex auch betroffen
 OL,4,BDie Zahl der Cyberangriffe hat gem{ss
@@ -52,7 +52,7 @@ PN,15103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/6
+OL,1,Q5]G               ]ANachrichtenD 3/7
 OL,2,Q5]G                 Schweiz
 OL,3,CGrosse Lawinengefahr in der S}dschweiz
 OL,4,FNach starken Schneef{llen ist die Lawi-
@@ -77,7 +77,7 @@ PN,15104
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/6
+OL,1,Q5]G               ]ANachrichtenD 4/7
 OL,2,Q5]G                 Schweiz
 OL,3,CAmaudruz kritisiert SVP-Parteif}hrung
 OL,4,FDie Genfer SVP-Nationalr{tin Celine
@@ -102,7 +102,7 @@ PN,15105
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/6
+OL,1,Q5]G               ]ANachrichtenD 5/7
 OL,2,Q5]G                 Schweiz
 OL,3,CSVP schickt Paolo Pamini ins Rennen
 OL,4,FDer Tessiner Nationalrat Paolo Pamini/
@@ -127,7 +127,30 @@ PN,15106
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/6
+OL,1,Q5]G               ]ANachrichtenD 6/7
+OL,2,Q5]G                 Schweiz
+OL,3,CBahnverkehr war beeintr{chtigt
+OL,4,FDer Zugverkehr entlang des Genfersees
+OL,5,Fwar seit Sonntagmorgen wegen einer
+OL,6,FFahrleitungsst|rung in der N{he von
+OL,7,FGenf eingeschr{nkt.
+OL,9,GAufgrund der aufwendigen Reparaturar-
+OL,10,Gbeiten rechnete die SBB zuerst mit ei-
+OL,11,Gner vollst{ndigen Normalisierung des
+OL,12,GBetriebs bis 15 Uhr, sp{ter wurde die
+OL,13,GFrist bis 17 Uhr verl{ngert. Z}ge fie-
+OL,14,Glen wegen der Fahrleitungsst|rung aus
+OL,15,Goder waren versp{tet.
+OL,17,FAuch die Intercitylinie, die von Genf
+OL,18,F}ber Bern und Z}rich nach St. Gallen
+OL,19,Ff}hrt, war betroffen. Die Lage normali-
+OL,20,Fsierte sich schliesslich am Sonn-
+OL,21,Ftagnachmittag.
+PN,15107
+SC,0007
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 7/7
 OL,2,Q5]G                 Schweiz
 OL,3,CReisende ohne Billet kosten 200 Mio.
 OL,4,FReisende ohne g}ltiges Billett kosten
