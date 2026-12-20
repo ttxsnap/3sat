@@ -53,7 +53,7 @@ OL,4,CTOTO-Runde 51  vom 19.12. - 20.12.
 OL,12,CErgebnisseFFixspiele / Torwette
 OL,14,F 1 RB Leipzig   - Dortmund    G 2:0 F 1
 OL,15,F 2 Elversberg   - Hamburger SVG 1:1 F X
-OL,16,F 3 SC Freiburg  - VfB Stuttg. G     CSo
+OL,16,F 3 SC Freiburg  - VfB Stuttg. G 2:1 F 1
 OL,17,F 4 Union Berlin - Hoffenheim  G     CSo
 OL,18,F 5 Schalke 04   - Gladbach    G     CSo
 OL,21,GWahlspiele >725.4
@@ -68,17 +68,17 @@ OL,3,KJ
 OL,4,CTOTO-Runde 51  vom 19.12. - 20.12.
 OL,6,CErgebnisseGWahlspiele
 OL,8,G 6 VfL Bochum   - FC Magdeburg      G 2
-OL,9,G 7 Darmstadt    - Gr. F}rth         CSo
-OL,10,G 8 Hannover 96  - Kaiserslaute      CSo
-OL,11,G 9 Sunderland   - Cr. Palace        CSo
-OL,12,G10 Nottingham   - Everton           CSo
+OL,9,G 7 Darmstadt    - Gr. F}rth         G 1
+OL,10,G 8 Hannover 96  - Kaiserslaute      G 1
+OL,11,G 9 Sunderland   - Cr. Palace        G X
+OL,12,G10 Nottingham   - Everton           G 1
 OL,13,G11 FC Valencia  - Espanyol Bar      G 2
 OL,14,G12 CA Osasuna   - Villarreal        G 2
 OL,15,G13 Getafe CF    - Levante UD        CSo
 OL,16,G14 AC Milan     - Como Calcio       G X
-OL,17,G15 Fiorentina   - Bologna FC        CSo
-OL,18,G16 Venezia FC   - AC Monza          CSo
-OL,19,G17 FC Torino    - Cagliari          CSo
+OL,17,G15 Fiorentina   - Bologna FC        G 2
+OL,18,G16 Venezia FC   - AC Monza          G 2
+OL,19,G17 FC Torino    - Cagliari          G 1
 OL,20,G18 Atalanta BC  - SSC Napoli        CSo
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
 PN,28505

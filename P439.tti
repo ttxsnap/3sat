@@ -13,16 +13,16 @@ OL,7,Fheide
 OL,8,GBergbahnen      G 33/42 Gkm G-2 G`C
 OL,9,GSpluegen
 OL,10,FBerguen Filisur F 22/22 Fkm F-2 F`C
-OL,11,GBever/Engadin   G236/379Gkm G2  G`C
+OL,11,GBever/Engadin   G232/300Gkm G2  G`C
 OL,12,FBivio           F  9/27 Fkm F2  F`C
 OL,13,GBrigels Berg-   G 57/67 Gkm G-1 G`C
 OL,14,Gbahnen
-OL,15,FCelerina Enga-  F236/379Fkm F-5 F`C
+OL,15,FCelerina Enga-  F232/300Fkm F-5 F`C
 OL,16,Fdin
 OL,17,GChur Bram-      G 10/10 Gkm G1  G`C
 OL,18,Gbruesch
 OL,19,FDavos           F 21/73 Fkm F-3 F`C
-OL,22,KJ                        20.12.26 11:03
+OL,22,KJ                        20.12.26 17:00
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43902
@@ -40,16 +40,16 @@ OL,8,FDavos Schatzalp F  0/11 Fkm F-1 F`C
 OL,9,GDavos/Klosters/ G  0/3  Gkm G-3 G`C
 OL,10,GParsenn
 OL,11,FDisentis        F 41/41 Fkm F-5 F`C
-OL,12,GEngadin Scuol   G139/157Gkm G-2 G`C
+OL,12,GEngadin Scuol   G128/157Gkm G-2 G`C
 OL,13,GZernez
-OL,14,FEngadin St.     F252/349Fkm F-5 F`C
+OL,14,FEngadin St.     F258/349Fkm F-5 F`C
 OL,15,FMoritz
 OL,16,GFlims Laax-     G 60/78 Gkm G-5 G`C
 OL,17,GFalera
 OL,18,FGruesch-Danusa  F  6/6  Fkm F2  F`C
 OL,19,GHeuberge        G  2/2  Gkm G-2 G`C
 OL,20,FKlosters        F 55/60 Fkm F-3 F`C
-OL,22,KJ                        20.12.26 11:03
+OL,22,KJ                        20.12.26 17:00
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43903
@@ -61,21 +61,21 @@ OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
 OL,4,GKlosters        G  0/7  Gkm G-4 G`C
 OL,5,GMadrisa
-OL,6,FLa Punt Engadin F236/379Fkm F2  F`C
-OL,7,GMadulain Enga-  G236/379Gkm G0  G`C
+OL,6,FLa Punt Engadin F232/300Fkm F2  F`C
+OL,7,GMadulain Enga-  G232/300Gkm G0  G`C
 OL,8,Gdin
-OL,9,FMaloja Engadin  F236/379Fkm F1  F`C
+OL,9,FMaloja Engadin  F232/300Fkm F1  F`C
 OL,10,GObersaxen       G127/127Gkm G-1 G`C
 OL,11,G-Mundaun
-OL,12,FPontresina/     F236/379Fkm F-5 F`C
+OL,12,FPontresina/     F232/300Fkm F-5 F`C
 OL,13,FEngadin
-OL,14,GS-chanf/Engadin G236/379Gkm G2  G`C
-OL,15,FSamedan Engadin F236/379Fkm F2  F`C
+OL,14,GS-chanf/Engadin G232/300Gkm G2  G`C
+OL,15,FSamedan Engadin F232/300Fkm F2  F`C
 OL,16,GSamnaun Ischgl  G  3/3  Gkm G0  G`C
 OL,17,FSan Bernardino  F  0/20 Fkm F1  F`C
 OL,18,GSavognin        G 43/84 Gkm G-2 G`C
-OL,19,FSils/Engadin    F236/379Fkm F-6 F`C
-OL,22,KJ                        20.12.26 11:03
+OL,19,FSils/Engadin    F232/300Fkm F-6 F`C
+OL,22,KJ                        20.12.26 17:00
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43904
@@ -85,22 +85,22 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 4/6
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
-OL,4,GSilvaplana/Cor- G236/379Gkm G-6 G`C
+OL,4,GSilvaplana/Cor- G232/300Gkm G-6 G`C
 OL,5,Gvatsch
-OL,6,FSt.Moritz       F236/379Fkm F-5 F`C
+OL,6,FSt.Moritz       F232/300Fkm F-5 F`C
 OL,7,GTschappina-     G  0/29 Gkm G1  G`C
 OL,8,GHeinzenberg
 OL,9,FTschiertschen   F  0/15 Fkm F-2 F`C
 OL,10,GVal Muestair    G  0/50 Gkm G-1 G`C
 OL,11,FVals            F 33/33 Fkm F-2 F`C
-OL,12,GZuoz/Engadin    G236/379Gkm G2  G`C
+OL,12,GZuoz/Engadin    G232/319Gkm G2  G`C
 OL,14,COstschweiz / Liechtenstein
 OL,15,GAlt St.Johann   G  5/19 Gkm G-1 G`C
 OL,16,G-Toggenburg
 OL,17,FAmden           F  0/25 Fkm F3  F`C
 OL,18,GAtzmaennig        Gk.A.     G7  G`C
 OL,19,FBraunwald       F 13/15 Fkm F2  F`C
-OL,22,KJ                        20.12.26 11:03
+OL,22,KJ                        20.12.26 17:00
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43905
@@ -119,13 +119,13 @@ OL,9,GKronberg        G  0/38 Gkm G6  G`C
 OL,10,FMalbun-Steg FL  F  3/27 Fkm F0  F`C
 OL,11,GOberdorf-Oel-   G 13/20 Gkm G0  G`C
 OL,12,Gberg-Gamperfin
-OL,13,FPizol - Bad     F  2/10 Fkm F-1 F`C
+OL,13,FPizol - Bad     F  5/10 Fkm F-1 F`C
 OL,14,FRagaz - Wangs
 OL,15,GToggenburg      G 23/62 Gkm G0  G`C
 OL,16,FWeissenberge-   F  2/2  Fkm F4  F`C
 OL,17,FMatt
 OL,18,GWolzenalp       G  6/6  Gkm G5  G`C
-OL,22,KJ                        20.12.26 11:03
+OL,22,KJ                        20.12.26 17:00
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43906
@@ -138,6 +138,6 @@ OL,3,                Coffen/total CWetter
 OL,4,CTessin
 OL,5,GAirolo          G  0/11 Gkm G-4 G`C
 OL,6,FNara/Leontica   F  7/7  Fkm F-1 F`C
-OL,22,KJ                        20.12.26 11:03
+OL,22,KJ                        20.12.26 17:00
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

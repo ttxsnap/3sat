@@ -15,11 +15,11 @@ OL,10,FKloten  -Biel       FI6:3 (2:0 0:2 4:1)
 OL,11,GZug     -SCL T.     GI4:2 (0:1 1:1 3:0)
 OL,12,FLausanne-Lugano     FI5:2 (2:1 0:1 3:0)
 OL,15,CSL (20.12.)
-OL,16,FGCK L.  -Basel       FSO 15.45 Uhr
-OL,17,GSierre  -Olten       GSO 16.00 Uhr
-OL,18,FBellinz.-Chx-Fds     FSO 17.00 Uhr
-OL,19,GVisp    -Chur        GSO 17.00 Uhr
-OL,22,CStand: 19.12.26 22:26
+OL,16,FGCK L.  -Basel   AI*FI0:1 (0:1 0:0 -:-)
+OL,17,GSierre  -Olten   AH*GI2:1 (1:0 -:- -:-)
+OL,18,FBellinz.-Chx-Fds AI*FI0:1 (0:1 -:- -:-)
+OL,19,GVisp    -Chur    AI*GI0:0 (-:- -:- -:-)
+OL,22,CStand: 20.12.26 17:28
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27702
 SC,0002

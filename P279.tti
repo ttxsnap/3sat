@@ -5,18 +5,18 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport AUT  D 1/3
 OL,2,Q5]G                       GEishockey
-OL,4,FViertelfinale, R}ckspiele
-OL,6,CDienstag                           F*
-OL,7,FPardubice  - BERLIN         7:4G   3:7
-OL,8,FSKELLEFTEA - Fribourg       4:0G   3:0
-OL,9,FK|ln       - FR\LUNDA     F 2:3G   2:6
-OL,10,FDavos      - MANNHEIM       2:3G   1:4
-OL,12,F* Hinspiele
-OL,14,FHalbfinale
-OL,16,C12./13. bzw. 19./20.J{nner
-OL,17, Mannheim   - Berlin
-OL,18, Fr|lunda   - Skelleftea
-OL,20,FFinale: G23.Februar
+OL,4,FHalbfinale
+OL,6,C12./13. bzw. 19./20.J{nner
+OL,7, Mannheim   - Berlin
+OL,8, Fr|lunda   - Skelleftea
+OL,10,FFinale:G23.Februar
+OL,12,FViertelfinale
+OL,13,F                                    *
+OL,14,FPardubice  - BERLIN         7:4G   3:7
+OL,15,FSKELLEFTEA - Fribourg       4:0G   3:0
+OL,16,FK|ln       - FR\LUNDA     F 2:3G   2:6
+OL,17,FDavos      - MANNHEIM       2:3G   1:4
+OL,19,F* Hinspiele
 OL,23,A]G200 <-          Gewinnzahlen -> 280
 PN,27902
 SC,0002
@@ -24,25 +24,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport AUT  D 2/3
 OL,2,Q5]G                        Eishockey
-OL,4,CSonntag
-OL,5, BudapestI - VSVI        15.30h
-OL,6, ViennaI   - SalzburgI   16.00h
-OL,7, FehervarI - PustertalI  16.00h
-OL,8, MilanoI   - GrazI       17.00h
-OL,9, LinzI     - InnsbruckI  17.30h
-OL,10, KACI      - VorarlbergI 17.30h
-OL,11, BozenI    - LjubljanaI  18.00h
-OL,12,CSamstag
-OL,13,FMilano    - Graz        2:6G1:1 0:3 1:2
-OL,14, 2.000; Valentine 19.,McLaughlin 52./SH;
-OL,15, Ganahl 3.,34., Schiechl 23., Huber 38.,
-OL,16, Lippitsch 48., Hora 58./EN
-OL,17, Strafminuten: 10 bzw. 10
-OL,18,CFreitag
-OL,19,FSalzburg  - Linz        4:1G2:0 1:0 1:1
-OL,20, 3.400; Poisson 1., Rattie 14.,
-OL,21, M.Raffl 27., B|hm 42.; St-Amant 53.;
-OL,22, Strafminuten: 10 bzw. 8
+OL,4,CSonntag, 15.30h
+OL,5,FBudapestI - VSVI       A4:2G3:0 -:- -:-
+OL,6,C16.00h
+OL,7,FViennaI   - SalzburgI  A2:1G2:1 -:- -:-
+OL,8,FFehervarI - PustertalI A1:1G1:1 -:- -:-
+OL,9,C17.00h
+OL,10,FMilanoI   - GrazI      F-:-G-:- -:- -:-
+OL,11,C17.30h
+OL,12,FLinzI     - InnsbruckI F-:-G-:- -:- -:-
+OL,13,FKACI      - VorarlbergIF-:-G-:- -:- -:-
+OL,14,C18.00h
+OL,15,FBozenI    - LjubljanaI F-:-G-:- -:- -:-
+OL,17,CSamstag
+OL,18,FMilano    - Graz        2:6G1:1 0:3 1:2
+OL,19, 2.000; Valentine 19.,McLaughlin 52./SH;
+OL,20, Ganahl 3.,34., Schiechl 23., Huber 38.,
+OL,21, Lippitsch 48., Hora 58./EN
+OL,22, Strafminuten: 10 bzw. 10
 OL,23,A]G200 <-          Gewinnzahlen -> 280
 PN,27903
 SC,0003

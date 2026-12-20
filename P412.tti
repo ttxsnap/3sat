@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GBad Radkersburg (STM 207m) ....  15,3`C
-OL,7,GWindischgarsten (OOE 611m) ....  15,0`C
-OL,8,GMooslandl (STM 470m) ..........  14,7`C
-OL,9,GLunz/See (NOE 615m) ...........  14,3`C
-OL,10,GBad Gleichenberg (STM 282m) ...  13,9`C
-OL,11,GAndau (BGL 122m) ..............  13,9`C
-OL,12,GHall/Admont (STM 642m) ........  13,8`C
+OL,6,GG}ssing (BGL 219m) ............  15,7`C
+OL,7,GBad Radkersburg (STM 207m) ....  15,4`C
+OL,8,GHohenau an der Mar. (NOE 155m).  15,1`C
+OL,9,GF}rstenfeld (STM 270m) ........  14,9`C
+OL,10,GNeusiedl/See (BGL 119m) .......  14,8`C
+OL,11,GMattersburg (BGL 287m) ........  14,7`C
+OL,12,GBruckneudorf (BGL 167m) .......  14,6`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GKirchdorf (TIR 637m) ..........  -1,1`C
-OL,16,GLiebenau-Gugu (OOE 845m) ......  -0,7`C
-OL,17,GK|ssen (TIR 589m) .............  -0,5`C
-OL,18,GReutte (TIR 853m) .............  -0,1`C
-OL,19,GD|llach (KAE 1011m) ...........   0,2`C
-OL,20,GTannheim (TIR 1101m) ..........   0,2`C
-OL,21,GMallnitz (KAE 1198m) ..........   0,3`C
+OL,15,GVirgen (TIR 1198m) ............  -0,2`C
+OL,16,GD|llach (KAE 1011m) ...........   0,1`C
+OL,17,GGaschurn (VBG 975m) ...........   0,2`C
+OL,18,GBrand (VBG 1040m) .............   0,2`C
+OL,19,GHolzgau (TIR 1110m) ...........   0,2`C
+OL,20,GTannheim (TIR 1101m) ..........   0,3`C
+OL,21,GSillian (TIR 1081m) ...........   0,3`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

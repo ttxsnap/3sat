@@ -3,7 +3,7 @@ PN,44201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 1/20
+OL,1,Q5]G               ]ALawinen    D 1/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CErkl{rung der Gefahrenstufen
@@ -20,408 +20,468 @@ OL,14,   Steilh{ngen schwach verfestigt
 OL,15,F5-sehr gro~: Schneedecke ist allgemein
 OL,16,  Fschwach und weitgehend instabil
 OL,18,CBundesl{nder-Details auf Unterseiten
-OL,19,FK{rnten .....  2- 5  Steiermark  12-13
-OL,20, Nieder|sterr.  6     Tirol ..... 14-18
-OL,21,FOber|sterr. .  7- 8  Vorarlberg  19-20
-OL,22, Salzburg ....  9-11
+OL,19,FK{rnten .....  2- 6  Steiermark  14-16
+OL,20, Nieder|sterr.  7- 8  Tirol ..... 17-21
+OL,21,FOber|sterr. .  9-10  Vorarlberg  22-23
+OL,22, Salzburg .... 11-13
 OL,23,A]G                             -> 450
 PN,44202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 2/20
+OL,1,Q5]G               ]ALawinen    D 2/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GLienzer Dolomiten - KtnF3-4
-OL,7,GKarnische Alpen WestF3-4
-OL,8,GKarnische Alpen MitteF3-4
-OL,10,CLagebericht f}r Gebiet 1,
-OL,11,Cg}ltig ab 19.12., 17:00
-OL,12,GGef{hrliche Lawinensituation.
-OL,14,CGefahrenstufen f}r Gebiet 2,
-OL,15,Cg}ltig ab 19.12., 17:00
-OL,16,GGlocknergruppe - KtnF3-4
-OL,17,GGoldberggruppe - KtnF3-4
-OL,18,GSchobergruppe - KtnF3-4
-OL,19,GAnkogelgruppe - KtnF3-4
-OL,20,GHafnergruppe - KtnF3-4
-OL,21,GKreuzeckgruppeF3-4
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GKarnische Alpen WestF2-3
+OL,7,GKarnische Alpen MitteF2-3
+OL,9,CLagebericht f}r Gebiet 1,
+OL,10,Cg}ltig ab 20.12., 17:00
+OL,11,GLawinen k|nnen sehr leicht im schwachen
+OL,12,GAltschnee ausgel|st werden. Die Lawi-
+OL,13,Gnengefahr liegt im obersten Bereich der
+OL,14,GGefahrenstufe 3, "erheblich".
+OL,16,CGefahrenstufen f}r Gebiet 2,
+OL,17,Cg}ltig ab 20.12., 17:00
+OL,18,GNockberge - KtnF2-3
+OL,20,CLagebericht f}r Gebiet 2,
+OL,21,Cg}ltig ab 20.12., 17:00
+OL,22,GUng}nstige Lawinensituation.
 OL,23,A]G                             -> 450
 PN,44203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 3/20
+OL,1,Q5]G               ]ALawinen    D 3/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CLagebericht f}r Gebiet 2,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GUnerwartet viel Neuschnee: F}r Touren
-OL,7,Gund Variantenabfahrten sind die Ver-
-OL,8,Gh{ltnisse gef{hrlich.
-OL,10,CGefahrenstufen f}r Gebiet 3,
-OL,11,Cg}ltig ab 19.12., 17:00
-OL,12,GKarnische Alpen OstF2-3
-OL,13,GKarawanken WestF2
-OL,14,GKarawanken MitteF2
-OL,15,GKarawanken OstF2
-OL,17,CLagebericht f}r Gebiet 3,
-OL,18,Cg}ltig ab 19.12., 17:00
-OL,19,GMit dem Regen sind nasse Rutsche m|g-
-OL,20,Glich.
+OL,4,CGefahrenstufen f}r Gebiet 3,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GGlocknergruppe - KtnF2-3
+OL,7,GGoldberggruppe - KtnF2-3
+OL,8,GSchobergruppe - KtnF2-3
+OL,9,GAnkogelgruppe - KtnF2-3
+OL,10,GHafnergruppe - KtnF2-3
+OL,11,GKreuzeckgruppeF2-3
+OL,13,CLagebericht f}r Gebiet 3,
+OL,14,Cg}ltig ab 20.12., 17:00
+OL,15,GF}r Touren und Variantenabfahrten sind
+OL,16,Gdie Verh{ltnisse gef{hrlich. Die Lawi-
+OL,17,Gnengefahr liegt im obersten Bereich der
+OL,18,GGefahrenstufe 3, "erheblich".
 OL,23,A]G                             -> 450
 PN,44204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 4/20
+OL,1,Q5]G               ]ALawinen    D 4/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 4,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GNockberge - KtnF2-3
-OL,8,CLagebericht f}r Gebiet 4,
-OL,9,Cg}ltig ab 19.12., 17:00
-OL,10,GUng}nstige Lawinensituation.
-OL,12,CGefahrenstufen f}r Gebiet 5,
-OL,13,Cg}ltig ab 19.12., 17:00
-OL,14,Gs}dliche Nockberge - KtnF2
-OL,15,GGailtaler Alpen WestF2
-OL,16,GGailtaler Alpen MitteF2
-OL,17,GGoldeckgruppeF2
-OL,18,GVillacher AlpeF2
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GKarnische Alpen OstF1-3
+OL,7,GKarawanken WestF1
+OL,8,GKarawanken MitteF1
+OL,9,GKarawanken OstF1
+OL,11,CLagebericht f}r Gebiet 4,
+OL,12,Cg}ltig ab 20.12., 17:00
+OL,13,GMit dem Abklingen des Niederschlags
+OL,14,Gsind noch kaum nasse Lockerschneelawi-
+OL,15,Gnen zu erwarten.
+OL,17,CGefahrenstufen f}r Gebiet 5,
+OL,18,Cg}ltig ab 20.12., 17:00
+OL,19,GLienzer Dolomiten - KtnF2-3
 OL,23,A]G                             -> 450
 PN,44205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 5/20
+OL,1,Q5]G               ]ALawinen    D 5/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CLagebericht f}r Gebiet 5,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GMit Neuschnee ung}nstige Lawinensitua-
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GAn Schattenh{ngen heikle Lawinensitua-
 OL,7,Gtion.
 OL,9,CGefahrenstufen f}r Gebiet 6,
-OL,10,Cg}ltig ab 19.12., 17:00
-OL,11,GGurktaler AlpenF1
-OL,12,GGurktaler Alpen S}dF1
-OL,13,GSaualpeF1
-OL,14,GPackalpeF1
-OL,15,GKoralpe WestF1
+OL,10,Cg}ltig ab 20.12., 17:00
+OL,11,Gs}dliche Nockberge - KtnF1-2
+OL,12,GGailtaler Alpen WestF1-2
+OL,13,GGailtaler Alpen MitteF1-2
+OL,14,GGoldeckgruppeF1-2
+OL,15,GVillacher AlpeF1-2
 OL,17,CLagebericht f}r Gebiet 6,
-OL,18,Cg}ltig ab 19.12., 17:00
-OL,19,GGeringe Lawinengefahr.
+OL,18,Cg}ltig ab 20.12., 17:00
+OL,19,GVorsicht vor allem in Gipfellagen an
+OL,20,GSchattenh{ngen.
 OL,23,A]G                             -> 450
 PN,44206
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 6/20
+OL,1,Q5]G               ]ALawinen    D 6/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen, g}ltig ab 19.12., 17:00
-OL,5,GYbbstaler AlpenF1-2
-OL,6,GT}rnitzer AlpenF1
-OL,7,GGutensteiner AlpenF1
-OL,8,GRax-SchneeberggebietF1-2
-OL,9,GSemmering-WechselgebietF1
-OL,10,GGippel G|llergebietF1-2
-OL,12,CLagebericht, g}ltig ab 19.12., 17:00
-OL,13,GGeringe Lawinengefahr, aber Nassschnee-
-OL,14,Grutsche beachten!
+OL,4,CGefahrenstufen f}r Gebiet 7,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GGurktaler AlpenF1
+OL,7,GGurktaler Alpen S}dF1
+OL,8,GSaualpeF1
+OL,9,GPackalpeF1
+OL,10,GKoralpe WestF1
+OL,12,CLagebericht f}r Gebiet 7,
+OL,13,Cg}ltig ab 20.12., 17:00
+OL,14,GGeringe Lawinengefahr.
 OL,23,A]G                             -> 450
 PN,44207
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 7/20
+OL,1,Q5]G               ]ALawinen    D 7/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GDachstein, GosaukammF2
-OL,7,GTotes GebirgeF2
-OL,8,GPyhrgas, Haller MauerF2
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GYbbstaler AlpenF1-2
+OL,7,GRax-SchneeberggebietF1-2
+OL,8,GGippel G|llergebietF1-2
 OL,10,CLagebericht f}r Gebiet 1,
-OL,11,Cg}ltig ab 19.12., 17:00
-OL,12,GAltschneeproblem, frischen Triebschnee
-OL,13,Gbeachten - m{~ige Lawinengefahr!
-OL,15,CGefahrenstufen f}r Gebiet 2,
-OL,16,Cg}ltig ab 19.12., 17:00
-OL,17,GKalmberg, KatergebirgeF2
-OL,18,GZimnitz, H|llengebirgeF2
-OL,19,GTraunstein, EibenbergF2
-OL,20,GKasbergblockF2
-OL,21,GSengsengebirge, Reichraminger HGF2
-OL,22,GEnnstaler VoralpenF2
+OL,11,Cg}ltig ab 20.12., 17:00
+OL,12,GRegen bis in die Hochlagen!
+OL,14,CGefahrenstufen f}r Gebiet 2,
+OL,15,Cg}ltig ab 20.12., 17:00
+OL,16,GT}rnitzer AlpenF1
+OL,17,GGutensteiner AlpenF1
+OL,18,GSemmering-WechselgebietF1
 OL,23,A]G                             -> 450
 PN,44208
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 8/20
+OL,1,Q5]G               ]ALawinen    D 8/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CLagebericht f}r Gebiet 2,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GM{~ige Lawinengefahr - Altschneeproblem
-OL,7,Gund frischen Triebschnee beachten!
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GGeringe Lawinengefahr, aber Nassschnee-
+OL,7,Grutsche beachten!
 OL,23,A]G                             -> 450
 PN,44209
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 9/20
+OL,1,Q5]G               ]ALawinen    D 9/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GNiedere Tauern S}dF2-3
-OL,7,GAnkogelgruppe, MuhrF2-3
-OL,8,GNiedere Tauern AlpenhauptkammF2-3
-OL,9,GGoldberggruppe AlpenhauptkammF3-4
-OL,10,GGlocknergruppe AlpenhauptkammF3-4
-OL,11,GGro~venedigergruppe AlpenhauptkammF3
-OL,12,GGoldberggruppe NordF2-3
-OL,13,GGlocknergruppe NordF2-3
-OL,14,GGro~venedigergruppe NordF2-3
-OL,15,GOberpinzgau, GrasbergeF2-3
-OL,17,CLagebericht f}r Gebiet 1,
-OL,18,Cg}ltig ab 19.12., 17:00
-OL,19,GS}df|hn legt frischen Triebschnee auf
-OL,20,Gschwachen Altschnee
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GDachstein, GosaukammF2
+OL,7,GKalmberg, KatergebirgeF2
+OL,8,GTotes GebirgeF2
+OL,9,GPyhrgas, Haller MauerF2
+OL,10,GZimnitz, H|llengebirgeF2
+OL,11,GTraunstein, EibenbergF2
+OL,12,GKasbergblockF2
+OL,13,GSengsengebirge, Reichraminger HGF2
+OL,15,CLagebericht f}r Gebiet 1,
+OL,16,Cg}ltig ab 20.12., 17:00
+OL,17,GAltschneeproblem - m{~ige Lawinenge-
+OL,18,Gfahr!
 OL,23,A]G                             -> 450
 PN,44210
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D10/20
+OL,1,Q5]G               ]ALawinen    D10/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 2,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GNiedere Tauern NordF2
-OL,7,GPongauer GrasbergeF2
-OL,8,GDientner GrasbergeF2
-OL,9,GKitzb}heler Alpen, GlemmtalF2
-OL,10,GTennengebirge, GosaukammF2
-OL,11,GHochk|nig, Hagengebirge, G|llstockF2
-OL,12,GLoferer und Leoganger SteingebirgeF2
-OL,13,GOsterhorngruppe, GamsfeldgruppeF2
-OL,14,GUntersbergstockF2
-OL,15,GChiemgauer Alpen, Heutal, ReiteralpeF2
-OL,17,CLagebericht f}r Gebiet 2,
-OL,18,Cg}ltig ab 19.12., 17:00
-OL,19,GLanglebiges Altschneeproblem
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GEnnstaler VoralpenF1
+OL,8,CLagebericht f}r Gebiet 2,
+OL,9,Cg}ltig ab 20.12., 17:00
+OL,10,GGeringe Lawinengefahr - lokales Alt-
+OL,11,Gschneeproblem!
 OL,23,A]G                             -> 450
 PN,44211
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D11/20
+OL,1,Q5]G               ]ALawinen    D11/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 3,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GNockbergeF1-2
-OL,8,CLagebericht f}r Gebiet 3,
-OL,9,Cg}ltig ab 19.12., 17:00
-OL,10,GUng}nstiger Schneedeckenaufbau in der
-OL,11,GH|he
+OL,4,CGefahrenstufen f}r Gebiet 1,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GNockbergeF3
+OL,7,GNiedere Tauern S}dF3
+OL,8,GNiedere Tauern AlpenhauptkammF3
+OL,9,GGoldberggruppe NordF3
+OL,10,GGlocknergruppe NordF3
+OL,11,GGro~venedigergruppe NordF3
+OL,12,GOberpinzgau, GrasbergeF3
+OL,14,CLagebericht f}r Gebiet 1,
+OL,15,Cg}ltig ab 20.12., 17:00
+OL,16,GHeikle Situation f}r Wintersport.
+OL,17,GTouren erfordern Erfahrung und Zur}ck-
+OL,18,Ghaltung.
 OL,23,A]G                             -> 450
 PN,44212
 SC,0012
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D12/20
+OL,1,Q5]G               ]ALawinen    D12/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GDachsteingebietF2
-OL,7,GTotes GebirgeF2
-OL,8,GEnnstaler AlpenF2
-OL,9,GSchladminger Tauern NordF2
-OL,10,GSchladminger Tauern S}dF2
-OL,11,GN|rdliche W|lzer TauernF2
-OL,12,GRottenmanner TauernF2
-OL,13,GS}dliche W|lzer TauernF2
-OL,14,GSeckauer TauernF1-2
-OL,15,GEisenerzer AlpenF2
-OL,16,GHochschwabgebietF2
-OL,17,GM}rzsteger AlpenF2
-OL,18,GM}rztaler AlpenF1
-OL,19,G\stl.Fischb.Alpen, WechselgebietF1
-OL,20,GWestl.Fischb.Alpen, Grazer BerglandF1
-OL,21,GStub- und GleinalpeF1
-OL,22,GKoralpeF1
+OL,4,CGefahrenstufen f}r Gebiet 2,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GAnkogelgruppe, MuhrF3
+OL,7,GGoldberggruppe AlpenhauptkammF3
+OL,8,GGlocknergruppe AlpenhauptkammF3
+OL,9,GGro~venedigergruppe AlpenhauptkammF3
+OL,11,CLagebericht f}r Gebiet 2,
+OL,12,Cg}ltig ab 20.12., 17:00
+OL,13,GBesonders heikle Situation f}r
+OL,14,GWintersport. Touren erfordern gro~e Er-
+OL,15,Gfahrung und Zur}ckhaltung.
+OL,17,CGefahrenstufen f}r Gebiet 3,
+OL,18,Cg}ltig ab 20.12., 17:00
+OL,19,GNiedere Tauern NordF1-2
+OL,20,GPongauer GrasbergeF1-2
+OL,21,GDientner GrasbergeF1-2
+OL,22,GKitzb}heler Alpen, GlemmtalF1-2
 OL,23,A]G                             -> 450
 PN,44213
 SC,0013
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D13/20
+OL,1,Q5]G               ]ALawinen    D13/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 1 (Forts.)
-OL,5,GGurktaler AlpenF1
-OL,7,CLagebericht f}r Gebiet 1,
-OL,8,Cg}ltig ab 19.12., 17:00
-OL,9,GWenig Schnee - vereinzelte Gefahren-
-OL,10,Gstellen beachten.
-OL,12,CGefahrenstufen f}r Gebiet 2,
-OL,13,Cg}ltig ab 19.12., 17:00
-OL,14,GSeetaler AlpenF1-2
-OL,16,CLagebericht f}r Gebiet 2,
-OL,17,Cg}ltig ab 19.12., 17:00
-OL,18,GFrischer Triebschnee!
+OL,4,CGefahrenstufen f}r Gebiet 3 (Forts.)
+OL,5,GTennengebirge, GosaukammF1-2
+OL,6,GHochk|nig, Hagengebirge, G|llstockF1-2
+OL,7,GLoferer und Leoganger SteingebirgeF1-2
+OL,8,GOsterhorngruppe, GamsfeldgruppeF1-2
+OL,9,GUntersbergstockF1-2
+OL,10,GChiemgauer Alpen, Heutal, ReiteralpeF1-
+OL,12,CLagebericht f}r Gebiet 3,
+OL,13,Cg}ltig ab 20.12., 17:00
+OL,14,GLanglebiges Altschneeproblem, Durch-
+OL,15,Gfeuchtung bis in mittlere Lagen
 OL,23,A]G                             -> 450
 PN,44214
 SC,0014
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D14/20
+OL,1,Q5]G               ]ALawinen    D14/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GGlocknergruppeF3-4
-OL,7,G\stliche Deferegger AlpenF3-4
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GSchladminger Tauern S}dF2-3
+OL,7,GGurktaler AlpenF2-3
 OL,9,CLagebericht f}r Gebiet 1,
-OL,10,Cg}ltig ab 19.12., 17:00
-OL,11,GGef{hrliche Lawinensituation.
+OL,10,Cg}ltig ab 20.12., 17:00
+OL,11,GFrischer Triebschnee!
 OL,13,CGefahrenstufen f}r Gebiet 2,
-OL,14,Cg}ltig ab 19.12., 17:00
-OL,15,G\stliche Kitzb}heler AlpenF2-3
-OL,16,GGlockturmgruppeF2-3
-OL,17,GWei~kugelgruppeF2-3
-OL,18,GGurgler GruppeF2-4
-OL,19,GZentrale Stubaier AlpenF3-4
-OL,20,GN|rdliche Zillertaler AlpenF3-4
-OL,21,GVenedigergruppeF3-4
-OL,22,GLas|rling GruppeF3-4
+OL,14,Cg}ltig ab 20.12., 17:00
+OL,15,GDachsteingebietF2
+OL,16,GTotes GebirgeF2
+OL,17,GEnnstaler AlpenF2
+OL,18,GSchladminger Tauern NordF2
+OL,19,GN|rdliche W|lzer TauernF2
+OL,20,GRottenmanner TauernF2
+OL,21,GS}dliche W|lzer TauernF2
+OL,22,GSeckauer TauernF2
 OL,23,A]G                             -> 450
 PN,44215
 SC,0015
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D15/20
+OL,1,Q5]G               ]ALawinen    D15/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 2 (Forts.)
-OL,5,GSchobergruppeF3-4
-OL,7,CLagebericht f}r Gebiet 2,
-OL,8,Cg}ltig ab 19.12., 17:00
-OL,9,GUng}nstige Lawinensituation. Trieb-
-OL,10,Gschnee und schwacher Altschnee sind die
-OL,11,GHauptgefahr.
-OL,13,CGefahrenstufen f}r Gebiet 3,
-OL,14,Cg}ltig ab 19.12., 17:00
-OL,15,GGrieskogelgruppeF2-3
-OL,16,GSilvrettaF2-3
-OL,17,GSamnaungruppeF2-3
-OL,18,GKaunergratF2-3
-OL,19,GK}htai - GeigenkammF2-3
-OL,20,GSellrain - Alpeiner BergeF2-3
-OL,21,GKalkk|gelF2-3
-OL,22,GSerleskammF2-3
+OL,5,GEisenerzer AlpenF2
+OL,6,GHochschwabgebietF2
+OL,7,GM}rzsteger AlpenF2
+OL,8,GSeetaler AlpenF2
+OL,10,CLagebericht f}r Gebiet 2,
+OL,11,Cg}ltig ab 20.12., 17:00
+OL,12,GTriebschnee im Nordsektor!
+OL,14,CGefahrenstufen f}r Gebiet 3,
+OL,15,Cg}ltig ab 20.12., 17:00
+OL,16,GM}rztaler AlpenF1
+OL,17,G\stl.Fischb.Alpen, WechselgebietF1
+OL,18,GWestl.Fischb.Alpen, Grazer BerglandF1
+OL,19,GStub- und GleinalpeF1
+OL,20,GKoralpeF1
 OL,23,A]G                             -> 450
 PN,44216
 SC,0016
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D16/20
+OL,1,Q5]G               ]ALawinen    D16/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 3 (Forts.)
-OL,5,GWestliche Kitzb}heler AlpenF2-3
-OL,6,GZentrale Kitzb}heler AlpenF2-3
-OL,8,CLagebericht f}r Gebiet 3,
-OL,9,Cg}ltig ab 19.12., 17:00
-OL,10,GSchwachschichten im Altschnee erfordern
-OL,11,Geine defensive Routenwahl. Die frischen
-OL,12,GTriebschneeansammlungen sind in der
-OL,13,GH|he teils st|ranf{llig.
-OL,15,CGefahrenstufen f}r Gebiet 4,
-OL,16,Cg}ltig ab 19.12., 17:00
-OL,17,GAllg{uer AlpenF2
-OL,18,G\stliche Lechtaler AlpenF2
-OL,19,GMieminger GebirgeF2
-OL,20,GWestliches KarwendelF2
-OL,21,GWestliche Lechtaler AlpenF2
-OL,22,GZentrale Lechtaler AlpenF2
+OL,4,CLagebericht f}r Gebiet 3,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GWenig Schnee - vereinzelte Gefahren-
+OL,7,Gstellen beachten.
 OL,23,A]G                             -> 450
 PN,44217
 SC,0017
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D17/20
+OL,1,Q5]G               ]ALawinen    D17/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 4 (Forts.)
-OL,5,GWestliche VerwallgruppeF2
-OL,6,G\stliche VerwallgruppeF2
-OL,8,CLagebericht f}r Gebiet 4,
-OL,9,Cg}ltig ab 19.12., 17:00
-OL,10,GSchwachen Altschnee und Gleitschnee be-
-OL,11,Gachten.
-OL,13,CGefahrenstufen f}r Gebiet 5,
-OL,14,Cg}ltig ab 19.12., 17:00
-OL,15,GAmmergauer AlpenF1-2
-OL,16,G\stliches KarwendelF1-2
-OL,17,GBrandenberger AlpenF1-2
-OL,18,GWilder Kaiser - Waidringer AlpenF1-2
-OL,19,GWestliche Tuxer AlpenF1-2
-OL,20,G\stliche Tuxer AlpenF1-2
+OL,4,CGefahrenstufen f}r Gebiet 1,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GGrieskogelgruppeF2-3
+OL,7,GSilvrettaF2-3
+OL,8,GSamnaungruppeF2-3
+OL,9,GKaunergratF2-3
+OL,10,GK}htai - GeigenkammF2-3
+OL,11,GSellrain - Alpeiner BergeF2-3
+OL,12,GKalkk|gelF2-3
+OL,13,GSerleskammF2-3
+OL,14,GWestliche Kitzb}heler AlpenF2-3
+OL,15,GZentrale Kitzb}heler AlpenF2-3
+OL,17,CLagebericht f}r Gebiet 1,
+OL,18,Cg}ltig ab 20.12., 17:00
+OL,19,GSchwachschichten im Altschnee erfordern
+OL,20,Geine defensive Routenwahl. Die frischen
+OL,21,GTriebschneeansammlungen sind in der
+OL,22,GH|he teils st|ranf{llig.
 OL,23,A]G                             -> 450
 PN,44218
 SC,0018
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D18/20
+OL,1,Q5]G               ]ALawinen    D18/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CLagebericht f}r Gebiet 5,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GSchwachschichten im Altschnee sind die
-OL,7,GHauptgefahr.
+OL,4,CGefahrenstufen f}r Gebiet 2,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GGlocknergruppeF2-3
+OL,7,G\stliche Deferegger AlpenF2-3
+OL,9,CLagebericht f}r Gebiet 2,
+OL,10,Cg}ltig ab 20.12., 17:00
+OL,11,GLawinen k|nnen sehr leicht im schwachen
+OL,12,GAltschnee ausgel|st werden. Die Lawi-
+OL,13,Gnengefahr liegt im obersten Bereich der
+OL,14,GGefahrenstufe 3, "erheblich".
+OL,16,CGefahrenstufen f}r Gebiet 3,
+OL,17,Cg}ltig ab 20.12., 17:00
+OL,18,G\stliche Kitzb}heler AlpenF2-3
+OL,19,GGlockturmgruppeF2-3
+OL,20,GWei~kugelgruppeF2-3
+OL,21,GGurgler GruppeF2-3
+OL,22,GZentrale Stubaier AlpenF2-3
 OL,23,A]G                             -> 450
 PN,44219
 SC,0019
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D19/20
+OL,1,Q5]G               ]ALawinen    D19/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GR{tikon OstF2-3
-OL,7,GR{tikon WestF2-3
-OL,8,GSilvrettaF2-3
-OL,10,CLagebericht f}r Gebiet 1,
-OL,11,Cg}ltig ab 19.12., 17:00
-OL,12,GSchattige Steilh{nge in der H|he sind
-OL,13,Gweiterhin kritisch zu beurteilen
-OL,15,CGefahrenstufen f}r Gebiet 2,
-OL,16,Cg}ltig ab 19.12., 17:00
-OL,17,GBregenzerwaldgebirgeF2
-OL,18,GAllg{uer Alpen / HochtannbergF2
-OL,19,GLechtaler AlpenF2
-OL,20,GLechquellengebirgeF2
-OL,21,GVerwallF2
-OL,22,GVoralpenbereichF1
+OL,4,CGefahrenstufen f}r Gebiet 3 (Forts.)
+OL,5,GN|rdliche Zillertaler AlpenF2-3
+OL,6,GVenedigergruppeF2-3
+OL,7,GLas|rling GruppeF2-3
+OL,8,GSchobergruppeF2-3
+OL,10,CLagebericht f}r Gebiet 3,
+OL,11,Cg}ltig ab 20.12., 17:00
+OL,12,GUng}nstige Lawinensituation. Trieb-
+OL,13,Gschnee und schwacher Altschnee sind die
+OL,14,GHauptgefahr.
+OL,16,CGefahrenstufen f}r Gebiet 4,
+OL,17,Cg}ltig ab 20.12., 17:00
+OL,18,GAllg{uer AlpenF2
+OL,19,G\stliche Lechtaler AlpenF2
+OL,20,GMieminger GebirgeF2
+OL,21,GWestliches KarwendelF2
+OL,22,GWestliche Lechtaler AlpenF2
 OL,23,A]G                             -> 450
 PN,44220
 SC,0020
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D20/20
+OL,1,Q5]G               ]ALawinen    D20/23
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CLagebericht f}r Gebiet 2,
-OL,5,Cg}ltig ab 19.12., 17:00
-OL,6,GBereiche unter Gleitschneerissen meiden
+OL,4,CGefahrenstufen f}r Gebiet 4 (Forts.)
+OL,5,GZentrale Lechtaler AlpenF2
+OL,6,GWestliche VerwallgruppeF2
+OL,7,G\stliche VerwallgruppeF2
+OL,9,CLagebericht f}r Gebiet 4,
+OL,10,Cg}ltig ab 20.12., 17:00
+OL,11,GSchwachen Altschnee und Gleitschnee be-
+OL,12,Gachten.
+OL,14,CGefahrenstufen f}r Gebiet 5,
+OL,15,Cg}ltig ab 20.12., 17:00
+OL,16,GAmmergauer AlpenF1-2
+OL,17,G\stliches KarwendelF1-2
+OL,18,GBrandenberger AlpenF1-2
+OL,19,GWilder Kaiser - Waidringer AlpenF1-2
+OL,20,GWestliche Tuxer AlpenF1-2
+OL,21,G\stliche Tuxer AlpenF1-2
+OL,23,A]G                             -> 450
+PN,44221
+SC,0021
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ALawinen    D21/23
+OL,2,Q5]G                \sterreich
+OL,3,KJ
+OL,4,CLagebericht f}r Gebiet 5,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GSchwachschichten im Altschnee sind die
+OL,7,GHauptgefahr.
+OL,23,A]G                             -> 450
+PN,44222
+SC,0022
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ALawinen    D22/23
+OL,2,Q5]G                \sterreich
+OL,3,KJ
+OL,4,CGefahrenstufen f}r Gebiet 1,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GSilvrettaF2-3
+OL,8,CLagebericht f}r Gebiet 1,
+OL,9,Cg}ltig ab 20.12., 17:00
+OL,10,GVorsicht in sehr steilen Schattenh{ngen
+OL,11,G- kleinr{umig frischen Triebschnee be-
+OL,12,Gachten
+OL,14,CGefahrenstufen f}r Gebiet 2,
+OL,15,Cg}ltig ab 20.12., 17:00
+OL,16,GBregenzerwaldgebirgeF2
+OL,17,GVoralpenbereichF1
+OL,19,CLagebericht f}r Gebiet 2,
+OL,20,Cg}ltig ab 20.12., 17:00
+OL,21,GBereiche unter Gleitschneerissen meiden
+OL,23,A]G                             -> 450
+PN,44223
+SC,0023
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ALawinen    D23/23
+OL,2,Q5]G                \sterreich
+OL,3,KJ
+OL,4,CGefahrenstufen f}r Gebiet 3,
+OL,5,Cg}ltig ab 20.12., 17:00
+OL,6,GAllg{uer Alpen / HochtannbergF2
+OL,7,GLechtaler AlpenF2
+OL,8,GLechquellengebirgeF2
+OL,9,GVerwallF2
+OL,10,GR{tikon OstF2
+OL,11,GR{tikon WestF2
+OL,13,CLagebericht f}r Gebiet 3,
+OL,14,Cg}ltig ab 20.12., 17:00
+OL,15,GKleinr{umig Triebschnee beachten - Be-
+OL,16,Greiche unter Gleitschneerissen meiden
 OL,23,A]G                             -> 450

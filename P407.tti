@@ -5,19 +5,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis SonntagabendG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis MontagabendG
 OL,6,CTessin und EngadinG
-OL,7,GHeute ist es meist bew|lkt. Am
-OL,8,GVormittag f{llt verbreitet Regen oder
-OL,9,GSchnee. Am Nachmittag gibt es nur noch
-OL,10,Ggebietsweise Niederschlag.
-OL,11,GSchneefallgrenze sehr unterschiedlich,
-OL,12,Gmeist zwischen 1000 und 1500 m.
-OL,13,GH|chstwerte im Tessin 7, im Engadin um
-OL,14,G2 Grad. Am Vormittag auf den Gipfeln
-OL,15,Gstarker S}dwind, tags}ber nachlassend.
-OL,22,FRoman Brogli, SRF MeteoG
+OL,7,GHeute ist es meist stark bew|lkt. Neben
+OL,8,Gtrockenen Phasen ziehen immer wieder
+OL,9,GRegen- oder Schneeschauer vorbei. Die
+OL,10,GSchneefallgrenze liegt meist zwischen
+OL,11,G900 und 1400 m.
+OL,12,GH|chstwerte im Tessin um 7, im Engadin
+OL,13,Gum 2 Grad. Der starke S}dwind auf den
+OL,14,GGipfeln l{sst nach.
+OL,15,GMorgen ist es im Tessin meist trocken,
+OL,16,Gab dem Mittag wird es ziemlich sonnig.
+OL,17,GSonst bleibt es wechselnd bew|lkt und
+OL,18,Gvor allem am Vormittag gibt es zun{chst
+OL,19,Gnoch verbreitet Niederschlag, Schnee ab
+OL,20,Grund 900 m. Im Tessin bis 9 Grad, im
+OL,21,GEngadin -1 bis +2 Grad.
+OL,22,FJ}rg Ackermann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -26,22 +32,20 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CAussichten bis Dienstag, 22. DezemberG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CAussichten bis MittwochG
 OL,6,CAlpens}dseite und EngadinG
-OL,7,GAm Montag f{llt vor allem am Vormittag
-OL,8,Gnoch Regen oder oberhalb von etwa 1000
-OL,9,Gm Schnee. Danach wird es mit Nordwind
-OL,10,Gziemlich sonnig. In S}db}nden bleiben
-OL,11,Gdie Wolken zahlreicher. H|chstwerte im
-OL,12,GTessin um 10 Grad, im Engadin um 0 Grad
-OL,14,GAm Dienstag ist es trotz vieler Wolken
-OL,15,Gzeitweise sonnig und trocken. Am
-OL,16,Gh{ufigsten zeigt sich die Sonne
-OL,17,Gwahrscheinlich im Engadin. H|chstwerte
-OL,18,Gim Tessin bei 7 Grad, im Engadin
-OL,19,Gzwischen -3 und 0 Grad.
-OL,22,FRoman Brogli, SRF MeteoG
+OL,7,GAm Dienstag ist es trotz einigen Wolken
+OL,8,Gzeitweise sonnig und trocken. Im
+OL,9,GEngadin scheint abgesehen von Hochnebel
+OL,10,G und Wolkenfeldern oft die Sonne.
+OL,11,GH|chstwerte im Tessin bei 7 Grad, im
+OL,12,GEngadin zwischen -3 und 0 Grad.
+OL,14,GAm Mittwoch ist es ziemlich sonnig, im
+OL,15,GEngadin hat es teilweise dichtere
+OL,16,GWolken. Im Tessin mit Nordf|hneinfluss
+OL,17,Gbis 10 Grad, im Engadin um -1 Grad.
+OL,22,FJ}rg Ackermann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703
@@ -50,19 +54,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F21.30 (neu ca. 12.00)
-OL,5,CTrend bis Samstag, 26. DezemberG
-OL,6,CViele Wolken und wenig NiederschlagG
-OL,7,GVon Mittwoch bis an Weihnachten bleiben
-OL,8,Gdie Wolken im Norden dominant. Wenig
-OL,9,GNiederschlag ist m|glich. Die
-OL,10,GSchneefallgrenze liegt zwischen 700 und
-OL,11,G1100 m. H|chstwerte zwischen 2 und 7
-OL,12,GGrad. Zeitweise weht S}dwestwind.
-OL,14,GIm S}den bleibt es }ber all die Tage
-OL,15,Gtrocken und ziemlich sonnig.
-OL,16,GH|chstwerte um 11 Grad. Es weht
-OL,17,GNordf|hn.
-OL,22,FJan Eitel, SRF MeteoG
+OL,4,G                 F12.00 (neu ca. 21.45)
+OL,5,CTrend bis Sonntag, 27. DezemberG
+OL,6,CVer{nderliche WeihnachtstageG
+OL,7,GZwischen Heiligabend und Sonntag ist es
+OL,8,Gim Norden wechselnd bew|lkt. L{ngere
+OL,9,Gsonnige Phasen sind besonders im Westen
+OL,10,Gm|glich, am Stephanstag k|nnte es
+OL,11,Ginneralpin sogar ziemlich sonnig sein.
+OL,12,GAn Heiligabend wird es nur stellenweise
+OL,13,Gnass, bevor am Weihnachtstag verbreitet
+OL,14,GRegen aufkommt. Die Schneefallgrenze
+OL,15,Gsteigt auf 1100 bis 1500 m.
+OL,16,GMilde 6 bis 10 Grad, dazu weht vor
+OL,17,Gallem an Heiligabend z}giger
+OL,18,GS}dwestwind.
+OL,19,GIm S}den bleibt es an all diesen Tagen
+OL,20,Gtrotz Wolkenfeldern recht sonnig bei 10
+OL,21,Gbis 13 Grad.
+OL,22,FJ}rg Ackermann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -3,41 +3,90 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/7
+OL,1,Q5]G               ]ANachrichtenD 1/6
 OL,2,Q5]G                 Schweiz
-OL,3,CGrosse Lawinengefahr in der S}dschweiz
-OL,4,FNach starken Schneef{llen ist die Lawi-
-OL,5,Fnengefahr im S}den der Schweiz ange-
-OL,6,Fstiegen. Im n|rdlichen und mittleren
-OL,7,FTessin sowie in Teilen Graub}ndens gilt
-OL,8,FSonntag die zweith|chste Warnstufe
-OL,9,F"gross".
-OL,11,GDas teilte der Lawinenwarndienst des
-OL,12,GSLF in Davos mit. In Graub}nden sind
-OL,13,Gdas Misox, die Region Bivio und der
-OL,14,Gzentrale und |stliche Alpenhauptkamm
-OL,15,Gvom Avers bis ins s}dliche Puschlav be-
-OL,16,Gtroffen. In diesen Gebieten k|nnen La-
-OL,17,Gwinen auch spontan abgehen.
-OL,19,FZudem k|nnen sie bereits durch einzelne
-OL,20,FWintersportler ausgel|st werden. Im }b-
-OL,21,Frigen Alpenraum herrscht verbreitet er-
-OL,22,Fhebliche Lawinengefahr. Das entspricht
-OL,23,Fder dritten von f}nf Gefahrenstufen.
+OL,3,CCyberangriff auf Staatsangestellte/VS
+OL,4,FMehrere tausend Staatsangestellte sind
+OL,5,Fim Wallis Opfer eines Cyberangriffs ge-
+OL,6,Fworden.
+OL,8,GKriminelle haben pers|nliche Daten von
+OL,9,GMitarbeitenden des Kantons gestohlen.
+OL,10,GMitglieder des Zentralverbands der Ma-
+OL,11,Ggistraten, der Lehrerschaft und des
+OL,12,GStaatspersonals Wallis sind betroffen.
+OL,13,GDer Verband hat den Datendiebstahl |f-
+OL,14,Gfentlich gemacht.
+OL,16,FWie die Angreifer an die Daten gelang-
+OL,17,Ften und welche Informationen genau ent-
+OL,18,Fwendet wurden, ist noch unklar. Auch
+OL,19,Fist derzeit nicht bekannt, ob die ge-
+OL,20,Fstohlenen Daten bereits ver|ffentlicht
+OL,21,Foder f}r weitere kriminelle Aktivit{ten
+OL,22,Fverwendet wurden.                   C>>
 PN,15102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/7
+OL,1,Q5]G               ]ANachrichtenD 2/6
+OL,2,Q5]G                 Schweiz
+OL,3,CUni Basel und Rolex auch betroffen
+OL,4,BDie Zahl der Cyberangriffe hat gem{ss
+OL,5,Bdem Bundesamt f}r Cybersicherheit in
+OL,6,Bden letzten Wochen stark zugenommen.
+OL,8,GDer Bund meldet, dass er im November
+OL,9,Grund doppelt so viele Meldungen zu mel-
+OL,10,Gdepflichtigen Cyberangriffen bearbeitet
+OL,11,Ghat wie im Jahr davor. Der Bund rechnet
+OL,12,Gdamit, dass wegen sogenannter KI-Agen-
+OL,13,Gten Cyberangriffe weiter zunehmen
+OL,14,Gd}rften.
+OL,16,BDavon sind auch Schweizer Institutionen
+OL,17,Bund Unternehmen betroffen. So teilte
+OL,18,Betwa die Universit{t Basel am Freitag
+OL,19,Bmit, dass rund 54'000 Personendatens{t-
+OL,20,Bze gestohlen worden seien. Auch der Lu-
+OL,21,Bxusuhrenhersteller Rolex ist angegrif-
+OL,22,Bfen worden, wie eine Sprecherin am
+OL,23,BSamstag gegen}ber dem "Blick" sagte.
+PN,15103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 3/6
+OL,2,Q5]G                 Schweiz
+OL,3,CGrosse Lawinengefahr in der S}dschweiz
+OL,4,FNach starken Schneef{llen ist die Lawi-
+OL,5,Fnengefahr im S}den der Schweiz ange-
+OL,6,Fstiegen. Die zweith|chste Warnstufe
+OL,7,F"gross" gilt am Sonntag im n|rdlichen
+OL,8,Fund mittleren Tessin sowie in Teilen
+OL,9,FGraub}ndens. Das teilte der Lawinen-
+OL,10,Fwarndienst des SLF in Davos mit.
+OL,12,GIm Kanton Graub}nden sind das Misox,
+OL,13,Gdie Region Bivio und der zentrale und
+OL,14,G|stliche Alpenhauptkamm vom Avers bis
+OL,15,Gins s}dliche Puschlav betroffen. Lawi-
+OL,16,Gnen k|nnen in diesen Gebieten auch
+OL,17,Gspontan abgehen.
+OL,19,FAuch k|nnen sie bereits durch einzelne
+OL,20,FWintersportler ausgel|st werden. Im }b-
+OL,21,Frigen Alpenraum herrscht verbreitet er-
+OL,22,Fhebliche Lawinengefahr. Das entspricht
+OL,23,Fder dritten von f}nf Gefahrenstufen.
+PN,15104
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 4/6
 OL,2,Q5]G                 Schweiz
 OL,3,CAmaudruz kritisiert SVP-Parteif}hrung
 OL,4,FDie Genfer SVP-Nationalr{tin Celine
 OL,5,FAmaudruz hat sich erstmals zur Bundes-
 OL,6,Fratswahl ge{ussert.
-OL,8,GIm Interview mit der "SonntagsZeitung"
-OL,9,Gsagt sie, es sei bedauerlich, dass
-OL,10,Gnicht alle Kandidaturen mit derselben
-OL,11,GLoyalit{t behandelt worden seien. Ziel
+OL,8,GEs sei bedauerlich, dass nicht alle
+OL,9,GKandidaturen mit derselben Loyalit{t
+OL,10,Gbehandelt worden seien, sagt sie im In-
+OL,11,Gterview mit der "SonntagsZeitung" Ziel
 OL,12,Gder Parteif}hrung sei es gewesen, Tho-
 OL,13,Gmas Aeschi zu einer Wahl zu verhelfen
 OL,14,Gund jede Kandidatur zu verhindern, die
@@ -46,116 +95,42 @@ OL,16,GZur m|glichen Sprengkandidatur sagte
 OL,17,Gsie, dass sie sich dazu verpflichtet
 OL,18,Ghabe, eine wilde Wahl nicht anzunehmen.
 OL,20,FAuf dem Ticket standen zuerst Thomas
-OL,21,FAeschi und Michael Graber. Gew{hlt wur-
-OL,22,Fde nach Grabers Verzicht letztlich der
-OL,23,Fnachnominierte Marco Chiesa.
-PN,15103
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/7
-OL,2,Q5]G                 Schweiz
-OL,3,CBetrieb am Spital Wetzikon geht weiter
-OL,4,FDer Betrieb des Spitals Wetzikon/ZH
-OL,5,Fkann nach dem Konkurs vorerst weiterge-
-OL,6,Fhen. Das teilt das Konkursamt des Kan-
-OL,7,Ftons Z}rich mit. Das Konkursamt habe
-OL,8,Fmit dem Swiss Medical Network und dem
-OL,9,FWestschweizer Immobilienunternehmen In-
-OL,10,Ffracore einen entsprechenden Vertrag
-OL,11,Fabgeschlossen.
-OL,13,GDas Swiss Medical Network }bernehme ab
-OL,14,GMontag die F}hrung. F}r die Patientin-
-OL,15,Gnen und Patienten und die rund 900 An-
-OL,16,Ggestellten laufe der Alltag wie gewohnt
-OL,17,Gweiter, heisst es in der Mitteilung.
-OL,19,FOb die beiden Unternehmen das Spital
-OL,20,Fdefinitiv }bernehmen k|nnen, sollen die
-OL,21,FGl{ubigerinnen und Gl{ubiger im n{chs-
-OL,22,Ften Jahr entscheiden.               C>>
-PN,15104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/7
-OL,2,Q5]G                 Schweiz
-OL,3,CMillionen-Schulden waren Ursache
-OL,4,BDas Spital Wetzikon steckt seit Jahren
-OL,5,Bin finanziellen Schwierigkeiten. Nach
-OL,6,Beinem Neubauprojekt konnte es eine An-
-OL,7,Bleihe von 170 Millionen Franken nicht
-OL,8,Bzur}ckzahlen. Der Kanton Z}rich lehnte
-OL,9,Beine Rettung ab, weil das Spital f}r
-OL,10,Bdie Versorgung nicht unverzichtbar sei.
-OL,12,GMehr als zwei Jahre lang versuchte das
-OL,13,GSpital, seine Schulden zu regeln. Zu-
-OL,14,Gletzt sollte die Thurgauer Spitalgruppe
-OL,15,GThurmed den Betrieb }bernehmen.
-OL,17,BDieser Rettungsplan scheiterte jedoch
-OL,18,Bam Widerstand grosser Gl{ubiger. Sie
-OL,19,Bbevorzugen eine andere L|sung mit Swiss
-OL,20,BMedical Network. Insgesamt warten 647
-OL,21,BGl{ubiger auf ihr Geld. Das Spital ver-
-OL,22,Bf}gt }ber rund 150 Betten und 900 Ange-
-OL,23,Bstellte.
+OL,21,FAeschi und Michael Graber. Nach Grabers
+OL,22,FVerzicht wurde letztlich der nachnomi-
+OL,23,Fnierte Marco Chiesa gew{hlt.
 PN,15105
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/7
+OL,1,Q5]G               ]ANachrichtenD 5/6
 OL,2,Q5]G                 Schweiz
-OL,3,CMartin Pfister: "Blockade geht nicht"
-OL,4,FEine h|here Mehrwertsteuer zugunsten
-OL,5,Fder Armee ist im Parlament gescheitert.
-OL,6,FTrotzdem sind h|here Steuern f}r Ver-
-OL,7,Fteidigungsminister Martin Pfister nach
-OL,8,Fwie vor eine Option.
-OL,10,G"Das kann nicht vom Tisch sein", sagt
-OL,11,GPfister in der Samstagsrundschau von
-OL,12,GRadio SRF. Zus{tzliche Steuereinnahmen
-OL,13,Gseien neben Sparmassnahmen und neuen
-OL,14,GSchulden eine der drei Optionen, um die
-OL,15,GAufr}stung der Armee zu finanzieren.
-OL,16,GVielleicht werde es dann auch eine
-OL,17,G"Kombil|sung", so Pfister.
-OL,19,FPfister spricht mit Blick auf die ver-
-OL,20,Fgangene Wintersession von einer "Blo-
-OL,21,Fckade, die f}r unser Land nicht geht".
-OL,22,FEr sei aber }berzeugt, dass es m|glich
-OL,23,Fsei, eine L|sung zu finden.         C>>
+OL,3,CSVP schickt Paolo Pamini ins Rennen
+OL,4,FDer Tessiner Nationalrat Paolo Pamini/
+OL,5,FSVP kandidiert f}r den freigewordenen
+OL,6,FSt{nderatssitz von Marco Chiesa, der in
+OL,7,Fden Bundesrat gew{hlt worden ist.
+OL,9,GDer 49-j{hrige Pamini sei der Richtige,
+OL,10,Gum den Kanton Tessin in Bundesbern zu
+OL,11,Gvertreten, schreibt die Tessiner SVP.
+OL,12,GPamini geh|rt laut der Webseite der
+OL,13,Geidgen|ssischen R{te seit Dezember 2023
+OL,14,Gdem Nationalrat an. Der \konom und
+OL,15,GSteuerexperte arbeitet f}r eine Wirt-
+OL,16,Gschaftspr}fungs- und Beratungsgesell-
+OL,17,Gschaft und ist Lehrbeauftragter an der
+OL,18,GUniversit{t Luzern.
+OL,20,FKandidaturen f}r die Ersatzwahl k|nnen
+OL,21,Fbis zum 25. Januar bei der Tessiner
+OL,22,FStaatskanzlei eingereicht werden. Die
+OL,23,FErsatzwahl findet im April statt.
 PN,15106
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/7
-OL,2,Q5]G                 Schweiz
-OL,3,CPfister: "Merz ist kein Kriegstreiber"
-OL,4,FVerteidigungsminister Martin Pfister
-OL,5,Fhat in der Samstagsrundschau von Radio
-OL,6,FSRF Aussagen von SVP-Pr{sident Marcel
-OL,7,FDettling zur}ckgewiesen.
-OL,9,GDettling sagte zur "NZZ am Sonntag",
-OL,10,Gder deutsche Kanzler Friedrich Merz
-OL,11,Gz}ndle in der Ukraine und betreibe
-OL,12,GKriegstreiberei. Das stimme nicht, sagt
-OL,13,GPfister: "Wir m}ssen dankbar sein f}r
-OL,14,Gdie Bem}hungen der grossen L{nder in
-OL,15,GEuropa." Der traditionelle Schutzschirm
-OL,16,Gder USA f}r Europa sei gef{hrdet. "Aber
-OL,17,Gdiese L{nder }bernehmen Verantwortung
-OL,18,Gund das n}tzt auch der Schweiz."
-OL,20,FDeutschland unterst}tze die Ukraine bei
-OL,21,Fder Abwehr eines brutalen, r}cksichts-
-OL,22,Flosen Angriffskriegs durch Russland.
-OL,23,FDas sei kein Z}ndeln, so Pfister.
-PN,15107
-SC,0007
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/7
+OL,1,Q5]G               ]ANachrichtenD 6/6
 OL,2,Q5]G                 Schweiz
 OL,3,CReisende ohne Billet kosten 200 Mio.
-OL,4,FReisende ohne g}ltiges Billet kosten
+OL,4,FReisende ohne g}ltiges Billett kosten
 OL,5,Fdie Schweizer \V-Branche j{hrlich rund
 OL,6,F200 Millionen Franken. Das sagt SBB-
 OL,7,FChef Vincent Ducrot im "SonntagsBlick".
