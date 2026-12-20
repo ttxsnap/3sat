@@ -1,5 +1,31 @@
 DE,3sat HD
 PN,56201
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur
+OL,2,Q5]G                 SWR-Bestenliste
+OL,3,KJ
+OL,4,CDEZEMBER 2026                   Punkte
+OL,6, F2. Nach der Sonne schauen         113
+OL,7,     Martina Hefter
+OL,8,     Roman. Klett-Cotta Verlag,
+OL,9,     256 Seiten, 25 Euro
+OL,11, Wo h|rt Natur auf, wo beginnt Kunst?
+OL,12, Wie geht eine K}nstlerin damit um, wenn
+OL,13, ein Kollege eines ihrer Kunstwerke
+OL,14, angreift? Und wie steht es um die
+OL,15, komplizierte Kommunikation zwischen Ost
+OL,16, und West?
+OL,18, Ein elegantes Buch }ber
+OL,19, Grunds{tzliches. Und }ber digitale
+OL,20, Hunde und Einsamkeit.
+OL,23,A]G555 <-                       -> 563
+OL,24,KJ
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,7FF,6FF
+PN,56202
 SC,0001
 PS,8240
 CT,8,T
@@ -25,7 +51,7 @@ OL,23,A]G555 <-                       -> 563
 OL,24,KJ
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 FL,6FF,6FF,6FF,6FF,7FF,6FF
-PN,56202
+PN,56203
 SC,0002
 PS,8240
 CT,8,T
@@ -50,7 +76,7 @@ OL,23,A]G555 <-                       -> 563
 OL,24,KJ
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 FL,6FF,6FF,6FF,6FF,7FF,6FF
-PN,56203
+PN,56204
 SC,0003
 PS,8240
 CT,8,T
@@ -74,7 +100,7 @@ OL,23,A]G555 <-                       -> 563
 OL,24,KJ
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 FL,6FF,6FF,6FF,6FF,7FF,6FF
-PN,56204
+PN,56205
 SC,0004
 PS,8240
 CT,8,T
@@ -99,7 +125,34 @@ OL,23,A]G555 <-                       -> 563
 OL,24,KJ
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 FL,6FF,6FF,6FF,6FF,7FF,6FF
-PN,56205
+PN,56206
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 5/6
+OL,2,Q5]G                 SWR-Bestenliste
+OL,3,KJ
+OL,4,CDEZEMBER 2026                   Punkte
+OL,6, F6. Kolchose                        38
+OL,7, F  GEmmanuel Carrere
+OL,8,     Aus dem Franz|sischen von Claudia
+OL,9,     Hamm. Verlag Matthes & Seitz
+OL,10,     Berlin, 418 Seiten, 28 Euro
+OL,13, Das Portr{t der eigenen Mutter, die
+OL,14, 2023 mit einem Staatsakt beerdigt
+OL,15, wurde. Ein Buch }ber den Blick auf die
+OL,16, Sowjetunion und auf das heutige
+OL,17, Russland.
+OL,19, Und eine autobiografische Auseinander-
+OL,20, setzung des Autors mit seinen
+OL,21, Erinnerungen. Die schwanken zwischen
+OL,22, Liebe und Irritation.
+OL,23,A]G555 <-                       -> 563
+OL,24,KJ
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@oDIRqr
+FL,6FF,6FF,6FF,6FF,7FF,6FF
+PN,56207
 SC,0005
 PS,8240
 CT,8,T
@@ -126,7 +179,34 @@ OL,23,A]G555 <-                       -> 563
 OL,24,KJ
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 FL,6FF,6FF,6FF,6FF,7FF,6FF
-PN,56206
+PN,56208
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 6/7
+OL,2,Q5]G                 SWR-Bestenliste
+OL,3,KJ
+OL,4,CDEZEMBER 2026                   Punkte
+OL,6, F7. Ihr l|scht das Feuer mit Benzin.
+OL,7, F   ]ber Verbot, Ausb}rgerung und
+OL,8, F   Mauerfall                       21
+OL,9,     Wolf Biermann
+OL,10,     Tageb}cher. Penguin Verlag,
+OL,11,     416 Seiten, 32 Euro
+OL,13, Wolf Biermann war 16 Jahre alt, als er
+OL,14, begann, Tagebuch zu schreiben. Mehr als
+OL,15, 200 B}cher sind es bis heute geworden.
+OL,16, Der Historiker Ilko-Sascha Kowalczyk
+OL,17, hat eine Auswahl zusammengestellt, mit
+OL,18, Schwerpunkten auf markanten histori-
+OL,19, schen Ereignissen. Man muss kein
+OL,20, Biermann-Fan sein, um das interessant
+OL,21, zu finden.
+OL,23,A]G555 <-                       -> 563
+OL,24,KJ
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+FL,6FF,6FF,6FF,6FF,7FF,6FF
+PN,56209
 SC,0006
 PS,8240
 CT,8,T
@@ -153,7 +233,7 @@ OL,24,KJ
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@oDIRqr
 FL,6FF,6FF,6FF,6FF,7FF,6FF
-PN,56207
+PN,56210
 SC,0007
 PS,8240
 CT,8,T
@@ -180,7 +260,7 @@ OL,23,A]G555 <-                       -> 563
 OL,24,KJ
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 FL,6FF,6FF,6FF,6FF,7FF,6FF
-PN,56208
+PN,56211
 SC,0008
 PS,8240
 CT,8,T
@@ -207,7 +287,7 @@ OL,23,A]G555 <-                       -> 563
 OL,24,KJ
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 FL,6FF,6FF,6FF,6FF,7FF,6FF
-PN,56209
+PN,56212
 SC,0009
 PS,8240
 CT,8,T
@@ -232,7 +312,7 @@ OL,23,A]G555 <-                       -> 563
 OL,24,KJ
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 FL,6FF,6FF,6FF,6FF,7FF,6FF
-PN,56210
+PN,56213
 SC,0010
 PS,8240
 CT,8,T

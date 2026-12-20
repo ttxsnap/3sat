@@ -6,21 +6,17 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachtGTiefstwerte von -2 bis +8
-OL,6,GGrad. Vorarlberg bis K{rnten allm{h-
-OL,7,Glich Regen, ab 1400 bis 1900m Schnee-
-OL,8,Gfall.
-OL,10,FMorgenGim Bergland und im Osten teils
-OL,11,Gkr{ftiger, f|hniger S-Wind. Dazu von
-OL,12,GVorarlberg }ber K{rnten bis in die
-OL,13,Gwestliche Steiermark teils kr{ftiger
-OL,14,GRegen, ab 1400 bis 1900m Schneefall.
-OL,15,GIm Norden und allm{hlich im Westen
-OL,16,Gauch ein wenig Sonne. H|chstwerte: 4
-OL,17,Gbis 12 Grad, bei F|hn und ganz im
-OL,18,GOsten bis 16. In 2000m -1 bis +5
-OL,19,GGrad.
-OL,22,F                             ORF 16:00h
+OL,5,FHeuteGim Bergland und im Osten teils
+OL,6,Gkr{ftiger, f|hniger S-Wind. Dazu von
+OL,7,GVorarlberg }ber K{rnten bis in die
+OL,8,Gwestliche Steiermark teils kr{ftiger
+OL,9,GRegen, ab 1400 bis 1900m Schneefall.
+OL,10,GIm Norden und allm{hlich im Westen
+OL,11,Gauch ein wenig Sonne. H|chstwerte: 4
+OL,12,Gbis 12 Grad, bei F|hn und ganz im
+OL,13,GOsten bis 16. In 2000m -1 bis +5
+OL,14,GGrad.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -44,7 +40,8 @@ OL,16,Gsonnig, streckenweise aber nebelig
 OL,17,Gtr}b. S}dlich des Alpenhauptkamms
 OL,18,G}berwiegend bew|lkt, eventuell kurze
 OL,19,GSchauer. H|chstwerte: 1 bis 9 Grad.
-OL,20,F                             ORF 16:00h
+OL,20,GMeist schwacher Wind.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -54,20 +51,19 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,GMeist schwacher Wind.
-OL,7,FMi:GVon Vorarlberg bis ins westliche
-OL,8,GNieder|sterreich einiges an Wolken,
-OL,9,Goder Nebel und vereinzelt etwas
-OL,10,GRegen, oberhalb von etwa 600m H|he
-OL,11,GSchneefall. Im S}den zeitweise
-OL,12,Gsonnig. H|chstens -1 bis +7 Grad.
-OL,14,FDo, Heiliger Abend:GWeitgehend tro-
-OL,15,Gcken, von Nordwesten her einige
-OL,16,GWolken, dazwischen aber auch die eine
-OL,17,Goder andere Sonnenstunde. Lebhafter
-OL,18,GW-Wind. H|chstwerte: 1 bis 9 Grad.
-OL,20,FWeihnachtsfeiertage:GAus heutiger
-OL,21,GSicht mild und unbest{ndig.
-OL,22,F                             ORF 16:00h
+OL,5,FMi:GVon Vorarlberg bis ins westliche
+OL,6,GNieder|sterreich einiges an Wolken,
+OL,7,Goder Nebel und vereinzelt etwas
+OL,8,GRegen, oberhalb von etwa 600m H|he
+OL,9,GSchneefall. Im S}den zeitweise
+OL,10,Gsonnig. H|chstens -1 bis +7 Grad.
+OL,12,FDo, Heiliger Abend:GWeitgehend tro-
+OL,13,Gcken, von Nordwesten her einige
+OL,14,GWolken, dazwischen aber auch die eine
+OL,15,Goder andere Sonnenstunde. Lebhafter
+OL,16,GW-Wind. H|chstwerte: 1 bis 9 Grad.
+OL,18,FWeihnachtsfeiertage:GAus heutiger
+OL,19,GSicht mild und unbest{ndig.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

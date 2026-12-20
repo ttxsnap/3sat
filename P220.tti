@@ -1,7 +1,58 @@
 DE,3sat HD
-PN,22000
+PN,22001
 SC,0000
 PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
+OL,3,KJ
+OL,4,FLiverpool zur}ck in der Spur
+OL,6, Florian Wirtz und der FC Liverpool
+OL,7, haben nach zwei sieglosen Spielen in
+OL,8, der Premier League wieder gewonnen. Die
+OL,9, Reds siegten 2:1 gegen Tottenham
+OL,10, Hotspur. Matchwinner war Cody Gakpo mit
+OL,11, zwei Treffern.
+OL,13, Der Ex-Union-Berlin-Profi Ilyas Ansah
+OL,14, hat sein erstes Tor in der Premier Lea-
+OL,15, gue erzielt - bei der 1:2-Niederlage
+OL,16, seines Klubs Hull City gegen Manchester
+OL,17, City. Keeper Gianluigi Donnarumma hatte
+OL,18, ihm den Ball f}r den Anschlusstreffer
+OL,19, direkt vor die F}~e gespielt (88.).
+OL,20, Manchester war durch Erling Haaland in
+OL,21, F}hrung gegangen (42./77.).F>> 522
+OL,22,KJ
+OL,23,A]G200 <-                       -> 221
+PN,22002
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
+OL,3,KJ
+OL,4,FLiverpool zur}ck in der Spur
+OL,6, Florian Wirtz und der FC Liverpool
+OL,7, haben nach zwei sieglosen Spielen in
+OL,8, der Premier League wieder gewonnen. Die
+OL,9, Reds siegten 2:1 gegen Tottenham
+OL,10, Hotspur. Matchwinner war Cody Gakpo mit
+OL,11, zwei Treffern.
+OL,13, Der Ex-Union-Berlin-Profi Ilyas Ansah
+OL,14, hat sein erstes Tor in der Premier Lea-
+OL,15, gue erzielt - bei der 1:2-Niederlage
+OL,16, seines Klubs Hull City gegen Manchester
+OL,17, City. Keeper Gianluigi Donnarumma hatte
+OL,18, ihm den Ball f}r den Anschlusstreffer
+OL,19, direkt vor die F}~e gespielt (88.).
+OL,20, Manchester war durch Erling Haaland in
+OL,21,  F}hrung gegangen (42./77.).@       522
+OL,22,KJ
+OL,23,A]G200 <-                       -> 221
+PN,22003
+SC,0000
+PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G                   Sport:FFu~ball
 OL,3,KJ
@@ -25,5 +76,6 @@ OL,20, Manchester war durch Erling Haaland in
 OL,21,   F}hrung gegangen (42./77.).@       52
 OL,22,KJ
 OL,23,A]G200 <-                       -> 221
+OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

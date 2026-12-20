@@ -4,7 +4,7 @@ SC,0000
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Sport:FEiskunstlauf
+OL,2,Q5]G                     Sport:FDarts
 OL,3,KJ
 OL,4,FWM: Spiele der Deutschen
 OL,6,F1.Runde
@@ -31,7 +31,7 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport      D 1/2
-OL,2,Q5]G              Sport:FEiskunstlauf
+OL,2,Q5]G                     Sport:FDarts
 OL,3,KJ
 OL,4,FWM: Spiele der Deutschen
 OL,6,F1.Runde
@@ -56,7 +56,7 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G              Sport:FEiskunstlauf
+OL,2,Q5]G                     Sport:FDarts
 OL,3,KJ
 OL,4,FWM: Spiele der Deutschen
 OL,6,F2.Runde

@@ -6,21 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FSaison 2026/2027: 16.Spieltag
-OL,6,FDienstag, 12.Januar           18.30 Uhr
-OL,7, RB Leipzig - VfB Stuttgart .. -:- (-:-)
-OL,8,                              F20.30 Uhr
-OL,9, FC Augsburg - M|nchengladbach -:- (-:-)
-OL,10, Mainz 05 - TSG Hoffenheim ... -:- (-:-)
-OL,11, 1.FC K|ln - Borussia Dortmund -:- (-:-)
-OL,13,FMittwoch, 13.Januar           18.30 Uhr
-OL,14, SV Elversberg - E.Frankfurt . -:- (-:-)
-OL,15,                              F20.30 Uhr
-OL,16, B.M}nchen - Bayer Leverkusen  -:- (-:-)
-OL,17, SC Freiburg - Hamburger SV .. -:- (-:-)
-OL,18, Union Berlin - SC Paderborn . -:- (-:-)
-OL,20,FDonnerstag, 14.Januar         20.30 Uhr
-OL,21, FC Schalke 04 - Werder Bremen -:- (-:-)
+OL,4,FSaison 2026/2027: 18.Spieltag
+OL,6,FFreitag, 22.Januar            20.30 Uhr
+OL,7, Werder Bremen - SC Freiburg . -:- (-:-)
+OL,8,FSamstag, 23.Januar            15.30 Uhr
+OL,9, VfB Stuttgart - Bay.M}nchen . -:- (-:-)
+OL,10, M|nchengladbach - RB Leipzig  -:- (-:-)
+OL,11, FC Schalke 04 - FC Augsburg . -:- (-:-)
+OL,12, SC Paderborn - 1.FSV Mainz .. -:- (-:-)
+OL,13,                              F18.30 Uhr
+OL,14, Hamburger SV - Bor.Dortmund . -:- (-:-)
+OL,15,FSonntag, 24.Januar            15.30 Uhr
+OL,16, E.Frankfurt - Union Berlin .. -:- (-:-)
+OL,17,                              F17.30 Uhr
+OL,18, B.Leverkusen - SV Elversberg  -:- (-:-)
+OL,19,                              F19.30 Uhr
+OL,20, TSG Hoffenheim - 1.FC K|ln .. -:- (-:-)
 OL,22,KJ
 OL,23,A]G200 <-            FB Schweiz -> 275
 FL,5FF,5FF,5FF,5FF,5FF,5FF
@@ -31,21 +32,21 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 1/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FSaison 2026/2027: 16.Spieltag
-OL,6,FDienstag, 12.Januar           18.30 Uhr
-OL,7, RB Leipzig - VfB Stuttgart .. -:- (-:-)
-OL,8,                              F20.30 Uhr
-OL,9, FC Augsburg - M|nchengladbach -:- (-:-)
-OL,10, Mainz 05 - TSG Hoffenheim ... -:- (-:-)
-OL,11, 1.FC K|ln - Borussia Dortmund -:- (-:-)
-OL,13,FMittwoch, 13.Januar           18.30 Uhr
-OL,14, SV Elversberg - E.Frankfurt . -:- (-:-)
-OL,15,                              F20.30 Uhr
-OL,16, B.M}nchen - Bayer Leverkusen  -:- (-:-)
-OL,17, SC Freiburg - Hamburger SV .. -:- (-:-)
-OL,18, Union Berlin - SC Paderborn . -:- (-:-)
-OL,20,FDonnerstag, 14.Januar         20.30 Uhr
-OL,21, FC Schalke 04 - Werder Bremen -:- (-:-)
+OL,4,FSaison 2026/2027: 15.Spieltag
+OL,6,FFreitag, 08.Januar            20.30 Uhr
+OL,7, Bor.Dortmund - FSV Mainz 05 . -:- (-:-)
+OL,9,FSamstag, 09.Januar            15.30 Uhr
+OL,10, VfB Stuttgart - FC Augsburg . -:- (-:-)
+OL,11, Hoffenheim - SV Elversberg .. -:- (-:-)
+OL,12, Ein.Frankfurt - FC Schalke 04 -:- (-:-)
+OL,13, 1.FC K|ln - SC Freiburg ..... -:- (-:-)
+OL,14, SC Paderborn - RB Leipzig ... -:- (-:-)
+OL,15,                              F18.30 Uhr
+OL,16, B.M'gladbach - Bay.M}nchen .. -:- (-:-)
+OL,18,FSonntag, 10.Januar            15.30 Uhr
+OL,19, Werder Bremen - Union Berlin  -:- (-:-)
+OL,20,                              F17.30 Uhr
+OL,21, Hamburger SV - B.Leverkusen . -:- (-:-)
 OL,22,KJ
 OL,23,A]G200 <-            FB Schweiz -> 275
 PN,27403
@@ -79,21 +80,21 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 2/3
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FSaison 2026/2027: 17.Spieltag
-OL,6,FFreitag, 15.Januar            20.30 Uhr
-OL,7, VfB Stuttgart - FSV Mainz 05  -:- (-:-)
-OL,9,FSamstag, 16.Januar            15.30 Uhr
-OL,10, Bor.Dortmund - SC Freiburg .. -:- (-:-)
-OL,11, TSG Hoffenheim - RB Leipzig . -:- (-:-)
-OL,12, M|nchengladbach - FC U.Berlin -:- (-:-)
-OL,13, Hamburger SV - FC Augsburg .. -:- (-:-)
-OL,14, SC Paderborn - 1.FC K|ln .... -:- (-:-)
-OL,15,                              F18.30 Uhr
-OL,16, E.Frankfurt - Bayern M}nchen  -:- (-:-)
-OL,18,FSonntag, 17.Januar            15.30 Uhr
-OL,19, Werder Bremen - SV Elversberg -:- (-:-)
-OL,20,                              F17.30 Uhr
-OL,21, Bayer Leverkusen - Schalke 04 -:- (-:-)
+OL,4,FSaison 2026/2027: 16.Spieltag
+OL,6,FDienstag, 12.Januar           18.30 Uhr
+OL,7, RB Leipzig - VfB Stuttgart .. -:- (-:-)
+OL,8,                              F20.30 Uhr
+OL,9, FC Augsburg - M|nchengladbach -:- (-:-)
+OL,10, Mainz 05 - TSG Hoffenheim ... -:- (-:-)
+OL,11, 1.FC K|ln - Borussia Dortmund -:- (-:-)
+OL,13,FMittwoch, 13.Januar           18.30 Uhr
+OL,14, SV Elversberg - E.Frankfurt . -:- (-:-)
+OL,15,                              F20.30 Uhr
+OL,16, B.M}nchen - Bayer Leverkusen  -:- (-:-)
+OL,17, SC Freiburg - Hamburger SV .. -:- (-:-)
+OL,18, Union Berlin - SC Paderborn . -:- (-:-)
+OL,20,FDonnerstag, 14.Januar         20.30 Uhr
+OL,21, FC Schalke 04 - Werder Bremen -:- (-:-)
 OL,22,KJ
 OL,23,A]G200 <-            FB Schweiz -> 275
 PN,27405
@@ -127,24 +128,50 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 2/2
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FSaison 2026/2027: 17.Spieltag
-OL,6,FFreitag, 15.Januar            20.30 Uhr
-OL,7, VfB Stuttgart - FSV Mainz 05  -:- (-:-)
-OL,9,FSamstag, 16.Januar            15.30 Uhr
-OL,10, Bor.Dortmund - SC Freiburg .. -:- (-:-)
-OL,11, TSG Hoffenheim - RB Leipzig . -:- (-:-)
-OL,12, M|nchengladbach - FC U.Berlin -:- (-:-)
-OL,13, Hamburger SV - FC Augsburg .. -:- (-:-)
-OL,14, SC Paderborn - 1.FC K|ln .... -:- (-:-)
-OL,15,                              F18.30 Uhr
-OL,16, E.Frankfurt - Bayern M}nchen  -:- (-:-)
-OL,18,FSonntag, 17.Januar            15.30 Uhr
-OL,19, Werder Bremen - SV Elversberg -:- (-:-)
-OL,20,                              F17.30 Uhr
-OL,21, Bayer Leverkusen - Schalke 04 -:- (-:-)
+OL,4,FSaison 2026/2027: 18.Spieltag
+OL,6,FFreitag, 22.Januar            20.30 Uhr
+OL,7, Werder Bremen - SC Freiburg . -:- (-:-)
+OL,8,FSamstag, 23.Januar            15.30 Uhr
+OL,9, VfB Stuttgart - Bay.M}nchen . -:- (-:-)
+OL,10, M|nchengladbach - RB Leipzig  -:- (-:-)
+OL,11, FC Schalke 04 - FC Augsburg . -:- (-:-)
+OL,12, SC Paderborn - 1.FSV Mainz .. -:- (-:-)
+OL,13,                              F18.30 Uhr
+OL,14, Hamburger SV - Bor.Dortmund . -:- (-:-)
+OL,15,FSonntag, 24.Januar            15.30 Uhr
+OL,16, E.Frankfurt - Union Berlin .. -:- (-:-)
+OL,17,                              F17.30 Uhr
+OL,18, B.Leverkusen - SV Elversberg  -:- (-:-)
+OL,19,                              F19.30 Uhr
+OL,20, TSG Hoffenheim - 1.FC K|ln .. -:- (-:-)
 OL,22,KJ
 OL,23,A]G200 <-            FB Schweiz -> 275
 PN,27407
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/3
+OL,2,Q5]G              Fu~ball:FBundesliga
+OL,3,KJ
+OL,4,FSaison 2026/2027: 18.Spieltag
+OL,6,FFreitag, 22.Januar            20.30 Uhr
+OL,7, Werder Bremen - SC Freiburg . -:- (-:-)
+OL,8,FSamstag, 23.Januar            15.30 Uhr
+OL,9, VfB Stuttgart - Bay.M}nchen . -:- (-:-)
+OL,10, M|nchengladbach - RB Leipzig  -:- (-:-)
+OL,11, FC Schalke 04 - FC Augsburg . -:- (-:-)
+OL,12, SC Paderborn - 1.FSV Mainz .. -:- (-:-)
+OL,13,                              F18.30 Uhr
+OL,14, Hamburger SV - Bor.Dortmund . -:- (-:-)
+OL,15,FSonntag, 24.Januar            15.30 Uhr
+OL,16, E.Frankfurt - Union Berlin .. -:- (-:-)
+OL,17,                              F17.30 Uhr
+OL,18, B.Leverkusen - SV Elversberg  -:- (-:-)
+OL,19,                              F19.30 Uhr
+OL,20, TSG Hoffenheim - 1.FC K|ln .. -:- (-:-)
+OL,22,KJ
+OL,23,A]G200 <-            FB Schweiz -> 275
+PN,27408
 SC,0003
 PS,8240
 CT,8,T
@@ -168,7 +195,7 @@ OL,20,                              F17.30 Uhr
 OL,21, Bayer Leverkusen - Schalke 04 -:- (-:-)
 OL,22,KJ
 OL,23,A]G200 <-            FB Schweiz -> 275
-PN,27408
+PN,27409
 SC,0004
 PS,8240
 CT,8,T

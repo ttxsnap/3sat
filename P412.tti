@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 23:00h
+OL,3,                           Stand: 05:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GMayrhofen (TIR 643m) ..........  12,8`C
-OL,7,GBad Radkersburg (STM 207m) ....  11,5`C
-OL,8,GInnsbruck Flugplatz (TIR 598m).  11,3`C
-OL,9,GMattersburg (BGL 287m) ........  11,3`C
-OL,10,GUnterach/Attersee (OOE 470m) ..  11,2`C
-OL,11,GInnsbruck (Automat) (TIR 584m).  11,2`C
-OL,12,GPottschach (NOE 415m) .........  11,2`C
+OL,6,GMayrhofen (TIR 643m) ..........  14,5`C
+OL,7,GWaidhofen an der Y. (NOE 378m).  13,7`C
+OL,8,GMicheldorf Ober|st. (OOE 458m).  13,6`C
+OL,9,GMattersburg (BGL 287m) ........  13,3`C
+OL,10,GAbtenau (SBG 711m) ............  13,3`C
+OL,11,GWiener Neustadt/Fl. (NOE 288m).  13,3`C
+OL,12,GHornstein (BGL 312m) ..........  13,1`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GLiebenau-Gugu (OOE 845m) ......  -5,8`C
-OL,16,GSchwarzau im Freiw. (NOE 788m).  -5,3`C
-OL,17,GK|ssen (TIR 589m) .............  -3,4`C
-OL,18,GRadstadt (SBG 836m) ...........  -3,3`C
-OL,19,GAigen/Ennstal (STM 648m) ......  -2,8`C
-OL,20,GKirchdorf (TIR 637m) ..........  -2,8`C
-OL,21,GSalzburg Flughafen (SBG 430m) .  -2,7`C
+OL,15,GLiebenau-Gugu (OOE 845m) ......  -6,9`C
+OL,16,GK|ssen (TIR 589m) .............  -4,6`C
+OL,17,GKirchdorf (TIR 637m) ..........  -4,5`C
+OL,18,GOstermiething (OOE 412m) ......  -3,9`C
+OL,19,GSchwarzau im Freiw. (NOE 788m).  -3,1`C
+OL,20,GSeefeld (TIR 1182m) ...........  -2,9`C
+OL,21,GFreistadt (OOE 535m) ..........  -2,7`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
