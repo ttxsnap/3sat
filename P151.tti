@@ -3,13 +3,38 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/9
+OL,1,Q5]G               ]ANachrichtenD 1/7
+OL,2,Q5]G                 Schweiz
+OL,3,CGrosse Lawinengefahr in der S}dschweiz
+OL,4,FNach starken Schneef{llen ist die Lawi-
+OL,5,Fnengefahr im S}den der Schweiz ange-
+OL,6,Fstiegen. Im n|rdlichen und mittleren
+OL,7,FTessin sowie in Teilen Graub}ndens gilt
+OL,8,FSonntag die zweith|chste Warnstufe
+OL,9,F"gross".
+OL,11,GDas teilte der Lawinenwarndienst des
+OL,12,GSLF in Davos mit. In Graub}nden sind
+OL,13,Gdas Misox, die Region Bivio und der
+OL,14,Gzentrale und |stliche Alpenhauptkamm
+OL,15,Gvom Avers bis ins s}dliche Puschlav be-
+OL,16,Gtroffen. In diesen Gebieten k|nnen La-
+OL,17,Gwinen auch spontan abgehen.
+OL,19,FZudem k|nnen sie bereits durch einzelne
+OL,20,FWintersportler ausgel|st werden. Im }b-
+OL,21,Frigen Alpenraum herrscht verbreitet er-
+OL,22,Fhebliche Lawinengefahr. Das entspricht
+OL,23,Fder dritten von f}nf Gefahrenstufen.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/7
 OL,2,Q5]G                 Schweiz
 OL,3,CAmaudruz kritisiert SVP-Parteif}hrung
 OL,4,FDie Genfer SVP-Nationalr{tin Celine
 OL,5,FAmaudruz hat sich erstmals zur Bundes-
 OL,6,Fratswahl ge{ussert.
-OL,8,GIm Interview mit der SonntagsZeitung
+OL,8,GIm Interview mit der "SonntagsZeitung"
 OL,9,Gsagt sie, es sei bedauerlich, dass
 OL,10,Gnicht alle Kandidaturen mit derselben
 OL,11,GLoyalit{t behandelt worden seien. Ziel
@@ -17,18 +42,18 @@ OL,12,Gder Parteif}hrung sei es gewesen, Tho-
 OL,13,Gmas Aeschi zu einer Wahl zu verhelfen
 OL,14,Gund jede Kandidatur zu verhindern, die
 OL,15,Gihm im Weg stehen k|nnte, so Amaudruz.
-OL,16,GZur m|glichen Sprengkandiatur sagte
-OL,17,Gsie, dass sich dazu verpflichtet habe,
-OL,18,Geine wilde Wahl nicht anzunehmen.
+OL,16,GZur m|glichen Sprengkandidatur sagte
+OL,17,Gsie, dass sie sich dazu verpflichtet
+OL,18,Ghabe, eine wilde Wahl nicht anzunehmen.
 OL,20,FAuf dem Ticket standen zuerst Thomas
 OL,21,FAeschi und Michael Graber. Gew{hlt wur-
 OL,22,Fde nach Grabers Verzicht letztlich der
 OL,23,Fnachnominierte Marco Chiesa.
-PN,15102
-SC,0002
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/9
+OL,1,Q5]G               ]ANachrichtenD 3/7
 OL,2,Q5]G                 Schweiz
 OL,3,CBetrieb am Spital Wetzikon geht weiter
 OL,4,FDer Betrieb des Spitals Wetzikon/ZH
@@ -48,11 +73,11 @@ OL,19,FOb die beiden Unternehmen das Spital
 OL,20,Fdefinitiv }bernehmen k|nnen, sollen die
 OL,21,FGl{ubigerinnen und Gl{ubiger im n{chs-
 OL,22,Ften Jahr entscheiden.               C>>
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/9
+OL,1,Q5]G               ]ANachrichtenD 4/7
 OL,2,Q5]G                 Schweiz
 OL,3,CMillionen-Schulden waren Ursache
 OL,4,BDas Spital Wetzikon steckt seit Jahren
@@ -73,11 +98,11 @@ OL,20,BMedical Network. Insgesamt warten 647
 OL,21,BGl{ubiger auf ihr Geld. Das Spital ver-
 OL,22,Bf}gt }ber rund 150 Betten und 900 Ange-
 OL,23,Bstellte.
-PN,15104
-SC,0004
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/9
+OL,1,Q5]G               ]ANachrichtenD 5/7
 OL,2,Q5]G                 Schweiz
 OL,3,CMartin Pfister: "Blockade geht nicht"
 OL,4,FEine h|here Mehrwertsteuer zugunsten
@@ -98,11 +123,11 @@ OL,20,Fgangene Wintersession von einer "Blo-
 OL,21,Fckade, die f}r unser Land nicht geht".
 OL,22,FEr sei aber }berzeugt, dass es m|glich
 OL,23,Fsei, eine L|sung zu finden.         C>>
-PN,15105
-SC,0005
+PN,15106
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/9
+OL,1,Q5]G               ]ANachrichtenD 6/7
 OL,2,Q5]G                 Schweiz
 OL,3,CPfister: "Merz ist kein Kriegstreiber"
 OL,4,FVerteidigungsminister Martin Pfister
@@ -123,92 +148,19 @@ OL,20,FDeutschland unterst}tze die Ukraine bei
 OL,21,Fder Abwehr eines brutalen, r}cksichts-
 OL,22,Flosen Angriffskriegs durch Russland.
 OL,23,FDas sei kein Z}ndeln, so Pfister.
-PN,15106
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/9
-OL,2,Q5]G                 Schweiz
-OL,3,CBudliger: Bundesanwaltschaft im Spiel
-OL,4,FF}r die Chefin des Staatssekretariats
-OL,5,Ff}r Wirtschaft Seco, Helene Budliger
-OL,6,FArtieda, k|nnte das Vorgehen im Zoll-
-OL,7,Fstreit mit den USA rechtliche Folgen
-OL,8,Fhaben. Der Bundesrat hat Kontakt mit
-OL,9,Fder Bundesanwaltschaft aufgenommen.
-OL,11,GDie Sprecherin des Bundesrats hat dies
-OL,12,Ggegen}ber der Zeitung "Schweiz am Wo-
-OL,13,Gchenende" best{tigt. Zuvor hatte die
-OL,14,GGesch{ftspr}fungskommission des St{nde-
-OL,15,Grats der Seco-Chefin unter anderem vor-
-OL,16,Ggeworfen, sie habe bei den Zollverhand-
-OL,17,Glungen mit den USA vertrauliche Doku-
-OL,18,Gmente und Informationen an verschiedene
-OL,19,GWirtschaftsvertreter weitergegeben.
-OL,21,FSeco-Chefin Helene Budliger Artieda
-OL,22,Fhatte vor drei Monaten ihren R}cktritt
-OL,23,Fauf Ende M{rz angek}ndigt.
 PN,15107
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/9
+OL,1,Q5]G               ]ANachrichtenD 7/7
 OL,2,Q5]G                 Schweiz
-OL,3,CCyberangriff auf Universit{t Basel
-OL,4,FBei einem Cyberangriff auf die Univer-
-OL,5,Fsit{t Basel sind rund 54'000 Personen-
-OL,6,Fdatens{tze gestohlen worden. Das hat
-OL,7,Fdie Universit{t mitgeteilt.
-OL,9,GDer Cyberangriff sei am Donnerstag kurz
-OL,10,Gvor Mitternacht entdeckt worden. Be-
-OL,11,Gtroffen sei ein Forschungsportal. Unter
-OL,12,Gden Personendatens{tzen seien auch pri-
-OL,13,Gvate Telefonnummern und E-Mail-Adres-
-OL,14,Gsen.
-OL,16,FDas betroffene Portal sei sofort ge-
-OL,17,Fsperrt und eine Untersuchung eingelei-
-OL,18,Ftet worden, so die Universit{t Basel.
-OL,19,FWer hinter dem Angriff steht, ist nicht
-OL,20,Fklar. Ausserdem ist unklar, ob die ent-
-OL,21,Fwendeten Daten bereits ver|ffentlicht
-OL,22,Fworden sind.
-PN,15108
-SC,0008
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 8/9
-OL,2,Q5]G                 Schweiz
-OL,3,C22-J{hriger stirbt bei Arbeitsunfall
-OL,4,FBei einem Unfall auf einer Baustelle in
-OL,5,FGossau/SG ist ein 22-j{hriger Lastwa-
-OL,6,Fgenfahrer ums Leben gekommen.
-OL,8,GDer junge Mann sei auf eine Baustelle
-OL,9,Ggefahren und habe sich an den Rand
-OL,10,Geiner Baugrube hinter seinen Lastwagen
-OL,11,Gbegeben, schreibt die St. Galler Kan-
-OL,12,Gtonspolizei. Dort sei er zwischen dem
-OL,13,GHeck eines Baggers und dem Lastwagen
-OL,14,Geingeklemmt worden. Arbeitskollegen und
-OL,15,GRettungskr{fte h{tten versucht, den
-OL,16,GMann wiederzubeleben. Er sei aber noch
-OL,17,Gauf der Baustelle verstorben.
-OL,19,FWie es zum Unfall gekommen ist, ist
-OL,20,Fnoch nicht gekl{rt. Polizei und Staats-
-OL,21,Fanwaltschaft haben die Ermittlungen
-OL,22,Fdazu aufgenommen.
-PN,15109
-SC,0009
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 9/9
-OL,2,Q5]G                 Schweiz
-OL,3,CLastwagenbrand auf der Autobahn A1
-OL,4,FWeil ein Lastwagen in Brand geraten
-OL,5,Fist, war die Autobahn A1 zwischen Aven-
-OL,6,Fches und Payerne in der Neuenburgersee-
-OL,7,FRegion am Samstag zeitweise in beide
-OL,8,FRichtungen gesperrt. Bei dem Unfall sei
-OL,9,Fniemand verletzt worden, sagt die Poli-
-OL,10,Fzei. Das Feuer konnte gel|scht werden.
-OL,11,FBis beide Fahrbahnen wieder befahrbar
-OL,12,Fwaren, dauerte es mehrere Stunden.
+OL,3,CReisende ohne Billet kosten 200 Mio.
+OL,4,FReisende ohne g}ltiges Billet kosten
+OL,5,Fdie Schweizer \V-Branche j{hrlich rund
+OL,6,F200 Millionen Franken. Das sagt SBB-
+OL,7,FChef Vincent Ducrot im "SonntagsBlick".
+OL,8,FDie Ausf{lle entspr{chen rund 8 Prozent
+OL,9,Fder Einnahmen aus den Billetverk{ufen.
+OL,10,FDie SBB pr}fe deshalb neue M|glichkei-
+OL,11,Ften zur Kontrolle. Denkbar seien k}nf-
+OL,12,Ftig auch digitale Billetkontrollen

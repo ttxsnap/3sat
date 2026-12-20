@@ -5,24 +5,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CGrosswetterlageG
-OL,6,CS}dstaulage h{lt anG
-OL,7,GAuf der Vorderseite eines Tiefs, mit
-OL,8,GZentrum }ber der Bretagne, liegen wir
-OL,9,Gin einer s}dwestlichen H|henstr|mung.
-OL,10,GIn den Alpen l{sst der F|hn auf Sonntag
-OL,11,Gnach. Schubweise erreicht uns Feuchte,
-OL,12,Gwelche sich vor allem im S}den staut.
-OL,13,GSpeziell in der Nacht auf Sonntag kommt
-OL,14,Geine gr|ssere Neuschneeladung am
-OL,15,GAlpens}dhang zusammen. Ab Montag dreht
-OL,16,Gder Wind allm{hlich auf Nordwest.
-OL,17,CTops und Flops morgenG
+OL,6,CS}dstaulageG
+OL,7,GBis am Dienstag ist das Wetter in der
+OL,8,GSchweiz Tiefdruckbestimmt und es kann
+OL,9,Gzeitweise Niederschlag geben. Heute
+OL,10,Gstaut sich noch viel Feuchtigkeit auf
+OL,11,Gder Alpens}dseite, morgen trocknet dort
+OL,12,Gdie Luft ab, weil der Wind auf Nord
+OL,13,Gdreht. Am Dienstag bringt ein Tief aus
+OL,14,GWesten vor allem in den Westschweiz
+OL,15,GRegen.
+OL,17,CTops und Flops heuteG
 OL,18,GAm w{rmsten: Basel, 10 Grad
-OL,19,GAm meisten Sonne: Alpstein
+OL,19,GAm meisten Sonne: Genfersee
 OL,20,GAm meisten Niederschlag: Tessin
-OL,22,FJan Eitel, SRF MeteoG
+OL,22,FRoman Brogli, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40602
@@ -31,25 +30,18 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis SonntagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GAm Abend und in der Nacht kommt aus
-OL,8,GWesten teils kr{ftiger Niederschlag
-OL,9,Gauf. Schneefallgrenze von 1500 gegen
-OL,10,G1000 m sinkend. Tiefstwerte 2 bis 5
-OL,11,GGrad.
-OL,12,GAm Sonntag, 4. Advent, geht es
-OL,13,Gwechselnd bew|lkt weiter, allerdings
-OL,14,Ggibt es tags}ber auch teils l{ngere
-OL,15,Gsonnige Abschnitte. Am Vormittag ist es
-OL,16,Geher im Osten nass, am Nachmittag kommt
-OL,17,Gdann wieder vermehrt Regen aus Westen
-OL,18,Gauf. Dazwischen bleibt es l{nger
-OL,19,Gtrocken. H|chstwerte 6 bis 9 Grad.
-OL,20,GSchwacher, auf den Jurah|hen m{ssiger
-OL,21,GS}dwestwind.
-OL,22,FJan Eitel, SRF MeteoG
+OL,7,GHeute ist es im Osten bew|lkt. Im
+OL,8,GWesten, etwa bis in die Regionen
+OL,9,GSolothurn und Basel, gibt es zeitweise
+OL,10,GSonnenschein. Gebietsweise regnet es,
+OL,11,Gvor allem in den |stlichen
+OL,12,GLandesteilen. Schneefallgrenze um 1100
+OL,13,Gm. H|chstwerte 6 bis 9 Grad. Schwacher,
+OL,14,Gauf den Jurah|hen m{ssiger S}dwestwind.
+OL,22,FRoman Brogli, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40603
@@ -58,25 +50,20 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis SonntagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GIn der Nacht aus Westen und S}den
-OL,8,Gverbreitet aufkommender Regen oder
-OL,9,GSchnee. Schneefallgrenze 1000 bis 1600
-OL,10,Gm. Tiefstwerte 1 bis 5 Grad.
-OL,11,GAm Sonntag, 4. Advent, ist es tags}ber
-OL,12,Gwechselnd bew|lkt mit sonnigen
-OL,13,GAbschnitten in den inneren Alpen.
-OL,14,GSpeziell in Graub}nden zeigt sich die
-OL,15,GSonne am Nachmittag f}r l{ngere Zeit.
-OL,16,GKaum noch Niederschlag, am Morgen eher
-OL,17,Gim Osten und im Laufe des Nachmittags
-OL,18,Gwieder mehr Regen oder Schnee aus
-OL,19,GWesten. Schneefallgrenze um 1300 m.
-OL,20,GH|chstwerte um 8 Grad, auf 2000 m 0
-OL,21,GGrad. Nachlassender S}dwind.
-OL,22,FJan Eitel, SRF MeteoG
+OL,7,GHeute bleibt es etwa von der
+OL,8,GZentralschweiz aus ostw{rts oft
+OL,9,Gbew|lkt. Im Wallis, Berner Oberland
+OL,10,Gsowie weiter im Westen zeigt sich teils
+OL,11,Gdie Sonne. Gebietsweise f{llt
+OL,12,GNiederschlag, in Graub}nden oft, weiter
+OL,13,Gin Richtung Westen immer seltener.
+OL,14,GSchneefallgrenze 1000 bis 1500 m.
+OL,15,GH|chstwerte um 7 Grad, auf 2000 m -1
+OL,16,GGrad. Nachlassender F|hn.
+OL,22,FRoman Brogli, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40604
@@ -85,21 +72,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Dienstag, 22. DezemberG
 OL,6,CAlpennordseite und WallisG
 OL,7,GAm Montag ist es wechselnd bis stark
 OL,8,Gbew|lkt und stellenweise kurz nass.
 OL,9,GSchneefallgrenze 800 bis 1200 m.
 OL,11,GAm Dienstag bleibt es oft bew|lkt und
-OL,12,Gvor allem im Westen f{llt Regen oder ab
-OL,13,Getwa 800 m Schnee. Sonnige Abschnitte
-OL,14,Ggibt es besonders im Osten und in
-OL,15,GGraub}nden zeigt sich die Sonne teils
-OL,16,Gl{nger.
-OL,18,GH|chstwerte an beiden Tagen 4 bis 8
-OL,19,GGrad, dazu zeitweise m{ssiger
-OL,20,GS}dwestwind.
-OL,22,FJan Eitel, SRF MeteoG
+OL,12,Gvor allem in der Romandie und den
+OL,13,Gangrenzenden Gebieten f{llt Regen oder
+OL,14,Gab etwa 700 m Schnee. Sonnige
+OL,15,GAbschnitte gibt es besonders im Osten
+OL,16,Gund in den Alpen, in Graub}nden zeigt
+OL,17,Gsich die Sonne teils l{nger.
+OL,19,GH|chstwerte an beiden Tagen 4 bis 8
+OL,20,GGrad, dazu zeitweise m{ssiger
+OL,21,GS}dwestwind.
+OL,22,FRoman Brogli, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

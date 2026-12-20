@@ -1,25 +1,5 @@
 DE,3sat HD
 PN,27301
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,FGesperrt am 14.Spieltag
-OL,6,FRot
-OL,7, Joshua Kimmich (M}nchen/noch 1 Spiel)
-OL,8, Ozan Kabak (Hoffenheim/noch 1 Spiel)
-OL,10,FGelb-Rot
-OL,11, Marco Friedl (SV Werder Bremen)
-OL,12, Derrick K|hn (Union Berlin)
-OL,14,FGelb
-OL,15, Felix Nmecha (Borussia Dortmund)
-OL,16, Wouter Burger (TSG Hoffenheim)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 274
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,27302
 SC,0001
 PS,8240
 CT,8,T
@@ -42,7 +22,7 @@ OL,20,         Romulo (Leipzig)
 OL,21,         Yuito Suzuki (Freiburg)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 274
-PN,27303
+PN,27302
 SC,0002
 PS,8240
 CT,8,T

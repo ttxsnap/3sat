@@ -1,31 +1,45 @@
 DE,3sat HD
-PN,32900
-SC,0000
+PN,32901
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GSamstag, 19. Dezember
-OL,3,                       EX1D107X191226Xss
-OL,4,  21:46 - 23:15 Uhr          EEVPSE2145G
-OL,5,FFHazel Brugger - Mein MixtapeCUT
-OL,6,
-OL,7, Was haben die Beach Boys, Adele und Die
-OL,8, Simpsons gemeinsam? Hazel Brugger ver-
-OL,9, r{t es und bringt mit dem WDR Funkhau-
-OL,10, sorchester ihr ganz pers|nliches Mixta-
-OL,11, pe in die K|lner Philharmonie.
-OL,12,
-OL,13,FDie Playlist der Comedienne, Slam-Poe-
-OL,14,Ftin und Moderatorin ist ein echter
-OL,15,FGute-Laune-Mix: Schnell, beatlastig und
-OL,16,Frhythmisch f}hrt sie vom Club }ber die
-OL,17,Faktuellen Charts bis zur}ck ins Jugend-
-OL,18,Fzimmer der 1990er-Jahre.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GSonntag, 20. Dezember
+OL,3,                       EX1D107X201226Xss
+OL,4,  23:15 - 00:45 Uhr          EXVPSX2315G
+OL,5,FFBeste BescherungCUT AD
+OL,6,FFFernsehfilm D/2013
+OL,8, Kurz vor Heiligabend herrscht bei Gro~-
+OL,9, familie Maillinger Adventstrubel der
+OL,10, etwas anderen Art: Es geht um eine
+OL,11, Steuerhinterziehung.
+OL,13,FAus Angst, daf}r zur Rechenschaft gezo-
+OL,14,Fgen zu werden, l{sst Schraubenfabrikant
+OL,15,Fund Familienpatriarch Karl seine Le-
+OL,16,Fbensgef{hrtin Dina, mit der er die
+OL,17,FFesttage in ihrer Heimat Moldawien h{t-
+OL,18,Fte verbringen sollen, kurzerhand am
+OL,19,FFlughafen stehen.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GSonntag, 20. Dezember
+OL,3,                       EX1D107X201226Xss
+OL,4,  23:15 - 00:45 Uhr          EXVPSX2315G
+OL,5,FFBeste BescherungCUT AD
+OL,6,FFFernsehfilm D/2013
+OL,8, Karl Maillinger ... Friedrich von Thun
+OL,9, Anna Maillinger ... Sophie von Kessel
+OL,10, Ben ............... Misel Maticevic
+OL,11, Vince Maillinger .. Marc Hosemann
+OL,12, Tom Maillinger .... Fabian Hinrichs
+OL,13, Miriam Maillinger . Anneke Schwabe
+OL,15,FRegie: Rainer Kaufmann
+OL,16,FBuch/Autor: Kathrin Richter, J}rgen
+OL,17,FSchlagenhof
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

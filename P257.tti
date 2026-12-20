@@ -1,32 +1,5 @@
 DE,3sat HD
 PN,25701
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,FB.Leverkusen - E.Frankfurt .. 4:1 (1:0)
-OL,6, Die Gastgeber aus Leverkusen starteten
-OL,7, mit breiter Brust. Schick kam per Kopf
-OL,8, zur ersten Chance (5.). Frankfurts
-OL,9, Schlussmann Santos parierte stark. Die
-OL,10, Werkself bestimmte weiter die Partie
-OL,11, und ging durch Moreira in F}hrung. Die
-OL,12, Eintracht war um eine Antwort bem}ht:
-OL,13, Uzun versuchte es per Fernschuss (35.).
-OL,15, Die G{ste aus Frankfurt kamen besser
-OL,16, aus der Kabine. Dann brach Schick durch
-OL,17, die Frankfurter Abwehr, Baum zog die
-OL,18, Notbremse und sah die Rote Karte (63.).
-OL,19, Schick traf verwandelte eiskalt. Morei-
-OL,20, ra schn}rte einen Doppelpack, Pimpong
-OL,21, sorgte f}r den Ehrentreffer.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 258
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,25702
 SC,0001
 PS,8240
 CT,8,T
@@ -51,7 +24,7 @@ OL,20, ra schn}rte einen Doppelpack, Pimpong
 OL,21, sorgte f}r den Ehrentreffer.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 258
-PN,25703
+PN,25702
 SC,0002
 PS,8240
 CT,8,T

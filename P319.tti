@@ -1,31 +1,36 @@
 DE,3sat HD
-PN,31900
-SC,0000
+PN,31901
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GSamstag, 19. Dezember
-OL,3,                       EX1D107X191226Xss
-OL,4,  13:00 - 13:10 Uhr          EXVPSX1300G
-OL,5,FFZIBCUT
-OL,6,
-OL,7, Die Kurzausgaben der |sterreichischen
-OL,8, Nachrichtensendung "Zeit im Bild" (ZIB)
-OL,9, liefern neben klassischen Nachrichten
-OL,10, Informationen }ber Entwicklungen auf
-OL,11, den Finanzm{rkten und Expertenanalysen.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GSonntag, 20. Dezember
+OL,3,                       EX1D107X201226Xss
+OL,4,  13:15 - 14:00 Uhr          EXVPSX1315G
+OL,5,FFLeben in der WaldheimatCUT
+OL,7, Seine "Waldheimat" hat der steirische
+OL,8, Volksdichter Peter Rosegger unsterblich
+OL,9, gemacht. Ganz besonders im Winter ent-
+OL,10, faltet diese Gegend in den Fischbacher
+OL,11, Alpen ihren gr|~ten Charme.
+OL,13,FGestalter Wolfgang Winkler zeigt, wie
+OL,14,Fsich das Leben hier in den letzten ein
+OL,15,Fbis zwei Generationen ver{ndert hat.
+OL,16,FNach wie vor ist es hart und entbeh-
+OL,17,Frungsreich. Aber wer hier in der freien
+OL,18,FNatur seiner Arbeit nachgeht, wird mit
+OL,19,Fden landschaftlichen Reizen belohnt.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GSonntag, 20. Dezember
+OL,3,                       EX1D107X201226Xss
+OL,4,  13:15 - 14:00 Uhr          EXVPSX1315G
+OL,5,FFLeben in der WaldheimatCUT
+OL,7,FRegie: Wolfgang Winkler
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

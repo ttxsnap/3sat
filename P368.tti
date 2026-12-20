@@ -1,45 +1,31 @@
 DE,3sat HD
-PN,36801
-SC,0001
+PN,36800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 1/2
-OL,2,Q5]GSonntag, 20. Dezember
-OL,3,                       EX1D107X201226Xss
-OL,4,  14:30 - 16:00 Uhr          EXVPSX1430G
-OL,5,FFDer Nikolaus im HausCUT AD
-OL,6,FFD/AUT/2008
-OL,8, B{ckermeisterin Klaudia Wehmeyer liebt
-OL,9, ihren Beruf }ber alles. Nun aber muss
-OL,10, die temperamentvolle Inhaberin einer
-OL,11, kleinen, feinen Konditorei sich vor Ge-
-OL,12, richt verantworten.
-OL,14,FRoland M}ller, ihr gewiefter Gesch{fts-
-OL,15,Ff}hrer, und der schmierige Kompagnon
-OL,16,FDr. Frank Lehmann beschuldigen Klaudia,
-OL,17,Feine halbe Million Euro unterschlagen
-OL,18,Fzu haben. Trotz ihrer Unschuldsbeteue-
-OL,19,Frungen wird sie verurteilt und fl}chtet
-OL,20,Ffassungslos in einem Nikolauskost}m.
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GMontag, 21. Dezember
+OL,3,                       EX1D107X211226Xss
+OL,4,  12:00 - 12:30 Uhr          EXVPSX1200G
+OL,5,FFMit dem Camper durch KanadaCUT
+OL,6,
+OL,7, Mit dem Wohnmobil reisen Sarazar und
+OL,8, seine Freunde Benni und Max rund 1700
+OL,9, Kilometer durch den Westen Kanadas,
+OL,10, durch die Provinzen Britisch-Kolumbien
+OL,11, und Alberta.
+OL,12,
+OL,13,FDas Roadtrip-Camper-Abenteuer beginnt
+OL,14,Fauf Vancouver Island und Victoria, der
+OL,15,FHauptstadt von Britisch-Kolumbien. Auf
+OL,16,Fihrer Fahrt durch den Westen Kanadas
+OL,17,Fmachen die Abenteurer Station im "Co-
+OL,18,Fquihalla Canyon Provincial Park" und
+OL,19,Fbesuchen den Mount Revelstoke.
+OL,20,
+OL,21,
+OL,22,
 OL,23,A]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 2/2
-OL,2,Q5]GSonntag, 20. Dezember
-OL,3,                       EX1D107X201226Xss
-OL,4,  14:30 - 16:00 Uhr          EXVPSX1430G
-OL,5,FFDer Nikolaus im HausCUT AD
-OL,6,FFD/AUT/2008
-OL,8, Klaudia Wehmeyer .. Christine Neubauer
-OL,9, Paul Weber ........ Bernhard Schir
-OL,10, Pia Weber ......... Pamina Gr}nsteidl
-OL,11, Tim Weber ......... Tamino Wecker
-OL,12, Opa Meier ......... Otto Tausig
-OL,13, Karsten Klett ..... Hans Sigl
-OL,15,FRegie: Gabi Kubach
-OL,16,FBuch/Autor: Henner H|hs
-OL,23,A]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

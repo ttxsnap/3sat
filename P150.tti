@@ -6,21 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 1/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FF: Hunderte Festnahmen bei Protesten
-OL,6, GBei Protesten gegen die hohen Lebens-
-OL,7, Ghaltungskosten hat die Polizei in
-OL,8, GFrankreich Hunderte Menschen fest-
-OL,9, Ggenommen. In mehreren St{dten kam es
-OL,10, Gzu Zwischenf{llen. Rund 73.000
-OL,11, GMenschen gingen auf die Stra~en,
-OL,12, Gdarunter 5.500 in Paris, wie das
-OL,13, GInnenministerium mitteilte.
-OL,15, G70.000 Sicherheitskr{fte sind landes-
-OL,16, Gweit im Einsatz, um Gewalt wie am 17.
-OL,17, GOktober zu vermeiden. In weiten
-OL,18, GTeilen des Landes sind am Wochenende
-OL,19, Gpolitische Proteste verboten. In
-OL,20, GParis war eine Kundgebung erlaubt.
+OL,4, FSerbien-Explosion: Kreml Urheber?
+OL,5, GUS-Geheimdienste gehen laut "New
+OL,6, GYork Times" davon aus, dass Russland
+OL,7, Ghinter der Explosionskatastrophe in
+OL,8, GSerbien vor einer Woche steckt. Die
+OL,9, GUSA machen demnach den russischen
+OL,10, GMilit{rgeheimdienst GRU f}r die Ex-
+OL,11, Gplosionen verantwortlich, berichtet
+OL,12, Gdie Zeitung. Der gesch{ftsf}hrende
+OL,13, Gserbische Verteidigungsminister Gasic
+OL,14, Ghatte kurz nach dem Ungl}ck einen
+OL,15, GSabotageakt nicht ausgeschlossen.
+OL,17, GBei den Explosionen in einer Spreng-
+OL,18, Gstofffabrik in Baric unweit von Bel-
+OL,19, Ggrad sind 16 Menschen get|tet und
+OL,20, Gmehr als 1.800 verletzt worden.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15002
@@ -89,15 +90,17 @@ PN,15004
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/10
+OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
 OL,4,FMattle dr{ngt auf Pensionsreform
+OL,5,
 OL,6, Der Tiroler Landeshauptmann Mattle
 OL,7, (\VP) fordert die Bundesregierung auf,
 OL,8, noch in dieser Legislaturperiode
 OL,9, substanzielle Schritte im Sinne einer
 OL,10, Pensionsreform zu setzen.
+OL,11,
 OL,12, Das Thema sei essenziell, aber es traue
 OL,13, "sich leider niemand aus den Stauden
 OL,14, heraus", so Mattle im APA-Interview.
@@ -110,7 +113,10 @@ OL,20, dass es mit 65 Jahren einen verpflich-
 OL,21, tenden Nachweis von 45 Erwerbsjahren
 OL,22, brauche.
 OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15005
 SC,0005
 PS,8240
@@ -118,20 +124,21 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 5/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FTirol: Lawinenabgang endet glimpflich
-OL,6, GBei einem Lawinenabgang in Hopfgarten
-OL,7, Gim Brixental (Bezirk Kitzb}hel) ist
-OL,8, Gam Nachmittag ein Mann im freien
-OL,9, GGel{nde mitgerissen worden. Der
-OL,10, Gdeutsche Tourengeher habe sich die
-OL,11, Gganze Zeit an der Oberfl{che halten
-OL,12, Gk|nnen. Er sei unverletzt geblieben,
-OL,13, Ghie~ es bei der Leitstelle Tirol.
-OL,15, GEin aus Frankreich stammender Be-
-OL,16, Ggleiter des Mannes setzte den Notruf
-OL,17, Gab. Auch er blieb unverletzt. In
-OL,18, Gweiten Teilen Tirols gilt Lawinen-
-OL,19, Gwarnstufe drei.
+OL,4, FO\: Vorw}rfe gegen Gmundner Spital
+OL,5, GSchwere Vorw}rfe gibt es gegen das
+OL,6, GKrankenhaus Gmunden. Laut "Krone"
+OL,7, Gbehauptet ein Whistleblower, dass
+OL,8, GPatienten gegen Geld bei OP-Terminen
+OL,9, Gbevorzugt werden. Es sei von Kuverts
+OL,10, Gund }berh|hten Honoraren die Rede,
+OL,11, Gdie die Terminvergabe beschleunigen
+OL,12, Gsollen. Nicht die medizinische
+OL,13, GDringlichkeit, sondern finanzielle
+OL,14, GMittel w}rden }ber den OP-Termin
+OL,15, Gentscheiden, so die Vorw}rfe.
+OL,17, GDer Spitalsbetreiber (O\G) weist die
+OL,18, GVorw}rfe zur}ck und betont, dass OPs
+OL,19, Gnur nach Dringlichkeit erfolgen.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15006
@@ -172,24 +179,55 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 7/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FGuter Umsatz am Einkaufssamstag
-OL,6, GDie teils milden Temperaturen haben
-OL,7, Gam vierten Advent-Einkaufssamstag
-OL,8, Gviele Menschen in die Einkaufsstra~en
-OL,9, Ggelockt. Auch Einkaufszentren berich-
-OL,10, Gteten von einer hohen Besucherfre-
-OL,11, Gquenz.
-OL,13, GUms{tze und Kundenfrequenz lagen laut
-OL,14, GHandelsverband unter anderem aufgrund
-OL,15, Gdes milden Wetters fast zehn Prozent
-OL,16, G}ber dem letzten Adventsamstag im
-OL,17, GVorjahr. Das bisherige Weihnachtsge-
-OL,18, Gsch{ft sei "okay, ohne dass man gro~
-OL,19, Gjuble",so WK\-Handelsobmann Trefelik.
+OL,4, FArdo-Sozialplan wird pr{sentiert
+OL,6, GNach dem angek}ndigten Aus f}r das
+OL,7, GArdo-Tiefk}hlwerk in Gro~-Enzersdorf
+OL,8, Gin N\ soll morgen der Sozialplan f}r
+OL,9, Gdie 190 Besch{ftigten pr{sentiert
+OL,10, Gwerden. Details dazu waren vorab
+OL,11, Gaber nicht zu erfahren, hie~ es.
+OL,13, GDas Land N\ und die Regierung w}rden
+OL,14, Gaber eine Sonderinvestitionsf|rderung
+OL,15, Gvon 2 Mio Euro ausloben f}r die
+OL,16, GSicherung der Versorgung mit Spinat
+OL,17, Gf}r alle \sterreicherinnen und \ster-
+OL,18, Greicher, sagte LH-Stellvertreter
+OL,19, GPernkopf (\VP) gegen}ber noe.ORF.at.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15008
 SC,0008
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichten
+OL,2,Q5]G                 \sterreich
+OL,3,JK
+OL,4,FGuter Umsatz am Einkaufssamstag
+OL,5,
+OL,6, Das teils milde Winterwetter haben
+OL,7, am vierten Advent-Einkaufssamstag
+OL,8, viele Menschen in die Einkaufsstra~en
+OL,9, gelockt. Auch Einkaufszentren berich-
+OL,10, teten von einer hohen Besucherfre-
+OL,11, quenz.
+OL,12,
+OL,13, Ums{tze und Kundenfrequenz lagen laut
+OL,14, Handelsverband unter anderem aufgrund
+OL,15, des milden Wetters fast zehn Prozent
+OL,16, }ber dem letzten Adventsamstag im
+OL,17, Vorjahr. Das bisherige Weihnachtsge-
+OL,18, sch{ft sei "okay, ohne dass man gro~
+OL,19, juble",so WK\-Handelsobmann Trefelik.
+OL,20,
+OL,21,
+OL,22,
+OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,15009
+SC,0009
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichten
@@ -213,37 +251,6 @@ OL,18, Bier sind von der Ma~nahme nicht be-
 OL,19, troffen. Auf Wein und Schaumwein wird
 OL,20, keine Alkoholsteuer erhoben, bei Bier
 OL,21, gibt es eine andere Berechnungsbasis.
-OL,22,
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15009
-SC,0009
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4,FSchweiz: L}cken in Konzern-Steuerdaten
-OL,5,
-OL,6, Die meisten der gro~en Schweizer Unter-
-OL,7, nehmen legen nicht offen, in welchen
-OL,8, L{ndern sie wie viel Steuern zahlen. In
-OL,9, einer Untersuchung der Stiftung Ethos
-OL,10, erhielten 72 Prozent der untersuchten
-OL,11, 46 Firmen f}r ihre Angaben zu den
-OL,12, Steuerzahlungen keinen einzigen Punkt.
-OL,13, Einzig der Personalvermittler Adecco
-OL,14, ver|ffentlicht derzeit freiwillig
-OL,15, l{nderbezogene Steuerdaten.
-OL,16,
-OL,17, F}r mehr Transparenz d}rften neue EU-
-OL,18, Vorschriften sorgen. Zahlreiche
-OL,19, Schweizer Gro~konzerne m}ssen bis Ende
-OL,20, des Jahres erstmals l{nderbezogene
-OL,21, Steuerberichte ver|ffentlichen.
 OL,22,
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,

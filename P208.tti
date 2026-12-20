@@ -1,106 +1,30 @@
 DE,3sat HD
-PN,20801
+PN,20800
 SC,0000
 PS,8240
-CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                    Sport:FRodeln
+OL,2,Q5]G                  Sport:FHandball
 OL,3,KJ
-OL,4,FFr{bel gewinnt auf Olympiabahn
+OL,4,FWie im Fu~ball: Nations League kommt
 OL,5,
-OL,6,FWeltcup in Yanqing (CHN)
-OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
-OL,8,  2. Ashley Farquharson (USA) .. + 0,175
-OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
-OL,10,  4. Julia Taubitz (GER) ....... + 0,518
-OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
-OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
-OL,13, 10. Anka J{nicke (GER) ........ + 1,401
-OL,14, 13. Anna Berreiter (GER) ...... + 1,737
-OL,15,
-OL,16,FDie 23-j{hrige Fr{bel feierte damit den
-OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
-OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
-OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
-OL,20,Fverpasste sie erstmals in diesem Winter
-OL,21,F@@@@@das Podium.@Weltcupstand        69
+OL,6, Was im Fu~ball l{ngst zum Alltag ge-
+OL,7, h|rt, kommt jetzt auch im Handball: die
+OL,8, Nations League. Die Europ{ische Hand-
+OL,9, ballf|deration (EHF) stellt ihren Na-
+OL,10, tionalmannschaftskalender neu auf und
+OL,11, verabschiedete am Rande der Frauen-EM
+OL,12, in Kattowitz die Spielformate f}r zwei
+OL,13, neue Wettbewerbe.
+OL,14,
+OL,15, Neben der Nations League sollen die
+OL,16, sogenannten European Handball Games
+OL,17, eingef}hrt werden, bei denen k}nftig
+OL,18, Olympia-Tickets auf dem Spiel stehen.
+OL,19, Die Nations League startet bei den
+OL,20, Frauen im Herbst 2028 und bei den M{n-
+OL,21, nern im Fr}hjahr 2029.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,20802
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                    Sport:FRodeln
-OL,3,KJ
-OL,4,FFr{bel gewinnt auf Olympiabahn
-OL,6,FWeltcup in Yanqing (CHN)
-OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
-OL,8,  2. Ashley Farquharson (USA) .. + 0,175
-OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
-OL,10,  4. Julia Taubitz (GER) ....... + 0,518
-OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
-OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
-OL,13, 10. Anka J{nicke (GER) ........ + 1,401
-OL,14, 13. Anna Berreiter (GER) ...... + 1,737
-OL,16,FDie 23-j{hrige Fr{bel feierte damit den
-OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
-OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
-OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
-OL,20,Fverpasste sie erstmals in diesem Winter
-OL,21,Fdas Podium.CWeltcupstand >> 696
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20803
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                    Sport:FRodeln
-OL,3,KJ
-OL,4,FFr{bel gewinnt auf Olympiabahn
-OL,6,FWeltcup in Yanqing (CHN)
-OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
-OL,8,  2. Ashley Farquharson (USA) .. + 0,175
-OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
-OL,10,  4. Julia Taubitz (GER) ....... + 0,518
-OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
-OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
-OL,13, 10. Anka J{nicke (GER) ........ + 1,401
-OL,14, 13. Anna Berreiter (GER) ...... + 1,737
-OL,16,FDie 23-j{hrige Fr{bel feierte damit den
-OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
-OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
-OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
-OL,20,Fverpasste sie erstmals in diesem Winter
-OL,21,F@das Podium.@Weltcupstand        696
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20804
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                    Sport:FRodeln
-OL,3,KJ
-OL,4,FFr{bel gewinnt auf Olympiabahn
-OL,6,FWeltcup in Yanqing (CHN)
-OL,7,  1. Merle Malou Fr{bel (GER) . 1:58,342
-OL,8,  2. Ashley Farquharson (USA) .. + 0,175
-OL,9,  3. Kendija Aparjode (LAT) .... + 0,369
-OL,10,  4. Julia Taubitz (GER) ....... + 0,518
-OL,11,  5. Madeleine Egle (AUT) ...... + 0,536
-OL,12,  6. Lisa Schulte (AUT) ........ + 0,692
-OL,13, 10. Anka J{nicke (GER) ........ + 1,401
-OL,14, 13. Anna Berreiter (GER) ...... + 1,737
-OL,16,FDie 23-j{hrige Fr{bel feierte damit den
-OL,17,Ff}nften Weltcup-Sieg ihrer Karriere.
-OL,18,FObwohl Olympiasiegerin Taubitz im zwei-
-OL,19,Ften Lauf mit 59,046 Tagesbestzeit fuhr,
-OL,20,Fverpasste sie erstmals in diesem Winter
-OL,21,F@@@das Podium.@Weltcupstand        696
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209

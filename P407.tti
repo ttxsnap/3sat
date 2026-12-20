@@ -5,25 +5,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis SonntagabendG
 OL,6,CTessin und EngadinG
-OL,7,GAm Abend und in der Nacht aus S}den
-OL,8,Gwieder verbreitet nass.
-OL,9,GSchneefallgrenze in der intensivsten
-OL,10,GPhase rund um Mitternacht vor}bergehend
-OL,11,Gauf 900 bis 700 m sinkend, sonst bei
-OL,12,G1000 bis 1500 m, in S}db}nden etwas
-OL,13,Gh|her. Gl{ttegefahr an den S}dportalen!
-OL,14,GTiefstwerte im Tessin um 5, im Engadin
-OL,15,G0 Grad.
-OL,16,GAm Sonntag, 4. Advent, nachlassende
-OL,17,GNiederschl{ge, aber weiterhin oft
-OL,18,Gbew|lkt. Im Engadin am Nachmittag teils
-OL,19,Gl{ngere sonnige Abschnitte.
-OL,20,GH|chstwerte im Tessin 8, im Engadin um
-OL,21,G2 Grad.
-OL,22,FJan Eitel, SRF MeteoG
+OL,7,GHeute ist es meist bew|lkt. Am
+OL,8,GVormittag f{llt verbreitet Regen oder
+OL,9,GSchnee. Am Nachmittag gibt es nur noch
+OL,10,Ggebietsweise Niederschlag.
+OL,11,GSchneefallgrenze sehr unterschiedlich,
+OL,12,Gmeist zwischen 1000 und 1500 m.
+OL,13,GH|chstwerte im Tessin 7, im Engadin um
+OL,14,G2 Grad. Am Vormittag auf den Gipfeln
+OL,15,Gstarker S}dwind, tags}ber nachlassend.
+OL,22,FRoman Brogli, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -32,22 +26,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Dienstag, 22. DezemberG
 OL,6,CAlpens}dseite und EngadinG
-OL,7,GAm Montag ist es meist trocken und mit
-OL,8,GNordwind tags}ber allm{hlich sonniger.
-OL,9,GIn S}db}nden bleiben die Wolken
-OL,10,Gzahlreicher und es schneit oder regnet
-OL,11,Gteilweise. H|chstwerte im Tessin um 10
-OL,12,GGrad, im Engadin um 0 Grad.
+OL,7,GAm Montag f{llt vor allem am Vormittag
+OL,8,Gnoch Regen oder oberhalb von etwa 1000
+OL,9,Gm Schnee. Danach wird es mit Nordwind
+OL,10,Gziemlich sonnig. In S}db}nden bleiben
+OL,11,Gdie Wolken zahlreicher. H|chstwerte im
+OL,12,GTessin um 10 Grad, im Engadin um 0 Grad
 OL,14,GAm Dienstag ist es trotz vieler Wolken
 OL,15,Gzeitweise sonnig und trocken. Am
 OL,16,Gh{ufigsten zeigt sich die Sonne
 OL,17,Gwahrscheinlich im Engadin. H|chstwerte
 OL,18,Gim Tessin bei 7 Grad, im Engadin
 OL,19,Gzwischen -3 und 0 Grad.
-OL,22,FJan Eitel, SRF MeteoG
+OL,22,FRoman Brogli, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703

@@ -3,148 +3,128 @@ PN,53301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/7
+OL,1,Q5]G               ]AKultur     D 1/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
-OL,4,FSo 13.12. bis So 20.12.
+OL,4,FSo 20.12. bis So 27.12.
 OL,6,FSalzburg:
 OL,8,FLandestheater, Tel: 0662/87 15 12-222
-OL,9, The Sound Of Music           FFr 19.30h
-OL,10, Fridas Welt                  FSa 19.30h
-OL,11, Rennschwein Rudi R}ssel
-OL,12,                     FSo 14.00h & 17.00h
-OL,13,FSchloss Leopoldskron
-OL,14, Declaracao:
-OL,15,GIch habe das Leben zu sehrGgeliebt
-OL,16,G-GStefan, Friderike und LotteGZweig
-OL,17,                              FSa 19.00h
-OL,19,FARGEkultur, Tel: 0662/84 87 84
-OL,20, Magic Garage - Drag Me To Hell 3:
-OL,21,GUnderGThe Christmas Tree     FFr 20.00h
+OL,9, Rennschwein Rudi R}ssel
+OL,10,                     FSo 14.00h & 17.00h
+OL,11, The Sound Of MusicFDi 19.30h,FSa 19.00h
+OL,12, Rennschwein Rudi R}ssel
+OL,13,                     FSo 11.00h & 15.00h
+OL,14,FKammerspiele
+OL,15, Elfis Salon                  FSo 19.00h
+OL,16, Animal Farm       FMo 19.30h,FSo 19.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/7
+OL,1,Q5]G               ]AKultur     D 2/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
-OL,4,FSo 13.12. bis So 20.12.
+OL,4,FSo 20.12. bis So 27.12.
 OL,6,FSalzburg:
 OL,8,FKleines Theater, Tel: 0662/87 21 54
-OL,9, Schn|de Bescherung 2026
-OL,10,                       FFr bis So 19.30h
-OL,11,FCongress
-OL,12, Josef Hader: Hader On Ice    FFr 20.00h
-OL,14,FMarionettentheater, Tel: 0662/87 24 06
-OL,15, Die FledermausF              FFr 19.30h
-OL,16, Die Zauberfl|te (Kurzfassung)FSa 16.00h
-OL,17, Die Zauberfl|te              FSa 19.30h
-OL,18, Der Nussknacker              FSo 16.00h
+OL,9, Schn|de Bescherung 2026FSo/Mo/Di 19.30h
+OL,10, Von Sokrates bis Putin in 90 Minuten
+OL,11,                              FSa 19.30h
+OL,12, Prinzessin Mara und die
+OL,13, GeschichteGder Geschichten   FSo 15.00h
+OL,14, Prima Facie                  FSo 19.30h
+OL,16,FMarionettentheater, Tel: 0662/87 24 06
+OL,17, Der Nussknacker           FSo/Sa 16.00h
+OL,18, Die Zauberfl|te              FSa 19.30h
+OL,19, Die Zauberfl|te (Kurzfassung)FSo 16.00h
+OL,20, Der Nussknacker              FSo 19.30h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53303
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/7
+OL,1,Q5]G               ]AKultur     D 3/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
-OL,4,FSo 13.12. bis So 20.12.
+OL,4,FSo 20.12. bis So 27.12.
 OL,6,FSalzburg:
-OL,8,FOval, Tel: 0662/87 21 54
-OL,9, Max - Das Schnorchelmonster
-OL,10,                           FFr/Sa 15.00h
-OL,11, Kern|lamazonen: Kugel & Keks FFr 19.30h
-OL,14,FSchauspielhaus, Tel: 0662/80 85 85
-OL,15, Bunbury        F   Fr 19.30h,FSo 16.00h
-OL,16, Alex, die Piratenratte       FSa 14.00h
-OL,17, Der blinde Passagier         FSa 19.00h
-OL,19,FSzene Salzburg, Tel: 0662/84 34 48
-OL,20, Munich Young Ballet: Der Nussknacker
-OL,21,                              FFr 18.30h
+OL,8,FSchauspielhaus, Tel: 0662/80 85 85
+OL,9, Bunbury        FSo 16.00h,FDi/Mi 19.30h
+OL,10, Alex, die Piratenratte
+OL,11,                   FDi/Mi 09.00 & 11.00h
+OL,13,CWinterfest, Tel: 0662/887 58 01
+OL,15,FGro~es Zelt im Volksgarten
+OL,16, Zip Zap Cirucs: Moya
+OL,17,     FSo 15.00h,FMi 20.00h,FSa/So 15.00h
+OL,18, Wes Peden: Rollercoster
+OL,19,                FDi 20.00h,FSa/So 18.30h
+OL,20,FCompagniezelt im Volksgarten
+OL,21, Rasposo: Hourvari
+OL,22,  FSo 17.00h,FDi/Mi 18.30h,FSa/So 17.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53304
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/7
+OL,1,Q5]G               ]AKultur     D 4/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
-OL,4,FSo 13.12. bis So 20.12.
-OL,6,FSalzburg:
-OL,8,CWinterfest, Tel: 0662/887 58 01
-OL,10,FGro~es Zelt im Volksgarten
-OL,11, Zip Zap Cirucs: Moya      F   Fr 20.00h
-OL,12,           FSa 15.00 & 20.00h,FSo 15.00h
-OL,14,FCompagniezelt im Volksgarten
-OL,15, Rasposo: Hourvari
-OL,16,             F   Fr 18.30h,FSa/So 17.00h
+OL,4,FSo 20.12. bis So 27.12.
+OL,6,FKlagenfurt:
+OL,8,FStadttheater, Tel: 0463/52266
+OL,10, Rosa Riedl Schutzgespenst
+OL,11,FSo 15.00h,FDi 10.30h,FMi 10.30 & 14.30h
+OL,13, Die lustigen Weiber von Windsor
+OL,14,                   FDi 19.30h,FSo 15.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53305
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/7
+OL,1,Q5]G               ]AKultur     D 5/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
-OL,4,FSo 13.12. bis So 20.12.
-OL,6,FKlagenfurt:
-OL,8,FStadttheater, Tel: 0463/52266
-OL,9, Cosi fan tutte               FFr 19.30h
-OL,10, Die lustigen Weiber von Windsor
-OL,11,                              FSa 19.30h
-OL,12, Rosa Riedl Schutzgespenst    FSo 15.00h
-OL,14,FVillach:
-OL,16,Fneuebuehnevillach, Tel: 04242/28 71 64
-OL,17, Oh mein Gott           F   Fr/Sa 20.00h
+OL,4,FSo 20.12. bis So 27.12.
+OL,6,FInnsbruck:
+OL,8,FLandestheater, Tel: 0512/52074
+OL,9,FGro~es Haus
+OL,10, H{nsel und Gretel
+OL,11,            FSo 20.12. 19.00h,FSa 15.00h
+OL,12, Bodies                FSo 27.12. 19.00h
+OL,13,FKammerspiele
+OL,14, Maria Stuart          FSo 20.12. 19.30h
+OL,15, Das doppelte Lottchen
+OL,16,               FSo 27.12. 11.00 & 14.30h
+OL,18,FInnsTanz, Tel: 0664/730 09 085
+OL,19, Der Zauberer von Oz
+OL,20, - Wicked war gestern!        FDo 14.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53306
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/7
+OL,1,Q5]G               ]AKultur     D 6/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
-OL,4,FSo 13.12. bis So 20.12.
+OL,4,FSo 20.12. bis So 27.12.
 OL,6,FInnsbruck:
-OL,8,FLandestheater, Tel: 0512/52074
-OL,10,FGro~es Haus
-OL,11, Don Quichotte                FFr 19.30h
-OL,12, Ball im Savoy                FSa 19.00h
-OL,13, H{nsel und Gretel            FSo 19.00h
-OL,15,FSchwurgerichtsaal
-OL,16, Prima Facie               FFr/Sa 19.30h
-OL,18,FKammerspiele
-OL,19, Maria Stuart   F   Fr 20.00h,FSo 19.30h
-OL,20, Das doppelte Lottchen     FFr/Sa 11.00h
-OL,21, Troublemakers                FSa 19.30h
-OL,23,A]G525 <-           Konzerte AUT -> 535
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53307
-SC,0007
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/7
-OL,2,Q5]G                 Theater A
-OL,3,P!G
-OL,4,FSo 13.12. bis So 20.12.
-OL,6,FInnsbruck:
-OL,8,FInnsTanz, Tel: 0664/730 09 085
-OL,9, Der Zauberer von Oz
-OL,10, - Wicked war gestern!        FSa 17.00h
-OL,12,FKellertheater, Tel: 0664/358 26 72
-OL,13, Doppelt gemoppelt      F   Fr/Sa 20.00h
-OL,15,FTreibhaus, Tel: 0512/57 20 00
-OL,16, Florian Scheuba: Sch|nen guten Abend
-OL,17,                              FSa 19.30h
-OL,18,FBregenz:
-OL,20,FTheater Kosmos, Tel: 05574/440 34 13
-OL,21, Das Wamperl
-OL,22,   FFr 20.00h,FSo 11.00 & 14.00 & 18.00h
+OL,8,FTreibhaus, Tel: 0512/57 20 00
+OL,9, Markus Koschuh:
+OL,10, Jahrmarkt der Heiterkeiten 2026
+OL,11,                       FSo 27.12. 19.30h
+OL,12,FErl:
+OL,14,FFestspielhaus, Tel: 05373/81000
+OL,15, La Traviata           FSo 27.12. 18.00h
+OL,17,FBregenz:
+OL,19,FTheater Kosmos, Tel: 05574/440 34 13
+OL,20, Das Wamperl  FSo 11.00 & 14.00 & 18.00h
+OL,21,           FMo/Di 09.00 & 11.00 & 14.00h
+OL,22,                      FSo 14.00 & 16.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

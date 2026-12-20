@@ -1,48 +1,31 @@
 DE,3sat HD
-PN,37601
-SC,0001
+PN,37600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 1/2
-OL,2,Q5]GSonntag, 20. Dezember
-OL,3,                       EX1D107X201226Xss
-OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
-OL,5,FFWeihnachten im OlympCUT AD
-OL,6,FFWeihnachtskom|die D/2025
-OL,8, Ein schicksalhafter Heiligabend im Lu-
-OL,9, xus-Kaufhaus Olymp wird f}r die lang-
-OL,10, j{hrige Gesch{ftsf}hrerin Lale zum ein-
-OL,11, schneidenden Erlebnis, als diese nach
-OL,12, 40 Jahren ihre erste Liebe wiedersieht.
-OL,14,FDoch nicht nur f}r sie h{lt die Weih-
-OL,15,Fnachtsnacht ]berraschungen bereit:
-OL,16,FGleich mehrere Menschen haben sich nach
-OL,17,FGesch{ftsschluss einschlie~en lassen.
-OL,18,FEinige hoffen auf ihr pers|nliches
-OL,19,FWeihnachtswunder, andere sind auf der
-OL,20,FSuche nach einer Bleibe f}r die Nacht.
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GMontag, 21. Dezember
+OL,3,                       EX1D107X211226Xss
+OL,4,  19:18 - 19:20 Uhr          EXVPSX1918G
+OL,5,FF3sat-Wetter
+OL,6,
+OL,7, 3sat zeigt das Wetter aus den 3sat-L{n-
+OL,8, dern Deutschland, \sterreich und der
+OL,9, Schweiz.
+OL,10,
+OL,11,
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,A]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,37602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 2/2
-OL,2,Q5]GSonntag, 20. Dezember
-OL,3,                       EX1D107X201226Xss
-OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
-OL,5,FFWeihnachten im OlympCUT AD
-OL,6,FFWeihnachtskom|die D/2025
-OL,8, Lale .............. Mariele Millowitsch
-OL,9, Hans .............. Joachim Krol
-OL,10, Justin ............ Eric Cordes
-OL,11, Maja .............. Hannah Gharib
-OL,12, Anne .............. Anna Fischer
-OL,13, Nathalie .......... Malene Becker
-OL,15,FRegie: Katharina Sch|de, Felix Fuchs-
-OL,16,Fsteiner
-OL,17,FBuch/Autor: Katharina Sch|de, Felix
-OL,18,FFuchssteiner
-OL,23,A]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qdO_rw
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

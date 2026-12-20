@@ -14,10 +14,10 @@ OL,8,GKitzsteinhorn - Maiskog  65-120/  0 km
 OL,9,FSchischaukel Bad Gastei  40- 60/  0 km
 OL,10,CK{rnten                  Schnee/Loipen
 OL,11,GDreil{ndereck .........  20- 30/  0 km
-OL,12,FKoralpe (K) ...........  20- 25/  0 km
+OL,12,FKoralpe (K) ...........  10- 15/  0 km
 OL,13,GM|lltaler Gletscher ...  15- 70/  0 km
 OL,14,CTirol                    Schnee/Loipen
-OL,15,FAchenkirch am Achensee   25- 50/  4 km
+OL,15,FAchenkirch am Achensee   15- 50/  4 km
 OL,16,GErpfendorf/L{rchenhof .  40- 45/ 87 km
 OL,17,FFieberbrunn  -  Skicirc  40- 80/  0 km
 OL,18,GHochzillertal-Kaltenbac  10- 70/  0 km
@@ -36,7 +36,7 @@ OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 20.12.2026
 OL,4,CTirol (Forts.)           Schnee/Loipen
 OL,5,FMaurach/Achensee ......   5- 55/  0 km
-OL,6,GPertisau ..............  25- 50/ 25 km
+OL,6,GPertisau ..............  15- 50/  8 km
 OL,7,FPitztaler Gletscher ...  40-170/  0 km
 OL,8,GPitztaler Gletscher - R  80-130/  0 km
 OL,9,FScheffau/Wilder Kaiser   40-110/  0 km
@@ -47,8 +47,8 @@ OL,13,FSkiwelt S|ll ..........  40-110/  0 km
 OL,14,GSkiwelt Westendorf ....  40-110/  0 km
 OL,15,FSt.Anton-St.Christoph-S  40-160/10000 k
 OL,16,GSt.Johann in Tirol - Ob  40- 60/ 87 km
-OL,17,FSteinberg/Achensee ....  25- 50/  0 km
-OL,18,GWiesing ...............   0- 15/  0 km
+OL,17,FSteinberg/Achensee ....  15- 50/  0 km
+OL,18,GWiesing ...............   0-  0/  0 km
 OL,19,CVorarlberg               Schnee/Loipen
 OL,20,FSilvretta Montafon ....  10-100/  0 km
 OL,21,CNieder|sterreich         Schnee/Loipen
