@@ -7,22 +7,13 @@ OL,1,Q5]G               ]AKultur     D 1/12
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 21.12.
-OL,6,FMusikverein:
-OL,7,FBrahms-Saal C
-OL,8,C"In dulci jubiol - Konzert
-OL,9,Cf}r MenschenCmitCundCohneCDemenz"
-OL,10, Cuore Piano Trio
-OL,11, Moderation: Veronika Mandl      F15.00h
-OL,12,CMozart, J.Strauss
-OL,13,GWiener Mozartorchester
-OL,14, Koloratursopran: Brigitta Simon
-OL,15, Bariton: Juan Fernando Gutierrez
-OL,16, Violine: Ieva Pranskute
-OL,17, Dirigent: Vinicius Kattah       F20.15h
-OL,18,FGro~e Saal
-OL,19,CDebussy, Ades, Strawinsky
-OL,20, Wiener Philharmoniker
-OL,21, Dirigent: Klaus M{kel{          F19.30h
+OL,6,FMusik & Kunst Privatuniversit{t Wien:
+OL,8,FKonzertsaalG(1., Singerstr.26)
+OL,9,CKonzertabend Sologesang
+OL,10, Studierende von Yuly Khomenko   F18.30h
+OL,12,FMUK.podiumG(1., Johannesg.4a)
+OL,13,CKonzertabend Klavier
+OL,14, Studierende von Markus Prause   F19.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53502
@@ -33,15 +24,21 @@ OL,1,Q5]G               ]AKultur     D 2/12
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 21.12.
-OL,6,FMusik & Kunst Privatuniversit{t Wien:
-OL,8,FMUK.podiumG(1., Johannesg.4a)
-OL,9,CKonzertnachmittag Violine
-OL,10, Studierende von Boris Brovtsyn  F16.00h
-OL,11,CKonzertbaned Klavier
-OL,12, Studierende von Markus Prause   F19.00h
-OL,14,FKonzertsaalG(1., Singerstr.26)
-OL,15,CKonzertabend Sologesang
-OL,16, Studierende von Yuly Khomenko   F18.30h
+OL,6,FKonzerthaus:
+OL,8,FGro~er Saal C
+OL,9,CBach: Weihnachtsoratorium (1, 2, 4, 6)
+OL,10, Wiener Symphoniker
+OL,11, Wiener Singakademie
+OL,12, Sopran: Anna-Lena Elbert
+OL,13, Alt: Beth Taylor
+OL,14, Tenor: Daniel Johannsen
+OL,15, Bass: Tomas Kral
+OL,16, Dirigent: Alessandro De Marchi  F19.00h
+OL,17,FMozart-Saal
+OL,18,C"The Sound of Christmas"
+OL,19, Chor Homin
+OL,20, Orgel: Switlana Posdnyschewa
+OL,21, Dirigent: Vadym Yatsenko        F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53503
@@ -52,21 +49,18 @@ OL,1,Q5]G               ]AKultur     D 3/12
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 21.12.
-OL,6,FKonzerthaus:
-OL,8,FGro~er Saal C
-OL,9,CBach: Weihnachtsoratorium (1, 2, 4, 6)
-OL,10, Wiener Symphoniker
-OL,11, Wiener Singakademie
-OL,12, Sopran: Anna-Lena Elbert
-OL,13, Alt: Beth Taylor
-OL,14, Tneor: Daniel Johannsen
-OL,15, Bass: Tomas Kral
-OL,16, Dirigent: Alessandro De Marchi  F19.00h
-OL,17,FMozart-Saal
-OL,18,C"The Sound of Christmas"
-OL,19, Chor Homin
-OL,20, Orgel: Switlana Posdnyschewa
-OL,21, Dirigent: Vadym Yatsenko        F19.30h
+OL,6,FMusikverein:
+OL,8,FGro~er Saal
+OL,9,CDebussy, Ades, Strawinsky
+OL,10, Wiener Philharmoniker
+OL,11, Dirigent: Klaus M{kel{          F19.30h
+OL,13,FBrahms-Saal C
+OL,14,CMozart, J.Strauss
+OL,15,GWiener Mozartorchester
+OL,16, Koloratursopran: Brigitta Simon
+OL,17, Bariton: Juan Fernando Gutierrez
+OL,18, Violine: Ieva Pranskute
+OL,19, Dirigent: Vinicius Kattah       F20.15h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53504
@@ -84,14 +78,12 @@ OL,9,FStrenge Kammer
 OL,10, The Recycling Of Jazz           F19.00h
 OL,12,FJazzlandG(1., Franz-Josefs-Kai 29)
 OL,13, Thomas Gansch Quintett          F21.00h
-OL,15,FMuThG(2., Obere Augartenstr.1E)
-OL,16,C"Gute Hirten"
-OL,17, Schubert-Akademie
-OL,18, Wiener S{ngerknaben & Chorus Juventus
-OL,19,                                 F16.00h
-OL,20,FTheater am Spittelberg
-OL,21, (7., Spittelbergg.10)
-OL,22, Simone Kopmajer & Band          F19.30h
+OL,15,FTheater am Spittelberg
+OL,16, (7., Spittelbergg.10)
+OL,17, Simone Kopmajer & Band          F19.30h
+OL,19,FCafe CarinaG(8., U6 Josefst{dter Str.)
+OL,20, Spielzeug / Bipolar Penguins
+OL,21, / Parkwaechter Harlekin         F20.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53505
@@ -102,19 +94,16 @@ OL,1,Q5]G               ]AKultur     D 5/12
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 21.12.
-OL,6,FCafe CarinaG(8., U6 Josefst{dter Str.)
-OL,7, Spielzeug / Bipolar Penguins
-OL,8, / Parkwaechter Harlekin         F20.00h
-OL,10,FTunnelG(8., Florianig.39)
-OL,11, Mara Kolibri                    F18.30h
-OL,13,FMetropolG(17., Hernalser Hauptstr.55)
-OL,14, Wiener Comedian Harmonists      F20.00h
-OL,16,FG5 BarG(19., Heiligenst{dter Str.31)
-OL,17, Paul Parese / Littlefabs / L.I.MF19.00h
-OL,19,FGH Birner
-OL,20, (21., An der Oberen Alten Donau 47)
-OL,21,CMusikalischer Adventkalender
-OL,22, Fian Willi              F15.30 & 19.30h
+OL,6,FTunnelG(8., Florianig.39)
+OL,7, Mara Kolibri                    F18.30h
+OL,9,FMetropolG(17., Hernalser Hauptstr.55)
+OL,10, Wiener Comedian Harmonists      F20.00h
+OL,12,FG5 BarG(19., Heiligenst{dter Str.31)
+OL,13, Paul Parese / Littlefabs / L.I.MF19.00h
+OL,15,FGH Birner
+OL,16, (21., An der Oberen Alten Donau 47)
+OL,17,CMusikalischer Adventkalender
+OL,18, Fian Willi                      F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53506

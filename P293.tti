@@ -1,5 +1,57 @@
 DE,3sat HD
 PN,29301
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ADeutsche
+OL,2,Q5]G                 Fernsehlotterie
+OL,3,KJ
+OL,4,FDeutsche Fernsehlotterie
+OL,5,FBekanntgabe vom 22.11.2026
+OL,7,FHauptziehung, Gewinnzahl 205.161
+OL,8, Endziffern      Anzahl         Gewinn
+OL,9,F1.G205.161          4x     254.985,00
+OL,10,F2.G 05.161         25x      24.790,00
+OL,11,F3.  G5.161        182x         500,00
+OL,12,F4. G   161      1.856x         200,00
+OL,13,F5. G    61     17.665x          10,00
+OL,14, Euro-Sofortrente Endziffer: 5.374.221
+OL,15, von bis zu 5.000,- Euro monatlich
+OL,17,FWeitere Informationen und Losbestel-
+OL,18,Flungen unter der geb}hrenfreien
+OL,19,FService-Nummer 08000-411411, }ber
+OL,20,FInternet www.fernsehlotterie.de
+OL,21,                        - ohne Gew{hr -
+OL,22,KJ
+OL,23,Q]G280 <-                       -> 294
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,29302
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ADeutsche   D 1/2
+OL,2,Q5]G                 Fernsehlotterie
+OL,3,KJ
+OL,4,FDeutsche Fernsehlotterie
+OL,5,FBekanntgabe vom 22.11.2026
+OL,7,FHauptziehung, Gewinnzahl 205.161
+OL,8, Endziffern      Anzahl         Gewinn
+OL,9,F1.G205.161          4x     254.985,00
+OL,10,F2.G 05.161         25x      24.790,00
+OL,11,F3.  G5.161        182x         500,00
+OL,12,F4. G   161      1.856x         200,00
+OL,13,F5. G    61     17.665x          10,00
+OL,14, Euro-Sofortrente Endziffer: 5.374.221
+OL,15, von bis zu 5.000,- Euro monatlich
+OL,17,FWeitere Informationen und Losbestel-
+OL,18,Flungen unter der geb}hrenfreien
+OL,19,FService-Nummer 08000-411411, }ber
+OL,20,FInternet www.fernsehlotterie.de
+OL,21,                        - ohne Gew{hr -
+OL,22,KJ
+OL,23,Q]G280 <-                       -> 294
+PN,29303
 SC,0001
 PS,8240
 CT,8,T
@@ -17,7 +69,7 @@ OL,20, 3.726.712   5.000,00 Euro
 OL,21,                        - ohne Gew{hr -
 OL,22,KJ
 OL,23,Q]G280 <-                       -> 294
-PN,29302
+PN,29304
 SC,0002
 PS,8240
 CT,8,T
@@ -42,7 +94,45 @@ OL,20,FInternet www.fernsehlotterie.de
 OL,21,                        - ohne Gew{hr -
 OL,22,KJ
 OL,23,Q]G280 <-                       -> 294
-PN,29303
+PN,29305
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ADeutsche   D 2/2
+OL,2,Q5]G                 Fernsehlotterie
+OL,3,KJ
+OL,4,FDeutsche Fernsehlotterie
+OL,5,FBekanntgabe vom 20.12.2026
+OL,6,FPr{mienziehung
+OL,8,FGewinnzahlen               Gewinne
+OL,10,    0.861.329      1.500.000,- Euro
+OL,12,      784.713        100.000,- Euro
+OL,14,       28.139          1.000,- Euro
+OL,16,        4.470            100,- Euro
+OL,18,           98             10,- Euro
+OL,21,                         - ohne Gew{hr -
+OL,22,KJ
+OL,23,Q]G280 <-                       -> 294
+PN,29306
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ADeutsche   D 2/3
+OL,2,Q5]G                 Fernsehlotterie
+OL,3,KJ
+OL,4,FDeutsche Fernsehlotterie
+OL,5,FBekanntgabe vom 20.12.2026
+OL,6,FPr{mienziehung
+OL,8,FGewinnzahlen               Gewinne
+OL,10,    0.861.329      1.500.000,- Euro
+OL,12,      784.713        100.000,- Euro
+OL,14,       28.139          1.000,- Euro
+OL,16,        4.470            100,- Euro
+OL,18,           98             10,- Euro
+OL,21,                         - ohne Gew{hr -
+OL,22,KJ
+OL,23,Q]G280 <-                       -> 294
+PN,29307
 SC,0003
 PS,8240
 CT,8,T
@@ -61,7 +151,32 @@ OL,18,           98             10,- Euro
 OL,21,                         - ohne Gew{hr -
 OL,22,KJ
 OL,23,Q]G280 <-                       -> 294
-PN,29304
+PN,29308
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ADeutsche   D 3/3
+OL,2,Q5]G                 Fernsehlotterie
+OL,3,KJ
+OL,4,FDeutsche Fernsehlotterie
+OL,5,FDas MEGA-LOS
+OL,7,FW|chentliche Pr{mienziehung
+OL,8, - Geldgewinne von 10,- bis 1,5 Mio.Euro
+OL,9,FHauptziehung
+OL,10, - alle 6 Wochen Geldgewinne von 10,-
+OL,11,   bis 1 Million Euro
+OL,12, - monatliche Sofort-Rente von bis zu
+OL,13,   5.000,- Euro
+OL,14,FWochenziehungen
+OL,15, - jede Woche Geldgewinne in den
+OL,16, Staffelungen 100.000 / 10.000 und 5.000
+OL,17, Euro.
+OL,18, Aus Gr}nden des Datenschutzes werden
+OL,19, nur die Endziffern bekannt gegeben.
+OL,21,                         - ohne Gew{hr -
+OL,22,KJ
+OL,23,Q]G280 <-                       -> 294
+PN,29309
 SC,0004
 PS,8240
 CT,8,T

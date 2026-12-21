@@ -9,21 +9,21 @@ OL,3,CIT-Panne beeintr{chtigt Unispital Genf
 OL,4,FWegen einer Informatikpanne ist der
 OL,5,FBetrieb am Genfer Universit{tsspital
 OL,6,Fseit Montagmorgen stark eingeschr{nkt.
-OL,7,FDas hat eine Sprecherin auf Anfrage von
-OL,8,FRadio SRF best{tigt. Sie sagte, man
-OL,9,Fwerde sich so bald wie m|glich mit wei-
-OL,10,Fteren Informationen an die \ffentlich-
-OL,11,Fkeit wenden.
-OL,13,GZun{chst hatte die Zeitung "Le Temps"
-OL,14,G}ber die Panne berichtet. Demnach wurde
-OL,15,Gentschieden, geplante Operationen zu
-OL,16,Gverschieben. Nur f}r Notfalleingriffe
-OL,17,Gblieben die Operationss{le ge|ffnet.
-OL,18,GAuch die Website funktionierte nicht.
-OL,20,FZur Frage, ob ein Hackerangriff die
-OL,21,FProbleme verursacht habe, wollte sich
-OL,22,Fdie Sprecherin nicht {ussern. Ein Kri-
-OL,23,Fsenstab suche nach L|sungen.
+OL,8,GDie Panne sei nicht durch einen Cyber-
+OL,9,Gangriff ausgel|st worden, teilte das
+OL,10,GSpital am Montagabend mit. Es gebe kei-
+OL,11,Gne Hinweise auf b|swillige Aktivit{ten
+OL,12,Gvon aussen. Die Ursache des Problems
+OL,13,Gsei mittlerweile identifiziert worden.
+OL,14,GDas Spital arbeite mit reduzierter Ka-
+OL,15,Gpazit{t, lebensrettende Behandlungen
+OL,16,Gseien aber gew{hrleistet.
+OL,18,FZun{chst hatte die Zeitung "Le Temps"
+OL,19,F}ber die Panne berichtet. Demnach wurde
+OL,20,Fentschieden, geplante Operationen zu
+OL,21,Fverschieben und nur noch Notfallein-
+OL,22,Fgriffe durchzuf}hren. Auch die Website
+OL,23,Fdes Spitals funktionierte nicht mehr.
 PN,15102
 SC,0002
 PS,8240
@@ -106,8 +106,8 @@ OL,1,Q5]G               ]ANachrichtenD 5/8
 OL,2,Q5]G                 Schweiz
 OL,3,CSch}sse nach Einbruchversuch in Baden
 OL,4,FUnbekannte haben in der Nacht auf Mon-
-OL,5,Ftag versucht, ins Museum Langmatt in
-OL,6,FBaden einzubrechen. Wie die Aargauer
+OL,5,Ftag versucht, ins Kunstmuseum Langmatt
+OL,6,Fin Baden einzubrechen. Wie die Aargauer
 OL,7,FKantonspolizei mitteilt, fl}chteten
 OL,8,Fzwei vermummte M{nner zu Fuss.
 OL,10,GZudem sei ein verd{chtiges Fahrzeug mit
@@ -154,46 +154,38 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 7/8
 OL,2,Q5]G                 Schweiz
-OL,3,CBahnverkehr war beeintr{chtigt
-OL,4,FDer Zugverkehr entlang des Genfersees
-OL,5,Fwar am Sonntag vom Morgen bis am Nach-
-OL,6,Fmittag wegen einer Fahrleitungsst|rung
-OL,7,Fin der N{he von Genf eingeschr{nkt.
-OL,9,GAufgrund der aufwendigen Reparaturar-
-OL,10,Gbeiten rechnete die SBB zuerst mit ei-
-OL,11,Gner vollst{ndigen Normalisierung des
-OL,12,GBetriebs bis 15 Uhr, sp{ter wurde die
-OL,13,GFrist bis 17 Uhr verl{ngert. Z}ge fie-
-OL,14,Glen wegen der Fahrleitungsst|rung aus
-OL,15,Goder waren versp{tet.
-OL,17,FAuch die Intercity-Linie, die von Genf
-OL,18,F}ber Bern und Z}rich nach St. Gallen
-OL,19,Ff}hrt, war betroffen. Die Lage normali-
-OL,20,Fsierte sich schliesslich am Sonn-
-OL,21,Ftagnachmittag.
+OL,3,CKriens/LU: Brand in Tiefgarage
+OL,4,FBei einem Brand in einer Tiefgarage
+OL,5,Fsind in Kriens/LU mehr als 40 Fahrzeuge
+OL,6,Fbesch{digt worden. Einige sind laut Po-
+OL,7,Flizei komplett ausgebrannt. Auch die
+OL,8,FGarage selbst wurde erheblich besch{-
+OL,9,Fdigt. Verletzt wurde niemand. Das Feuer
+OL,10,Fbrach in der Nacht auf Montag aus. Die
+OL,11,FBrandursache ist noch unklar.
+OL,13,CBund unterst}tzt Wiederaufbau nach Flut
+OL,14,GDer Bund stellt Nepal rund 3 Millionen
+OL,15,GFranken an finanzieller Hilfe zur Ver-
+OL,16,Gf}gung. Das teilt das Aussendepartement
+OL,17,Gmit. Das Geld ist unter anderem f}r den
+OL,18,GWiederaufbau nach der verheerenden
+OL,19,GSturzflut von Ende August und f}r den
+OL,20,GKatastrophenschutz im Land gedacht. Der
+OL,21,GBund leistete bereits direkt nach der
+OL,22,GSturzflut Soforthilfe.
 PN,15108
 SC,0008
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 8/8
 OL,2,Q5]G                 Schweiz
-OL,3,CBund unterst}tzt Wiederaufbau nach Flut
-OL,4,FDer Bund stellt Nepal rund 3 Millionen
-OL,5,FFranken an finanzieller Hilfe zur Ver-
-OL,6,Ff}gung. Das teilt das Aussendepartement
-OL,7,Fmit. Das Geld ist unter anderem f}r den
-OL,8,FWiederaufbau nach der verheerenden
-OL,9,FSturzflut von Ende August und f}r den
-OL,10,FKatastrophenschutz im Land gedacht. Der
-OL,11,FBund leistete bereits direkt nach der
-OL,12,FSturzflut Soforthilfe.
-OL,14,CPFAS-Belastung in Gampelen/BE erh|ht
-OL,15,GAuf dem ehemaligen Campingplatz Fanel
-OL,16,Gim bernischen Gampelen sind erh|hte
-OL,17,GWerte von PFAS-Chemikalien gemessen
-OL,18,Gworden. Die Belastung liege deutlich
-OL,19,G}ber dem provisorischen Pr}fwert des
-OL,20,GBundes, heisst es vom Kanton Bern.
-OL,21,GDieser kl{rt nun weiter ab, wie stark
-OL,22,Gdas Gel{nde belastet ist. Die geplante
-OL,23,GRevitalisierung ist vorerst gestoppt.
+OL,3,CErh|hte PFAS-Belastung in Gampelen/BE
+OL,4,FAuf dem ehemaligen Campingplatz Fanel
+OL,5,Fim bernischen Gampelen sind erh|hte
+OL,6,FWerte von PFAS-Chemikalien gemessen
+OL,7,Fworden. Die Belastung liege deutlich
+OL,8,F}ber dem provisorischen Pr}fwert des
+OL,9,FBundes, heisst es vom Kanton Bern.
+OL,10,FDieser kl{rt nun weiter ab, wie stark
+OL,11,Fdas Gel{nde belastet ist. Die geplante
+OL,12,FRevitalisierung ist vorerst gestoppt.

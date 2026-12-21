@@ -110,33 +110,6 @@ OL,22,CSenon Williams                 F-03.10.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51806
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D10/10
-OL,2,Q5]G                Ausstellungen A
-OL,3,KJ
-OL,4,FWirtschaftsmuseum
-OL,5, (5, Vogelsangg.36, Tel: 01/545 25 51)
-OL,6, Mo-Fr 09-14h
-OL,7, (jeden 3.Mi im Monat 09-20h)G
-OL,8, Ftg & Wiener Schulferien geschlossen
-OL,9,CISOTYPE. Eine Bildsprache f}r alle
-OL,10,C/ Leben und Wohnen in WienG
-OL,11,C/ Was w{re Wien            F-31.12.2027
-OL,12, Mo/Fr/Sa 13-18hG
-OL,13,FZOOM KindermuseumG(7, Museumspl.1,
-OL,14, Reservierung - Tel: 01/524 79 08)
-OL,15,CDonaurauschen & Flussgefl}ster
-OL,17,Fzs artG(7, Westbahnstr.27-29,G
-OL,18, Tel: 01/895 93 95-19)
-OL,19,GMo-Fr 12-18h,GSa nachGVereinbarung
-OL,20,F23.12.-06.01. geschlossen
-OL,21,CJudith P.Fischer / Wilhelm Drach
-OL,22,                                F-14.01.
-OL,23,A]G500 <-                       -> 520
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,51807
 SC,0006
 PS,8240
 CT,8,T
@@ -160,7 +133,7 @@ OL,19, t{glich 10-22h
 OL,20,F24.12.:G10-18G
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,51808
+PN,51807
 SC,0007
 PS,8240
 CT,8,T
@@ -185,7 +158,7 @@ OL,20,CMade In Austria: M|beldesign 1948-1960
 OL,21,                          F      -08.12.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,51809
+PN,51808
 SC,0008
 PS,8240
 CT,8,T
@@ -211,7 +184,7 @@ OL,20,F24.12.:G10-15h
 OL,21,CSeeds                          F-14.02.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,51810
+PN,51809
 SC,0009
 PS,8240
 CT,8,T
@@ -237,7 +210,7 @@ OL,21,F22.12.:G09-17.30h,F24.12.:G09-15h,
 OL,22,F29.12.:G09-17.30h,F05.01.:G09-17.30h,
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,51811
+PN,51810
 SC,0010
 PS,8240
 CT,8,T

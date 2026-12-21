@@ -1,5 +1,32 @@
 DE,3sat HD
 PN,27101
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G              Fu~ball:FBundesliga
+OL,3,KJ
+OL,4,FSchalke 04 - M|nchengladbach  2:1 (1:0)
+OL,6, Schalke-R}ckhalt Karius musste gleich
+OL,7, Unos Schuss parieren (7.), dann jagte
+OL,8, der Japaner den Ball unbedr{ngt }bers
+OL,9, Tor (13.). In einem bis dahin an H|he-
+OL,10, punkten armen Spiel erzielte Hwang das
+OL,11, erste S04-Heimtor der Saison. Seine
+OL,12, n{chste Chance lie~ er liegen (45.).
+OL,14, Nach der Pause brachten die BMG-Joker
+OL,15, frischen Wind: Kleindienst setzte sich
+OL,16, gegen Tanaka durch und schob den Ball
+OL,17, rein. Kurz danach verfehlte er das Tor
+OL,18, (52.) wie sp{ter auch Bolin (65.). Mo-
+OL,19, hya schoss noch an den Pfosten - dann
+OL,20, der Schock: Ayhans Kopfballtor stellte
+OL,21, das Spiel nach der Pause auf den Kopf.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 273
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,27102
 SC,0001
 PS,8240
 CT,8,T
@@ -24,7 +51,7 @@ OL,20, der Schock: Ayhans Kopfballtor stellte
 OL,21, das Spiel nach der Pause auf den Kopf.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 273
-PN,27102
+PN,27103
 SC,0002
 PS,8240
 CT,8,T

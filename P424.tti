@@ -14,7 +14,7 @@ OL,8,GBergbahnen  G  8/27 G  6/7 Ggut     Gok
 OL,9,GSpluegen
 OL,10,FBerguen     F  1/25 F  2/5 Fgut     Fzu
 OL,11,FFilisur
-OL,12,GBivio       G  7/27 G  2/4 Ggeschl. Gok
+OL,12,GBivio       G 13/27 G  3/4 Ggeschl. Gok
 OL,13,FBrigels     F 19/33 F  9/13Fgut     Fzu
 OL,14,FBergbahnen
 OL,15,GCelerina    G 96/163G 21/23Ggut     G-
@@ -22,7 +22,7 @@ OL,16,GEngadin
 OL,17,FChur Bram-  F 11/19 F  4/5 Ffahrbar F-
 OL,18,Fbruesch
 OL,19,GDavos       G153/247G 48/53Ggut     G-
-OL,22,KJ                        21.12.26 17:03
+OL,22,KJ                        21.12.26 19:32
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42402
@@ -48,7 +48,7 @@ OL,16,GEngadin St. G177/330G 45/59Ggut     G-
 OL,17,GMoritz
 OL,18,FFlims Laax- F 76/216F  0/26Fgut     F-
 OL,19,FFalera
-OL,22,KJ                        21.12.26 17:03
+OL,22,KJ                        21.12.26 19:32
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42403
@@ -75,7 +75,7 @@ OL,17,FPontresina/ F  3/15 F  3/8 FS.ende  Fzu
 OL,18,FEngadin
 OL,19,GS-chanf/    G  0/1  G  0/1 Ggut     Gzu
 OL,20,GEngadin
-OL,22,KJ                        21.12.26 17:03
+OL,22,KJ                        21.12.26 19:32
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42404
@@ -102,7 +102,7 @@ OL,17,FTschappina- F  0/25 F  0/4 Fgut-fhrbFzu
 OL,18,FHeinzenberg
 OL,19,GTschiert-   G  7/32 G  4/6 Ggut     Gzu
 OL,20,Gschen
-OL,22,KJ                        21.12.26 17:03
+OL,22,KJ                        21.12.26 19:32
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42405
@@ -116,9 +116,9 @@ OL,4,FVal MuestairF 14/20 F  3/4 Fgut     Fzu
 OL,5,GVals        G  5/27 G  4/6 Gfhrb-gutGzu
 OL,6,FZuoz/EngadinF  9/19 F  6/6 Fgut     Fzu
 OL,8,CTessin
-OL,9,GAirolo      G  0/34 G  0/9 Gfahrbar Gzu
+OL,9,GAirolo      G  5/34 G  4/9 Gfahrbar Gzu
 OL,10,GNara/Leon-  G  0/18 G  0/6 GS.ende  Gzu
 OL,11,Gtica
-OL,22,KJ                        21.12.26 17:03
+OL,22,KJ                        21.12.26 19:32
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

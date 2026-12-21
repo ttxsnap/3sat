@@ -9,7 +9,7 @@ OL,4, 14:48  Abenteuer im Zauberwald ....G327
 OL,5,        UDS/1964CUT AD 4:3
 OL,6,F16:05  Der Teufel und seine zwei
 OL,7,       FT|chterC4:3F................F328
-OL,8,C17:30  Aschenputtel UT ............C329
+OL,8, 17:30  AschenputtelCUTG............G329
 OL,9,F19:00  heuteCUTF...................F309
 OL,10, 19:20  3sat-Wetter ................G330
 OL,11,F19:21  Kaminer Inside: Spanische
@@ -18,12 +18,14 @@ OL,13, 20:00  TagesschauCUTG..............G311
 OL,14,F20:16  Dahlmanns letzte Bescherung F332
 OL,15,       FKrimikom|die AUT/D/2025CUT AD
 OL,16, 22:00  ZIB 2CUTG...................G312
-OL,17,F22:29  Zuhause auf dem Ozean -
-OL,18,       FEine Familie seit 25 Jahren auf
-OL,19,       FSegelexpeditionCUTF.........F334
+OL,17,C22:29  Zuhause auf dem Ozean -
+OL,18,       CEine Familie seit 25 Jahren auf
+OL,19,       CSegelexpedition UT .........C334
 OL,20, 00:04  37`: 100 Jahre Leben: was
 OL,21,        wirklich z{hltCUT ADG.......G335
+OL,22,
 OL,23,A]G300 <-          ab 00:33 Uhr -> 304
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF
