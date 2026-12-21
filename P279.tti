@@ -5,18 +5,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport AUT  D 1/3
 OL,2,Q5]G                       GEishockey
-OL,4,FHalbfinale
-OL,6,C12./13. bzw. 19./20.J{nner
+OL,4,FHalbfinale, Hinspiele
+OL,6,CDienstag, 12.J{nner
 OL,7, Mannheim   - Berlin
 OL,8, Fr|lunda   - Skelleftea
-OL,10,FFinale:G23.Februar
-OL,12,FViertelfinale
-OL,13,F                                    *
-OL,14,FPardubice  - BERLIN         7:4G   3:7
-OL,15,FSKELLEFTEA - Fribourg       4:0G   3:0
-OL,16,FK|ln       - FR\LUNDA     F 2:3G   2:6
-OL,17,FDavos      - MANNHEIM       2:3G   1:4
-OL,19,F* Hinspiele
+OL,10,FR}ckspiele:G19.J{nner
+OL,12,FFinale:G    23.Februar
+OL,14,FViertelfinale
+OL,15,F                                    *
+OL,16,FPardubice  - BERLIN         7:4G   3:7
+OL,17,FSKELLEFTEA - Fribourg       4:0G   3:0
+OL,18,FK|ln       - FR\LUNDA     F 2:3G   2:6
+OL,19,FDavos      - MANNHEIM       2:3G   1:4
+OL,21,F* Hinspiele
 OL,23,A]G200 <-          Gewinnzahlen -> 280
 PN,27902
 SC,0002
@@ -24,23 +25,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport AUT  D 2/3
 OL,2,Q5]G                        Eishockey
-OL,4,FBlack Wings r}cken Bozen n{her
-OL,6, Die Black Wings Linz r}ckten mit einem
-OL,7, 4:3 nach Penaltyschie~en gegen Inns-
-OL,8, bruck Tabellenf}hrer Bozen, das 2:5 ge-
-OL,9, gen Ljubljana verlor, bis auf 2 Punkte
-OL,10, nahe. Die Tiroler f}hrten schon 3:1,
-OL,11, ehe die Ober|sterreicher ausglichen und
-OL,12, die Verl{ngerung erzwangen. Im Penalty-
-OL,13, schie~en traf St-Amant als einziger.
-OL,15, Der KAC schlitterte in eine 1:5-Heim-
-OL,16, pleite gegen Vorarlberg, das zuvor aus-
-OL,17, w{rts noch nie punktete. Die K{rntner
-OL,18, gaben 51 Torsch}sse ab, die Pioneers
-OL,19, 15. Der VSV feierte nach 0:3-R}ckstand
-OL,20, mit einem 6:5 bei Budapest den 1.Aus-
-OL,21, w{rtssieg nach 10 erfolglosen Versu-
-OL,22, chen. Siege gab es f}r Caps und Graz.
+OL,4,CSonntag
+OL,5,FBudapestI - VSVI        5:6G3:0 1:3 1:3
+OL,6, 1.700; Dobos 5./PP, Tammela 8.,
+OL,7, Heljanko 9., Savoie 27., Kestila 60.;
+OL,8, Cramarossa 21., Wieltschnig 26.,
+OL,9, Hancock 30./PP,55./PP, Rauchenwald 41.,
+OL,10, Rebernig 42.; Strafminuten: 6 bzw. 6
+OL,12,FViennaI   - Salzburg    4:3G2:1 0:1 2:1
+OL,13, 7.000; Bourque 7., Bailen 11./PP,
+OL,14, Gersich 52., Gregoire 56./PP;
+OL,15, Rattie 18., M.Raffl 35., Falk 60./PP;
+OL,16, Strafminuten: 13 bzw. 15
+OL,18,FFehervarI - Pustertal   1:5G1:1 0:4 0:0
 OL,23,A]G200 <-          Gewinnzahlen -> 280
 PN,27903
 SC,0003

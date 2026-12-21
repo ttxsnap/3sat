@@ -1,30 +1,66 @@
 DE,3sat HD
-PN,20800
-SC,0000
+PN,20801
+SC,0001
 PS,8240
-OL,1,Q5]G               ]ASport
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/3
 OL,2,Q5]G                  Sport:FHandball
 OL,3,KJ
-OL,4,FEuropameisterinnen seit 1996
-OL,5, C     Ausrichter           Sieger
-OL,6, 1996  D{nemark             D{nemark
-OL,7, 1998  Niederlande          Norwegen
-OL,8, 2000  Rum{nien             Ungarn
-OL,9, 2002  D{nemark             D{nemark
-OL,10, 2004  Ungarn               Norwegen
-OL,11, 2006  Schweden             Norwegen
-OL,12, 2008  Mazedonien           Norwegen
-OL,13, 2010  Norwegen/D{nemark    Norwegen
-OL,14, 2012  Serbien              Montenegro
-OL,15, 2014  Kroatien/Ungarn      Norwegen
-OL,16, 2016  Schweden             Norwegen
-OL,17, 2018  Frankreich           Frankreich
-OL,18, 2020  D{nemark             Norwegen
-OL,19, 2022  SLO/MKD/MNE          Norwegen
-OL,20, 2024  HUN/AUT/SUI          Norwegen
-OL,21, 2026  TUR/POL/ROU/CZE/SVK  Frankreich
+OL,4,FStimmen zur Leistung der DHB-Frauen
+OL,6, "Es ist super {rgerlich, dass wir heute
+OL,7, einen kleinen Totalausfall hatten, den-
+OL,8, noch bedeutet uns Silber viel. Wir sind
+OL,9, auf jeden Fall angekommen in der Spit-
+OL,10, ze."
+OL,11,FDHB-Torh}terin Katharina Filter nach
+OL,12,Fder deutlichen 18:28-Niederlage gegen
+OL,13,FFrankreich im EM-Finale
+OL,15, "Silber ist im Moment kein Trost, denn
+OL,16, wir wollten dieses Spiel gewinnen.
+OL,17, Gl}ckwunsch an Frankreich. Das war eine
+OL,18, Hammer-Leistung. Wir haben keinen Zu-
+OL,19, griff bekommen."
+OL,20,FBundestrainer Markus Gaugisch zum ver-
+OL,21,Florenen Endspiel bei der EM
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,20802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/3
+OL,2,Q5]G                  Sport:FHandball
+OL,3,KJ
+OL,4,FStimmen zur Leistung der DHB-Frauen
+OL,6, "Wir waren in allen Belangen unterle-
+OL,7, gen. Die M{dels haben alles auf der
+OL,8, Platte gelassen, aber erstmal tut's
+OL,9, jetzt weh."
+OL,10,FBundestrainer Markus Gaugisch zum ver-
+OL,11,Florenen Endspiel bei der EM
+OL,13, "Ich glaube, wir haben den deutschen
+OL,14, Frauenhandball top pr{sentiert. Ich
+OL,15, hoffe, dass diese M{dels eine Inspira-
+OL,16, tion f}r M{dchen sind, Handball zu
+OL,17, spielen."
+OL,18,FBundestrainer Markus Gaugisch zur Leis-
+OL,19,Ftung des DHB-Teams bei der EM insgesamt
+OL,22,KJ
+OL,23,A]G200 <-                       -> 209
+PN,20803
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/3
+OL,2,Q5]G                  Sport:FHandball
+OL,3,KJ
+OL,4,FStimmen zur Leistung der DHB-Frauen
+OL,6, "Wenn man sieht, auf welcher Welle das
+OL,7, Team geritten ist, muss uns vor der Zu-
+OL,8, kunft nicht bange sein"
+OL,9,FIngo Meckes, Sportvorstand des Deut-
+OL,10,Fschen Handball-Bunds (DHB), zum Auf-
+OL,11,Ftritt der deutschen Handballerinnen bei
+OL,12,Fder EM
+OL,22,KJ
+OL,23,A]G200 <-                       -> 209

@@ -1,36 +1,5 @@
 DE,3sat HD
 PN,40301
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AWetter
-OL,2,Q5]G                 D Aussichten
-OL,3,KJ
-OL,4,FDeutschland morgen
-OL,5,
-OL,6, In derFNachtGzum Montag zieht der Regen
-OL,7, in den |stlichen Landesteilen ab. Dann
-OL,8, gibt es noch im S}den und S}dwesten so-
-OL,9, wie im {u~ersten Norden hier und da Re-
-OL,10, gen. Die Schneefallgrenze sinkt auf
-OL,11, 1200 bis 900 Meter ab. Neben Wolken
-OL,12, oder Nebel zeigen sich vor allem von
-OL,13, der Mitte bis in den Osten zum Teil die
-OL,14, Sterne. Regional bildet sich Nebel. Die
-OL,15, Tiefstwerte liegen zwischen 7 Grad im
-OL,16, Breisgau und -3 Grad im S}dosten. Be-
-OL,17, sonders im S}dosten ist mit Gl{tte
-OL,18, durch gefrierende N{sse oder Reif zu
-OL,19, rechnen.
-OL,20,
-OL,21, AmFMontagGist der Himmel oftmals be-
-OL,22,KJ
-OL,23,A]G401 <-     Wetter \sterreich -> 404
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,40302
 SC,0001
 PS,8240
 CT,8,T
@@ -56,7 +25,7 @@ OL,21, AmFMontagGist der Himmel oftmals be-
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40303
+PN,40302
 SC,0002
 PS,8240
 CT,8,T
