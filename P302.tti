@@ -3,29 +3,26 @@ PN,30200
 SC,0000
 PS,8240
 OL,1,Q5]GProgramm       ]AHeute in 3sat
-OL,2,Q5]GSonntag, 20. Dezember
-OL,3,
-OL,4, 11:45  Albrecht D}rer - Superstar
-OL,5,       CUTG.........................G316
-OL,6,F12:30  DruckfrischCUTF.............F317
-OL,7, 13:00  ZIBCUTG.....................G318
-OL,8,F13:15  Leben in der WaldheimatCUT  F319
-OL,9, 14:00  Weihnachten im SauerlandCUT G320
-OL,10,F14:30  Der Nikolaus im Haus .......F321
-OL,11,       FD/AUT/2008CUT AD
-OL,12, 16:00  Obendr}ber, da schneit es ..G322
-OL,13,        Fernsehfilm D/2012CUT AD
-OL,14,F17:30  Alice im Weihnachtsland ....F323
-OL,15,       FFamilienfilm D/2021CUT AD
-OL,16, 19:00  heuteCUTG...................G309
-OL,17,F19:08  3sat-Wetter ................F324
-OL,18, 19:10  Natur, Risiko, Klicks - Wie
-OL,19,        Influencer den Extremsport  G325
-OL,20,
-OL,21,
-OL,22,
-OL,23,A]G300 <-          ab 19:40 Uhr -> 303
-OL,24,
+OL,2,Q5]GMontag, 21. Dezember
+OL,4, 10:02  Torten, Stollen und Pandoro -
+OL,5,        Weihnachtskuchen in Europa
+OL,6,       CUTG.........................G320
+OL,7,F10:44  Handwerkskunst - Wie man einen
+OL,8,       FHornschlitten bautCUTF......F321
+OL,9,C11:29  Handwerkskunst - Holzformen
+OL,10,       Cschnitzen und UT ...........C322
+OL,11,F12:00  Mit dem Camper durch Kanada
+OL,12,       CUTF.........................F323
+OL,13, 12:30  Alaskas B{ren (1/3) ........G324
+OL,14,        Ein Sommer unter GrizzlysCUT AD
+OL,15,F13:14  Alaskas B{ren (2/3) ........F325
+OL,16,       FZwischen Anchorage und Polarmeer
+OL,17,       CUT AD
+OL,18, 13:59  Alaskas B{ren (3/3) ........G326
+OL,19,        Wanderer der ArktisCUT AD
+OL,20,F14:48  Abenteuer im Zauberwald ....F327
+OL,21,       FUDS/1964CUT AD 4:3
+OL,23,A]G300 <-          ab 16:05 Uhr -> 303
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zDO^Oh
+OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

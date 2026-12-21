@@ -3,108 +3,7 @@ PN,53601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/7
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FSonntag, 20.12.
-OL,6,FObersch}tzen / Kulturzentrum
-OL,7, Triffnix-Horns                  F17.00h
-OL,9,FYbbs / Stadthalle
-OL,10, Zellberg Buam / Die Fetzig'n / Edlseer
-OL,11,                                 F17.00h
-OL,12,FAmstetten / Johann-P|lz-Halle
-OL,13, Gerhard Aflenzer Broadway Big Band
-OL,14, & Otto Jaus                     F18.00h
-OL,16,FKottingbrunn / Schloss
-OL,17, Klaus Weissenb|ck & Martin Paset
-OL,18, Lesung: Georg Kusztrich         F18.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/7
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FSonntag, 20.12.
-OL,6,FLinz / Brucknerhaus
-OL,7,CBeethoven: 9.Symphonie (Ausz}ge)
-OL,8, Bruckner Orchester Linz
-OL,9, Hard-Chor
-OL,10, Schauspiel,GTanz:
-OL,11, Anna Barbara Bonatto
-OL,12, Dirigent: Markus Poschner
-OL,13,                         F11.00 & 15.30h
-OL,14,FLinz / A.Bruckner-Privat-Universit{t
-OL,15,CHiller/Ende: "Das Traumfresserchen"
-OL,16, Studierende der Universit{t     F17.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53603
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/7
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FSonntag, 20.12.
-OL,6,FGraz / Palais Attems
-OL,7,C"White Christmas"
-OL,8, Lukas Nei~l TrioF11.00 &F15.00 & 18.00h
-OL,10,FGraz / Congress
-OL,11, Die Paldauer            F15.00 & 20.00h
-OL,13,FGraz / Helmut-List-Halle
-OL,14, Rebekka Bakken                  F20.00h
-OL,16,FFrauental / Bluegarage
-OL,17, Sir Oliver Mally & Peter Schneider
-OL,18,                                 F17.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53604
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/7
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FSonntag, 20.12.
-OL,6,FSalzburg / Festspielhaus
-OL,7,CDvorak, Nielsen, Tschaikowsky
-OL,8, Mozarteumorchester Salzburg
-OL,9, Cello: Maximilian Hornung
-OL,10, Dirigent: Kevin John Edusei     F11.00h
-OL,12,FSalzburg / Mozart Wohnhaus
-OL,13,C"Weihnachten mit Wolferl"
-OL,14, Gitarre: Utkan Alsan
-OL,15, Klarinette: Jacobo Mayo Ospina
-OL,16, Moderation: Fernanda de Mattos  F11.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53605
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/7
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FSonntag, 20.12.
-OL,6,FErl / Festspielhaus
-OL,7,CTiroler Festspiele:
-OL,8,C"Ein Bauer namens Verdi"
-OL,9, Orchester & Chor
-OL,10, der Tiroler Festspiele Erl
-OL,11, Gesang, Schauspiel: Volodymyr Morozov
-OL,12,GEirin RognerudGMichael Butler,
-OL,13, Giovanni Ricordi, Bonko Karadjov
-OL,14, Dirigent: Asher Fish            F16.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53606
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/7
+OL,1,Q5]G               ]AKultur     D 1/5
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FMontag, 21.12.
@@ -121,11 +20,11 @@ OL,16,G& Dave Kaufmann & Wolfgang S}tz
 OL,17,GModeration: Markus Linder       F19.30h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53607
-SC,0007
+PN,53602
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/7
+OL,1,Q5]G               ]AKultur     D 2/5
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FMontag, 21.12.
@@ -145,5 +44,66 @@ OL,18,                         F18.00 & 20.00h
 OL,19,FKlagenfurt / Villa For Forest
 OL,20,CJam Session
 OL,21, Grega Skaza u.a.                F20.30h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53603
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 3/5
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FDienstag, 22.12.
+OL,6,FEisenstadt / Schloss Esterhazy
+OL,7,CBach, Mozart, Mendelssohn, Beethoven
+OL,8, Violine: Julian Rachlin u.a.    F11.00h
+OL,9,CProkofjew, Tschaikowsky, Brahms
+OL,10, Violine: Julian Rachlin u.a.    F15.00h
+OL,11,CSibelius, Berg, Schostakowitsch
+OL,12, Violine: Julian Rachlin u.a.    F19.30h
+OL,14,FAmstetten / Stadtbrauhof, Feinspitz
+OL,15, Mostviertler BlechMusikanten    F18.00h
+OL,17,FWolkersdorf / bab}G
+OL,18, Pia Baresch & Bernhard Krinner  F20.30h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53604
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 4/5
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FDienstag, 22.12.
+OL,6,FGraz / Congress (Stefaniensaal)
+OL,7,CBach: Weihnachtsoratorium (1-3)
+OL,8, Recreation - Das Orchester
+OL,9, Camerata Styria
+OL,10, Mezzosopran: Maria Hegele
+OL,11, Tenor: Aco Visvevic
+OL,12, Bariton: Damien Gastl
+OL,13, Dirigent: Michael Hofstetter    F18.00h
+OL,15,FSalzburg / Jazzit
+OL,16,CJam Session
+OL,17, Upper Register                  F20.30h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53605
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 5/5
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FDienstag, 22.12.
+OL,6,FKlagenfurt / Konzerthaus
+OL,7,CEd Sheeran / Coldplay
+OL,8, NSQ Streichquartett             F18.00h
+OL,9,CQueen / ABBAD
+OL,10, NSQ Streichquartett             F20.30h
+OL,12,FKrumpendorf / GemeindesaalG
+OL,13, BraMoS                          F20.00h
+OL,15,FInnsbruck / Treibhaus
+OL,16, Saxofour                        F20.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

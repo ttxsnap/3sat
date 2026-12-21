@@ -3,225 +3,7 @@ PN,53501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/14
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 20.12.
-OL,6,FKonzerthaus (Berio-Saal"
-OL,7,C"Beschenkt & bejodelt"
-OL,8, Trompete, Fl}gelhorn: Philip Haas
-OL,9, Kontrabass, Harmonika: Johannes Eder
-OL,10, Schauspiel:
-OL,11, Sarah Jeanne Babits, Simon Schober
-OL,12, Projektionsmaler: OMAi
-OL,13,   G             F11.00 & 14.00 & 16.00h
-OL,15,FMusikverein (Metallener Saal)
-OL,16,C"Erfreulich bl{ulich"
-OL,17, Violine: Sophia Goidinger-Koch
-OL,18, Klavier: Gisela J|bstl
-OL,19,GGesang, Schauspiel:G
-OL,20, Sebastian Radon, Simon Scharinger
-OL,21, G               F11.00 & 13.00 & 15.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/14
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 20.12.
-OL,6,FMusikverein (Gro~er Saal)
-OL,7,CDebussy, Ades, Strawinsky
-OL,8, Wiener Philharmoniker
-OL,9, Dirigent: Klaus M{kel{          F11.00h
-OL,10,CSaint-Saens, Say, Tschaikowsky
-OL,11, Tonk}nstler-Orchester Nieder|sterreich
-OL,12, Klavier: Lucas & Arthur Jussen
-OL,13, Dirigent: Jun M{rkl             F15.30h
-OL,14,CMozart, Rheinberger
-OL,15, Orchester & Chor von St.Augustin
-OL,16, Chor des Musikgymnasiums Obersch}tzen
-OL,17, Sopran: Katrin Targo
-OL,18, Bariton: G}nter Haumer
-OL,19, Oboe: Paul Bl}ml
-OL,20, Dirigent: Peter Tiefengraber    F19.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53503
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/14
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 20.12.
-OL,6,FKonzerthaus:
-OL,8,FMozart-Saal C
-OL,9,C"Buon Natale"
-OL,10, Belcanto Orchestra Austria Orchester
-OL,11, Rising Voices & Vivid Voices
-OL,12, Tenor: Paolo Scariano
-OL,13, Dirigent: Thomas Platzgummer    F15.00h
-OL,15,FGro~er Saal
-OL,16,CBach: Weihnachtsoratorium (1, 2, 4, 6)
-OL,17, Wiener Symphoniker
-OL,18, Wiener Singakademie
-OL,19, Gesang: Anna-Lena Elbert, Beth Taylor,
-OL,20, Daniel Johannsen, Tomas Kral
-OL,21, Dirigent: Alessandro De Marchi  F19.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53504
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/14
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 20.12.
-OL,6,FMinoritenkircheG(1., Minoritenpl.2a)
-OL,7,C"A Very Special Christmas"
-OL,8, Trompete: Gernot Kahofer,
-OL,9, LeonhardGLeeb, Manuel Lichtenw|hrer
-OL,10, Orgel, Keyboard: Bernhard Macheiner
-OL,11, Percussion: Johannes Tremel     F16.00h
-OL,13,FMusikverein:
-OL,14,FBrahms-Saal C
-OL,15,CBruckner, Brahms
-OL,16, Violine:
-OL,17, Yamen Saadi, Lucas Takeshi Stratmann
-OL,18, Viola: Elmar Landerer, Tilman K}hn
-OL,19, Cello:Sebastian Bru,Klaus M{kel{F19.30h
-OL,20,FGl{serner Saal
-OL,21,CCopin
-OL,22, Klavier: Pietro Massa           F19.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53505
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/14
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 20.12.
-OL,6,FAnnakircheG(1., Annag.3b)
-OL,7,CMozart, Bach, Schubert,
-OL,8,CHaydn u.a.,CAdventlieder
-OL,9, Trompete: Wolfgang Mair
-OL,10, Orgel, Klavier: Reinhard Schobesberger
-OL,11,                                 F19.30h
-OL,12,FSankt Stephan
-OL,13,CMozart, Bach, Schubert,
-OL,14,CH{ndel u.a.,CAdventlieder
-OL,15, Harmonia Ensemble Wien          F22.00h
-OL,17,FHaus der MusikG(1., Seilerst{tte 30)
-OL,18,C"Frau Holle"
-OL,19, Klassik cool!                   F11.00h
-OL,20,C"Neue Advent- und Weihnachtslieder"
-OL,21, Bernhard Fibich                 F16.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53506
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/14
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 20.12.
-OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
-OL,7,CStummfilm & Livemusik:
-OL,8,C"Der Mann mitCderCKamera"
-OL,9,C(UdSSR 1929,CRegie:  DsigaCWertow"
-OL,10, Martin Eberle & Martin Ptak     F20.30h
-OL,11,FStrenge Kammer
-OL,12, Oskar Aichinger & Elsa Steixner
-OL,13, & LenaGKuchling, Lucia Leena
-OL,14, &GChristianGReiner & Ricarda Oberneder
-OL,15, &GSaraGFilipova & Tini Trampler F19.00h
-OL,17,FJazzcafe ZWEG(2., Flo~g.4)
-OL,18,CVocal Jam Session
-OL,19, Heid Krenn Quartett             F20.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53507
-SC,0007
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/14
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 20.12.
-OL,6,FEhrbar SaalG(4., M}hlg.30)
-OL,7, K{rntner Singgemeinschaft in  Wien F11h
-OL,8,CMozart, Schubert, Rossini, Verdi,
-OL,9,CFotovac, Bersa, Zajc, Weihnachtslieder
-OL,10, Bariton: Jurica Jurasic Kapun,
-OL,11, Matija Meic Bariton, Davor Nekjak
-OL,12, Klavier: Darijan Ivezic         F16.30h
-OL,13,CMozart, Rossini, Mascagni, Leoncavallo,
-OL,14,CVerdi, Proy, Puccini, Bizet u.a.
-OL,15, WISE Ensemble
-OL,16, Sopran: Tanja Ruzdjak
-OL,17, Mezzosopran:
-OL,18, Martina Menegoni, Nina Tarandek
-OL,19, Bariton: Jurica Jurasic Kapun,
-OL,20, Matija Meic, Davor Nekjak
-OL,21, Klavier: Darijan Ivezic
-OL,22, Leitung: Andrea Nikolic         F19.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53508
-SC,0008
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 8/14
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 20.12.
-OL,6,FLouisianaG(4., Prinz-Eugen-Str.4/2)
-OL,7,CJam Session
-OL,8, Loretana Iadicicco              F20.00h
-OL,10,FTheater am Spittelberg
-OL,11, (7., Spittelbergg.10)
-OL,12, The Cover Girls                 F18.00h
-OL,14,FCafe CarinaG(8., U6 Josefst{dter Str.)
-OL,15, Pearl Rock                      F20.00h
-OL,17,FTivoliG(10.,B|hm.Prater/Laaer Wald 30c)
-OL,18,CWinterzauber
-OL,19, Fredi Kargl & Romeo Leo Bei     F15.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53509
-SC,0009
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 9/14
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 20.12.
-OL,6,FGasometerG(11., Guglg.12)
-OL,7, Danger Dan                      F20.00h
-OL,9,FMetropolG(17., Hernalser Hauptstr.55)
-OL,10, Monti Beton & Johann K.         F20.00h
-OL,12,FG5 BarG(19., Heiligenst{dter Str.31)
-OL,13, HAnoMAX                         F19.00h
-OL,15,FKulturcafe HenrietteG
-OL,16, (20., Staudingerg.10)
-OL,17,CMusikalischer Adventkalender
-OL,18,GFranziska Hatz
-OL,19,G&GAkkordeonensembleGWalletschekG
-OL,20, Lesung: Lisa Reimitz    F17.30 & 19.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53510
-SC,0010
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D10/14
+OL,1,Q5]G               ]AKultur     D 1/12
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 21.12.
@@ -243,11 +25,11 @@ OL,20, Wiener Philharmoniker
 OL,21, Dirigent: Klaus M{kel{          F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53511
-SC,0011
+PN,53502
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D11/14
+OL,1,Q5]G               ]AKultur     D 2/12
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 21.12.
@@ -262,11 +44,11 @@ OL,15,CKonzertabend Sologesang
 OL,16, Studierende von Yuly Khomenko   F18.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53512
-SC,0012
+PN,53503
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D12/14
+OL,1,Q5]G               ]AKultur     D 3/12
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 21.12.
@@ -287,11 +69,11 @@ OL,20, Orgel: Switlana Posdnyschewa
 OL,21, Dirigent: Vadym Yatsenko        F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53513
-SC,0013
+PN,53504
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D13/14
+OL,1,Q5]G               ]AKultur     D 4/12
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 21.12.
@@ -312,11 +94,11 @@ OL,21, (7., Spittelbergg.10)
 OL,22, Simone Kopmajer & Band          F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53514
-SC,0014
+PN,53505
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D14/14
+OL,1,Q5]G               ]AKultur     D 5/12
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 21.12.
@@ -333,5 +115,158 @@ OL,19,FGH Birner
 OL,20, (21., An der Oberen Alten Donau 47)
 OL,21,CMusikalischer Adventkalender
 OL,22, Fian Willi              F15.30 & 19.30h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53506
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 6/12
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 22.12.
+OL,6,FMusik & Kunst Privatuniversit{t Wien
+OL,7, (1., Johannesg.4a)
+OL,8,FMUK.podium
+OL,9,CKonzertnachmittag Klavier
+OL,10, Studierende von Jura Margulis   F14.00h
+OL,11,CKonzertabend Klavier
+OL,12, StudierendeGvon Markus Prause   F19.00h
+OL,13,FErkersaal
+OL,14,CKonzertnachmittag Sologesang
+OL,15, Studierende von Uta Schwabe     F15.00h
+OL,17,FHaus der MusikG(1., Seilerst{tte 30)
+OL,18,C"Zuckerfee und Sternenstaub"
+OL,19, Klassik cool!                   F16.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53507
+SC,0007
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 7/12
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 22.12.
+OL,6,FMusikverein:
+OL,8,FGro~er Saal C
+OL,9,CWeihnachtskonzert
+OL,10, Imperial Philharmonic
+OL,11, Sopran: Arabella Fenyves,
+OL,12, Zita Elisabeth Kalakatroni
+OL,13, Violine: Jennifer Gheorghita
+OL,14, Oboe: Zsolt Kovacs
+OL,15, Dirigent: Rodrigo Samano        F19.30h
+OL,17,FGl{serner Saal
+OL,18,C"Sternenglanz & Weihnachtszauber"
+OL,19, Musikgymnasium Wien             F19.30h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53508
+SC,0008
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 8/12
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 22.12.
+OL,6,FMusikverein (Brahms-Saal)
+OL,7,CPejacevic, Ivicevic, R.Strauss/D}nser,
+OL,8,CParac, Josipovic, Schubert
+OL,9, Wiener Concert-Verein
+OL,10, Sopran: Darija Augustan
+OL,11, Violine: Krunoslav Maric
+OL,12, Viola: Hrvoje Philips
+OL,13, Klavier: Lovre Marusic
+OL,14, Dirigent: Tonci Bilic           F19.30h
+OL,16,FHofburgkapelle
+OL,17,CBeethoven, Bach, Leopold I.,
+OL,18,CMozart,CMahler, Schubert, Bruckner
+OL,19, Les Orpheistes
+OL,20, Chorus ALEA
+OL,21, Dirigent: Martin Sieghart       F19.30h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53509
+SC,0009
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 9/12
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 22.12.
+OL,6,FKonzerthaus (Mozart-Saal)
+OL,7, Bolschoi Don Kosaken            F19.30h
+OL,9,FSankt Stephan
+OL,10,CAdventkonzert
+OL,11, Musikschwerpunkt BORG Hegelgasse 12
+OL,12,                                 F20.30h
+OL,13,FJazzclub Porgy & BessG(1., Riemerg.11)
+OL,14, Al Cook & Original Al Cook Bluesband
+OL,15,                                 F20.30h
+OL,16,FJazzlandG(1., Franz-Josefs-Kai 29)
+OL,17, Thomas Gansch Quintett          F21.00h
+OL,19,FRoter EngelG(1., Rabensteig 5)
+OL,20, Chamelle                        F21.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53510
+SC,0010
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D10/12
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 22.12.
+OL,6,FMuThG(2., Obere Augartenstr.1E)
+OL,7, Longfield Gospel                F13.30h
+OL,8,C"Gute Hirten"
+OL,9, Schubert-Akademie
+OL,10, Wiener S{ngerknaben & Chorus Juventus
+OL,11,                                 F19.00h
+OL,12,FJazzcafe ZWEG(2., Flo~g.4)
+OL,13,CTuesday Session
+OL,14, Austria/Serbia Conneczion       F20.00h
+OL,16,FArenaG(3., Baumg.80)
+OL,17, Bloodsucking Zombies From Outta Space
+OL,18, / HeckspoilerG                  F18.30h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53511
+SC,0011
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D11/12
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 22.12.
+OL,6,FTheater am Spittelberg
+OL,7, (7., Spittelbergg.10)
+OL,8, Simone Kopmajer & Band  F15.00 & 19.30h
+OL,10,FTunnelG(8., Florianig.39)
+OL,11, Karmen & Oliver                 F20.00h
+OL,13,FSargfabrikG(14., Goldschlagstr.169)
+OL,14, Christoph Cech Jazz Orchestra   F19.30h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53512
+SC,0012
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D12/12
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 22.12.
+OL,6,FStadthalleG(15., Roland Rainer Pl.1)
+OL,7,C"Magic Symphony Of Harry Potter"
+OL,8, Lords Of The Sound              F20.00h
+OL,10,FG5 BarG(19., Heiligenst{dter Str.31)
+OL,11, NoemiisUniverse / Jaeck
+OL,12,G/ NathalieGOberkofler
+OL,13,G/ Ke'RemG/ NathanGChime / Liya  F19.00h
+OL,15,FSeestadt AspernG(22., U-Bahn-Br}cke)
+OL,16,CMusikalischer Adventkalender:
+OL,17,CZusammenklang - Freies Musizieren
+OL,18,                                 F18.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

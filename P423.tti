@@ -7,22 +7,22 @@ OL,1,Q5]G               ]AWintersportD 1/3
 OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 21.12.2026
 OL,4,COber|sterreich           Schnee/Loipen
-OL,5,GB|hmerwald ............  25- 25/ 15 km
+OL,5,GB|hmerwald ............  20- 20/ 15 km
 OL,6,FFeuerkogel - Ebensee ..  65-100/  0 km
 OL,7,CSalzburg                 Schnee/Loipen
-OL,8,GKitzsteinhorn - Maiskog  65-120/  0 km
-OL,9,FSchischaukel Bad Gastei  40- 60/  0 km
+OL,8,GKitzsteinhorn - Maiskog  70-100/  0 km
+OL,9,FSchischaukel Bad Gastei  20- 82/  0 km
 OL,10,CK{rnten                  Schnee/Loipen
-OL,11,GDreil{ndereck .........  20- 30/  0 km
-OL,12,FKoralpe (K) ...........  10- 15/  0 km
-OL,13,GM|lltaler Gletscher ...  15- 70/  0 km
+OL,11,GDreil{ndereck .........  10- 30/  0 km
+OL,12,FKoralpe (K) ...........   5- 10/  0 km
+OL,13,GM|lltaler Gletscher ...  10- 70/  0 km
 OL,14,CTirol                    Schnee/Loipen
-OL,15,FAchenkirch am Achensee   15- 50/  4 km
+OL,15,FAchenkirch am Achensee   15- 40/  2 km
 OL,16,GErpfendorf/L{rchenhof .  40- 45/ 87 km
-OL,17,FFieberbrunn  -  Skicirc  40- 80/  0 km
-OL,18,GHochzillertal-Kaltenbac  10- 70/  0 km
-OL,19,FHopfgarten - Ski  Welt   40-110/  0 km
-OL,20,GKaltenbach ............  10- 70/  0 km
+OL,17,FFieberbrunn  -  Skicirc  30- 80/  0 km
+OL,18,GHochzillertal-Kaltenbac  10- 85/  0 km
+OL,19,FHopfgarten - Ski  Welt   40-110/ 14 km
+OL,20,GKaltenbach ............   0- 70/  0 km
 OL,21,FKaunertaler Gletscher . 130-180/  0 km
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442
@@ -35,22 +35,22 @@ OL,1,Q5]G               ]AWintersportD 2/3
 OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 21.12.2026
 OL,4,CTirol (Forts.)           Schnee/Loipen
-OL,5,FMaurach/Achensee ......   5- 55/  0 km
-OL,6,GPertisau ..............  15- 50/  8 km
+OL,5,FMaurach/Achensee ......   0- 55/  0 km
+OL,6,GPertisau ..............  10- 40/ 10 km
 OL,7,FPitztaler Gletscher ...  40-170/  0 km
 OL,8,GPitztaler Gletscher - R  80-130/  0 km
-OL,9,FScheffau/Wilder Kaiser   40-110/  0 km
-OL,10,GSkiwelt Brixen im Thale  40-110/  2 km
-OL,11,FSkiwelt Ellmau ........  40-110/  0 km
-OL,12,GSkiwelt Going .........  40-110/  0 km
-OL,13,FSkiwelt S|ll ..........  40-110/  0 km
-OL,14,GSkiwelt Westendorf ....  40-110/  0 km
-OL,15,FSt.Anton-St.Christoph-S  40-160/10000 k
-OL,16,GSt.Johann in Tirol - Ob  40- 60/ 87 km
-OL,17,FSteinberg/Achensee ....  15- 50/  0 km
+OL,9,FScheffau/Wilder Kaiser   40-110/ 14 km
+OL,10,GSkiwelt Brixen im Thale  40-110/ 14 km
+OL,11,FSkiwelt Ellmau ........  40-110/ 14 km
+OL,12,GSkiwelt Going ......... 470-110/ 14 km
+OL,13,FSkiwelt S|ll ..........  40-110/ 14 km
+OL,14,GSkiwelt Westendorf ....  40-110/ 14 km
+OL,15,FSt.Anton-St.Christoph-S  50-210/  0 km
+OL,16,GSt.Johann in Tirol - Ob  35- 60/ 87 km
+OL,17,FSteinberg/Achensee ....   5- 40/  0 km
 OL,18,GWiesing ...............   0-  0/  0 km
 OL,19,CVorarlberg               Schnee/Loipen
-OL,20,FSilvretta Montafon ....  10-100/  0 km
+OL,20,FSilvretta Montafon ....  10-120/  0 km
 OL,21,CNieder|sterreich         Schnee/Loipen
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442
@@ -63,13 +63,14 @@ OL,1,Q5]G               ]AWintersportD 3/3
 OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 21.12.2026
 OL,4,CNieder|sterreich (Forts.)Schnee/Loipen
-OL,5,FSemmering/Hirschenkogel  50- 60/  0 km
-OL,6,CSteiermark               Schnee/Loipen
-OL,7,GDachstein Gletscher ...   0-230/  0 km
-OL,8,CS}dtirol                 Schnee/Loipen
-OL,9,FGr|den ................  50- 90/ 33 km
-OL,10,GSkigebiet Kronplatz ...  10- 40/  0 km
-OL,11,FSulden ................  25- 80/  0 km
+OL,5,FJauerling .............  20- 40/  0 km
+OL,6,GSemmering/Hirschenkogel  45- 55/  0 km
+OL,7,CSteiermark               Schnee/Loipen
+OL,8,FDachstein Gletscher ...   0-210/  0 km
+OL,9,CS}dtirol                 Schnee/Loipen
+OL,10,GGr|den ................  50- 90/ 33 km
+OL,11,FSkigebiet Kronplatz ...  10- 40/  0 km
+OL,12,GSulden ................  25- 80/  0 km
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

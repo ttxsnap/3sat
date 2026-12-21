@@ -3,72 +3,36 @@ PN,39201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]GProgramm       ]AVorschau   D 1/3
-OL,2,Q5]GDienstag, 22. Dezember
-OL,4, 05:20  Alaskas B{ren (3/3)CUT AD
-OL,5,F06:10  Erlebnisreisen: Kanada
-OL,6, 06:25  Kaminer Inside: Spanische
-OL,7,        Hofreitschule
-OL,8,F07:00  Auf Weihnacht'n zua! Brauchtum
-OL,9,       Fund Mythen in K{rntenCUT
-OL,10, 07:30  Alpenpanorama
-OL,11,F08:00  ZIBCUT
-OL,12, 08:05  Alpenpanorama
-OL,13,F08:30  ZIBCUT
-OL,14, 08:33  Alpenpanorama
-OL,15,F09:00  ZIBCUT
-OL,16, 09:10  Winter im Wildpark Mautern
-OL,17,F09:30  Der Strudel - Ein Hauch von Teig
-OL,18, 10:15  Vanille, Zimt und Mandelsplitter
-OL,19,        -
-OL,20,        Weihnachtsb{ckerei in EuropaCUT
-OL,23,Q]G300 <-          ab 11:00 Uhr -> 392/2
+OL,1,Q5]GProgramm       ]AVorschau   D 1/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,4, 05:30  Australiens S}dosten - Von
+OL,5,        Sydney nach Melbourne
+OL,6,F06:05  Im Zauber der Wildnis -
+OL,7,       FYellowstoneCUT
+OL,8, 06:50  Unsere Kontinente: Nordamerika
+OL,9,       CUT 5.1
+OL,10,F07:30  Lederstrumpf (1/4)C4:3
+OL,11, 09:00  Lederstrumpf (2/4)C4:3
+OL,12,F10:20  Lederstrumpf (3/4)C4:3
+OL,13, 11:55  Lederstrumpf (4/4)C4:3
+OL,14,F13:30  Das Geheimnis der f}nf Gr{ber
+OL,23,Q]G300 <-          ab 14:50 Uhr -> 392/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@pdJUPp
 PN,39202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]GProgramm       ]AVorschau   D 2/3
-OL,2,Q5]GDienstag, 22. Dezember
-OL,4, 11:00  Handwerkskunst - Wie man
-OL,5,        Lebkuchen backtCUT
-OL,6,F11:45  Handwerkskunst - Wie man eine
-OL,7,       FKerze und einenCUT
-OL,8, 12:30  Traumreise G|takanalCUT
-OL,9,F14:00  Finnland - Wo das Gl}ck zuhause
-OL,10,       FistCUT
-OL,11, 14:45  Das tapfere SchneiderleinCUT 4:3
-OL,12,F16:05  RumpelstilzchenCUT AD
-OL,13, 17:25  Der Froschk|nigCUT AD 4:3
-OL,14,F19:00  heuteCUT
-OL,15, 19:18  3sat-Wetter
-OL,16,F19:20  Kaminer Inside: Schloss
-OL,17,       FNeuschwanstein
-OL,18, 20:00  TagesschauCUT
-OL,23,Q]G300 <-          ab 20:15 Uhr -> 392/3
+OL,1,Q5]GProgramm       ]AVorschau   D 2/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,4, 14:50  Z{hl bis drei und beteCs/w
+OL,5,F16:20  Rio Lobo
+OL,6, 18:10  SilveradoCUT 2K
+OL,7,F20:15  Zwei ritten zusammenCUT 2K
+OL,8, 22:00  Feinde - HostilesCUT 5.1 2K
+OL,9,F00:00  Todeszug nach Yuma
+OL,10, 01:55  Feinde - HostilesCUT 5.1 2K
+OL,11,F04:00  Z{hl bis drei und beteCs/w
+OL,12, 05:25  Unsere Kontinente: Nordamerika
+OL,13,       CUT 5.1
+OL,23,Q]G300 <-          ab 06:10 Uhr -> 393
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,39203
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AVorschau   D 3/3
-OL,2,Q5]GDienstag, 22. Dezember
-OL,4, 20:15  Tief durchatmen, die Familie
-OL,5,        kommtCUT AD
-OL,6,F21:45  Cornwall - Das echte Land der
-OL,7,       FRosamunde PilcherCUT
-OL,8, 22:00  ZIB 2CUT
-OL,9,F22:25  Das WeihnachtsschnitzelCUT AD
-OL,10, 23:55  Wir werden Pflegeeltern - Von
-OL,11,        Hoffnung und H}rden
-OL,12,F00:30  10 vor 10
-OL,13, 00:55  Tief durchatmen, die Familie
-OL,14,        kommtCUT AD
-OL,15,F02:25  Das WeihnachtsschnitzelCUT AD
-OL,16, 03:55  Traumreise G|takanalCUT
-OL,17,F05:25  Finnland - Wo das Gl}ck zuhause
-OL,18,       FistCUT
-OL,23,Q]G300 <-          ab 06:20 Uhr -> 393
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rDP`Oh

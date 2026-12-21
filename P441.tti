@@ -7,21 +7,21 @@ OL,1,Q5]G               ]AWintersportD 1/5
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
 OL,4,CFribourg Region
-OL,5,GCharmey           Gk.A.     G1  G`C
-OL,6,FLa Berra-La     F  0/13 Fkm F1  F`C
+OL,5,GCharmey           Gk.A.     G-1 G`C
+OL,6,FLa Berra-La     F  0/13 Fkm F-2 F`C
 OL,7,FRoche
-OL,8,GLes Paccots     G 42/42 Gkm G2  G`C
-OL,9,FSchwarzsee      F  5/9  Fkm F2  F`C
+OL,8,GLes Paccots     G 42/42 Gkm G0  G`C
+OL,9,FSchwarzsee      F  5/9  Fkm F0  F`C
 OL,11,CWallis
-OL,12,GAletsch Arena   G 13/13 Gkm G-7 G`C
-OL,13,GAnzere          G  8/22 Gkm G2  G`C
-OL,14,FBellwald-Fami-  F  0/15 Fkm F0  F`C
+OL,12,GAletsch Arena   G 13/13 Gkm G-9 G`C
+OL,13,GAnzere          G 11/22 Gkm G0  G`C
+OL,14,FBellwald-Fami-  F  0/15 Fkm F-3 F`C
 OL,15,Flienpark Goms
-OL,16,GBlatten Belalp  G  6/11 Gkm G-9 G`C
-OL,17,FChampex-Lac     F  0/8  Fkm F3  F`C
-OL,18,GCrans-Montana   G 50/64 Gkm G-6 G`C
-OL,19,FEischoll        F 12/12 Fkm F1  F`C
-OL,22,KJ                        20.12.26 19:33
+OL,16,GBlatten Belalp  G  6/11 Gkm G-11G`C
+OL,17,FChampex-Lac     F  0/8  Fkm F2  F`C
+OL,18,GCrans-Montana   G 50/64 Gkm G-9 G`C
+OL,19,FEischoll        F 12/12 Fkm F-1 F`C
+OL,22,KJ                        21.12.26 11:00
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44102
@@ -31,24 +31,24 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 2/5
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
-OL,4,GGrimentz-Zinal/ G 13/26 Gkm G1  G`C
+OL,4,GGrimentz-Zinal/ G 13/26 Gkm G-1 G`C
 OL,5,GAnniviers
-OL,6,FLa Fouly        F 12/12 Fkm F2  F`C
-OL,7,GLauchernalp/    G 10/32 Gkm G-9 G`C
+OL,6,FLa Fouly        F 12/12 Fkm F0  F`C
+OL,7,GLauchernalp/    G 10/32 Gkm G-11G`C
 OL,8,GLoetschental
-OL,9,FLes Marecottes  F  0/6  Fkm F1  F`C
+OL,9,FLes Marecottes  F  0/6  Fkm F-1 F`C
 OL,10,FSalvan
-OL,11,GLeukerbad       G 93/342Gkm G-2 G`C
-OL,12,FLoipe Goms      F 55/65 Fkm F2  F`C
-OL,13,GMoosalpregion   G 21/29 Gkm G0  G`C
-OL,14,FNax/Mont-Noble  F  0/2  Fkm F-5 F`C
-OL,15,GNendaz-4 Val-   G 68/89 Gkm G-5 G`C
+OL,11,GLeukerbad       G 93/342Gkm G-5 G`C
+OL,12,FLoipe Goms      F 65/65 Fkm F0  F`C
+OL,13,GMoosalpregion   G 21/29 Gkm G-2 G`C
+OL,14,FNax/Mont-Noble  F  0/2  Fkm F-8 F`C
+OL,15,GNendaz-4 Val-   G 68/89 Gkm G-8 G`C
 OL,16,Glees
-OL,17,FOvronnaz        F 21/85 Fkm F-2 F`C
-OL,18,GRothwald-       G  0/4  Gkm G-3 G`C
+OL,17,FOvronnaz        F 21/85 Fkm F-4 F`C
+OL,18,GRothwald-       G  0/4  Gkm G-4 G`C
 OL,19,GWasenalp
-OL,20,FSaas Almagell   F 27/27 Fkm F-2 F`C
-OL,22,KJ                        20.12.26 19:33
+OL,20,FSaas Almagell   F 27/27 Fkm F-5 F`C
+OL,22,KJ                        21.12.26 11:00
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44103
@@ -58,23 +58,23 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 3/5
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
-OL,4,GSaas Grund      G  9/20 Gkm G-6 G`C
-OL,5,FSaas-Fee        F 26/32 Fkm F-5 F`C
-OL,6,GSimplon         G  0/3  Gkm G-2 G`C
-OL,7,FSt.Luc          F 31/35 Fkm F1  F`C
+OL,4,GSaas Grund      G  9/20 Gkm G-9 G`C
+OL,5,FSaas-Fee        F 31/32 Fkm F-9 F`C
+OL,6,GSimplon         G  0/3  Gkm G-1 G`C
+OL,7,FSt.Luc          F 35/35 Fkm F-1 F`C
 OL,8,F/Chandolin
-OL,9,GStaldenried-      Gk.A.     G0  G`C
+OL,9,GStaldenried-      Gk.A.     G-2 G`C
 OL,10,GGspon
-OL,11,FThyon-4 Vallees F105/135Fkm F0  F`C
-OL,12,GUnterbaech-       Gk.A.     G-1 G`C
+OL,11,FThyon-4 Vallees F105/135Fkm F-2 F`C
+OL,12,GUnterbaech-       Gk.A.     G-3 G`C
 OL,13,GBranalp
-OL,14,FVerbier         F  2/2  Fkm F-5 F`C
-OL,15,GVercorin        G  2/25 Gkm G2  G`C
-OL,16,FVeysonnaz-4     F103/132Fkm F-5 F`C
+OL,14,FVerbier         F  2/2  Fkm F-8 F`C
+OL,15,GVercorin        G  2/25 Gkm G1  G`C
+OL,16,FVeysonnaz-4     F103/132Fkm F-8 F`C
 OL,17,FVallees
-OL,18,GVicheres-Liddes G  0/6  Gkm G-3 G`C
-OL,19,FVisperterminen    Fk.A.     F-1 F`C
-OL,22,KJ                        20.12.26 19:33
+OL,18,GVicheres-Liddes G  0/6  Gkm G-6 G`C
+OL,19,FVisperterminen    Fk.A.     F-3 F`C
+OL,22,KJ                        21.12.26 11:00
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44104
@@ -85,22 +85,22 @@ OL,1,Q5]G               ]AWintersportD 4/5
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
 OL,4,CGenferseegebiet
-OL,5,GGlacier 3000    G  2/2  Gkm G1  G`C
-OL,6,GGstaad          G 84/196Gkm G1  G`C
-OL,7,FLes Mosses La   F 14/20 Fkm F1  F`C
+OL,5,GGlacier 3000    G  2/2  Gkm G0  G`C
+OL,6,GGstaad          G 84/196Gkm G0  G`C
+OL,7,FLes Mosses La   F 14/20 Fkm F0  F`C
 OL,8,FLecherette
-OL,9,GLes Pleiades      Gk.A.     G6  G`C
-OL,10,FLeysin          F 23/23 Fkm F-2 F`C
-OL,11,GRougemont -     G  7/29 Gkm G-1 G`C
-OL,12,FSt-Cergue       F  0/6  Fkm F0  F`C
-OL,13,GSte-Croix/Les   G  0/12 Gkm G0  G`C
+OL,9,GLes Pleiades      Gk.A.     G5  G`C
+OL,10,FLeysin          F 23/23 Fkm F-5 F`C
+OL,11,GRougemont -     G  7/29 Gkm G-4 G`C
+OL,12,FSt-Cergue       F  0/6  Fkm F-2 F`C
+OL,13,GSte-Croix/Les   G  0/12 Gkm G-2 G`C
 OL,14,GRasses
 OL,16,CJura & Drei-Seen-Land
-OL,17,GPres-d'Orvin-   G  0/9  Gkm G4  G`C
+OL,17,GPres-d'Orvin-   G  0/9  Gkm G2  G`C
 OL,18,GChasseral
-OL,19,FVal-de-Travers/ F  0/25 Fkm F4  F`C
+OL,19,FVal-de-Travers/ F  0/25 Fkm F2  F`C
 OL,20,FLa Robella
-OL,22,KJ                        20.12.26 19:33
+OL,22,KJ                        21.12.26 11:00
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44105
@@ -110,12 +110,12 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 5/5
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
-OL,4,GVallee de La    G  0/19 Gkm G5  G`C
+OL,4,GVallee de La    G  0/19 Gkm G3  G`C
 OL,5,GBrevine
-OL,6,FVallee de la    F  0/5  Fkm F5  F`C
+OL,6,FVallee de la    F  0/5  Fkm F3  F`C
 OL,7,FSagne
-OL,8,GVue des Alpes-  G  0/7  Gkm G4  G`C
+OL,8,GVue des Alpes-  G  7/7  Gkm G1  G`C
 OL,9,GTete de Ran
-OL,22,KJ                        20.12.26 19:33
+OL,22,KJ                        21.12.26 11:00
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

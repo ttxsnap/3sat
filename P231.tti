@@ -1,43 +1,30 @@
 DE,3sat HD
-PN,23101
-SC,0001
+PN,23100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/2
-OL,2,Q5]G                     Sport:FDarts
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G           Sport:FKurznachrichten
 OL,3,KJ
-OL,4,FWM: Spiele der Deutschen
-OL,6,F1.Runde
-OL,7,CSamstag, 19.Dezember
-OL,8, Ricardo Pietreczko (GER) -
-OL,9,  Daniel Klose (GER) ............... 3:0
-OL,11,F2.Runde
-OL,12,CSonntag, 20.Dezember
-OL,13, Beau Greaves (ENG) -
-OL,14,  Gabriel Clemens (GER) ............ 3:2
-OL,16,CMontag, 21.Dezember
-OL,17, Martin Schindler (GER/12) -
-OL,18,  Karel Sedlacek (CZE) ............. -:-
-OL,19, Rob Cross (ENG/24) -
-OL,20,  Ricardo Pietreczko (GER) ......... -:-
+OL,4,FNBA: Viele Ausf{lle bei Orlando
+OL,5, Neben dem DBB-Star Franz Wagner steht
+OL,6, ein neuer Name auf der langen Verletz-
+OL,7, tenliste der Orlando Magic: Goga Bita-
+OL,8, dse f{llt f}r den Rest der Spielzeit
+OL,9, aus. Wie das Team aus Florida mitteil-
+OL,10, te, hat sich der georgische Center
+OL,11, einen Riss der linken Brustmuskelsehne
+OL,12, zugezogen. Neben Wagner (Sprunggelenk)
+OL,13, und Bitadse fehlen aktuell Starspieler
+OL,14, Paolo Banchero (Kn|chel), Noah Penda,
+OL,15, Jonathan Isaac und Izaiyah Nelson.
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
 OL,22,KJ
 OL,23,A]G200 <-                       -> 232
-PN,23102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G                     Sport:FDarts
-OL,3,KJ
-OL,4,FWM: Spiele der Deutschen
-OL,6,F2.Runde
-OL,7,CDienstag, 22.Dezember
-OL,8, Lukas Wenig (GER) -
-OL,9,  Stephen Bunting (ENG) ............ -:-
-OL,11,CMittwoch, 23.Dezember
-OL,12, Niko Springer (GER) -
-OL,13,  Ryuta Arihara (JPN) .............. -:-
-OL,15, Wessel Nijman (NED/11) -
-OL,16,  Max Hopp (GER) ................... -:-
-OL,22,KJ
-OL,23,A]G200 <-                       -> 232
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

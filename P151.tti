@@ -3,7 +3,32 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/7
+OL,1,Q5]G               ]ANachrichtenD 1/8
+OL,2,Q5]G                 Schweiz
+OL,3,C4100 Unf{lle nach Alkoholkonsum
+OL,4,FAuf den Strassen in der Schweiz hat es
+OL,5,Fim letzten Jahr etwas mehr als 4'100
+OL,6,FUnf{lle gegeben, bei denen Alkohol die
+OL,7,FHauptursache war. Das zeigt eine Aus-
+OL,8,Fwertung der Unf{lle durch den TCS.
+OL,10,GMehr als die H{lfte dieser Unf{lle ha-
+OL,11,Gben Fahrerinnen und Fahrer verursacht,
+OL,12,Gdie auf zwei R{dern unterwegs waren,
+OL,13,Galso auf Motorr{dern, E-Bikes, Velos
+OL,14,Goder E-Trottinets. Der TCS schreibt da-
+OL,15,Gzu in einer Mitteilung, Alkohol berge
+OL,16,Gf}r Zweirad-Fahrende ein zus{tzliches
+OL,17,GRisiko, weil er auch den Gleichge-
+OL,18,Gwichtssinn und die Koordination st|re.
+OL,20,FMit Blick auf die Festtage heisst es
+OL,21,Fvom TCS, man solle unabh{ngig vom Ver-
+OL,22,Fkehrsmittel vor dem Fahren auf Alkohol
+OL,23,Fverzichten.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/8
 OL,2,Q5]G                 Schweiz
 OL,3,CCyberangriff auf Staatsangestellte/VS
 OL,4,FMehrere tausend Staatsangestellte sind
@@ -23,11 +48,11 @@ OL,19,Fist derzeit nicht bekannt, ob die ge-
 OL,20,Fstohlenen Daten bereits ver|ffentlicht
 OL,21,Foder f}r weitere kriminelle Aktivit{ten
 OL,22,Fverwendet wurden.                   C>>
-PN,15102
-SC,0002
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/7
+OL,1,Q5]G               ]ANachrichtenD 3/8
 OL,2,Q5]G                 Schweiz
 OL,3,CUni Basel und Rolex auch betroffen
 OL,4,BDie Zahl der Cyberangriffe hat gem{ss
@@ -48,11 +73,11 @@ OL,20,Bze gestohlen worden seien. Auch der Lu-
 OL,21,Bxusuhrenhersteller Rolex ist angegrif-
 OL,22,Bfen worden, wie eine Sprecherin am
 OL,23,BSamstag gegen}ber dem "Blick" sagte.
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/7
+OL,1,Q5]G               ]ANachrichtenD 4/8
 OL,2,Q5]G                 Schweiz
 OL,3,CGrosse Lawinengefahr in der S}dschweiz
 OL,4,FNach starken Schneef{llen ist die Lawi-
@@ -73,11 +98,11 @@ OL,20,FWintersportler ausgel|st werden. Im }b-
 OL,21,Frigen Alpenraum herrscht verbreitet er-
 OL,22,Fhebliche Lawinengefahr. Das entspricht
 OL,23,Fder dritten von f}nf Gefahrenstufen.
-PN,15104
-SC,0004
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/7
+OL,1,Q5]G               ]ANachrichtenD 5/8
 OL,2,Q5]G                 Schweiz
 OL,3,CAmaudruz kritisiert SVP-Parteif}hrung
 OL,4,FDie Genfer SVP-Nationalr{tin Celine
@@ -98,11 +123,11 @@ OL,20,FAuf dem Ticket standen zuerst Thomas
 OL,21,FAeschi und Michael Graber. Nach Grabers
 OL,22,FVerzicht wurde letztlich der nachnomi-
 OL,23,Fnierte Marco Chiesa gew{hlt.
-PN,15105
-SC,0005
+PN,15106
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/7
+OL,1,Q5]G               ]ANachrichtenD 6/8
 OL,2,Q5]G                 Schweiz
 OL,3,CSVP schickt Paolo Pamini ins Rennen
 OL,4,FDer Tessiner Nationalrat Paolo Pamini/
@@ -123,11 +148,11 @@ OL,20,FKandidaturen f}r die Ersatzwahl k|nnen
 OL,21,Fbis zum 25. Januar bei der Tessiner
 OL,22,FStaatskanzlei eingereicht werden. Die
 OL,23,FErsatzwahl findet im April statt.
-PN,15106
-SC,0006
+PN,15107
+SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/7
+OL,1,Q5]G               ]ANachrichtenD 7/8
 OL,2,Q5]G                 Schweiz
 OL,3,CBahnverkehr war beeintr{chtigt
 OL,4,FDer Zugverkehr entlang des Genfersees
@@ -146,19 +171,29 @@ OL,18,F}ber Bern und Z}rich nach St. Gallen
 OL,19,Ff}hrt, war betroffen. Die Lage normali-
 OL,20,Fsierte sich schliesslich am Sonn-
 OL,21,Ftagnachmittag.
-PN,15107
-SC,0007
+PN,15108
+SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/7
+OL,1,Q5]G               ]ANachrichtenD 8/8
 OL,2,Q5]G                 Schweiz
-OL,3,CReisende ohne Billet kosten 200 Mio.
-OL,4,FReisende ohne g}ltiges Billett kosten
-OL,5,Fdie Schweizer \V-Branche j{hrlich rund
-OL,6,F200 Millionen Franken. Das sagt SBB-
-OL,7,FChef Vincent Ducrot im "SonntagsBlick".
-OL,8,FDie Ausf{lle entspr{chen rund 8 Prozent
-OL,9,Fder Einnahmen aus den Billetverk{ufen.
-OL,10,FDie SBB pr}fe deshalb neue M|glichkei-
-OL,11,Ften zur Kontrolle. Denkbar seien k}nf-
-OL,12,Ftig auch digitale Billetkontrollen
+OL,3,CPFAS-Belastung in Gampelen BE erh|ht
+OL,4,FAuf dem ehemaligen Campingplatz Fanel
+OL,5,Fim bernischen Gampelen sind erh|hte
+OL,6,FWerte von PFAS-Chemikalien gemessen
+OL,7,Fworden. Die Belastung liege deutlich
+OL,8,F}ber dem provisorischen Pr}fwert des
+OL,9,FBundes, heisst es vom Kanton Bern.
+OL,10,FDieser kl{rt nun weiter ab, wie stark
+OL,11,Fdas Gel{nde belastet ist. Die geplante
+OL,12,FRevitalisierung ist vorerst gestoppt.
+OL,14,CReisende ohne Billet kosten 200 Mio.
+OL,15,GReisende ohne g}ltiges Billett kosten
+OL,16,Gdie Schweizer \V-Branche j{hrlich rund
+OL,17,G200 Millionen Franken. Das sagt SBB-
+OL,18,GChef Vincent Ducrot im "SonntagsBlick".
+OL,19,GDie Ausf{lle entspr{chen rund 8 Prozent
+OL,20,Gder Einnahmen aus den Billetverk{ufen.
+OL,21,GDie SBB pr}fe deshalb neue M|glichkei-
+OL,22,Gten zur Kontrolle. Denkbar seien k}nf-
+OL,23,Gtig auch digitale Billetkontrollen

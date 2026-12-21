@@ -3,28 +3,28 @@ PN,30400
 SC,0000
 PS,8240
 OL,1,Q5]GProgramm       ]AHeute in 3sat
-OL,2,Q5]GSonntag, 20. Dezember
+OL,2,Q5]GMontag, 21. Dezember
 OL,3,
-OL,4, 03:00  Tierische ]berflieger II
-OL,5,        (2/5) ......................G332
-OL,6,        WasserprofisCUT
-OL,7,F03:45  Tierische ]berflieger II
-OL,8,       F(3/5) ......................F334
-OL,9,       FSchlaubergerCUT
-OL,10, 04:30  Tierische ]berflieger II
-OL,11,        (4/5) ......................G335
-OL,12,        HelikopterelternCUT
-OL,13,C05:15  Tierische ]berflieger II
-OL,14,       C(5/5) ......................C336
-OL,15,       CVerwandlungsk}nstler UT
-OL,16,
+OL,4, 00:33  10 vor 10 ..................G313
+OL,5,F00:59  SWR3 Weihnachtskonzert 2024 -
+OL,6,       FNico Santos ................F336
+OL,7, 01:59  Sarah Connor ...............G337
+OL,8,F03:23  Mit dem Camper durch Kanada
+OL,9,       CUTF.........................F338
+OL,10, 03:53  Alaskas B{ren (1/3) ........G339
+OL,11,        Ein Sommer unter GrizzlysCUT AD
+OL,12,F04:38  Alaskas B{ren (2/3) ........F340
+OL,13,       FZwischen Anchorage und Polarmeer
+OL,14,       CUT AD
+OL,15, 05:22  Alaskas B{ren (3/3) ........G341
+OL,16,        Wanderer der ArktisCUT AD
 OL,17,
 OL,18,
 OL,19,
 OL,20,
 OL,21,
 OL,22,
-OL,23,A]G300 <-          ab 06:02 Uhr -> 350
+OL,23,A]G300 <-          ab 06:10 Uhr -> 350
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

@@ -5,25 +5,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis MontagabendG
 OL,6,CTessin und EngadinG
-OL,7,GIn der Nacht ist es stark bew|lkt und
-OL,8,Ges breitet sich Niederschlag aus. Die
-OL,9,GSchneefallgrenze sinkt auf 1200 bis
-OL,10,G1000 m, bei intensiven
-OL,11,GNiederschlagsphasen lokal auf 800 m.
-OL,12,GTiefstwerte im Tessin um 4, im Engadin
-OL,13,Gzwischen -6 und -1 Grad.
-OL,14,GAm Montag ist es im Tessin meist
-OL,15,Gtrocken, ab dem Mittag wird es
-OL,16,Gzunehmend sonnig. Sonst bleibt es
-OL,17,Gwechselnd bew|lkt, der Niederschlag
-OL,18,Gl{sst in den Morgenstunden nach. Vor
-OL,19,Gallem im Engadin und M}nstertal sind
-OL,20,Gganztags Flocken m|glich. Im Tessin um
-OL,21,G8 Grad, im Engadin -1 bis +2 Grad.
-OL,22,FJ}rg Ackermann, SRF MeteoG
+OL,7,GHeute l{sst der Niederschlag im Tessin
+OL,8,Gam Vormittag nach. Schneefallgrenze um
+OL,9,G1100 m. Am Nachmittag wird es
+OL,10,Gallm{hlich sonnig. Im Engadin,
+OL,11,GM}nstertal und in den B}ndner S}dt{lern
+OL,12,Gbleibt es ganztags bew|lkt und immer
+OL,13,Gwieder f{llt etwas Schnee.
+OL,15,GH|chstwerte im Tessin um 8 Grad, im
+OL,16,GEngadin um 0 Grad.
+OL,22,FGaudenz Flury, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -32,20 +26,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis MittwochG
 OL,6,CAlpens}dseite und EngadinG
-OL,7,GAm Dienstag ist es trotz einigen Wolken
-OL,8,Gzeitweise sonnig und trocken. Im
-OL,9,GEngadin scheint abgesehen von Hochnebel
-OL,10,G und Wolkenfeldern oft die Sonne.
-OL,11,GH|chstwerte im Tessin bei 7 Grad, im
-OL,12,GEngadin zwischen -3 und 0 Grad.
-OL,14,GAm Mittwoch ist es ziemlich sonnig, im
-OL,15,GEngadin hat es teilweise dichtere
-OL,16,GWolken. Im Tessin mit Nordf|hneinfluss
-OL,17,Gbis 10 Grad, im Engadin um -1 Grad.
-OL,22,FJ}rg Ackermann, SRF MeteoG
+OL,7,GAm Dienstag ist es im Tessin trotz
+OL,8,Geiniger Wolken zeitweise sonnig und
+OL,9,Gtrocken. Im Engadin scheint oft die
+OL,10,GSonne. H|chstwerte im Tessin um 7 Grad,
+OL,11,Gim Engadin -4 bis -1 Grad. In der Nacht
+OL,12,Gim Engadin kalt mit -14 bis -7 Grad.
+OL,13,GAm Mittwoch ist es ziemlich sonnig, am
+OL,14,GNachmittag ziehen von Westen her
+OL,15,GSchleierwolken auf.
+OL,16,GH|chstwerte im Tessin um 9 Grad, im
+OL,17,GEngadin -3 bis 0 Grad.
+OL,22,FGaudenz Flury, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703

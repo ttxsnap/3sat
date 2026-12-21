@@ -6,19 +6,19 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ASKL        D 1/8
 OL,2,Q5]G
 OL,3,K
-OL,4, 21.12.2026, 05:10     CgesternG/ heute
+OL,4, 21.12.2026, 11:10     CgesternG/ heute
 OL,6,FEuro-Joker / 10.000 Euro st}ndlich
 OL,9,F01.00 G0.825.482    F13.00 C3.664.373
 OL,10,F02.00 G2.985.478    F14.00 C4.463.864
 OL,11,F03.00 G1.092.615    F15.00 C2.308.093
 OL,12,F04.00 G0.558.989    F16.00 C4.447.254
 OL,13,F05.00 G4.534.318    F17.00 C1.330.549
-OL,14,F06.00 C0.136.998    F18.00 C1.089.210
-OL,15,F07.00 C2.263.397    F19.00 C3.286.168
-OL,16,F08.00 C3.547.027    F20.00 C3.466.259
-OL,17,F09.00 C3.120.018    F21.00 C1.788.765
-OL,18,F10.00 C2.818.674    F22.00 C2.767.527
-OL,19,F11.00 C1.536.795    F23.00 C3.040.636
+OL,14,F06.00 G3.119.583    F18.00 C1.089.210
+OL,15,F07.00 G4.792.133    F19.00 C3.286.168
+OL,16,F08.00 G0.915.449    F20.00 C3.466.259
+OL,17,F09.00 G1.945.206    F21.00 C1.788.765
+OL,18,F10.00 G0.679.060    F22.00 C2.767.527
+OL,19,F11.00 G3.460.447    F23.00 C3.040.636
 OL,20,F12.00 C3.637.365    F24.00 C0.799.873
 OL,21,       G                 - ohne Gew{hr -
 OL,22,K
@@ -32,11 +32,16 @@ OL,2,Q5]G
 OL,3,K
 OL,4,FSKL Euro Joker
 OL,5,FT{gliche Renten- und Geldgewinne
-OL,6,FSamstag, 19.12.2026
-OL,8,F10 Jahre monatl. Rente 1.000 Euro:
-OL,9, 1.577.371
-OL,11,FLosnummer 50.000 Euro:
-OL,12, 0.225.098
+OL,6,FSonntag, 20.12.2026
+OL,7,F10 Jahre monatl. Rente 2.000 Euro:
+OL,8, 0.262.904
+OL,10,F10 Jahre monatl. Rente 1.000 Euro:
+OL,11, 0.291.116
+OL,13,FLosnummer 50.000 Euro:
+OL,14, 4.852.358
+OL,16,FLosnummer je 20 Euro:
+OL,17, -.---.-29  -.---.030  -.---.087
+OL,18, -.---.161  -.---.413  -.---.842
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
@@ -50,16 +55,14 @@ OL,3,K
 OL,4,F160.Lotterie / 1.Klasse
 OL,5,FDas Millionenspiel
 OL,6,FLosnummern je 1 Millionen Euro:
-OL,7,FDienstag, 15.12.2026
-OL,8, 1.113.659
-OL,10,FMittwoch, 16.12.2026
-OL,11, 4.576.381
-OL,13,FDonnerstag, 17.12.2026
-OL,14, 4.875.311
-OL,16,FFreitag, 18.12.2026
-OL,17, 3.950.666
-OL,19,FSonntag, 20.12.2026
-OL,20, 3.868.560
+OL,8,FDonnerstag, 17.12.2026
+OL,9, 4.875.311
+OL,11,FFreitag, 18.12.2026
+OL,12, 3.950.666
+OL,14,FSonntag, 20.12.2026
+OL,15, 3.868.560
+OL,17,FMontag, 21.12.2026
+OL,18, 0.488.612
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
