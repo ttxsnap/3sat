@@ -3,353 +3,287 @@ PN,53101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/15
+OL,1,Q5]G               ]AKultur     D 1/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
 OL,6,FTheater Akzent, Tel: 01/50165-13306
-OL,7, Performing Center Austria: XMAS Toys
-OL,8,                      FMo 09.00 & 11.45h
-OL,9,           FDi 10.00 & 19.00h,FMi 10.00h
-OL,10, Flo & Wisch: Weinachten Last Minute
-OL,11,                              FMo 19.30h
-OL,13,FAteliertheater, Tel: 0680/128 55 40
-OL,14, Das Jahr, in dem Weihnachten
-OL,15, (k)eineGKatastrophe wurde    FSo 17.00h
-OL,16, Der Herr Karl                FMo 20.00h
-OL,18,FBronski & Gr}nberg Theater,
-OL,19,FTel: 0681/206 74 540G
-OL,20, The Big Bronski Christmas Screening
-OL,21,                       FSo bis Mi 20.00h
+OL,7, Flo & Wisch: Weinachten Last Minute
+OL,8,                              FMo 19.30h
+OL,9, Performing Center Austria: XMAS Toys
+OL,10,           FDi 10.00 & 19.00h,FMi 10.00h
+OL,12,FAteliertheater, Tel: 0680/128 55 40
+OL,13, Der Herr Karl                FMo 20.00h
+OL,15,FBronski & Gr}nberg Theater,
+OL,16,FTel: 0681/206 74 540G
+OL,17, The Big Bronski Christmas Screening
+OL,18,                        FMo/Di/Mi 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/15
+OL,1,Q5]G               ]AKultur     D 2/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
 OL,6,FCasaNova, Tel: 01/512 21 82
-OL,7, Alexander Goebel: Weihnachtsshow
-OL,8,                           FSo/Mi 11.00h
-OL,9, Peter & Tekal:
-OL,10, Es ist ein ArztGentsprungen  FSo 19.45h
-OL,12, Thomas Strobl:
-OL,13,GSanta Claus kommt sp{tGnach Haus
-OL,14,                              FMo 19.30h
-OL,15, Isabell Pannagl: Lametta Lawine
-OL,16,                           FDi/Mi 19.30h
-OL,17, Klaus Eckel: ..}bt auf Ihre Kosten
-OL,18,                              FMi 19.30h
-OL,19, Comedy Hirten: Jahresr}ckblick 2026
-OL,20,                      FSo 11.00 & 15.30h
-OL,21, Chmelar & Prokopetz: F}r und zwider
-OL,22,                              FSo 19.45h
+OL,7, Thomas Strobl:
+OL,8,GSanta Claus kommt sp{tGnach Haus
+OL,9,                              FMo 19.30h
+OL,10, Isabell Pannagl: Lametta Lawine
+OL,11,                      FDi 15.00 & 19.30h
+OL,12, Alexander Goebel: Weihnachtsshow
+OL,13,                              FMi 11.00h
+OL,14, Klaus Eckel: ..}bt auf Ihre Kosten
+OL,15,                              FMi 19.30h
+OL,16, Comedy Hirten: Jahresr}ckblick 2026
+OL,17,                      FSo 11.00 & 15.30h
+OL,18, Chmelar & Prokopetz: F}r und zwider
+OL,19,                              FSo 19.45h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/15
+OL,1,Q5]G               ]AKultur     D 3/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
 OL,6,FDschungel Wien, Tel: 01/522 07 20-19
-OL,7, Argh              FSo 15.00h,FMo 10.30h
-OL,8, Die wundersamen Abenteuer
-OL,9,Gdes Baron vonGM}nchhausen    FSo 15.30h
-OL,10,     FMo/Di 10.00h,FDo 11.00h,FSo 15.30h
-OL,11, Ich habe das Gef}hl,
-OL,12, was Besonderes uuGsein    FMo/Di 10.30h
-OL,13, Schimmer                     FSo 16.00h
-OL,15,FTheater Center Forum, Tel: 01/310 46 46
-OL,16,FI  GJingle Bells & Weihnachtszauber
-OL,17,                       FSo 20.12. 16.00h
-OL,18,FII GRote Lippen soll man k}ssen
-OL,19,                       FSo 27.12. 16.30h
-OL,20,FIIIGDie sch|ne Helena FSo 27.12. 16.30h
+OL,7, Die wundersamen Abenteuer
+OL,8,Gdes Baron vonGM}nchhausen
+OL,9,        FDi 10.00h,FDo 11.00h,FSo 15.30h
+OL,10, Ich habe das Gef}hl,
+OL,11, was Besonderes uuGsein       FDi 10.30h
+OL,12, Schimmer                     FSo 16.00h
+OL,14,FTheater Center Forum, Tel: 01/310 46 46
+OL,15,FII GRote Lippen soll man k}ssen
+OL,16,                       FSo 27.12. 16.30h
+OL,17,FIIIGDie sch|ne Helena FSo 27.12. 16.30h
+OL,19,FFreie B}hne Wien, Tel: 0676/32 69 289
+OL,20, Jahreszeiten - Der Winter    FMo 19.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53104
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/15
+OL,1,Q5]G               ]AKultur     D 4/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FFreie B}hne Wien, Tel: 0676/32 69 289
-OL,7, Der kleine Prinz             FSo 11.00h
-OL,8, Grotrian & Fischer:
-OL,9, Jahreszeiten - Der Winter    FMo 19.30h
-OL,11,FGlobe Wien, Tel: 01/588 93 30
-OL,12, Single Bells         FSo 11.00 & 19.30h
-OL,13, Gery Seidl: Aufputzt is!     FSo 15.00h
-OL,14, Hans Sigl: The Christmas ShowFMo 19.30h
-OL,15, Michael Niavarani: Homo Idioticus 2.0
-OL,16,                              FSo 18.30h
-OL,18,FGloria Theater, Tel: 01/278 54 04
-OL,19, Der Messias           FSo 20.12. 18.00h
+OL,6,FGlobe Wien, Tel: 01/588 93 30
+OL,7, Hans Sigl: The Christmas ShowFMo 19.30h
+OL,8, Michael Niavarani: Homo Idioticus 2.0
+OL,9,                              FSo 18.30h
+OL,11,FTheater der Jugend, Tel: 01/52110
+OL,12,FNeubaugasse
+OL,13, Der Zahn
+OL,14,        FMo 16.00h,FDi 10.00h,FSo 16.00h
+OL,16,FKabinetttheater, Tel: 01/585 74 05
+OL,17, Krippenspiel. Concert Bruitiste
+OL,18,                        FMo/Di/Mi 19.00h
+OL,20,FKleinKunstCafe, Tel: 01/402 54 78
+OL,21, Richard III            FDo/Fr/Sa 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53105
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/15
+OL,1,Q5]G               ]AKultur     D 5/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FTheater der Jugend, Tel: 01/52110
-OL,7,FNeubaugasse
-OL,8, Der Zahn                     FSo 14.00h
-OL,9,        FMo 16.00h,FDi 10.00h,FSo 16.00h
-OL,11,FKabinetttheater, Tel: 01/585 74 05
-OL,12, Krippenspiel. Concert Bruitiste
-OL,13,             FSo 18.00h,FMo/Di/Mi 19.00h
-OL,15,FKleinKunstCafe, Tel: 01/402 54 78
-OL,16, Richard III            FDo/Fr/Sa 20.00h
+OL,6,FKulisse, Tel: 0699/163 31 012
+OL,7, Ansakonferenz Live           FMo 20.00h
+OL,8, Ingrid Brodnig & Heinz Fischer
+OL,9, & Corinna Milborn & Malarina:
+OL,10, Schluss mit Bullshit         FDi 20.00h
+OL,11, Safer Six: Safer siXmas      FMi 20.00h
+OL,13,FL.E.O. - Letztes erfreuliches
+OL,14,FOperntheater, Tel: 0680/335 47 32G
+OL,15, H{nsel und Gretel            FDi 19.30h
+OL,17,FLilarum, Tel: 01/710 26 66
+OL,18, Weihnacht im Winterwald
+OL,19,              FDi 09.00 & 10.30 & 15.00h
+OL,20,   FMi 14.30 & 16.30h,FDo 14.00 & 15.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53106
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/15
+OL,1,Q5]G               ]AKultur     D 6/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FKulisse, Tel: 0699/163 31 012
-OL,7, Kaltenbrunner & Nikbakhsh
-OL,8, & Heinz Mayer:GDie Dunkelkammer
-OL,9,                              FSo 14.00h
-OL,10, Nikbakhsh & Oppitz: Ges.m.p.H.
-OL,11,                              FSo 20.00h
-OL,12, Ansakonferenz Live           FMo 20.00h
-OL,13, Ingrid Brodnig & Heinz Fischer
-OL,14, & Corinna Milborn & Malarina:
-OL,15, Schluss mit Bullshit         FDi 20.00h
-OL,16, Safer Six: Safer siXmas      FMi 20.00h
-OL,18,FL.E.O. - Letztes erfreuliches
-OL,19,FOperntheater, Tel: 0680/335 47 32G
-OL,20, H{nsel und Gretel            FDi 19.30h
+OL,6,FL|blich - Theater Alsergrund,
+OL,7,FTel: 0676/56 32 350
+OL,8, Impromontag                  FMo 19.30h
+OL,9, Antonia Stabinger: D}nnes EisFDi 19.30h
+OL,11,FLucky Punch Comedy Club,
+OL,12,F>>www.luckypunch-comedyclub.at
+OL,13, Mixed Show            FSo 27.12. 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53107
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/15
+OL,1,Q5]G               ]AKultur     D 7/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FLilarum, Tel: 01/710 26 66
-OL,7, Weihnacht im Winterwald
-OL,8,   FSo 14.30 & 16.30h,FMo 09.00 & 10.30h
-OL,9,              FDi 09.00 & 10.30 & 15.00h
-OL,10,   FMi 14.30 & 16.30h,FDo 14.00 & 15.00h
-OL,12,FL|blich - Theater Alsergrund,
-OL,13,FTel: 0676/56 32 350
-OL,14, The Librarians: ImproTheater FSo 19.30h
-OL,15, Impromontag                  FMo 19.30h
-OL,16, Antonia Stabinger: D}nnes EisFDi 19.30h
-OL,18,FLucky Punch Comedy Club,
-OL,19,F>>www.luckypunch-comedyclub.at
-OL,20, Sosos Sonntagss}nden  FSo 20.12. 19.00h
-OL,21, Mixed Show            FSo 27.12. 20.00h
+OL,6,FMarionettentheater Sch|nbrunn,
+OL,7,FTel: 01/817 32 47G
+OL,8, Das Sch|nbrunner Adventspiel
+OL,9,                   FMi 16.00h,FDo 11.00h
+OL,10, Die Kinderzauberfl|te        FFr 16.00h
+OL,11, Die Zauberfl|te              FFr 19.00h
+OL,12, H{nsel und Gretel            FSa 16.00h
+OL,13, Die Zauberfl|te              FSa 19.00h
+OL,14, Eine kleine Nachtmusik       FSo 11.00h
+OL,15, Die Kinderzauberfl|te        FSo 14.00h
+OL,17,FMuTh, Tel: 01/347 80 80
+OL,18, Ballet Of Lights: Dornr|schen
+OL,19,               FSo 27.12. 15.30 & 18.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53108
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 8/15
+OL,1,Q5]G               ]AKultur     D 8/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FDas Margareten, Tel: 0699/186 74 458
-OL,7, Plesni Teater Ljubljana: 2gether Alone
-OL,8,                       FSo 20.12. 15.30h
-OL,9, Magdalena Hahnkamper & Viberqueen:
-OL,10, Konzert               FSo 20.12. 20.00h
-OL,12,FMarionettentheater Sch|nbrunn,
-OL,13,FTel: 01/817 32 47G
-OL,14, Das Sch|nbrunner Adventspiel
-OL,15,        FSo 11.00h,FMi 16.00h,FDo 11.00h
-OL,16, Die Kinderzauberfl|te        FFr 16.00h
-OL,17, Die Zauberfl|te              FFr 19.00h
-OL,18, H{nsel und Gretel            FSa 16.00h
-OL,19, Die Zauberfl|te              FSa 19.00h
-OL,20, Eine kleine Nachtmusik       FSo 11.00h
-OL,21, Die Kinderzauberfl|te        FSo 14.00h
+OL,6,FNestroyhof - Hamakom,FTel: 01/890 03 14
+OL,7, Narren - Ist das nicht witzig?
+OL,8,                              FDi 19.30h
+OL,10,FKabarett Niedermair, Tel: 01/408 44 92
+OL,11, Heidelbeerhugo: 10-Meter-Turm
+OL,12,                           FMo/So 19.30h
+OL,13, Sebastian Humi: Arabisch, katholisch,
+OL,14, schwul - Das zerrissene Kind FDi 19.00h
+OL,15, Dan Knopper: Salon Klaus     FDi 20.45h
+OL,16, Der Kuseng: Hoamatlond, Hoamatlond
+OL,17,                              FMi 19.30h
+OL,19,FOff Theater, Tel: 01/523 17 29
+OL,20, Die heilige Nacht            FDi 14.30h
+OL,21,   FMi 14.30 & 16.00h,FDo 11.00 & 14.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53109
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 9/15
+OL,1,Q5]G               ]AKultur     D 9/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FMuTh, Tel: 01/347 80 80
-OL,7, Ballet Of Lights: Dornr|schen
-OL,8,               FSo 27.12. 15.30 & 18.00h
-OL,10,FNestroyhof - Hamakom,FTel: 01/890 03 14
-OL,11, Lechner mit Kafka im Hamakom FSo 19.30h
-OL,12, Narren - Ist das nicht witzig?
-OL,13,                              FDi 19.30h
-OL,14,FKabarett Niedermair, Tel: 01/408 44 92
-OL,15, Peter Panierer: Streugut     FSo 19.30h
-OL,16, Heidelbeerhugo: 10-Meter-Turm
-OL,17,                           FMo/So 19.30h
-OL,18, Sebastian Humi: Arabisch, katholisch,
-OL,19, schwul - Das zerrissene Kind FDi 19.00h
-OL,20, Dan Knopper: Salon Klaus     FDi 20.45h
-OL,21, Der Kuseng: Hoamatlond, Hoamatlond
-OL,22,                              FMi 19.30h
+OL,6,FOrpheum, Tel: 01/481 17 17
+OL,7, Pete Art & His (B)Engerln & Dany Reiter
+OL,8, & Herbert Prohaska: Konzert
+OL,9,                           FDi/Mi 19.30h
+OL,10, Walter Kammerhofer:
+OL,11, Oh du fr|hlicher Kammerhofer FSo 11.00h
+OL,12, Jawara & Band: Konzert       FSo 19.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53110
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D10/15
+OL,1,Q5]G               ]AKultur     D10/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FOff Theater, Tel: 01/523 17 29
-OL,7, Die heilige Nacht FSo 16.00h,FDi 14.30h
-OL,8,   FMi 14.30 & 16.00h,FDo 11.00 & 14.00h
-OL,10,FOrpheum, Tel: 01/481 17 17
-OL,11, Weinzettl & Rudle: Ach du heilige...
-OL,12,                              FSo 11.00h
-OL,13, Van Gurk: Konzert            FSo 19.00h
-OL,14, Pete Art & His (B)Engerln & Dany Reiter
-OL,15, & Herbert Prohaska: Konzert
-OL,16,                           FDi/Mi 19.30h
-OL,17, Walter Kammerhofer:
-OL,18, Oh du fr|hlicher Kammerhofer FSo 11.00h
-OL,19, Jawara & Band: Konzert       FSo 19.30h
+OL,6,FPeterskirche - Oper in der Krypta,
+OL,7,FTel: 0680/318 33 11
+OL,9, Klavierkonzert:
+OL,10, Beethoven, Chopin, Liszt u.a.
+OL,11,                FMo/Di 20.00h,FDo 17.00h
+OL,12, Die Weihnachtshexe        FDi/Mi 16.00h
+OL,13,           FDo 11.30 & 13.30h,FSa 14.30h
+OL,14, Weihnachten in Wien       FMi/Do 19.00h
+OL,15, Bach bei Nacht               FMi 21.30h
+OL,16, Klavierkonzert: Weihnachten  FDo 22.00h
+OL,17, Goldberg-Variationen         FSa 17.00h
+OL,18, Die Zauberfl|te      FSo 11.30 & 14.30h
+OL,19, Liebestraum                  FSo 17.00h
+OL,20, Stille Nacht                 FSo 19.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53111
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D11/15
+OL,1,Q5]G               ]AKultur     D11/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FPeterskirche - Oper in der Krypta,
-OL,7,FTel: 0680/318 33 11
-OL,9, Die Weihnachtshexe
-OL,10,        FSo 11.30 & 14.30h,FDi/Mi 16.00h
-OL,11,           FDo 11.30 & 13.30h,FSa 14.30h
-OL,12, Goldberg-Variationen      FSo/Sa 17.00h
-OL,13, Weihnachten in Wien    FSo/Mi/Do 19.00h
-OL,14, Klavierkonzert:
-OL,15, Beethoven, Chopin, Liszt u.a.
-OL,16,                FMo/Di 20.00h,FDo 17.00h
-OL,17, Bach bei Nacht               FMi 21.30h
-OL,18, Klavierkonzert: Weihnachten  FDo 22.00h
-OL,19, Die Zauberfl|te      FSo 11.30 & 14.30h
-OL,20, Liebestraum                  FSo 17.00h
-OL,21, Stille Nacht                 FSo 19.00h
+OL,6,FPygmalion Theater, Tel: 01/208 98 99
+OL,7, Als ich die Weihnachtsfreude holen ging
+OL,8,                              FMo 19.30h
+OL,9, Die Dame mit dem H}ndchen    FDi 19.30h
+OL,10, Die Verwandlung              FSo 19.30h
+OL,12,FRabenhof Theater, Tel: 01/712 82 82
+OL,13, Die Odyssee                  FMo 15.30h
+OL,14, Xmas At Pollys               FMo 20.00h
+OL,15, Die Odyssee                  FDi 15.30h
+OL,16, N}tzliche Idioten            FDi 20.00h
+OL,17, Grubers Universum            FMi 20.00h
+OL,20,FRaimundtheater, Tel: 01/58830
+OL,21, Die Sch|ne und das Biest
+OL,22,        FDi/Mi 18.30h,FSo 14.00 & 18.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53112
 SC,0012
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D12/15
+OL,1,Q5]G               ]AKultur     D12/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FPygmalion Theater, Tel: 01/208 98 99
-OL,7, KassandraF(Christa Wolf)
-OL,8,                      PremiereFSo 18.00h
-OL,9, Als ich die Weihnachtsfreude holen ging
-OL,10,                              FMo 19.30h
-OL,11, Die Dame mit dem H}ndchen    FDi 19.30h
-OL,12, Die Verwandlung              FSo 19.30h
-OL,14,FRabenhof Theater, Tel: 01/712 82 82
-OL,15, Pension Sch|ller             FSo 20.00h
-OL,16, Die Odyssee                  FMo 15.30h
-OL,17, Xmas At Pollys               FMo 20.00h
-OL,18, Die Odyssee                  FDi 15.30h
-OL,19, N}tzliche Idioten            FDi 20.00h
-OL,20, Grubers Universum            FMi 20.00h
+OL,6,FRonacher, Tel: 01/58830
+OL,7, Maria Theresia
+OL,8,        FDi/Mi 18.30h,FSo 14.00 & 18.30h
+OL,10,FKabarett Simpl, Tel: 01/512 47 42-14
+OL,11, Alles bleibt anders       FMo/Di 20.00h
+OL,12,           FSa 16.00 & 20.00h,FSo 16.00h
+OL,14,FTheater Spielraum, Tel: 01/713 04 60
+OL,15, A Christmas Carol      FMo/Di/Mi 19.30h
+OL,17,FStadthalle, Tel: 01/79 999 79
+OL,18, Shen Yun              FSo 27.12. 19.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53113
 SC,0013
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D13/15
+OL,1,Q5]G               ]AKultur     D13/13
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
-OL,6,FRaimundtheater, Tel: 01/58830
-OL,7, Die Sch|ne und das Biest     FSo 14.00h
-OL,8,        FDi/Mi 18.30h,FSo 14.00 & 18.30h
-OL,10,FRonacher, Tel: 01/58830
-OL,11, Maria Theresia               FSo 14.00h
-OL,12,        FDi/Mi 18.30h,FSo 14.00 & 18.30h
-OL,14,FKabarett Simpl, Tel: 01/512 47 42-14
-OL,15, Alles bleibt anders       FMo/Di 20.00h
-OL,16,           FSa 16.00 & 20.00h,FSo 16.00h
-OL,18,FTheater Spielraum, Tel: 01/713 04 60
-OL,19, A Christmas Carol
-OL,20,     FSo 15.00 & 19.30h,FMo/Di/Mi 19.30h
-OL,23,A]G525 <-    Theater \sterreich -> 532
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53114
-SC,0014
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D14/15
-OL,2,Q5]G                 Theater Wien II
-OL,3,KJ
-OL,4,FSo 20.12. bis So 27.12.
-OL,6,FStadthalle, Tel: 01/79 999 79
-OL,7, Shen Yun              FSo 27.12. 19.00h
-OL,9,FStadtsaal, Tel: 01/909 22 44
-OL,10, Mai Cocopelli: Konzert
-OL,11,                      FSo 13.00 & 15.30h
-OL,12, Grissemann & Rubey & Stachel: Kunst
-OL,13,                              FSo 19.30h
-OL,14, Omar Sarsam: Oh, du Andere!  FMo 19.30h
-OL,15, Weinzettl & Rudle: Ach du heilige...
-OL,16,                              FDi 19.30h
-OL,17, Axel Zwingenberger: Konzert  FMi 19.30h
-OL,18, Drew Sarich & Das Endwerkorchester:
-OL,19, Konzert                      FSo 19.30h
-OL,23,A]G525 <-    Theater \sterreich -> 532
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53115
-SC,0015
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D15/15
-OL,2,Q5]G                 Theater Wien II
-OL,3,KJ
-OL,4,FSo 20.12. bis So 27.12.
-OL,6,FTheaterArche, Tel: 01/909 22 44
-OL,7, Der kleine Prinz       FMo/Di/Mi 19.00h
-OL,9,FTheatercouch, Tel: 0664/991 79 971
-OL,10, Weihnachtsengel k}sst man nicht
-OL,11,                       FSo 20.12. 18.00h
-OL,13,FVienna's English Theatre,
-OL,14,FTel: 01/402 12 60-0
-OL,15, Sherlock Holmes: The Valley Of Fear
-OL,16,                           FMo/Di 19.30h
-OL,18,FVindobona, Tel: 01/512 39 03
-OL,19, Dinner For One - Essen f}r Drei
-OL,20,                              FSo 18.00h
-OL,21, Flo Mayer: Kommet doch all!  FMi 14.30h
+OL,6,FStadtsaal, Tel: 01/909 22 44
+OL,7, Omar Sarsam: Oh, du Andere!  FMo 19.30h
+OL,8, Weinzettl & Rudle: Ach du heilige...
+OL,9,                              FDi 19.30h
+OL,10, Axel Zwingenberger: Konzert  FMi 19.30h
+OL,11, Drew Sarich & Das Endwerkorchester:
+OL,12, Konzert                      FSo 19.30h
+OL,14,FTheaterArche, Tel: 01/909 22 44
+OL,15, Der kleine Prinz       FMo/Di/Mi 19.00h
+OL,17,FVienna's English Theatre,
+OL,18,FTel: 01/402 12 60-0
+OL,19, Sherlock Holmes: The Valley Of Fear
+OL,20,                           FMo/Di 19.30h
+OL,21,FVindobona, Tel: 01/512 39 03
+OL,22, Flo Mayer: Kommet doch all!  FMi 14.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

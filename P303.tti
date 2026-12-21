@@ -5,27 +5,25 @@ PS,8240
 OL,1,Q5]GProgramm       ]AHeute in 3sat
 OL,2,Q5]GMontag, 21. Dezember
 OL,3,
-OL,4, 16:05  Der Teufel und seine zwei
-OL,5,        T|chterC4:3G................G328
-OL,6,F17:30  AschenputtelCUTF............F329
-OL,7, 19:00  heuteCUTG...................G309
-OL,8,F19:20  3sat-Wetter ................F330
-OL,9, 19:21  Kaminer Inside: Spanische
-OL,10,        Hofreitschule ..............G331
-OL,11,F20:00  TagesschauCUTF..............F311
-OL,12, 20:16  Dahlmanns letzte Bescherung G332
-OL,13,        Krimikom|die AUT/D/2025CUT AD
-OL,14,F22:00  ZIB 2CUTF...................F312
-OL,15, 22:29  Zuhause auf dem Ozean -
-OL,16,        Eine Familie seit 25 Jahren auf
-OL,17,        SegelexpeditionCUTG.........G334
-OL,18,F00:04  37`: 100 Jahre Leben: was
-OL,19,       Fwirklich z{hltCUT ADF.......F335
-OL,20,
-OL,21,
-OL,22,
+OL,4, 14:48  Abenteuer im Zauberwald ....G327
+OL,5,        UDS/1964CUT AD 4:3
+OL,6,F16:05  Der Teufel und seine zwei
+OL,7,       FT|chterC4:3F................F328
+OL,8,C17:30  Aschenputtel UT ............C329
+OL,9,F19:00  heuteCUTF...................F309
+OL,10, 19:20  3sat-Wetter ................G330
+OL,11,F19:21  Kaminer Inside: Spanische
+OL,12,       FHofreitschule ..............F331
+OL,13, 20:00  TagesschauCUTG..............G311
+OL,14,F20:16  Dahlmanns letzte Bescherung F332
+OL,15,       FKrimikom|die AUT/D/2025CUT AD
+OL,16, 22:00  ZIB 2CUTG...................G312
+OL,17,F22:29  Zuhause auf dem Ozean -
+OL,18,       FEine Familie seit 25 Jahren auf
+OL,19,       FSegelexpeditionCUTF.........F334
+OL,20, 00:04  37`: 100 Jahre Leben: was
+OL,21,        wirklich z{hltCUT ADG.......G335
 OL,23,A]G300 <-          ab 00:33 Uhr -> 304
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

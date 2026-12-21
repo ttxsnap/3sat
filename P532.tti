@@ -25,15 +25,13 @@ OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
 OL,6,FGablitz:
 OL,8,FTheater 82er Haus, Tel: 0664/243 64 65
-OL,9, The Sound Of Christmas
-OL,10,     FSo 14.00 & 18.00h, Mo/Di/Mi 19.30h
-OL,12,FSchwechat:
-OL,14,FTheater Forum, Tel: 01/707 82 72
-OL,15, Die gestiefelte Katze        FSo 16.00h
-OL,16, Chmelar & Prokopetz: Zweinachten
-OL,17,                              FMo 20.00h
-OL,18, Die gestiefelte Katze
-OL,19,           FMi 16.00h,FDo 10.30 & 14.00h
+OL,9, The Sound Of Christmas FMo/Di/Mi 19.30h
+OL,11,FSchwechat:
+OL,13,FTheater Forum, Tel: 01/707 82 72
+OL,14, Chmelar & Prokopetz: Zweinachten
+OL,15,                              FMo 20.00h
+OL,16, Die gestiefelte Katze
+OL,17,           FMi 16.00h,FDo 10.30 & 14.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53203
@@ -47,14 +45,13 @@ OL,4,FSo 20.12. bis So 27.12.
 OL,6,FLinz:
 OL,8,FLandestheater, Tel: 0732/7611-400
 OL,10,FMusiktheater, Gro~er Saal
-OL,11, Divine Matter                FSo 17.00h
-OL,12, Don Pasquale                 FDi 19.30h
-OL,13, Jagged Little Pill           FMi 19.30h
-OL,14, Matilda                      FFr 17.00h
-OL,15, Weihnachtskonzert            FSa 17.00h
-OL,16, Divine Matter                FSo 17.00h
-OL,18,FMusiktheater, Black Box
-OL,19, Agrippina             FSo 27.12. 17.00h
+OL,11, Don Pasquale                 FDi 19.30h
+OL,12, Jagged Little Pill           FMi 19.30h
+OL,13, Matilda                      FFr 17.00h
+OL,14, Weihnachtskonzert            FSa 17.00h
+OL,15, Divine Matter                FSo 17.00h
+OL,17,FMusiktheater, Black Box
+OL,18, Agrippina             FSo 27.12. 17.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53204
@@ -72,13 +69,9 @@ OL,10, Mira Lu Kovacs & Clemens Wenger:
 OL,11, Konzert                      FDi 19.30h
 OL,12, Romeo und Julia              FFr 17.00h
 OL,13,FKammerspiele
-OL,14, Pinocchio         FSo/Sa 14.00 & 16.30h
+OL,14, Pinocchio            FSa 14.00 & 16.30h
 OL,16,FTheater des Kindes, Tel: 0732/50 52 55
-OL,17, Ein St}ck Weihnachten
-OL,18,                FSo 16.00h,FMo/Di 10.00h
-OL,20,FTheater Ph|nix, Tel: 0732/666 500
-OL,21, Die Zebras im Weihnachtsstress
-OL,22,                       FSo 20.12. 16.00h
+OL,17, Ein St}ck Weihnachten        FDi 10.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53205
@@ -91,8 +84,7 @@ OL,3,KJ
 OL,4,FSo 20.12. bis So 27.12.
 OL,6,FGraz:
 OL,8,FB}hnen Graz, Tel: 0316/8008
-OL,9,FOper
-OL,10, La Boheme                    FSo 15.00h
+OL,10,FOper
 OL,11, Romeo und Julia   FDi 19.30h,FSa 18.00h
 OL,12, Perfect Match                FMi 19.30h
 OL,13, La Boheme                    FSo 15.00h
@@ -119,16 +111,16 @@ OL,6,FGraz:
 OL,8,FB}hnen Graz, Tel: 0316/8008
 OL,9,Fnext liberty
 OL,10, Eine Weihnachtsgeschichte
-OL,11,   FSo 15.00 & 17.00h,FMo 09.00 & 11.00h
-OL,12,   FDi 10.30 & 16.00h,FMi 09.00 & 11.00h
-OL,14,FOrpheum, Tel: 0316/8000
-OL,15, Gravity & Other Myths: Canon
-OL,16,             FSo 17.00h,FMo/Di/Mi 19.00h
-OL,17,        FFr/Sa 17.00h,FSo 15.00 & 19.00h
-OL,18,FOrpheum Extra
-OL,19, Kasperl und das Weihnachtsfest
-OL,20,              FSo 11.00 & 15.00 & 16.30h
-OL,21,                   FDi/Mi 15.00 & 16.30h
-OL,22, Montag:Die improvisierte ShowFMo 19.30h
+OL,11,   FDi 10.30 & 16.00h,FMi 09.00 & 11.00h
+OL,13,FOrpheum, Tel: 0316/8000
+OL,14, Gravity & Other Myths: Canon
+OL,15,                        FMo/Di/Mi 19.00h
+OL,16,        FFr/Sa 17.00h,FSo 15.00 & 19.00h
+OL,17,FOrpheum Extra
+OL,18, Theater im Bahnhof:
+OL,19, Montag - Die improvisierte Show
+OL,20,                              FMo 19.30h
+OL,21, Kasperl und das Weihnachtsfest
+OL,22,                   FDi/Mi 15.00 & 16.30h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

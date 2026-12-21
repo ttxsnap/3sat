@@ -1,66 +1,30 @@
 DE,3sat HD
-PN,20801
-SC,0001
+PN,20800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/3
-OL,2,Q5]G                  Sport:FHandball
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
 OL,3,KJ
-OL,4,FStimmen zur Leistung der DHB-Frauen
-OL,6, "Es ist super {rgerlich, dass wir heute
-OL,7, einen kleinen Totalausfall hatten, den-
-OL,8, noch bedeutet uns Silber viel. Wir sind
-OL,9, auf jeden Fall angekommen in der Spit-
-OL,10, ze."
-OL,11,FDHB-Torh}terin Katharina Filter nach
-OL,12,Fder deutlichen 18:28-Niederlage gegen
-OL,13,FFrankreich im EM-Finale
-OL,15, "Silber ist im Moment kein Trost, denn
-OL,16, wir wollten dieses Spiel gewinnen.
-OL,17, Gl}ckwunsch an Frankreich. Das war eine
-OL,18, Hammer-Leistung. Wir haben keinen Zu-
-OL,19, griff bekommen."
-OL,20,FBundestrainer Markus Gaugisch zum ver-
-OL,21,Florenen Endspiel bei der EM
+OL,4,FMartinez zum 3.Mal Nationaltrainer
+OL,5,
+OL,6, Nach dem Abgang von Mauricio Pochettino
+OL,7, zu Manchester United hat die amerikani-
+OL,8, sche Nationalmannschaft einen neuen
+OL,9, Trainer: Der Spanier Roberto Martinez
+OL,10, erh{lt beim US-Verband einen Vertrag
+OL,11, bis 2030. "Unser Ziel ist es, bedeuten-
+OL,12, de Turniere zu gewinnen, und Roberto
+OL,13, wei~ genau, was es braucht, um auf die-
+OL,14, sem Niveau mitzuhalten und zu siegen",
+OL,15, sagte US-Verbandschef JT Batson.
+OL,16,
+OL,17, Der 53 Jahre alte Martinez hatte von
+OL,18, 2016 bis 2022 Belgien trainiert und zum
+OL,19, 3.Platz bei der WM 2018 gef}hrt. Bei
+OL,20, Portugal war er zwischen 2023 und 2026
+OL,21, t{tig, gewann 2025 die Nations League.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
-PN,20802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/3
-OL,2,Q5]G                  Sport:FHandball
-OL,3,KJ
-OL,4,FStimmen zur Leistung der DHB-Frauen
-OL,6, "Wir waren in allen Belangen unterle-
-OL,7, gen. Die M{dels haben alles auf der
-OL,8, Platte gelassen, aber erstmal tut's
-OL,9, jetzt weh."
-OL,10,FBundestrainer Markus Gaugisch zum ver-
-OL,11,Florenen Endspiel bei der EM
-OL,13, "Ich glaube, wir haben den deutschen
-OL,14, Frauenhandball top pr{sentiert. Ich
-OL,15, hoffe, dass diese M{dels eine Inspira-
-OL,16, tion f}r M{dchen sind, Handball zu
-OL,17, spielen."
-OL,18,FBundestrainer Markus Gaugisch zur Leis-
-OL,19,Ftung des DHB-Teams bei der EM insgesamt
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20803
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/3
-OL,2,Q5]G                  Sport:FHandball
-OL,3,KJ
-OL,4,FStimmen zur Leistung der DHB-Frauen
-OL,6, "Wenn man sieht, auf welcher Welle das
-OL,7, Team geritten ist, muss uns vor der Zu-
-OL,8, kunft nicht bange sein"
-OL,9,FIngo Meckes, Sportvorstand des Deut-
-OL,10,Fschen Handball-Bunds (DHB), zum Auf-
-OL,11,Ftritt der deutschen Handballerinnen bei
-OL,12,Fder EM
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
+OL,24,
+OL,26,@qDQbrtydKWrt
+FL,5FF,5FF,5FF,5FF,5FF,5FF

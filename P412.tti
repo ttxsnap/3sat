@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GEisenstadt/Nordost (BGL 192m) .   9,4`C
-OL,7,GBad Gleichenberg (STM 282m) ...   9,4`C
-OL,8,GWien/Innere Stadt (WIE 178m) ..   9,3`C
-OL,9,GNeusiedl/See (BGL 119m) .......   9,1`C
-OL,10,GGumpoldskirchen (NOE 223m) ....   9,1`C
-OL,11,GPodersdorf (BGL 116m) .........   9,1`C
-OL,12,GRechnitz (BGL 309m) ...........   9,0`C
+OL,6,GWien/Innere Stadt (WIE 178m) ..   9,6`C
+OL,7,GBad Radkersburg (STM 207m) ....   9,2`C
+OL,8,GGumpoldskirchen (NOE 223m) ....   9,1`C
+OL,9,GWagna-Leibnitz (STM 267m) .....   8,8`C
+OL,10,GEisenstadt/Nordost (BGL 192m) .   8,7`C
+OL,11,GDonaufeld (WIE 161m) ..........   8,6`C
+OL,12,GNeusiedl/See (BGL 119m) .......   8,6`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GVirgen (TIR 1198m) ............  -0,5`C
-OL,16,GRamsau am Dachste. (STM 1209m).  -0,4`C
-OL,17,GSillian (TIR 1081m) ...........  -0,2`C
-OL,18,GMariapfarr (SBG 1153m) ........  -0,1`C
-OL,19,GMallnitz (KAE 1198m) ..........   0,0`C
-OL,20,GKrimml (SBG 1009m) ............   0,1`C
-OL,21,GLienz (TIR 659m) ..............   0,1`C
+OL,15,GSchwarzau im Freiw. (NOE 788m).  -1,0`C
+OL,16,GRamsau am Dachste. (STM 1209m).  -0,2`C
+OL,17,GMariapfarr (SBG 1153m) ........   0,0`C
+OL,18,GHolzgau (TIR 1110m) ...........   0,1`C
+OL,19,GKornat (KAE 990m) .............   0,2`C
+OL,20,GSeefeld (TIR 1182m) ...........   0,2`C
+OL,21,GSt. Michael/Lungau (SBG 1094m).   0,2`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

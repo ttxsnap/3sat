@@ -6,21 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachmittagGviele Wolken und vor
-OL,6,Gallem im Westen und allm{hlich auch
-OL,7,Gim S}den Regen, ab 800 bis 1400m
-OL,8,GSchneefall. Von Ober|sterreich bis
-OL,9,Gins Burgenland nur einzelne Schauer.
-OL,10,GGenerell nur ab und zu Sonne, wenig
-OL,11,GWind und maximal 1 bis 7, im Osten
-OL,12,Gbis zu 10 Grad.
-OL,13,GAstronomischer Winterbeginn:21:49 Uhr
-OL,15,FMorgenGin den Alpen zeitweise sonnig.
-OL,16,GUm die Alpen wenig Sonne und verbrei-
-OL,17,Gtet z{he Nebel- und Wolkenfelder. Im
-OL,18,GS}den etwas Regen, ab 1000m Schnee-
-OL,19,Gflocken. H|chstwerte: 0 bis 9 Grad.
-OL,22,F                             ORF 10:00h
+OL,5,FHeute Abend, heute NachtGvor allem
+OL,6,Gvon Salzburg ostw{rts gebietsweise
+OL,7,Gnoch etwas Regen, ab 800 bis 1400m
+OL,8,Gleichter Schneefall. Er wird im Laufe
+OL,9,Gder Nacht aber immer seltener und
+OL,10,Gspeziell von Vorarlberg bis zum Salz-
+OL,11,Gkammergut lockert es auf.
+OL,12,GTiefstwerte: meist -4 bis +6 Grad.
+OL,14,FMorgenGin den Alpen zeitweise sonnig.
+OL,15,GUm die Alpen wenig Sonne und verbrei-
+OL,16,Gtet z{he Nebel- und Wolkenfelder. Im
+OL,17,GS}den etwas Regen, ab 1000m Schnee-
+OL,18,Gflocken. H|chstwerte: 0 bis 9 Grad.
+OL,19,GIn 2000m H|he -3 bis 0 Grad.
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -44,7 +44,7 @@ OL,16,GW-Wind zeitweise Regen, ab 1000 bis
 OL,17,G1500m Schneefall. Weitgehend trocken
 OL,18,Gund Chancen auf Sonne im S}den und
 OL,19,GS}dosten. H|chstwerte: 2 bis 9 Grad.
-OL,21,F                             ORF 10:00h
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -68,6 +68,6 @@ OL,16,GWind aus W bis SW und ziemlich mild
 OL,17,Gmit H|chstwerten von 4 bis 13 Grad.
 OL,19,FSo:GWechselhaft und windig bei
 OL,20,GH|chstwerten von 1 bis 8 Grad.
-OL,22,F                             ORF 10:00h
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
