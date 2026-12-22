@@ -3,50 +3,7 @@ PN,53601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/5
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FMontag, 21.12.
-OL,6,FSankt P|lten / Festspielhaus
-OL,7,CSaint-Saens, Say, Tschaikowsky
-OL,8, Tonk}nstler-Orchester Nieder|sterreich
-OL,9, Klavier: Lucas & Arthur Jussen
-OL,10, Dirigent: Jun M{rkl             F19.30h
-OL,12,FWiener Neustadt / Kasematten
-OL,13, Martin Seimen Orchestestra feat.
-OL,14, Reinhold Bilgeri & Mat Schuh
-OL,15,G& LouieGAusten & Sara de Blue   G
-OL,16,G& Dave Kaufmann & Wolfgang S}tz
-OL,17,GModeration: Markus Linder       F19.30h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/5
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FMontag, 21.12.
-OL,6,FGraz / Congress (Stefaniensaal)
-OL,7,CBach: Weihnachtsoratorium (1-3)
-OL,8, Recreation - Das Orchester
-OL,9, Camerata Styria
-OL,10, Mezzosopran: Maria Hegele
-OL,11, Tenor: Aco Visvevic
-OL,12, Bariton: Damien Gastl
-OL,13, Dirigent: Michael Hofstetter
-OL,14,                         F18.00 & 20.00h
-OL,15,FKlagenfurt / Villa For Forest
-OL,16,CJam Session
-OL,17, Grega Skaza u.a.                F20.30h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53603
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/5
+OL,1,Q5]G               ]AKultur     D 1/6
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FDienstag, 22.12.
@@ -63,11 +20,11 @@ OL,17,FWolkersdorf / bab}G
 OL,18, Pia Baresch & Bernhard Krinner  F20.30h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53604
-SC,0004
+PN,53602
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/5
+OL,1,Q5]G               ]AKultur     D 2/6
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FDienstag, 22.12.
@@ -84,11 +41,11 @@ OL,16,CJam Session
 OL,17, Upper Register                  F20.30h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53605
-SC,0005
+PN,53603
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/5
+OL,1,Q5]G               ]AKultur     D 3/6
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FDienstag, 22.12.
@@ -101,5 +58,64 @@ OL,12,FKrumpendorf / GemeindesaalG
 OL,13, BraMoS                          F20.00h
 OL,15,FInnsbruck / Treibhaus
 OL,16, Saxofour                        F20.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53604
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 4/6
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FMittwoch, 23.12.
+OL,6,FObersch}tzen / Kulturzentrum
+OL,7, Triffnix-Horns                  F19.30h
+OL,9,FWels / Alter Schl8hof
+OL,10, Djaro & Die Anonymen Melancholiker
+OL,11, / T.Thunder / Fideck            F15.00h
+OL,13,FGraz / Explosiv
+OL,14, Kalliota / Grazer Grant / Nothammer
+OL,15,G/GLie To Confess / Mirelia Luz  F17.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53605
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 5/6
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FMittwoch, 23.12.
+OL,6,FGraz / Mariahilferkirche
+OL,7,CZelenka, Bach, Kuhnau, Graupner
+OL,8, Capella Leopoldina
+OL,9, bach XXI vocal
+OL,10, Gesang: Catalina Paz, Justina Vaitkute,
+OL,11, Gernot Heinrich, Wilfried Zelinka
+OL,12, Dirigent: Josef M.Doeller       F20.00h
+OL,14,FKlagenfurt / Villa For Forest
+OL,15, Michael Erian & Fabian Mang     F20.00h
+OL,17,FKrumpendorf / Gemeindesaal
+OL,18, Nosso Quarteto                  F20.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53606
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 6/6
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FMittwoch, 23.12.
+OL,6,FInnsbruck / Treibhaus
+OL,7, Jesse & Die alte Band von fr}herF20.00h
+OL,9,FKufstein / KulturFabrik
+OL,10, The Officers                    F20.00h
+OL,12,FSt.Johann in Tirol / Alte Gerberei
+OL,13,CJam Session
+OL,14, Gordy & Friends                 F19.30h
+OL,16,FG|tzis / Kulturb}hne Ambach
+OL,17, Bigbandclub Dornbirn
+OL,18, & Viola PfefferkornG            F20.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

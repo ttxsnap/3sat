@@ -5,22 +5,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CGrosswetterlageG
 OL,6,CTief }ber FrankreichG
-OL,7,GAm Dienstag zieht ein Tief }ber
-OL,8,GFrankreich in Richtung Mittelmeer und
-OL,9,Gbringt auch der Westschweiz
-OL,10,GNiederschlag. Am Mittwoch }berquert
-OL,11,Geine schwache St|rung die
-OL,12,GAlpennordseite und auf Heiligabend
-OL,13,Gzieht eine Warmfront }ber die
-OL,14,GDeutschschweiz.
-OL,17,CTops und Flops morgenG
+OL,7,GHeute liegt die Schweiz im Bereich
+OL,8,Geines Tiefs, das von Frankreich zum
+OL,9,GMittelmeer zieht. Am Mittwoch steigt
+OL,10,Gder Luftdruck an, eine schwache St|rung
+OL,11,Gstreift aber die Alpennordseite und auf
+OL,12,GHeiligabend zieht eine Warmfront }ber
+OL,13,Gdie Deutschschweiz.
+OL,17,CTops und Flops heuteG
 OL,18,GAm sonnigsten: Alpstein, Graub}nden
 OL,19,GAm meisten Niederschlag: Romandie
 OL,20,GAm w{rmsten: Ascona/TI, um 8 Grad
-OL,22,FJan Eitel, SRF MeteoG
+OL,22,FGaudenz Flury, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40602
@@ -29,25 +28,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis DienstagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GIn der Nacht Tiefstwerte bei 0 bis 3
-OL,8,GGrad. Ganz im Westen ab Mitte der
-OL,9,Gzweiter Nachth{lfte Regen oder
-OL,10,Gvor}bergehend kurz Schnee m|glich.
-OL,11,GAm Dienstag bew|lkt und in der
-OL,12,GWestschweiz vor allem am Vormittag noch
-OL,13,GNiederschlag. In den fr}hen
-OL,14,GMorgenstunden vor}bergehend ab etwa 600
-OL,15,Gm Schnee, danach liegt die
-OL,16,GSchneefallgrenze bei rund 900 m. Im
-OL,17,GOsten neblig. Tags}ber teils
-OL,18,GAuflockerung und ein Gemisch aus Sonne
-OL,19,Gund Wolken. H|chstwerte bei 3 bis 5
-OL,20,GGrad. Schwacher, auf den Jurah|hen
-OL,21,Gm{ssiger S}dwestwind.
-OL,22,FJan Eitel, SRF MeteoG
+OL,7,GHeute gibt es ein Gemisch aus Nebel-
+OL,8,Gund Hochnebelfeldern, vielen Wolken und
+OL,9,Gvor allem im Osten auch etwas
+OL,10,GSonnenschein. Im Westen ist es meist
+OL,11,Gbew|lkt und speziell in der Romandie
+OL,12,Gwird es ab und zu nass. Die
+OL,13,GSchneefallgrenze steigt von 600 m auf
+OL,14,Grund 900 m.
+OL,15,GH|chstwerte zwischen 3 und 5 Grad.
+OL,16,GSchwacher, auf den Jurah|hen m{ssiger
+OL,17,GS}dwestwind.
+OL,22,FGaudenz Flury, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40603
@@ -56,21 +51,20 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis DienstagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GIn der Nacht teils Aufklarung,
-OL,8,GTiefstwerte -3 bis 0 Grad, in den
-OL,9,GHocht{lern -14 bis -7 Grad.
-OL,10,GAm Dienstag in Graub}nden trotz
-OL,11,GWolkenfeldern ziemlich sonnig. Sonst
-OL,12,Geher nur zeitweise sonnig, in den
-OL,13,GWaadtl{nder und Freiburger Alpen sowie
-OL,14,Gim Unterwallis h{ufig bew|lkt.
-OL,15,GH|chstwerte 4 bis 7 Grad, auf 2000 m um
-OL,16,G-2 Grad. Auf den Berggipfeln m{ssiger
-OL,17,GS}dwestwind.
-OL,22,FJan Eitel, SRF MeteoG
+OL,7,GL{ngere sonnige Phasen gibt es heute am
+OL,8,Gehesten in Graub}nden und in einigen
+OL,9,Gteils auch der Zentral- und Ostschweiz.
+OL,10,GIm Wallis sowie in den Waadtl{nder und
+OL,11,GFreiburger Alpen dominieren die Wolken,
+OL,12,Getwas Sonne ist aber m|glich.
+OL,13,GStellenweise f{llt etwas Regen oder
+OL,14,GSchnee ab 600 bis 900 m.
+OL,15,GH|chstwerte 3 bis 6 Grad. Auf 2000 m um
+OL,16,G-2 Grad.
+OL,22,FGaudenz Flury, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40604
@@ -79,24 +73,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Heiligabend, 24. Dezembe
 OL,6,CAlpennordseite und WallisG
-OL,7,GAm Mittwoch ist es verbreitet stark
-OL,8,Gbew|lkt und die Sonne zeigt sich nur
-OL,9,Gselten. Stellenweise f{llt etwas Regen
-OL,10,Goder ab 600 bis 800 m Schnee, meist
-OL,11,Gbleibt es aber trocken. H|chstwerte 4
-OL,12,Gbis 7 Grad. Auf 2000 m -4 Grad.
-OL,13,GAuf Heiligabend f{llt in den Bergen und
-OL,14,Gim |stlichen Flachland etwas
-OL,15,GNiederschlag. Im Osten kann es zuerst
-OL,16,Gbis in tiefere Lagen schneien. Sonst
-OL,17,GSchneefallgrenze bei 1000 bis 1500 m.
-OL,18,GTags}ber gibt es im Osten nur noch
-OL,19,Gwenig Niederschlag. In der Westschweiz
-OL,20,Gund im Wallis zeigt sich zeitweise die
-OL,21,GSonne. Mild: 7 bis 10 Grad.
-OL,22,FJan Eitel, SRF MeteoG
+OL,7,GAm Mittwoch ist es wechselnd bew|lkt,
+OL,8,Gin den Alpen teils sonnig. Stellenweise
+OL,9,Gf{llt wenig Regen, ab 600 bis 800 m
+OL,10,GSchnee, meist bleibt es aber trocken.
+OL,11,G4 bis 7 Grad, auf 2000 m -4 Grad.
+OL,12,GAuf Heiligabend f{llt in den Alpen und
+OL,13,Gim |stlichen Flachland etwas
+OL,14,GNiederschlag. Im Osten kann es zuerst
+OL,15,Gbis in tiefere Lagen schneien, dann
+OL,16,Goberhalb von 1000 bis 1500 m. Tags}ber
+OL,17,Ggibt es nur noch wenig Niederschlag. In
+OL,18,Gder Westschweiz und im Wallis zeigt
+OL,19,Gsich zeitweise die Sonne. Mild: 7 bis
+OL,20,G10 Grad. Auf den Bergen starker
+OL,21,GNordwestwind.
+OL,22,FGaudenz Flury, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

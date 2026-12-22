@@ -1,31 +1,38 @@
 DE,3sat HD
-PN,32100
-SC,0000
+PN,32101
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMontag, 21. Dezember
-OL,3,                       EX1D107X211226Xss
-OL,4,  10:44 - 11:29 Uhr          EEVPSE1045G
-OL,5,FFHandwerkskunst - Wie man einen
-OL,6,FFHornschlitten bautCUT
-OL,7,
-OL,8, An einem Hornschlitten ist alles eine
-OL,9, Nummer gr|~er. Kein Wunder, mit ihm ha-
-OL,10, ben Bergbauern im Allg{u fr}her zent-
-OL,11, nerschwere Lasten durch den Tiefschnee
-OL,12, ins Tal gefahren.
-OL,13,
-OL,14,FDie langen gebogenen H|rner braucht er,
-OL,15,Fdamit man ihn ziehen und lenken kann.
-OL,16,FEinen Hornschlitten zu bauen, ist viel-
-OL,17,Fseitig: W{hrend es bei den Verbindungen
-OL,18,Fum akkurate Pr{zision geht, ist bei den
-OL,19,FGriffen Gef}hl gefragt.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDienstag, 22. Dezember
+OL,3,                       EX1D107X221226Xss
+OL,4,  10:14 - 10:58 Uhr          EEVPSE1015G
+OL,5,FFVanille, Zimt und Mandelsplitter -
+OL,6,FFWeihnachtsb{ckerei in EuropaCUT
+OL,8, Weihnachten ohne Pl{tzchen, das mag
+OL,9, sich niemand vorstellen. Vor allem f}r
+OL,10, Kinder ist das gemeinsame Backen eines
+OL,11, der Highlights im Advent. Aber auch die
+OL,12, Erwachsenen lieben das Pl{tzchenbacken.
+OL,14,FJede Region, jedes Land hat eigene
+OL,15,FZutaten und Spezialit{ten. Filmemache-
+OL,16,Frin Anita Lackenberger begibt sich auf
+OL,17,Fdie Suche nach den "Weihnachtsklassi-
+OL,18,Fkern" in \sterreich, Deutschland und
+OL,19,Fder Schweiz. Dabei macht sie auch Ab-
+OL,20,Fstecher nach Tschechien und Italien.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDienstag, 22. Dezember
+OL,3,                       EX1D107X221226Xss
+OL,4,  10:14 - 10:58 Uhr          EEVPSE1015G
+OL,5,FFVanille, Zimt und Mandelsplitter -
+OL,6,FFWeihnachtsb{ckerei in EuropaCUT
+OL,8,FKamera: Gerhard Mader
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

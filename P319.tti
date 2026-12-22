@@ -1,34 +1,31 @@
 DE,3sat HD
-PN,31901
-SC,0001
+PN,31900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 1/2
-OL,2,Q5]GMontag, 21. Dezember
-OL,3,                       EX1D107X211226Xss
-OL,4,  09:17 - 10:02 Uhr          EEVPSE0915G
-OL,5,FFDie bunte Welt der Palatschinken
-OL,7, Milch, Eier, Mehl und Fett zum Braten:
-OL,8, daraus zaubert man in \sterreich Palat-
-OL,9, schinken, in Deutschland Pfannkuchen
-OL,10, und auch in anderen L{ndern sind die
-OL,11, Teigfladen aus der Pfanne beliebt.
-OL,13,FAnita Lackenberger macht sich in \ster-
-OL,14,Freich und den Nachbarstaaten auf die
-OL,15,FSuche nach traditionellen und kreativen
-OL,16,FPalatschinken-Rezepten.
+OL,1,Q5]GProgramm       ]AHeute
+OL,2,Q5]GDienstag, 22. Dezember
+OL,3,                       EX1D107X221226Xss
+OL,4,  09:13 - 09:28 Uhr          EEVPSE0910G
+OL,5,FFWinter im Wildpark Mautern
+OL,6,
+OL,7, Schl{frige Wildkatzen, d|sende B{ren
+OL,8, und hellwache W|lfe - im steirischen
+OL,9, Wildpark Mautern verbringen alle Tiere
+OL,10, den Winter auf ihre h|chst eigene na-
+OL,11, turgegebene Weise.
+OL,12,
+OL,13,FW{hrend der kalten Jahreszeit bleibt
+OL,14,Fder Alpentierpark im Palten-Liesing-Tal
+OL,15,Ff}r G{ste geschlossen. Die Tierpfleger
+OL,16,Fhalten aber regelm{~igen Kontakt zu ih-
+OL,17,Fren Sch}tzlingen. Das ist wichtig, da-
+OL,18,Fmit die Tiere an die Menschen gew|hnt
+OL,19,Fbleiben und nicht verwildern.
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 2/2
-OL,2,Q5]GMontag, 21. Dezember
-OL,3,                       EX1D107X211226Xss
-OL,4,  09:17 - 10:02 Uhr          EEVPSE0915G
-OL,5,FFDie bunte Welt der Palatschinken
-OL,7,FRegie: Anita Lackenberger
-OL,8,FBuch/Autor: Anita Lackenberger
-OL,23,Q]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -10,7 +10,7 @@ OL,4,CLuzern - Vierwaldst{ttersee
 OL,5,GAndermatt-Sedrun  B 48/48    B 47/47 G*
 OL,6,FEinsiedeln Bolz-  A  0/27    A  0/27 F
 OL,7,Fberg-Trach
-OL,8,GEngelberg-Titlis  C  8/32    C  8/32 G
+OL,8,GEngelberg-Titlis  C  8/32    C  8/32 G*
 OL,9,FGiswil-Moerlialp F  k.Info   F  0/2  F
 OL,10,GKuessnacht-See-   A  0/5     A  0/5  G
 OL,11,Gbodenalp
@@ -24,7 +24,7 @@ OL,18,GSoerenberg        B 34/42    B 34/42 G
 OL,19,FStoos             B  3/11    B  3/11 F
 OL,20,GStuden/SZ         A  0/27    A  0/27 G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        21.12.26 19:32
+OL,22,KJ                        22.12.26 11:03
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43502
@@ -35,24 +35,24 @@ OL,1,Q5]G               ]AWintersportD 2/4
 OL,2,Q5]G                 Loipenbericht CH
 OL,3,                    CKlass.   CSkating
 OL,4,CBerner Oberland
-OL,5,GAdelboden         B  5/21    B  5/21 G
+OL,5,GAdelboden         B  3/21    B  3/21 G
 OL,6,FAeschi-Aeschi-    A  0/35    A  0/32 F
 OL,7,Fried
 OL,8,GBrienz Axalp      B  1/1     B  2/2  G
 OL,9,FElsigen-Metsch   F  k.Info   F  0/2  F
-OL,10,GEngstligenalp     B  5/8     B  5/8  G
+OL,10,GEngstligenalp     B  3/8     B  3/8  G
 OL,11,FEriz              A  0/10    A  0/12 F
-OL,12,GGadmen            B 10/16    B 15/20 G*
+OL,12,GGadmen            B 10/16    B 10/20 G*
 OL,13,FGrindelwald Wen-  B  9/9     B 10/10 F
 OL,14,Fgen
-OL,15,GGstaad            B 44/110   B 44/112G
+OL,15,GGstaad            B 51/110   B 51/112G
 OL,16,FHabkern           B 11/11    B 11/11 F
 OL,17,GHeimenschwand     A  0/25    A  0/14 G
 OL,18,FJaunpass-Bolti-   B 11/15    B 11/15 F
 OL,19,Fgen
 OL,20,GKandersteg        B  6/64    B  6/64 G
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        21.12.26 19:32
+OL,22,KJ                        22.12.26 11:03
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43503
@@ -73,13 +73,13 @@ OL,11,FSchwanden-Sig-    A  0/3     A  0/3  F
 OL,12,Friswil
 OL,13,GSigriswil-Justi-  A  0/20    A  0/20 G
 OL,14,Gstal
-OL,15,FZweisimmen-Spa-   B 30/38    B 30/38 F
+OL,15,FZweisimmen-Spa-   B 36/38    B 36/38 F
 OL,16,Frenmoos
 OL,18,CBern Region
 OL,19,GBumbach           A  0/10    A  0/10 G
 OL,20,GSchangnau
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        21.12.26 19:32
+OL,22,KJ                        22.12.26 11:03
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43504
@@ -92,6 +92,6 @@ OL,3,                    CKlass.   CSkating
 OL,4,GGantrisch Rif-    G  0/3     G  0/3  G
 OL,5,Gfenmatt
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        21.12.26 19:32
+OL,22,KJ                        22.12.26 11:03
 OL,23,A]G420 <-                       -> 436
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

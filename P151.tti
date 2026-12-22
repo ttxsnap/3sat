@@ -3,32 +3,32 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/8
+OL,1,Q5]G               ]ANachrichtenD 1/9
 OL,2,Q5]G                 Schweiz
-OL,3,CIT-Panne beeintr{chtigt Unispital Genf
-OL,4,FWegen einer Informatikpanne ist der
-OL,5,FBetrieb am Genfer Universit{tsspital
-OL,6,Fseit Montagmorgen stark eingeschr{nkt.
-OL,8,GDie Panne sei nicht durch einen Cyber-
-OL,9,Gangriff ausgel|st worden, teilte das
-OL,10,GSpital am Montagabend mit. Es gebe kei-
-OL,11,Gne Hinweise auf b|swillige Aktivit{ten
-OL,12,Gvon aussen. Die Ursache des Problems
-OL,13,Gsei mittlerweile identifiziert worden.
-OL,14,GDas Spital arbeite mit reduzierter Ka-
-OL,15,Gpazit{t, lebensrettende Behandlungen
-OL,16,Gseien aber gew{hrleistet.
-OL,18,FZun{chst hatte die Zeitung "Le Temps"
-OL,19,F}ber die Panne berichtet. Demnach wurde
-OL,20,Fentschieden, geplante Operationen zu
-OL,21,Fverschieben und nur noch Notfallein-
-OL,22,Fgriffe durchzuf}hren. Auch die Website
-OL,23,Fdes Spitals funktionierte nicht mehr.
+OL,3,CMehr doppelte Staatsb}rgerschaften
+OL,4,FIn der Schweiz nimmt die Anzahl Men-
+OL,5,Fschen mit einer doppelten Staatsb}rger-
+OL,6,Fschaft stetig zu. Das zeigen Zahlen des
+OL,7,FBundesamts f}r Statistik.
+OL,9,GInsgesamt besassen 2025 }ber 1,2 Mil-
+OL,10,Glionen Schweizerinnen und Schweizer
+OL,11,Gmindestens einen weiteren Pass. Das ist
+OL,12,G}ber ein F}nftel der st{ndigen Wohnbe-
+OL,13,Gv|lkerung. 2010 lag die Quote bei 14,
+OL,14,G2021 bei 19 Prozent. Die H{lfte der
+OL,15,GSchweizerinnen und Schweizer mit einem
+OL,16,Gzweiten Pass, hatten jenen von Italien,
+OL,17,GDeutschland oder Frankreich.
+OL,19,FAm meisten Doppelb}rgerinnen und -b}r-
+OL,20,Fger leben im Kanton Genf, gefolgt von
+OL,21,Fder Waadt und dem Tessin. Am wenigsten
+OL,22,Fsind es in den Kantonen Uri, Appenzell
+OL,23,FInnerrhoden und Obwalden.
 PN,15102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/8
+OL,1,Q5]G               ]ANachrichtenD 2/9
 OL,2,Q5]G                 Schweiz
 OL,3,CSpitex-Verband will einheitliche Regeln
 OL,4,FImmer mehr Spitex-Dienste stellen Per-
@@ -53,7 +53,7 @@ PN,15103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/8
+OL,1,Q5]G               ]ANachrichtenD 3/9
 OL,2,Q5]G                 Schweiz
 OL,3,CBund gibt Tesla gr}nes Licht
 OL,4,FDer US-Elektroauto-Hersteller Tesla
@@ -77,7 +77,7 @@ PN,15104
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/8
+OL,1,Q5]G               ]ANachrichtenD 4/9
 OL,2,Q5]G                 Schweiz
 OL,3,CBlatten mit neuer Seilbahn erreichbar
 OL,4,FDas Dorf Blatten im Kanton Wallis ist
@@ -102,7 +102,7 @@ PN,15105
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/8
+OL,1,Q5]G               ]ANachrichtenD 5/9
 OL,2,Q5]G                 Schweiz
 OL,3,CSch}sse nach Einbruchversuch in Baden
 OL,4,FUnbekannte haben in der Nacht auf Mon-
@@ -127,7 +127,7 @@ PN,15106
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/8
+OL,1,Q5]G               ]ANachrichtenD 6/9
 OL,2,Q5]G                 Schweiz
 OL,3,C4100 Unf{lle nach Alkoholkonsum
 OL,4,FAuf den Strassen in der Schweiz hat es
@@ -152,7 +152,33 @@ PN,15107
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/8
+OL,1,Q5]G               ]ANachrichtenD 7/9
+OL,2,Q5]G                 Schweiz
+OL,3,CIT-Panne am Unispital Genf vorbei
+OL,4,FDas Genfer Universit{tsspital arbeitet
+OL,5,Fnach der umfassenden IT-Panne wieder
+OL,6,Fnormal. Das heisst es von den Betrei-
+OL,7,Fbern. Die Informatikprobleme hatten in
+OL,8,Fder Nacht auf gestern begonnen. In der
+OL,9,FFolge lief das Spital im reduzierten
+OL,10,FBetrieb. Nicht lebensnotwendige Opera-
+OL,11,Ftionen wurden verschoben. Noch wird un-
+OL,12,Ftersucht, was die Panne ausgel|st hat.
+OL,14,CArmee erh{lt neue Flugabwehrsysteme
+OL,15,GDie Armee kauft neue Flugabwehrsysteme
+OL,16,Gf}r kleinere Reichweiten. Das Bundesamt
+OL,17,Gf}r R}stung Armasuisse hat laut einer
+OL,18,GMitteilung bei der Schweizer Tochter-
+OL,19,Gfirma des deutschen R}stungskonzerns
+OL,20,GRheinmetall acht Skyranger-Feuereinhei-
+OL,21,Gten bestellt, um Infrastruktur zu
+OL,22,Gsch}tzen. Der Auftrag hat einen Wert
+OL,23,Gvon mehreren hundert Millionen Franken.
+PN,15108
+SC,0008
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 8/10
 OL,2,Q5]G                 Schweiz
 OL,3,CKriens/LU: Brand in Tiefgarage
 OL,4,FBei einem Brand in einer Tiefgarage
@@ -173,11 +199,27 @@ OL,19,GSturzflut von Ende August und f}r den
 OL,20,GKatastrophenschutz im Land gedacht. Der
 OL,21,GBund leistete bereits direkt nach der
 OL,22,GSturzflut Soforthilfe.
-PN,15108
-SC,0008
+PN,15109
+SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 8/8
+OL,1,Q5]G               ]ANachrichtenD 9/10
+OL,2,Q5]G                 Schweiz
+OL,3,CErh|hte PFAS-Belastung in Gampelen/BE
+OL,4,FAuf dem ehemaligen Campingplatz Fanel
+OL,5,Fim bernischen Gampelen sind erh|hte
+OL,6,FWerte von PFAS-Chemikalien gemessen
+OL,7,Fworden. Die Belastung liege deutlich
+OL,8,F}ber dem provisorischen Pr}fwert des
+OL,9,FBundes, heisst es vom Kanton Bern.
+OL,10,FDieser kl{rt nun weiter ab, wie stark
+OL,11,Fdas Gel{nde belastet ist. Die geplante
+OL,12,FRevitalisierung ist vorerst gestoppt.
+PN,15110
+SC,0010
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD10/10
 OL,2,Q5]G                 Schweiz
 OL,3,CErh|hte PFAS-Belastung in Gampelen/BE
 OL,4,FAuf dem ehemaligen Campingplatz Fanel

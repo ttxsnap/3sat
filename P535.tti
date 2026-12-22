@@ -3,114 +3,7 @@ PN,53501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/12
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMontag, 21.12.
-OL,6,FMusik & Kunst Privatuniversit{t Wien:
-OL,8,FKonzertsaalG(1., Singerstr.26)
-OL,9,CKonzertabend Sologesang
-OL,10, Studierende von Yuly Khomenko   F18.30h
-OL,12,FMUK.podiumG(1., Johannesg.4a)
-OL,13,CKonzertabend Klavier
-OL,14, Studierende von Markus Prause   F19.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/12
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMontag, 21.12.
-OL,6,FKonzerthaus:
-OL,8,FGro~er Saal C
-OL,9,CBach: Weihnachtsoratorium (1, 2, 4, 6)
-OL,10, Wiener Symphoniker
-OL,11, Wiener Singakademie
-OL,12, Sopran: Anna-Lena Elbert
-OL,13, Alt: Beth Taylor
-OL,14, Tenor: Daniel Johannsen
-OL,15, Bass: Tomas Kral
-OL,16, Dirigent: Alessandro De Marchi  F19.00h
-OL,17,FMozart-Saal
-OL,18,C"The Sound of Christmas"
-OL,19, Chor Homin
-OL,20, Orgel: Switlana Posdnyschewa
-OL,21, Dirigent: Vadym Yatsenko        F19.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53503
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/12
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMontag, 21.12.
-OL,6,FMusikverein:
-OL,8,FGro~er Saal
-OL,9,CDebussy, Ades, Strawinsky
-OL,10, Wiener Philharmoniker
-OL,11, Dirigent: Klaus M{kel{          F19.30h
-OL,13,FBrahms-Saal C
-OL,14,CMozart, J.Strauss
-OL,15,GWiener Mozartorchester
-OL,16, Koloratursopran: Brigitta Simon
-OL,17, Bariton: Juan Fernando Gutierrez
-OL,18, Violine: Ieva Pranskute
-OL,19, Dirigent: Vinicius Kattah       F20.15h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53504
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/12
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMontag, 21.12.
-OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
-OL,7, Wolfgang Muthspiel
-OL,8, & Lionel Loueke &GLinda May Han F20.30h
-OL,9,FStrenge Kammer
-OL,10, The Recycling Of Jazz           F19.00h
-OL,12,FJazzlandG(1., Franz-Josefs-Kai 29)
-OL,13, Thomas Gansch Quintett          F21.00h
-OL,15,FTheater am Spittelberg
-OL,16, (7., Spittelbergg.10)
-OL,17, Simone Kopmajer & Band          F19.30h
-OL,19,FCafe CarinaG(8., U6 Josefst{dter Str.)
-OL,20, Spielzeug / Bipolar Penguins
-OL,21, / Parkwaechter Harlekin         F20.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53505
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/12
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMontag, 21.12.
-OL,6,FTunnelG(8., Florianig.39)
-OL,7, Mara Kolibri                    F18.30h
-OL,9,FMetropolG(17., Hernalser Hauptstr.55)
-OL,10, Wiener Comedian Harmonists      F20.00h
-OL,12,FG5 BarG(19., Heiligenst{dter Str.31)
-OL,13, Paul Parese / Littlefabs / L.I.MF19.00h
-OL,15,FGH Birner
-OL,16, (21., An der Oberen Alten Donau 47)
-OL,17,CMusikalischer Adventkalender
-OL,18, Fian Willi                      F19.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53506
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/12
+OL,1,Q5]G               ]AKultur     D 1/10
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 22.12.
@@ -129,11 +22,11 @@ OL,18,C"Zuckerfee und Sternenstaub"
 OL,19, Klassik cool!                   F16.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53507
-SC,0007
+PN,53502
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/12
+OL,1,Q5]G               ]AKultur     D 2/10
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 22.12.
@@ -151,11 +44,11 @@ OL,18,C"Sternenglanz & Weihnachtszauber"
 OL,19, Musikgymnasium Wien             F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53508
-SC,0008
+PN,53503
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 8/12
+OL,1,Q5]G               ]AKultur     D 3/10
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 22.12.
@@ -176,11 +69,11 @@ OL,20, Chorus ALEA
 OL,21, Dirigent: Martin Sieghart       F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53509
-SC,0009
+PN,53504
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 9/12
+OL,1,Q5]G               ]AKultur     D 4/10
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 22.12.
@@ -199,11 +92,11 @@ OL,19,FRoter EngelG(1., Rabensteig 5)
 OL,20, Chamelle                        F21.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53510
-SC,0010
+PN,53505
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D10/12
+OL,1,Q5]G               ]AKultur     D 5/10
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 22.12.
@@ -221,11 +114,11 @@ OL,17, Bloodsucking Zombies From Outta Space
 OL,18, / HeckspoilerG                  F18.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53511
-SC,0011
+PN,53506
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D11/12
+OL,1,Q5]G               ]AKultur     D 6/10
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 22.12.
@@ -238,11 +131,11 @@ OL,13,FSargfabrikG(14., Goldschlagstr.169)
 OL,14, Christoph Cech Jazz Orchestra   F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53512
-SC,0012
+PN,53507
+SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D12/12
+OL,1,Q5]G               ]AKultur     D 7/10
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 22.12.
@@ -257,5 +150,62 @@ OL,15,FSeestadt AspernG(22., U-Bahn-Br}cke)
 OL,16,CMusikalischer Adventkalender:
 OL,17,CZusammenklang - Freies Musizieren
 OL,18,                                 F18.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53508
+SC,0008
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 8/10
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FMittwoch, 23.12.
+OL,6,FHaus der MusikG(1., Seilerst{tte 30)
+OL,7,C"Frau Holle"
+OL,8, Klassik cool!                   F16.00h
+OL,10,FKapuzinerkircheG(1., Tegetthoffstr.2)
+OL,11,CBach, H{ndel, Vivaldi, Mozart, Corelli,
+OL,12,CBruckner, Schubert, Weihnachtslieder
+OL,13, Wiener Kaiserquartett & Friends F19.00h
+OL,15,FSankt Stephan
+OL,16,CMozart, Bach, Schubert,
+OL,17,CH{ndel u.a.,CAdventlieder
+OL,18, Harmonia Ensemble Wien          F20.30h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53509
+SC,0009
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 9/10
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FMittwoch, 23.12.
+OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
+OL,7, Karl Ritter & Sara Filipova
+OL,8, & Koehne Quartet & Friends      F20.30h
+OL,10,FRoter EngelG(1., Rabensteig 5)
+OL,11, Pilat & Pross                   F21.00h
+OL,13,FJazzcafe ZWEG(2., Flo~g.4)
+OL,14, Remembering Roman Schwaller Ensemble
+OL,15,                                 F20.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53510
+SC,0010
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D10/10
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FMittwoch, 23.12.
+OL,6,FLouisianaG(4., Prinz-Eugen-Str.4/2)
+OL,7,CWeihnachtssession
+OL,8, Hannes Kasehs                   F20.00h
+OL,10,FTunnelG(8., Florianig.39)
+OL,11, Animal Crackers                 F20.00h
+OL,13,FF23G(23., Gastgeberg.4)
+OL,14,CMusikalischer Adventkalender
+OL,15, Sakina Teyna Septet             F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

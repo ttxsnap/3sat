@@ -1,36 +1,5 @@
 DE,3sat HD
 PN,40201
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AWetter
-OL,2,Q5]G                 D aktuell
-OL,3,KJ
-OL,4,FDeutschland heute
-OL,5,
-OL,6, AmFMontagGist es in weiten Landesteilen
-OL,7, oft stark bew|lkt oder neblig-tr}b, die
-OL,8, Sonne findet nur wenige L}cken. Es tre-
-OL,9, ten einzelne Schauer auf, wobei die
-OL,10, Schneefallgrenze bei rund 1000 Metern
-OL,11, liegt. H{ufig ist es aber trocken. Im
-OL,12, Osten bleibt es verbreitet trocken und
-OL,13, etwa von Sachsen und Th}ringen bis in
-OL,14, den Berliner Raum kann sich die Sonne
-OL,15, h{ufiger zeigen. Die H|chstwerte rei-
-OL,16, chen von 2 Grad im Oberpf{lzer Wald bis
-OL,17, 9 Grad am Rhein. Der Wind kommt am Mon-
-OL,18, tag aus s}dlicher bis s}dwestlicher
-OL,19, Richtung. Er ist oft nur schwach, be-
-OL,20, vorzugt an den K}sten und im Bergland
-OL,21, auch m{~ig.
-OL,22,KJ
-OL,23,A]G401 <-            Aussichten -> 403
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,40202
 SC,0001
 PS,8240
 CT,8,T
@@ -38,26 +7,26 @@ OL,1,Q5]G               ]AWetter     D 1/2
 OL,2,Q5]G                 D aktuell
 OL,3,KJ
 OL,4,FDeutschland heute
-OL,6, AmFMontagGist es in weiten Landesteilen
-OL,7, oft stark bew|lkt oder neblig-tr}b, die
-OL,8, Sonne findet nur wenige L}cken. Es tre-
-OL,9, ten einzelne Schauer auf, wobei die
-OL,10, Schneefallgrenze bei rund 1000 Metern
-OL,11, liegt. H{ufig ist es aber trocken. Im
-OL,12, Osten bleibt es verbreitet trocken und
-OL,13, etwa von Sachsen und Th}ringen bis in
-OL,14, den Berliner Raum kann sich die Sonne
-OL,15, h{ufiger zeigen. Die H|chstwerte rei-
-OL,16, chen von 2 Grad im Oberpf{lzer Wald bis
-OL,17, 9 Grad am Rhein. Der Wind kommt am Mon-
-OL,18, tag aus s}dlicher bis s}dwestlicher
-OL,19, Richtung. Er ist oft nur schwach, be-
-OL,20, vorzugt an den K}sten und im Bergland
-OL,21, auch m{~ig.
+OL,6, AmFDienstagGf{llt im {u~ersten Westen
+OL,7, und S}dwesten bei oft starker Bew|lkung
+OL,8, |rtlich etwas Regen. Sonst ist es heute
+OL,9, meist trocken. Dabei gibt es ein Neben-
+OL,10, einander von Wolken- oder Nebelfeldern
+OL,11, und Regionen mit Sonnenschein. Am h{u-
+OL,12, figsten zeigt sich die Sonne in einem
+OL,13, Streifen von Niedersachsen bis nach
+OL,14, Sachsen sowie in den Alpen und n|rdlich
+OL,15, der Schw{bischen Alb. Im Nordosten und
+OL,16, in gro~en Teilen Bayerns ist es oft
+OL,17, tr}b. Die H|chstwerte reichen von 1
+OL,18, Grad bei Dauernebel im Alpenvorland bis
+OL,19, 9 Grad am Niederrhein. Der Wind kommt
+OL,20, am Dienstag aus S}d bis Ost. Er ist
+OL,21, meist nur schwach, an den K}sten und in
 OL,22,KJ
 OL,23,A]G401 <-            Aussichten -> 403
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40203
+PN,40202
 SC,0002
 PS,8240
 CT,8,T
@@ -65,6 +34,7 @@ OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 D aktuell
 OL,3,KJ
 OL,4,FDeutschland heute
+OL,6, den Mittelgebirgen zum Teil m{~ig.
 OL,22,KJ
 OL,23,A]G401 <-            Aussichten -> 403
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

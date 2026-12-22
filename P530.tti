@@ -3,290 +3,212 @@ PN,53001
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/14
+OL,1,Q5]G               ]AKultur     D 1/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FStaatsoper, Tel: 01/51444-2250
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:GDie Zauberfl|te             F18.30h
-OL,8,FMi:GOnegin                      F20.00h
-OL,10,FDo:         PREMIERE             19.00h
-OL,11,     F GLa Damnation De Faust
-OL,12,     mit: Eve-Maud Hubeaux, John Osborn,
-OL,13,     Christian Van Horn u.a.
-OL,15,FFr:GDie Zauberfl|te             F19.00h
-OL,16,FSa:GKammermusik                 F11.00h
-OL,17,     Les Pecheurs de Perles      F19.30h
-OL,18,FSo:GGeheimmission Zauberfl|te   F11.00h
-OL,19,     La Damnation De Faust       F19.00h
-OL,20,FMo:GSchwanensee                 F19.30h
-OL,21,FDi:GGeheimmission Zauberfl|te   F10.30h
-OL,22,     Les Pecheurs de Perles      F19.00h
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:GGeheimmission Zauberfl|te   F10.30h
+OL,8,     Les Pecheurs de Perles      F19.00h
+OL,9,FMi:GGeheimmission Zauberfl|te   F10.30h
+OL,10,     La Damnation De Faust       F19.00h
+OL,11,FDo:GKeine Vorstellung
+OL,13,FFr:GLes Pecheurs de Perles      F16.00h
+OL,15,FSa:GGeheimmission Zauberfl|te   F11.00h
+OL,16,     Schwanensee                 F19.00h
+OL,17,FSo:GLa Damnation De Faust       F19.00h
+OL,19,FMo:GSchwanensee                 F19.00h
+OL,21,FDi:GLa Damnation De Faust       F19.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53002
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/14
+OL,1,Q5]G               ]AKultur     D 2/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FStaatsoper: Das Nest, Tel:01/51444-2250
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:   GKeine Vorstellung
-OL,10,FMi:   GDer kleine Prinz         F18.00h
-OL,13,FDo-Sa:GKeine Vorstellung
-OL,16,FSo:   GWeihnachten mit der
-OL,17,        Opernschule              F15.00h
-OL,19,FMo:   GWeihnachten mit der
-OL,20,        Opernschule              F19.00h
-OL,22,FDi:   GKeine Vorstellung
+OL,4,FVolksoper, Tel: 01/51444-3670
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:GMax und Moritz              F11.00h
+OL,8,     Adventsingen                F18.00h
+OL,9,FMi:GH{nsel und Gretel           F18.00h
+OL,11,FDo:GKeine Vorstellung
+OL,13,FFr:GH{nsel und Gretel           F18.00h
+OL,15,FSa:GMax und Moritz              F17.00h
+OL,17,FSo:GMax und Moritz              F11.00h
+OL,18,     Chicago                     F19.00h
+OL,19,FMo:GDie Zauberfl|te             F19.00h
+OL,21,FDi:GMax und Moritz              F19.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53003
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/14
+OL,1,Q5]G               ]AKultur     D 3/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FVolksoper, Tel: 01/51444-3670
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:GAdventsingen                F18.00h
-OL,8,     Chicago                     F19.00h
-OL,9,FMi:GDer Opernball               F19.00h
-OL,11,FDo:GSchwanengesang              F19.30h
-OL,12,FFr:GRonja R{ubertochter         F18.00h
-OL,14,FSa:GDer Opernball               F19.00h
-OL,15,FSo:GChicago                     F11.00h
-OL,16,     Chicago                     F18.30h
-OL,18,FMo:GKilling Carmen              F20.00h
-OL,19,FDi:GMax und Moritz              F11.00h
-OL,20,     Adventsingen                F18.00h
+OL,4,FTheater an der Wien, Tel: 01/58830
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:   GDer kleine Prinz         F10.00h
+OL,8,        Der kleine Prinz         F12.00h
+OL,10,FMi-Sa:GKeine Vorstellung
+OL,13,FSo:   GDer kleine Prinz         F14.00h
+OL,14,        Der kleine Prinz         F16.00h
+OL,16,FMo:   GDer kleine Prinz         F17.00h
+OL,17,        Der kleine Prinz         F19.00h
+OL,19,FDi:   GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53004
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/14
+OL,1,Q5]G               ]AKultur     D 4/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FTheater an der Wien, Tel: 01/58830
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi-Do:GKeine Vorstellung
-OL,9,FFr:         PREMIERE             16.00h
-OL,10,     FG Der kleine Prinz         F18.00h
-OL,11,     von Hanna Francesconi
-OL,12,     Mit: Eva Zalenga, Susan Zarrabi,
-OL,13,     Willhelm Schwinghammer, Zoltan
-OL,14,     Nagy, Katerina von Bennigsen u.a.
-OL,16,FSa:   GDer kleine Prinz         F14.00h
-OL,17,G       Der kleine Prinz         F16.00h
-OL,18,FSo:   GJuditha Triumphans       F19.00h
-OL,19,FMo:   GDer kleine Prinz         F10.00h
-OL,20,        Der kleine Prinz         F12.00h
-OL,21,FDi:   GDer kleine Prinz         F10.00h
-OL,22,        Der kleine Prinz         F12.00h
+OL,4,FBurgtheater, Tel: 01/51444-4140
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:GDas Ferienhaus              F18.30h
+OL,9,FMi:GBurgtheater                 F19.30h
+OL,11,FDo:GKeine Vorstellung
+OL,13,FFr:GZu ebener Erde und ...      F18.00h
+OL,15,FSa:GGullivers Reisen            F16.00h
+OL,17,FSo:GHolzf{llen                  F19.00h
+OL,19,FMo:GElisabeth!                  F19.30h
+OL,21,FDi:GHeldenplatz                 F18.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53005
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/14
+OL,1,Q5]G               ]AKultur     D 5/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FBurgtheater, Tel: 01/51444-4140
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:GDie letzten Tage der ...    F19.00h
-OL,8,FMi:GHolzf{llen                  F20.00h
-OL,9,FDo:GHotel Savoy                 F20.00h
-OL,10,FFr:GElisabeth!                  F20.00h
-OL,12,FSa:         PREMIERE             19.30h
-OL,13,     FG    Die Physiker
-OL,15,     von Friedrich D}rrenmatt
-OL,16,     Mit: Mehmet Atesci, Melanie
-OL,17,     Kretschmann, Elisabeth Augustin,
-OL,18,     Daniel Jesch, Maria Happel u.a.
-OL,20,FSo:GHamlet                      F19.00h
-OL,21,FMo:GDie Physiker                F19.30h
-OL,22,FDi:GDas Ferienhaus              F18.30h
+OL,4,FAkademietheater, Tel: 01/51444-4140
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:GUngeduld des Herzens        F19.30h
+OL,9,FMi:GDer irrende Planet          F19.30h
+OL,11,FDo:GKeine Vorstellung
+OL,13,FFr:GMerlin oder das w}ste Land  F18.00h
+OL,15,FSa:GDie gr|~ere Hoffnung        F18.00h
+OL,17,FSo:GTreulose                    F19.00h
+OL,19,FMo:GMerlin oder das w}ste Land  F19.00h
+OL,21,FDi:GIsidor                      F19.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53006
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/14
+OL,1,Q5]G               ]AKultur     D 6/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FAkademietheater, Tel: 01/51444-4140
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:GSelbstbezichtigung          F20.00h
-OL,8,FMi:GUngeduld des Herzens        F19.30h
-OL,9,FDo:GTreulose                    F19.30h
-OL,11,FFr:         PREMIERE             19.30h
-OL,12,     FGUngeduld des Herzens
-OL,14,     von Stefan Zweig
-OL,15,     Mit: Nils Strunk, Maresi Riegner,
-OL,16,     Stefko Hanushevsky, Norman Hacker,
-OL,17,     Lola Klamroth u.a.
-OL,19,FSa:GRichard III.                F19.00h
-OL,20,FSo:GUngeduld des Herzens        F19.00h
-OL,21,FMo:GVolksvernichtung            F19.30h
-OL,22,FDi:GUngeduld des Herzens        F19.30h
+OL,4,FBurgtheater:Vestib}l, Tel:01/51444-4140
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi-Sa:GKeine Vorstellung
+OL,11,FMo:   GGeschichten vom Franz    F17.00h
+OL,15,FDi:   GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53007
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/14
+OL,1,Q5]G               ]AKultur     D 7/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FBurgtheater:Vestib}l, Tel:01/51444-4140
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FMo-Di:GKeine Vorstellung
-OL,9,FMi:   GKlassenputtel            F18.00h
-OL,11,FDo:   GKeine Vorstellung
-OL,13,FFr:   GLecken 3000              F19.30h
-OL,15,FSa:   GKill Baby                F20.00h
-OL,17,FSo:   GAdvent in der Burg       F14.00h
-OL,19,FMo-Di:GKeine Vorstellung
+OL,4,FBurgtheater: Kasino, Tel: 01/51444-4140
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:   GKeine Vorstellung
+OL,11,FMi:   GPuls!                    F19.30h
+OL,15,FDo-Di:GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53008
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 8/14
+OL,1,Q5]G               ]AKultur     D 8/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FBurgtheater: Kasino, Tel: 01/51444-4140
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:   GDie Sch|ne und das Burg  F19.30h
-OL,9,FMi:   GKeine Vorstellung
-OL,11,FDo:   GPhilosophie mit Hirn     F20.00h
-OL,13,FFr:   GDie M|we                 F19.00h
-OL,15,FSa:   GKeine Vorstellung
-OL,17,FSo:   GDie M|we                 F19.00h
-OL,19,FMo-Di:GKeine Vorstellung
+OL,4,FTheater in der Josefstadt, Tel:01/4270
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:   GSchicklgruber            F19.30h
+OL,10,FMi:   GInter alia              F 19.30h
+OL,13,FDo-Sa:GKeine Vorstellung
+OL,16,FSo:   GRomeo und Julia          F15.00h
+OL,19,FMo:   GDas M{dl aus der VorstadtF19.30h
+OL,22,FDi:   GKom|die der Verf}hrung   F19.30h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53009
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 9/14
+OL,1,Q5]G               ]AKultur     D 9/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FTheater in der Josefstadt, Tel:01/4270
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:GInter alia                  F12.00h
-OL,8,     Romeo und Julia             F19.30h
-OL,9,FMi:GInter alia              F    19.30h
-OL,11,FDo:         PREMIERE             19.30h
-OL,12,     FG     Inter alia
-OL,14,     von Daniela L|ffner
-OL,15,     Mit: Verena Altenberger, Raphael
-OL,16,     von Bargen, Nils Arztmann u.a.
-OL,18,FFr:GInter alia              F    19.30h
-OL,19,FSa:GDas M{dl aus der Vorstadt   F19.30h
-OL,20,FSo:GDas M{dl aus der Vorstadt   F15.00h
-OL,21,FMo:GSchicklgruber               F18.00h
-OL,22,FDi:GSchicklgruber               F19.30h
+OL,4,FKammerspiele, Tel: 01/42700
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:   GGuten Abend, Herr Morgan!F19.30h
+OL,10,FMi:   GLetzte Runde             F19.30h
+OL,13,FDo-Sa:GKeine Vorstellung
+OL,16,FSo:   GDer tollste Tag          F15.00h
+OL,19,FMo:   GLetzte Runde             F19.30h
+OL,22,FDi:   GDer tollste Tag          F19.30h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53010
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D10/14
+OL,1,Q5]G               ]AKultur     D10/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FKammerspiele, Tel: 01/42700
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi-Mi:GLetzte Runde             F19.30h
-OL,10,FDo-Fr:GGuten Abend, Herr Morgan!F19.30h
-OL,13,FSa-So:GDie Tanzstunde           F15.00h
-OL,16,FMo:   GLetzte Runde             F19.30h
-OL,19,FDi:   GGuten Abend, Herr Morgan!F19.30h
+OL,4,FVolkstheater, Tel: 01/52111
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:GThe Boys Are Kissing        F19.30h
+OL,9,FMi:GDer Untergang der Titanic   F19.30h
+OL,11,FDo:GKeine Vorstellung
+OL,13,FFr:GKeine Vorstellung
+OL,15,FSa:GKom|die mit Bank}berfall    F18.00h
+OL,17,FSo:GMacbeth                     F18.00h
+OL,19,FMo:GKeine Vorstellung
+OL,21,FDi:GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53011
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D11/14
+OL,1,Q5]G               ]AKultur     D11/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
-OL,4,FVolkstheater, Tel: 01/52111
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:G\dipus Tyrann               F19.30h
-OL,9,FMi:GNa gut, dann Action!        F19.30h
-OL,11,FDo:GDie Ankunft                 F19.00h
-OL,13,FFr:GLiv, Love, Laugh Str|mquist F19.30h
-OL,15,FSa:GDer Untergang der Titanic   F19.30h
-OL,17,FSo:GThe Boys Are Kissing        F18.00h
-OL,19,FMo:GMythen des Alltags          F19.30h
-OL,21,FDi:GThe Boys Are Kissing        F19.30h
+OL,4,FVolkstheater:Dunkelkammer, Tel:01/52111
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:   GKeine Vorstellung
+OL,10,FMi:   GDie kleine Hexe          F16.00h
+OL,13,FDo-Fr:GKeine Vorstellung
+OL,16,FSa:   GPettersson und Findus    F16.00h
+OL,19,FSo:   GDie kleine Hexe          F16.00h
+OL,22,FMo-Di:GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53012
 SC,0012
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D12/14
-OL,2,Q5]G                 Theater Wien I
-OL,3,KJ
-OL,4,FVolkstheater:Dunkelkammer, Tel:01/52111
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:   GFOMO                     F20.00h
-OL,9,FMi:   GKeine Vorstellung
-OL,11,FDo:   GLamento                  F20.00h
-OL,13,FFr:   GKeine Vorstellung
-OL,15,FSa-So:GPettersson und Fundus    F16.00h
-OL,17,FMo-Di:GKeine Vorstellung
-OL,23,A]G525 <-                       -> 531
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53013
-SC,0013
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D13/14
+OL,1,Q5]G               ]AKultur     D12/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FVolkstheater: Rote Bar, Tel: 01/52111
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:   GDossier-Hinterzimmer     F20.00h
-OL,9,FMi:   GDon't Trust The Night    F22.00h
-OL,11,FDo:   GKeine Vorstellung
-OL,13,FFr:   GTrue Story Nights        F20.00h
-OL,15,FSa-So:GKeine Vorstellung
-OL,17,FMo:   GDas Monster              F20.00h
-OL,19,FDi:   G1000 Takte Tanz          F21.30h
-OL,23,A]G525 <-                       -> 531
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53014
-SC,0014
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D14/14
-OL,2,Q5]G                 Theater Wien I
-OL,3,KJ
-OL,4,FVolkstheater Bezirke, Tel: 01/52111
-OL,5,FDi 15.12. bis Di 22.12.
-OL,7,FDi:   GKeine Vorstellung
-OL,9,FMi:    Theatersaal L{ngenfeldgasse
-OL,10,        Die kleine Hexe          F10.30h
-OL,11,        Anthropologie            F19.30h
-OL,13,FDo:   GKeine Vorstellung
-OL,15,FFr:    BZ Simmering
-OL,16,        Anthropologie            F19.30h
-OL,18,FSa:    VHS Hietzing
-OL,19,        Die kleine Hexe          F11.00h
-OL,20,        Anthropologie            F16.00h
-OL,22,FSo-Di:GKeine Vorstellung
+OL,5,FDi 22.12. bis Di 29.12.
+OL,7,FDi:   G1000 Takte Tanz          F21.30h
+OL,11,FMi-So:GKeine Vorstellung
+OL,15,FMo:   GTango Argentino          F20.00h
+OL,19,FDi:   GDas Monster              F20.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

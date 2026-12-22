@@ -6,16 +6,17 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ASKL
 OL,2,Q5]G
 OL,3,K
-OL,4,F160.Lotterie / 1.Klasse
-OL,5,FDas Millionenspiel,FSamstag, 19.12.2026
-OL,7,FLosnummer 1 Million Euro:
-OL,8, 4.616.395
-OL,10,FLosnummer je 100.000 Euro:
-OL,11, 1.005.361  4.509.108
-OL,13,FLosnummer 50.000 Euro:
-OL,14, 3.269.090
-OL,16,FLosnummer 10.000 Euro:
-OL,17, 4.555.467
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
+OL,6,FLosnummer je 500.000 Euro:
+OL,7, 0.575.720
+OL,9,FGold im Wert von 100.000 Euro:
+OL,10, 0.848.863
+OL,12,FLosnummer je 10.000 Euro:
+OL,13, 4.864.448
+OL,15,FLosnummer je 1.000 Euro:
+OL,16, -.489.124  -.805.909
+OL,18,FLosnummer je 100 Euro:
+OL,19, -.-48.998  -.-49.883
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
@@ -28,19 +29,19 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ASKL        D 1/8
 OL,2,Q5]G
 OL,3,K
-OL,4, 22.12.2026, 05:10     CgesternG/ heute
+OL,4, 22.12.2026, 11:10     CgesternG/ heute
 OL,6,FEuro-Joker / 10.000 Euro st}ndlich
 OL,9,F01.00 G1.320.974    F13.00 C3.653.500
 OL,10,F02.00 G2.444.016    F14.00 C0.208.300
 OL,11,F03.00 G4.729.191    F15.00 C2.316.147
 OL,12,F04.00 G1.691.679    F16.00 C1.448.773
 OL,13,F05.00 G3.565.733    F17.00 C0.547.282
-OL,14,F06.00 C3.119.583    F18.00 C2.397.400
-OL,15,F07.00 C4.792.133    F19.00 C0.189.740
-OL,16,F08.00 C0.915.449    F20.00 C0.239.301
-OL,17,F09.00 C1.945.206    F21.00 C0.524.891
-OL,18,F10.00 C0.679.060    F22.00 C3.801.047
-OL,19,F11.00 C3.460.447    F23.00 C0.928.325
+OL,14,F06.00 G1.692.505    F18.00 C2.397.400
+OL,15,F07.00 G1.162.584    F19.00 C0.189.740
+OL,16,F08.00 G0.091.280    F20.00 C0.239.301
+OL,17,F09.00 G0.598.037    F21.00 C0.524.891
+OL,18,F10.00 G2.246.955    F22.00 C3.801.047
+OL,19,F11.00 G2.178.655    F23.00 C0.928.325
 OL,20,F12.00 C4.927.292    F24.00 C1.439.983
 OL,21,       G                 - ohne Gew{hr -
 OL,22,K
@@ -54,16 +55,11 @@ OL,2,Q5]G
 OL,3,K
 OL,4,FSKL Euro Joker
 OL,5,FT{gliche Renten- und Geldgewinne
-OL,6,FSonntag, 20.12.2026
-OL,7,F10 Jahre monatl. Rente 2.000 Euro:
-OL,8, 0.262.904
-OL,10,F10 Jahre monatl. Rente 1.000 Euro:
-OL,11, 0.291.116
-OL,13,FLosnummer 50.000 Euro:
-OL,14, 4.852.358
-OL,16,FLosnummer je 20 Euro:
-OL,17, -.---.-29  -.---.030  -.---.087
-OL,18, -.---.161  -.---.413  -.---.842
+OL,6,FMontag, 21.12.2026
+OL,8,F10 Jahre monatl. Rente 1.000 Euro:
+OL,9, 1.907.359
+OL,11,FLosnummer 50.000 Euro:
+OL,12, 1.092.809
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
@@ -71,37 +67,41 @@ PN,29204
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ASKL        D 2/2
+OL,1,Q5]GGewinnzahlen   ]ASKL        D 2/3
 OL,2,Q5]G
 OL,3,K
-OL,4,F160.Lotterie / 1.Klasse
-OL,5,FDas Millionenspiel,FSamstag, 19.12.2026
-OL,7,FEndziffer je 1.000 Euro:
-OL,8, -.--2.335  -.--3.952  -.--5.788
-OL,9, -.--6.251  -.--8.403  -.--8.640
-OL,11,FEndziffer je 200 Euro:
-OL,12, -.---.-08  -.---.-14
-OL,14,FEs sind keine Erg{nzungsz}ge
-OL,15,Fangefallen.
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
+OL,6,FLosnummer je 500.000 Euro:
+OL,7, 0.575.720
+OL,9,FGold im Wert von 100.000 Euro:
+OL,10, 0.848.863
+OL,12,FLosnummer je 10.000 Euro:
+OL,13, 4.864.448
+OL,15,FLosnummer je 1.000 Euro:
+OL,16, -.489.124  -.805.909
+OL,18,FLosnummer je 100 Euro:
+OL,19, -.-48.998  -.-49.883
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
 PN,29205
-SC,0002
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ASKL        D 2/3
+OL,1,Q5]GGewinnzahlen   ]ASKL        D 3/8
 OL,2,Q5]G
 OL,3,K
 OL,4,F160.Lotterie / 1.Klasse
-OL,5,FDas Millionenspiel,FSamstag, 19.12.2026
-OL,7,FEndziffer je 1.000 Euro:
-OL,8, -.--2.335  -.--3.952  -.--5.788
-OL,9, -.--6.251  -.--8.403  -.--8.640
-OL,11,FEndziffer je 200 Euro:
-OL,12, -.---.-08  -.---.-14
-OL,14,FEs sind keine Erg{nzungsz}ge
-OL,15,Fangefallen.
+OL,5,FDas Millionenspiel
+OL,6,FLosnummern je 1 Millionen Euro:
+OL,8,FFreitag, 18.12.2026
+OL,9, 3.950.666
+OL,11,FSonntag, 20.12.2026
+OL,12, 3.868.560
+OL,14,FMontag, 21.12.2026
+OL,15, 0.488.612
+OL,17,FDienstag, 22.12.2026
+OL,18, 3.570.984
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
@@ -112,60 +112,21 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ASKL        D 3/4
 OL,2,Q5]G
 OL,3,K
-OL,4,FSKL Traum-Joker, SKL-Adventskalender
-OL,6,FSamstag, 19.12.2026
-OL,7,FLosnummer 10.000 Euro:
-OL,8, 2.296.988
-OL,10,FSonntag, 20.12.2026
-OL,11,FLosnummer 5.000FEuro:
-OL,12, 2.689.373  3.575.730  4.392.299
-OL,14,FMontag, 21.12.2026
-OL,15,FEndziffer je 1.000 Euro:
-OL,16, -.447.837  -.758.478  -.946.937
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
+OL,6,FLosnummer je 500.000 Euro:
+OL,7, 0.575.720
+OL,9,FGold im Wert von 100.000 Euro:
+OL,10, 0.848.863
+OL,12,FLosnummer je 10.000 Euro:
+OL,13, 4.864.448
+OL,15,FLosnummer je 1.000 Euro:
+OL,16, -.489.124  -.805.909
+OL,18,FLosnummer je 100 Euro:
+OL,19, -.-48.998  -.-49.883
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
 PN,29207
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ASKL        D 3/8
-OL,2,Q5]G
-OL,3,K
-OL,4,F160.Lotterie / 1.Klasse
-OL,5,FDas Millionenspiel
-OL,6,FLosnummern je 1 Millionen Euro:
-OL,8,FDonnerstag, 17.12.2026
-OL,9, 4.875.311
-OL,11,FFreitag, 18.12.2026
-OL,12, 3.950.666
-OL,14,FSonntag, 20.12.2026
-OL,15, 3.868.560
-OL,17,FMontag, 21.12.2026
-OL,18, 0.488.612
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,Q]G280 <-                          >>>
-PN,29208
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ASKL        D 4/5
-OL,2,Q5]G
-OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 15.12.2026
-OL,6,FTiny House im Wert von 100.000 Euro:
-OL,7, 3.156.729
-OL,9,FLosnummer je 10.000 Euro:
-OL,10, 3.384.519
-OL,12,FLosnummer je 1.000 Euro:
-OL,13, -.381.922  -.514.497
-OL,15,FLosnummer je 100 Euro:
-OL,16, -.-08.626  -.-33.816
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,Q]G280 <-                          >>>
-PN,29209
 SC,0004
 PS,8240
 CT,8,T
@@ -185,26 +146,28 @@ OL,17, 4.555.467
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
-PN,29210
-SC,0005
+PN,29208
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ASKL        D 5/6
+OL,1,Q5]GGewinnzahlen   ]ASKL        D 4/5
 OL,2,Q5]G
 OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 15.12.2026
-OL,6,FTiny House im Wert von 100.000 Euro:
-OL,7, 3.156.729
-OL,9,FLosnummer je 10.000 Euro:
-OL,10, 3.384.519
-OL,12,FLosnummer je 1.000 Euro:
-OL,13, -.381.922  -.514.497
-OL,15,FLosnummer je 100 Euro:
-OL,16, -.-08.626  -.-33.816
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
+OL,6,FLosnummer je 500.000 Euro:
+OL,7, 0.575.720
+OL,9,FGold im Wert von 100.000 Euro:
+OL,10, 0.848.863
+OL,12,FLosnummer je 10.000 Euro:
+OL,13, 4.864.448
+OL,15,FLosnummer je 1.000 Euro:
+OL,16, -.489.124  -.805.909
+OL,18,FLosnummer je 100 Euro:
+OL,19, -.-48.998  -.-49.883
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
-PN,29211
+PN,29209
 SC,0005
 PS,8240
 CT,8,T
@@ -223,26 +186,49 @@ OL,15,Fangefallen.
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
-PN,29212
+PN,29210
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ASKL        D 5/6
+OL,2,Q5]G
+OL,3,K
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
+OL,6,FLosnummer je 500.000 Euro:
+OL,7, 0.575.720
+OL,9,FGold im Wert von 100.000 Euro:
+OL,10, 0.848.863
+OL,12,FLosnummer je 10.000 Euro:
+OL,13, 4.864.448
+OL,15,FLosnummer je 1.000 Euro:
+OL,16, -.489.124  -.805.909
+OL,18,FLosnummer je 100 Euro:
+OL,19, -.-48.998  -.-49.883
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,Q]G280 <-                          >>>
+PN,29211
 SC,0006
 PS,8240
 CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ASKL        D 6/7
 OL,2,Q5]G
 OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 15.12.2026
-OL,6,FTiny House im Wert von 100.000 Euro:
-OL,7, 3.156.729
-OL,9,FLosnummer je 10.000 Euro:
-OL,10, 3.384.519
-OL,12,FLosnummer je 1.000 Euro:
-OL,13, -.381.922  -.514.497
-OL,15,FLosnummer je 100 Euro:
-OL,16, -.-08.626  -.-33.816
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
+OL,6,FLosnummer je 500.000 Euro:
+OL,7, 0.575.720
+OL,9,FGold im Wert von 100.000 Euro:
+OL,10, 0.848.863
+OL,12,FLosnummer je 10.000 Euro:
+OL,13, 4.864.448
+OL,15,FLosnummer je 1.000 Euro:
+OL,16, -.489.124  -.805.909
+OL,18,FLosnummer je 100 Euro:
+OL,19, -.-48.998  -.-49.883
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
-PN,29213
+PN,29212
 SC,0006
 PS,8240
 CT,8,T
@@ -259,47 +245,52 @@ OL,12, 2.689.373  3.575.730  4.392.299
 OL,14,FMontag, 21.12.2026
 OL,15,FEndziffer je 1.000 Euro:
 OL,16, -.447.837  -.758.478  -.946.937
+OL,18,FDienstag, 22.12.2026
+OL,19,FEndziffer je 2.000 Euro:
+OL,20, -.561.991 -.602.567
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
-PN,29214
+PN,29213
 SC,0007
 PS,8240
 CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ASKL        D 7/8
 OL,2,Q5]G
 OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 15.12.2026
-OL,6,FTiny House im Wert von 100.000 Euro:
-OL,7, 3.156.729
-OL,9,FLosnummer je 10.000 Euro:
-OL,10, 3.384.519
-OL,12,FLosnummer je 1.000 Euro:
-OL,13, -.381.922  -.514.497
-OL,15,FLosnummer je 100 Euro:
-OL,16, -.-08.626  -.-33.816
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
+OL,6,FLosnummer je 500.000 Euro:
+OL,7, 0.575.720
+OL,9,FGold im Wert von 100.000 Euro:
+OL,10, 0.848.863
+OL,12,FLosnummer je 10.000 Euro:
+OL,13, 4.864.448
+OL,15,FLosnummer je 1.000 Euro:
+OL,16, -.489.124  -.805.909
+OL,18,FLosnummer je 100 Euro:
+OL,19, -.-48.998  -.-49.883
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>
-PN,29215
+PN,29214
 SC,0008
 PS,8240
 CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ASKL        D 8/8
 OL,2,Q5]G
 OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 15.12.2026
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
 OL,6,FLosnummer je 50 Euro:
-OL,7, -.--4.410  -.--6.635
+OL,7, -.--1.302  -.--4.367
 OL,9,FLosnummer je 10 Euro:
-OL,10, -.---.032  -.---.072
+OL,10, -.---.004  -.---.758
 OL,12,FLosnummer je 5 Euro:
-OL,13, -.---.-07  -.---.-73
+OL,13, -.---.-35  -.---.-50
 OL,15,FLosnummer je 2,50 Euro:
-OL,16, -.---.079  -.---.094  -.---.391
-OL,17, -.---.402  -.---.494  -.---.-08
-OL,18, -.---.-09  -.---.-11  -.---.-17
-OL,19, -.---.--3
+OL,16, -.---.108  -.---.409  -.---.417
+OL,17, -.---.458  -.---.802  -.---.-77
+OL,18, -.---.-81  -.---.-84  -.---.-90
+OL,19, -.---.--5
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                          >>>

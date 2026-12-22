@@ -1,31 +1,45 @@
 DE,3sat HD
-PN,33700
-SC,0000
+PN,33701
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMontag, 21. Dezember
-OL,3,                       EX1D107X221226Xss
-OL,4,  01:59 - 03:23 Uhr          EEVPSE0200G
-OL,5,FFSarah Connor
-OL,6,
-OL,7, "Not So Silent Night" hei~t nicht nur
-OL,8, ihr Nummer-1-Weihnachtsalbum, sondern
-OL,9, auch die Christmas-Tour, die Sarah Con-
-OL,10, nor im Dezember 2023 in die gr|~ten
-OL,11, Arenen Deutschlands brachte.
-OL,12,
-OL,13,FZum Abschluss spielte sie ein letztes
-OL,14,FKonzert f}r SWR3 im Casino Baden-Baden
-OL,15,Fvor nur 100 statt wie zuvor 10.000
-OL,16,FFans. Sarah Connors Song-Repertoire f}r
-OL,17,Fdas SWR3-Weihnachtskonzert ergibt sich
-OL,18,Faus ihren zwei Christmas-Alben.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDienstag, 22. Dezember
+OL,3,                       EX1D107X231226Xss
+OL,4,  02:27 - 03:55 Uhr          EEVPSE0225G
+OL,5,FFDas WeihnachtsschnitzelCUT AD
+OL,6,FFD/2022
+OL,8, Die Freunde G}nther Kuballa und Wolf-
+OL,9, gang Krettek wollen ihre Schnitzelbude
+OL,10, schlie~en, in Rente gehen und in Zu-
+OL,11, kunft auf ihre gemeinsamen, aufreiben-
+OL,12, den Abenteuer verzichten.
+OL,14,FDoch ausgerechnet an ihrem letzten Ar-
+OL,15,Fbeitstag kurz vor Heiligabend }berf{llt
+OL,16,Fsie ein Weihnachtsmann und beraubt sie
+OL,17,Fs{mtlicher Erl|se aus dem Verkauf des
+OL,18,FSchnitzelbuden-Mobiliars. Der Dieb muss
+OL,19,Fgefunden werden!
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,33702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDienstag, 22. Dezember
+OL,3,                       EX1D107X231226Xss
+OL,4,  02:27 - 03:55 Uhr          EEVPSE0225G
+OL,5,FFDas WeihnachtsschnitzelCUT AD
+OL,6,FFD/2022
+OL,8, G}nther ........... Armin Rohde
+OL,9, Wolfgang .......... Ludger Pistor
+OL,10, Karin ............. Therese H{mer
+OL,11, Jessi ............. Cristina do Rego
+OL,12, Frau Gottschalk ... Ramona Kunze-Libnow
+OL,13, Schelle ........... Peter Franke
+OL,15,FRegie: Wolfgang Murnberger
+OL,16,FBuch/Autor: Katja Kittendorf, Gabriele
+OL,17,FGraf
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
