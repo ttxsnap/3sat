@@ -3,20 +3,19 @@ PN,70201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 1/13
+OL,1,Q5]G               ]AService    D 1/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FMontag, 21. Dezember
-OL,6, 52. Kalenderwoche / 355.Tag des Jahres
-OL,7, Noch 10 Tage bis zum Jahresende
-OL,9,FSternzeichen:   GSch}tze
-OL,11,FNamenstag:      GThomas, Ingomar,
-OL,12,                  Peter, Richard
-OL,13,                 FWintersonnenwende
+OL,4,FDienstag, 22. Dezember
+OL,6, 52. Kalenderwoche / 356.Tag des Jahres
+OL,7, Noch 9 Tage bis zum Jahresende
+OL,9,FSternzeichen:   GSteinbock
+OL,11,FNamenstag:      GMarian, Flavian,
+OL,12,                  Jutta, Franziska
 OL,15,FSonnenaufgang:  G08:25 Uhr
-OL,16,FSonnenuntergang:G16:16 Uhr
-OL,18,FMondaufgang:    G13:30 Uhr
-OL,19,FMonduntergang:  GMorgen 06:53 Uhr
+OL,16,FSonnenuntergang:G16:17 Uhr
+OL,18,FMondaufgang:    G14:10 Uhr
+OL,19,FMonduntergang:  GMorgen 08:13 Uhr
 OL,21,                  MEZ (Kassel)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
@@ -25,25 +24,25 @@ PN,70202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 2/13
+OL,1,Q5]G               ]AService    D 2/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 21.Dezember
-OL,6,C1966FKiefer Sutherland (Schauspieler)
-OL,7,      Seinen ungew|hnlichen Vornamen hat
-OL,8,      er von Warren Kiefer - dem Regis-
-OL,9,      seur, der Vater Donald 1964 dessen
-OL,10,      erste Filmrolle gab
-OL,11,C1965FAnke Engelke (Schausp./Komikerin)
-OL,12,      In der "Wochenshow" hie~ es immer
-OL,13,      "Danke, Anke". Mit Esprit mode-
-OL,14,      rierte sie Eurovisions-Veranstal-
-OL,15,      tungen
-OL,16,C1965FCem \zdemir (Politiker)
-OL,17,      Seit Mai 2026 ist er der 13.Minis-
-OL,18,      terpr{sident von Baden-W}rttemberg
-OL,19,      und der erste eines deutschen Bun-
-OL,20,      deslandes mit t}rkischen Wurzeln
+OL,4,FGeburtstage: 22.Dezember
+OL,6,C1962FRalph Fiennes (Schauspieler)
+OL,7,      Durchbruch als Amon G|th im Film
+OL,8,      "Schindlers Liste". Sein Lord Vol-
+OL,9,      demort war dagegen fast niedlich
+OL,10,C1959FBernd Schuster (Fu~baller)
+OL,11,      Der "blonde Engel" holte 1994 beim
+OL,12,      "Tor des Jahres" Platz 1 bis 3
+OL,13,C1949FRobin und Maurice Gibb (Musiker)
+OL,14,      Maurice (+12.1.2003) stand bei den
+OL,15,      Bee Gees weiter hinten, Zwilling
+OL,16,      Robin (+20.5.2012) eher vorn
+OL,17,C1940FEberhard Sch|ler (Tischtennissp.)
+OL,18,      Er wusste die B{lle auch aus gr|~-
+OL,19,      ter Entfernung aufs Brett zur}ck-
+OL,20,      zubringen
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -51,26 +50,26 @@ PN,70203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 3/13
+OL,1,Q5]G               ]AService    D 3/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 21.Dezember
-OL,6,C1954FChris Evert (Tennisspielerin)
-OL,7,      Circa 250 Wochen lang f}hrte sie
-OL,8,      die Weltrangliste an. Legend{r die
-OL,9,      Spiele gegen Martina Navratilova
-OL,10,C1948FSamuel L.Jackson (Schauspieler)
-OL,11,      Quentin Tarantino holte ihn f}r
-OL,12,      fast jeden seiner Filme vor die
-OL,13,      Kamera. Das "L" steht f}r Leroy
-OL,14,C1946FCarl Wilson (Musiker)
-OL,15,      Er sang die meisten Lieder bei den
-OL,16,      Beach Boys (+6.2.1998)
-OL,17,C1942FReinhard Mey (Musiker)
-OL,18,      F}r den popul{rsten der deutschen
-OL,19,      Liedermacher der 60er/70er Jahre
-OL,20,      begann alles 1964 beim Folklore-
-OL,21,      Festival auf der Burg Waldeck
+OL,4,FGeburtstage: 22.Dezember
+OL,6,C1931FGisela Birkemeyer (Leichtathlet.)
+OL,7,      Sie hielt zehn Weltrekorde und war
+OL,8,      DDR-Meisterin im 80-m-H}rdenlauf
+OL,9,      von 1953 bis 1961 (+26.3.2024)
+OL,10,C1922FPeter Lorenz (Politiker)
+OL,11,      Der CDU-Politiker wurde 1975 von
+OL,12,      der "Bewegung 2.Juni" entf}hrt,
+OL,13,      man erpresste so die Freilassung
+OL,14,      von RAF-H{ftlingen (+6.12.1987)
+OL,15,C1912F"Lady Bird" Johnson (First Lady)
+OL,16,      Nach dem Kennedy-Tod kam ihr Mann
+OL,17,      ins h|chste Amt der USA; sie mach-
+OL,18,      te sich als Umweltsch}tzerin einen
+OL,19,      Namen. Keine Person wurde so lange
+OL,20,      vom Secret Service bewacht wie sie
+OL,21,      (+11.7.2007)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -78,26 +77,26 @@ PN,70204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 4/13
+OL,1,Q5]G               ]AService    D 4/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 21.Dezember
-OL,6,C1937FJane Fonda (Schauspielerin)
-OL,7,      Zum Sexsymbol wurde sie mit dem
-OL,8,      Film "Barbarella" (1967). Fitness-
-OL,9,      Videos machte sie zu Geld und ist
-OL,10,      B}rgerrechtlerin u.Klimaaktivistin
-OL,11,C1917FHeinrich B|ll (Schriftsteller)
-OL,12,      Ber}hmt wurde er mit Kurzgeschich-
-OL,13,      ten und Romanen, die die Kriegs-
-OL,14,      und Nachkriegszeit behandelten -
-OL,15,      mit dem Blick eines katholischen
-OL,16,      Rheinl{nders (+16.7.1985)
-OL,17,C1748FLudwig Chr.H.H|lty (Schriftstel.)
-OL,18,      An ihn erinnert eine kleine Harfe
-OL,19,      hinter dem Altar des Klosters Ma-
-OL,20,      riensee: "]b immer Treu und Red-
-OL,21,      lichkeit..." (+1.9.1776)
+OL,4,FGeburtstage: 22.Dezember
+OL,6,C1899FGustaf Gr}ndgens (Regis./Schausp.)
+OL,7,      Sein Mephisto 1932/33 schrieb
+OL,8,      Theatergeschichte. ]ber 600 Mal
+OL,9,      interpretierte er diese "Faust"-
+OL,10,      Figur. Er war Schauspielhaus-Chef
+OL,11,      in Berlin und Hamburg (+7.10.1963)
+OL,12,C1861FEugen M{rklin (Unternehmer)
+OL,13,      Der Vater begann mit Puppenk}chen-
+OL,14,      Einrichtungen. Dann kam 1891 die
+OL,15,      Spielzeug-Eisenbahn dazu
+OL,16,      (+21.12.1947)
+OL,17,C1858FGiacomo Puccini (Komponist)
+OL,18,      Beeindruckt von Verdis "Aida"
+OL,19,      schrieb er selbst Opern: "La Bo-
+OL,20,      heme", "Madame Butterfly", "Turan-
+OL,21,      dot" (+29.11.1924)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -105,26 +104,26 @@ PN,70205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 5/13
+OL,1,Q5]G               ]AService    D 5/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 21.Dezember
-OL,6,C2024FHannelore Hoger (Schauspielerin)
-OL,7,      Kauzig als "Bella Block", kom|di-
-OL,8,      antisch stark etwa als Klatsch-
-OL,9,      reporterin in Dietls "Rossini"
-OL,10,      (*20.8.1939 oder 1941)
-OL,11,C2014FUdo J}rgens (S{nger/Komponist)
-OL,12,      1969 nach den Kennedy-Br}dern laut
-OL,13,      Umfrage "das" Idol der deutschen
-OL,14,      Jugend. Gut 900 Lieder komponierte
-OL,15,      er ("Aber bitte mit Sahne",
-OL,16,      "Griechischer Wein") (*30.9.1934)
-OL,17,C2011FWerner Otto (Unternehmer)
-OL,18,      Mit seinem Versandhandel sorgte er
-OL,19,      f}r eins der Wirtschaftswunder.
-OL,20,      Wegen seines gesellschaftlichen
-OL,21,      Engagements oft geehrt *13.8.1909
+OL,4,FTodestage: 22.Dezember
+OL,6,C2023FIngrid Steeger (Schauspielerin)
+OL,7,      Als blondbezopfte "Klimbim"-Toch-
+OL,8,      ter Gaby tr{llerte sie: "Dann mach
+OL,9,      ich mir 'nen Schlitz ins Kleid und
+OL,10,      find' es wunderbar" (*1.4.1947)
+OL,11,C2020FClaude Brasseur (Schauspieler)
+OL,12,      1964 brachte ihn "Die Au~enseiter-
+OL,13,      bande" ganz nach vorn (*15.6.1936)
+OL,14,C2014FJoe Cocker (Musiker)
+OL,15,      Sein "With a Litte Help from My
+OL,16,      Friends" war besser als das Ori-
+OL,17,      ginal (*20.5.1944)
+OL,18,C2003FDave Dudley (Country-Musiker)
+OL,19,      Ihm setzte "Truck Stop" 1977 ein
+OL,20,      Denkmal: "Ich m|cht' so gern Dave
+OL,21,      Dudley h|r'n..." (*3.5.1928)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -132,24 +131,26 @@ PN,70206
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 6/13
+OL,1,Q5]G               ]AService    D 6/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 21.Dezember
-OL,6,C2007FHans Imhoff (Unternehmer)
-OL,7,      Er machte die Schokoladen-Fabrik
-OL,8,      "Stollwerck" gro~ und }bernahm
-OL,9,      "Sprengel" u."Sarotti"(*12.3.1922)
-OL,10,C2000FAl Gross (Erfinder)
-OL,11,      Der US-Amerikaner entwickelte 1938
-OL,12,      das erste Walkie-Talkie, produ-
-OL,13,      zierte erste Ger{te f}r CB-Funk
-OL,14,      und erfand den Pager (*22.2.1918)
-OL,15,C1996FChristine Br}ckner (Schriftstel.)
-OL,16,      Ihren gro~en Romanen "Jauche und
-OL,17,      Levkojen" und "Nirgendwo ist Poe-
-OL,18,      nichen" folgte "Wenn du geredet
-OL,19,      h{ttest, Desdemona" (*10.12.1921)
+OL,4,FTodestage: 22.Dezember
+OL,6,C1989FSamuel Beckett (Schriftsteller)
+OL,7,      "Warten auf Godot" ist inspiriert
+OL,8,      von einer Tour-de-France-Etappe,
+OL,9,      die der Meister des absurden Thea-
+OL,10,      ters gesehen hatte (*13.4.1906)
+OL,11,C1987FGustav Fr|hlich (Schauspieler)
+OL,12,      Die UFA-Legende drehte unz{hlige
+OL,13,      Filme mit und ohne Ton und war
+OL,14,      nach dem Krieg der Maler der "S}n-
+OL,15,      derin" Hildegard Knef (*21.3.1902)
+OL,16,C1969FJosef v.Sternberg (Regisseur)
+OL,17,      Er kam aus den USA zur}ck, um den
+OL,18,      "Professor Unrat" zu verfilmen:
+OL,19,      "Der blaue Engel". Als einer der
+OL,20,      Ersten bekam er das "Filmband in
+OL,21,      Gold" (*29.5.1894)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -157,25 +158,19 @@ PN,70207
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 7/13
+OL,1,Q5]G               ]AService    D 7/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 21.Dezember
-OL,6,C1958FLion Feuchtwanger (Schriftsteller)
-OL,7,      Der sp{tere Tr{ger des DDR-Natio-
-OL,8,      nalpreises emigrierte 1933 nach
-OL,9,      Frankreich, dann in die USA. Dort
-OL,10,      blieb er bis zum Tod (*7.7.1884)
-OL,11,C1940FF.Scott Fitzgerald (Schriftst.)
-OL,12,      1925 erschien sein Roman "Der gro-
-OL,13,      ~e Gatsby". Der wurde, verfilmt,
-OL,14,      erst nach seinem Tod ein Erfolg
-OL,15,      (*24.9.1896)
-OL,16,C1935FKurt Tucholsky (Schriftsteller)
-OL,17,      Der politische Journalist wurde
-OL,18,      unpolitisch bekannt - mit "Rheins-
-OL,19,      berg ein Bilderbuch f}r Verliebte"
-OL,20,      und "Schlo~ Gripsholm" (*9.1.1890)
+OL,4,FTodestage: 22.Dezember
+OL,6,C1942FHarro Schulze-Boysen (Milit{r)
+OL,7,      Der Widerstandsk{mpfer gegen die
+OL,8,      Nazis ("Rote Kapelle") schrieb
+OL,9,      kurz vor der Hinrichtung: "Mag
+OL,10,      sein, dass wir nur ein paar Narren
+OL,11,      waren, aber so kurz vor Tores-
+OL,12,      schlu~ hat man wohl das Recht auf
+OL,13,      ein bi~chen ganz pers|nliche his-
+OL,14,      torische Illusion" (*2.9.1909)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -183,26 +178,25 @@ PN,70208
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 8/13
+OL,1,Q5]G               ]AService    D 8/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 21.Dezember
-OL,6,C2016GDer Europ.Gerichtshof erkl{rt die
-OL,7,      weitreichende Vorratsdatenspei-
-OL,8,      cherung f}r rechtswidrig
-OL,9,C2015GFIFA-Ethikkommission sperrt Pr{si-
-OL,10,      denten Blatter und Uefa-Boss Pla-
-OL,11,      tini wegen dubioser Beraterzahlung
-OL,12,      f}r acht Jahre / Sperre sp{ter um
-OL,13,      zwei Jahre reduziert
-OL,14,C2015GErstmals gelingt es, eine Tr{ger-
-OL,15,      rakete ins All zu schie~en, die
-OL,16,      heil zum Startplatz zur}ckkehrt
-OL,17,C1988GBombenanschlag auf ein PanAm-Flug-
-OL,18,      zeug. Beim Absturz }ber Lockerbie
-OL,19,      in Schottland sterben 270 Men-
-OL,20,      schen. Sp{ter }bernimmt Libyen die
-OL,21,      Verantwortung f}r das Attentat
+OL,4,FHistorische Daten: 22.Dezember
+OL,6,C2011GFrankreichs Nationalversammlung
+OL,7,      stellt die Leugnung des Armenien-
+OL,8,      V|lkermords unter Strafe
+OL,9,C2006GBundestag beschlie~t die umstrit-
+OL,10,      tene Anti-Terror-Datei von Bund
+OL,11,      und L{ndern
+OL,12,C2001GDer Bundestag stimmt einer Bundes-
+OL,13,      wehr-Beteiligung am ISAF-Einsatz
+OL,14,      in Afghanistan zu
+OL,15,C1993GS}dafrikas Parlament verabschiedet
+OL,16,      die 1.demokratische Verfassung des
+OL,17,      Landes
+OL,18,C1989G]ber 100.000 Menschen bejubeln die
+OL,19,      \ffnung des Brandenburger Tores
+OL,20,      zwischen Ost- und West-Berlin
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -210,25 +204,26 @@ PN,70209
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 9/13
+OL,1,Q5]G               ]AService    D 9/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 21.Dezember
-OL,6,C1976GBayern M}nchen gewinnt gegen Cru-
-OL,7,      zeiro aus Belo Horizonte als 1.
-OL,8,      deutscher Verein den "Weltpokal"
-OL,9,C1975GWien: Geiselnahme im OPEC-Geb{ude.
-OL,10,      Beteiligt war der Terrorist Carlos
-OL,11,C1972GBundesminister Bahr und DDR-
-OL,12,      Staatssekret{r Kohl unterzeichnen
-OL,13,      den Grundlagenvertrag
-OL,14,C1971GZwei [rztegruppen sowie Journalis-
-OL,15,      ten gr}nden in Paris die Hilfsor-
-OL,16,      ganisation [rzte ohne Grenzen
-OL,17,C1959GTeheran: Irans Schah Reza Pahlavi
-OL,18,      heiratet die Studentin Farah Diba
-OL,19,C1958GFrankreich: Charles de Gaulle zum
-OL,20,      Pr{sidenten der 5.Republik gew{hlt
+OL,4,FHistorische Daten: 22.Dezember
+OL,6,C1989GRum{nien: Diktator Nicolae Ceau-
+OL,7,      sescu wird gest}rzt und verhaftet
+OL,8,C1981GZusatzstoffe in Lebensmitteln wer-
+OL,9,      den von nun an durch drei- bis
+OL,10,      vierstellige E-Nummern ausgewiesen
+OL,11,C1971GKurt Waldheim (\sterreich) wird
+OL,12,      zum UN-Generalsekret{r gew{hlt
+OL,13,C1965GNew York: Die Pasternak-Verfilmung
+OL,14,      "Doktor Schiwago" mit Omar Sharif
+OL,15,      und Julie Christie l{uft an
+OL,16,C1946GFrankreich richtet eine Zollgrenze
+OL,17,      zwischen dem Saarland und dem
+OL,18,      }brigen Deutschland ein
+OL,19,C1939GZugungl}cke in Genthin (Sachsen-
+OL,20,      Anhalt) und nahe dem Bodensee. 186
+OL,21,      bzw.100 Menschen kommen ums Leben
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -236,26 +231,26 @@ PN,70210
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D10/13
+OL,1,Q5]G               ]AService    D10/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 21.Dezember
-OL,6,C1955GDer Film "Sissi" mit Romy Schnei-
-OL,7,      der und Karlheinz B|hm wird in
-OL,8,      Wien erstmals gezeigt
-OL,9,C1927GBerlin: Ein Kraftfahrzeugsteuerge-
-OL,10,      setz setzt den Hubraum als Steuer-
-OL,11,      ma~ f}r Pkw fest
-OL,12,C1919GDie Reichspost f}hrt eine neue
-OL,13,      Postsendung f}r kleine Pakete, das
-OL,14,      "P{ckchen", ein
-OL,15,C1913GDas erste Kreuzwortr{tsel der Welt
-OL,16,      erscheint in der "New York World"
-OL,17,C1898GMarie und Pierre Curie entdecken
-OL,18,      in Paris das Element Radium
-OL,19,C1806GAlexander v.Humboldt berichtet von
-OL,20,      einem "magnetischen Sturm" (Polar-
-OL,21,      lichter)
+OL,4,FHistorische Daten: 22.Dezember
+OL,6,C1920GDer Sender K|nigs Wusterhausen
+OL,7,      strahlt die ersten Radiosendungen
+OL,8,      in Deutschland aus
+OL,9,C1917GDer Vorl{ufer des Deutschen Insti-
+OL,10,      tuts f}r Normung (DIN) wird
+OL,11,      gegr}ndet
+OL,12,C1894GEin franz|sisches Milit{rgericht
+OL,13,      verurteilt den Offizier Dreyfus
+OL,14,      wegen Spionage f}r Deutschland zu
+OL,15,      lebenslanger Verbannung
+OL,16,C1894GAuf dem Weg zur modernen Musik:
+OL,17,      Claude Debussy f}hrt sein Haupt-
+OL,18,      werk "Prelude" in Paris auf
+OL,19,C1522GDie Johanniter kapitulieren auf
+OL,20,      Rhodos vor den Osmanen und verlas-
+OL,21,      sen die Insel
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -263,74 +258,24 @@ PN,70211
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D11/13
+OL,1,Q5]G               ]AService    D11/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGedenk- und Feiertage: 21.Dezember
-OL,6,FWinteranfang
-OL,8, Laut dem Kalender beginnt in diesem
-OL,9, Jahr heute der Winter. Die Sonne er-
-OL,10, reicht den tiefsten Punkt ihrer Jahres-
-OL,11, bahn auf der Nordhalbkugel, steht also
-OL,12, so tief am Horizont wie sonst nie. In
-OL,13, n|rdlichen Breitengraden ist es der
-OL,14, k}rzeste Tag des Jahres, ab jetzt
-OL,15, werden die Tage wieder l{nger.
-OL,17, In der kalten und oft tr}ben Jahreszeit
-OL,18, sind viele melancholisch und antriebs-
-OL,19, schwach. Weil das Sonnenlicht fehlt,
-OL,20, bildet sich das Hormon Melatonin st{r-
-OL,21, ker. Der Stoffwechsel verlangsamt sich.
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70212
-SC,0012
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D12/13
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FGedenk- und Feiertage: 21.Dezember
-OL,6,FJulfest
-OL,8, Das Julfest in Nordeuropa ist Vorl{ufer
-OL,9, des Weihnachtsfests. Anlass ist die
-OL,10, Wintersonnenwende, nach der die Tage
-OL,11, wieder l{nger werden. Dies war bei den
-OL,12, Germanen wohl das wichtigste Fest des
-OL,13, Jahres und galt als Geburtstag der
-OL,14, Sonne, symbolisiert durch das Rad. Dem
-OL,15, schlossen sich die zw|lf Rauhn{chte an,
-OL,16, in denen man das Haus ausr{ucherte.
-OL,18, Noch heute hei~t in Skandinavien Weih-
-OL,19, nachten "Jul" (Rad). Der Julbock, ge-
-OL,20, fertigt aus Stroh, wird aufgestellt.
-OL,21, Geschenke gibt es beim Julklapp.
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70213
-SC,0013
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D13/13
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FGedenk- und Feiertage: 21.Dezember
-OL,6,FIran: Yalda-Nacht
-OL,8, Das Fest wird in der l{ngsten Nacht des
-OL,9, Jahres zur Wintersonnenwende gefeiert.
-OL,10, Familie und Freunde kommen zusammen, um
-OL,11, sich Geschichten zu erz{hlen und vorzu-
-OL,12, lesen, bevorzugt aus dem "Diwan" des
-OL,13, Dichters Hafis. Dazu gibt es Speisen
-OL,14, und Fr}chte wie Melonen, Granat{pfel,
-OL,15, Trauben und Backobst.
-OL,17, Seinen Ursprung hat das Fest im Zoroas-
-OL,18, trismus, einer vorislamischen Religion.
-OL,19, Dem Glauben zufolge musste man sich vor
-OL,20, D{monen sch}tzen, die in dieser Nacht
-OL,21, besonders stark sein sollen.
+OL,4,FGedenk- und Feiertage: 22.Dezember
+OL,6,FRum{nien: Jahrestag der Revolution
+OL,8, W{hrend in den meisten Ostblockstaaten
+OL,9, der Kommunismus friedlich }berwunden
+OL,10, wurde, kam es in Rum{nien Ende 1989 zum
+OL,11, Blutvergie~en. Es begann mit einer De-
+OL,12, monstration in Timisoara, die sich zum
+OL,13, landesweiten Aufstand ausweitete.
+OL,14, Staatschef Nicolae Ceausescu floh am
+OL,15, 22.Dezember, wurde verhaftet und 3 Tage
+OL,16, sp{ter mit seiner Frau hingerichtet.
+OL,18, Mehr als 1000 Menschen kamen bei K{mp-
+OL,19, fen ums Leben. Es wird vermutet, dass
+OL,20, die Gewalt von Geheimdiensten gesch}rt
+OL,21, wurde, um den Machtwechsel einzuleiten.
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

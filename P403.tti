@@ -1,5 +1,36 @@
 DE,3sat HD
 PN,40301
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter
+OL,2,Q5]G                 D Aussichten
+OL,3,KJ
+OL,4,FDeutschland morgen
+OL,5,
+OL,6, Himmel ab und zu etwas Regen oder Nie-
+OL,7, selregen, in den Hochlagen des S}d-
+OL,8, schwarzwalds sind ein paar Flocken m|g-
+OL,9, lich. Sonst verl{uft der Tag meist
+OL,10, trocken, dabei gibt es ein Nebeneinan-
+OL,11, der von vielen Wolken- oder Nebelfel-
+OL,12, dern und ein paar Regionen mit Sonnen-
+OL,13, schein. Am h{ufigsten zeigt sich die
+OL,14, Sonne in einem Streifen n|rdlich der
+OL,15, Mittelgebirge, vom |stlichen NRW und
+OL,16, dem s}dlichen Niedersachsen bis nach
+OL,17, Sachsen, sowie in den Alpen. Die
+OL,18, H|chstwerte reichen von 1 Grad bei Dau-
+OL,19, ernebel im S}dosten bis 9 Grad im Ruhr-
+OL,20, gebiet. Der Wind kommt am Dienstag aus
+OL,21, S}d bis Ost. Er ist meist nur schwach,
+OL,22,KJ
+OL,23,A]G401 <-     Wetter \sterreich -> 404
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,40302
 SC,0001
 PS,8240
 CT,8,T
@@ -25,7 +56,7 @@ OL,21, Hochrhein, bei meist wolkenverhangenem
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40302
+PN,40303
 SC,0002
 PS,8240
 CT,8,T

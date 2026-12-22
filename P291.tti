@@ -154,27 +154,6 @@ OL,22,K
 OL,23,Q]G280 <-                       -> 292
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,29109
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ANKL        D 3/3
-OL,2,Q5]G
-OL,3,K
-OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
-OL,5,FMontag, 21.12.2026
-OL,7,FRente }ber monatl. 1.000 Euro:
-OL,8, 1.755.903
-OL,10,FRente }ber monatl. 100 Euro:
-OL,11, 0.119.237  0.429.151  0.533.173
-OL,12, 0.721.548  0.742.304  0.894.673
-OL,13, 1.185.523  1.622.592  1.736.808
-OL,14, 1.778.116  1.800.916  2.229.541
-OL,15, 2.316.838  2.348.921  2.387.729
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,Q]G280 <-                       -> 292
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29110
 SC,0004
 PS,8240
 CT,8,T
@@ -191,7 +170,7 @@ OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29111
+PN,29110
 SC,0004
 PS,8240
 CT,8,T
@@ -215,28 +194,7 @@ OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29112
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ANKL        D 4/4
-OL,2,Q5]G
-OL,3,K
-OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
-OL,5,FMontag, 21.12.2026
-OL,7,FRente }ber monatl. 1.000 Euro:
-OL,8, 1.755.903
-OL,10,FRente }ber monatl. 100 Euro:
-OL,11, 0.119.237  0.429.151  0.533.173
-OL,12, 0.721.548  0.742.304  0.894.673
-OL,13, 1.185.523  1.622.592  1.736.808
-OL,14, 1.778.116  1.800.916  2.229.541
-OL,15, 2.316.838  2.348.921  2.387.729
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,Q]G280 <-                       -> 292
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29113
+PN,29111
 SC,0005
 PS,8240
 CT,8,T
@@ -253,7 +211,7 @@ OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29114
+PN,29112
 SC,0006
 PS,8240
 CT,8,T
