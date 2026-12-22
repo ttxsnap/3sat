@@ -17,13 +17,13 @@ OL,11,FGoms
 OL,12,GBlatten Bel-G 13/44 G  9/10Ggut     Gzu
 OL,13,Galp
 OL,14,FBruson      F 28/35 F  4/4 Fgut     Fzu
-OL,15,GChampery    G 10/688G  8/21Ggut     Gzu
+OL,15,GChampery    G 10/688G  6/21Ggut     Gzu
 OL,16,GRegion Dents
 OL,17,Gdu Midi
 OL,18,FChampex-Lac F 14/15 F  4/4 Fgut     Fok
 OL,19,GCrans-Mon-  G 72/141G 18/24Ggut-fhrbGzu
 OL,20,Gtana
-OL,22,P5G                       22.12.26 17:02
+OL,22,P5G                       22.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42902
@@ -48,8 +48,8 @@ OL,15,GLoetschental
 OL,16,FLes Marecot-F 15/26 F  4/4 Fgut     Fzu
 OL,17,Ftes Salvan
 OL,18,GLeukerbad   G 29/53 G  0/16Ggut     Gzu
-OL,19,FLoipe Goms  F  1/3  F  4/5 Fgeschl. F-
-OL,22,P5G                       22.12.26 17:02
+OL,19,FLoipe Goms  F  3/3  F  4/5 Fgut     F-
+OL,22,P5G                       22.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42903
@@ -75,7 +75,7 @@ OL,16,FSaas Grund  F 11/26 F  6/8 Fgut     Fzu
 OL,17,GSaas-Fee    G 76/101G 21/23Ggut     Gok
 OL,18,FSt.Luc      F 42/60 F 15/15Fgut     Fok
 OL,19,F/Chandolin
-OL,22,P5G                       22.12.26 17:02
+OL,22,P5G                       22.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42904
@@ -101,7 +101,7 @@ OL,16,FVicheres-   F 14/15 F  4/5 Fk.Info  F-
 OL,17,FLiddes
 OL,18,GVispertermi-G  0/19 G  1/5 Ggeschl. Gzu
 OL,19,Gnen
-OL,22,P5G                       22.12.26 17:02
+OL,22,P5G                       22.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42905
@@ -111,8 +111,8 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 5/5
 OL,2,Q5]G                 Pistenbericht CH
 OL,3,             CPist.km CAnlagCPisten CTal
-OL,4,FZermatt     F 73/361F  6/33Fgut     F-
+OL,4,FZermatt     F  0/361F  1/33Fgut     Fzu
 OL,5,F-Matterhorn
-OL,22,P5G                       22.12.26 17:02
+OL,22,P5G                       22.12.26 19:33
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

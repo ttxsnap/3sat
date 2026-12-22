@@ -5,22 +5,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis MittwochabendG
 OL,6,CTessin und EngadinG
-OL,7,GIm Tessin und Misox ist es heute
-OL,8,GNachmittag wechselnd bew|lkt und lokal
-OL,9,Gsind ein paar Regentropfen m|glich. Um
-OL,10,G7 Grad. Im Engadin sowie im Bergell,
-OL,11,GPuschlav und M}nstertal scheint trotz
-OL,12,Gein paar Wolkenfeldern oft die Sonne.
-OL,13,GIm Engadin H|chstwerte zwischen -4 und
-OL,14,G0 Grad.
-OL,15,GMorgen scheint im Tessin zeitweise die
-OL,16,GSonne, ab und zu ziehen Wolkenfelder
-OL,17,Gvorbei. Um 9 Grad. In S}db}nden ist es
-OL,18,Gwechselnd bew|lkt mit sonnigen
-OL,19,GAbschnitten. Um 0 Grad.
+OL,7,GMehrheitlich klare Nacht mit
+OL,8,GTiefstwerten im Tessin zwischen -1 und
+OL,9,G2 Grad, in Samedan -16 Grad.
+OL,10,GAm Mittwoch scheint im Tessin zeitweise
+OL,11,Gdie Sonne, ab und zu ziehen
+OL,12,GWolkenfelder vorbei. Um 9 Grad. In
+OL,13,GS}db}nden ist es wechselnd bew|lkt. Vor
+OL,14,Gallem am Vormittag gibt es l{ngere
+OL,15,Gsonnige Abschnitte. H|chstwerte um 0
+OL,16,GGrad.
 OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -30,23 +27,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Weihnachten, 25. Dezembe
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAn Heiligabend und an Weihnachten ist
 OL,8,Ges im Mittel- und S}dtessin ziemlich
-OL,9,Gsonnig. 10 bis lokal 17 Grad. Sonst ist
-OL,10,Ges wechselnd bew|lkt. Im Engadin gibt
-OL,11,Ges vor allem an Heiligabend l{ngere
-OL,12,Gsonnige Abschnitte. Zeitweise f{llt
-OL,13,GSchnee oder an Weihnachten unterhalb
-OL,14,Gvon 1000 bis 1600 m teilweise Regen. Im
-OL,15,GEngadin H|chstwerte zwischen 2 und 5
-OL,16,GGrad.
-OL,17,GAuf den Bergen jeweils starker bis
-OL,18,Gst}rmischer Nordwind. An Weihnachten
-OL,19,Gauch in den T{lern, wie beispielsweise
-OL,20,Gim Puschlav, teils windig.
+OL,9,Gsonnig. 10 bis 15 Grad, mit Nordf|hn
+OL,10,Glokal bis 17 Grad. Sonst ist es
+OL,11,Gwechselnd bew|lkt. Im Engadin gibt es
+OL,12,Gvor allem an Heiligabend l{ngere
+OL,13,Gsonnige Abschnitte. Zeitweise f{llt
+OL,14,GSchnee oder an Weihnachten unterhalb
+OL,15,Gvon 1300 bis 1800 m teilweise Regen. Im
+OL,16,GEngadin H|chstwerte zwischen 2 und 5
+OL,17,GGrad. Auf den Bergen jeweils starker
+OL,18,Gbis st}rmischer Nordwind. An
+OL,19,GWeihnachten auch in den T{lern, wie
+OL,20,Gbeispielsweise im Puschlav, teils
+OL,21,Gst}rmische B|en.
 OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -56,7 +54,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 21.45)
+OL,4,G                 F21.30 (neu ca. 12.00)
 OL,5,CTrend bis Dienstag, 29. DezemberG
 OL,6,CHochdruckwetter mit kurzen PausenG
 OL,7,GAb Samstag (Stephanstag) ist unser
@@ -68,10 +66,12 @@ OL,12,Gliegt teilweise Nebel. Am Sonntag
 OL,13,Gbringt eine St|rung aus Norden
 OL,14,Gvor}bergehend viele Wolken und
 OL,15,Ggebietsweise Niederschlag.
-OL,16,GWeiterhin mild: im Norden 5 bis 10
-OL,17,GGrad, am Stephanstag in den Bergen
-OL,18,Gaussergew|hnlich mild mit 10 Grad auf
-OL,19,G2000 m. Im S}den jeweils 9 bis 12 Grad.
+OL,16,GSchneefallgrenze zwischen 600 und 1000
+OL,17,Gm.
+OL,18,GWeiterhin mild: im Norden 5 bis 10
+OL,19,GGrad, am Stephanstag in den Bergen
+OL,20,Gaussergew|hnlich mild mit 10 Grad auf
+OL,21,G2000 m. Im S}den jeweils 9 bis 12 Grad.
 OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

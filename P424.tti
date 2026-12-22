@@ -21,8 +21,8 @@ OL,15,GCelerina    G104/163G 21/23Ggut     G-
 OL,16,GEngadin
 OL,17,FChur Bram-  F 12/19 F  4/5 Ffahrbar F-
 OL,18,Fbruesch
-OL,19,GDavos       G156/247G 47/53Ggut     G-
-OL,22,KJ                        22.12.26 17:02
+OL,19,GDavos       G159/247G 49/53Ggut     G-
+OL,22,KJ                        22.12.26 19:33
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42402
@@ -39,7 +39,7 @@ OL,7,FDavos Riner-F 21/53 F  5/5 FS.ende  Fzu
 OL,8,Fhorn
 OL,9,GDavos       G  4/7  G  4/4 GS.ende  Gzu
 OL,10,GSchatzalp
-OL,11,FDavos/Klos- F 66/102F 15/18Fgut     Fzu
+OL,11,FDavos/Klos- F 69/102F 17/18Fgut     Fzu
 OL,12,Fters/Parsenn
 OL,13,GDisentis    G  4/52 G  6/12Ggut     G-
 OL,14,FEngadin     F 33/70 F 11/12Fgut     Fzu
@@ -48,7 +48,7 @@ OL,16,GEngadin St. G187/330G 48/59Ggut     G-
 OL,17,GMoritz
 OL,18,FFlims Laax- F 77/216F  0/26Fgut     F-
 OL,19,FFalera
-OL,22,KJ                        22.12.26 17:02
+OL,22,KJ                        22.12.26 19:33
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42403
@@ -61,7 +61,7 @@ OL,3,             CPist.km CAnlagCPisten CTal
 OL,4,GGruesch-    G  8/31 G  8/10Ggut     Gzu
 OL,5,GDanusa
 OL,6,FHeuberge    F  0/0  F  3/3 Fgut     Fok
-OL,7,GKlosters    G156/247G 47/53Ggut     G-
+OL,7,GKlosters    G159/247G 49/53Ggut     G-
 OL,8,FKlosters    F 18/27 F  8/9 Fgut     F-
 OL,9,FMadrisa
 OL,10,GLa Forclaz  G  0/5  G  0/5 Ggut     Gzu
@@ -69,13 +69,13 @@ OL,11,GE. Dent-
 OL,12,GBlanche
 OL,13,FLa Punt     F  2/2  F  5/8 Fgut     Fzu
 OL,14,FEngadin
-OL,15,GObersaxen   G 31/116G  9/17Ggut     Gok
+OL,15,GObersaxen   G 44/116G 12/17Ggut     Gok
 OL,16,G-Mundaun
 OL,17,FPontresina/ F  5/15 F  5/8 FS.ende  F-
 OL,18,FEngadin
 OL,19,GS-chanf/    G  0/1  G  0/1 Ggut     Gzu
 OL,20,GEngadin
-OL,22,KJ                        22.12.26 17:02
+OL,22,KJ                        22.12.26 19:33
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42404
@@ -102,7 +102,7 @@ OL,17,FTschappina- F  0/25 F  0/4 Fgut-fhrbFzu
 OL,18,FHeinzenberg
 OL,19,GTschiert-   G  0/29 G  0/6 Ggut-fhrbGzu
 OL,20,Gschen
-OL,22,KJ                        22.12.26 17:02
+OL,22,KJ                        22.12.26 19:33
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42405
@@ -116,9 +116,9 @@ OL,4,FVal MuestairF 14/20 F  3/4 Fgut-fhrbF-
 OL,5,GVals        G  5/27 G  4/6 Gfhrb-gutGzu
 OL,6,FZuoz/EngadinF  9/19 F  6/6 Fgut     Fzu
 OL,8,CTessin
-OL,9,GAirolo      G  6/34 G  4/9 Gfahrbar Gzu
+OL,9,GAirolo      G  6/34 G  5/9 Gfahrbar Gzu
 OL,10,GNara/Leon-  G  0/18 G  0/6 GS.ende  Gzu
 OL,11,Gtica
-OL,22,KJ                        22.12.26 17:02
+OL,22,KJ                        22.12.26 19:33
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -1,33 +1,5 @@
 DE,3sat HD
 PN,26901
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,C       Union Berlin - TSG Hoffenheim
-OL,5, Tore         F    1G-F5
-OL,6, Torsch}sse   F   13G-F18
-OL,7, Exp. Goals   F1,069G-F2,843
-OL,8, P{sse        F  315G-F568
-OL,9, Ecken        F    5G-F4
-OL,10, Fouls        F   18G-F6
-OL,11, Laufstrecke  F121,2G-F125,6
-OL,12, in Kilometern
-OL,14, Meiste Sch}sse
-OL,15,F             Ilic 3G-F5 Daghim
-OL,16, Meiste P{sse
-OL,17,F           Rothe 37G-F96 Avdullahu
-OL,18, Schnellster Spieler (km/h)
-OL,19,F        Burcu 33,75G-F35,68 Daghim
-OL,20, Am weitesten gelaufen (km)
-OL,21,F        Rothe 12,46G-F12,62 Rots
-OL,22,KJ
-OL,23,A]G200 <-                       -> 270
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,26902
 SC,0001
 PS,8240
 CT,8,T
@@ -52,7 +24,7 @@ OL,20, TSG per direkt verwandelter Ecke. Tho-
 OL,21, rup hat nun alle drei Spiele verloren.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 270
-PN,26903
+PN,26902
 SC,0002
 PS,8240
 CT,8,T

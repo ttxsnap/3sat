@@ -1,32 +1,5 @@
 DE,3sat HD
 PN,26101
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,F1.FSV Mainz 05 - 1.FC K|ln .. 2:2 (2:1)
-OL,6, Im Duell der Karnevalshochburgen jubel-
-OL,7, te Mainz 05 zuerst. Mwene stocherte im
-OL,8, Liegen den Ball zu Tietz, der Torj{ger
-OL,9, schoss diesen durch die Beine von Simp-
-OL,10, son-Pusey ins Tor. Die Rheinhessen ver-
-OL,11, werteten auch ihre zweite Gelegenheit:
-OL,12, Posch reagierte schneller als die FC-
-OL,13, Abwehr und traf ins linke Eck. Immer-
-OL,14, hin, auch der FC nutzte seine erste
-OL,15, Chance. Said El Malas Schuss war noch
-OL,16, abgef{lscht.
-OL,18, Nach der Pause dr}ckte der FSV, aber
-OL,19, Sebulonson tanzte sich durch den Straf-
-OL,20, raum und glich aus. Said El Mala hatte
-OL,21, noch zwei Chancen,lie~ sie aber liegen.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 262
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,26102
 SC,0001
 PS,8240
 CT,8,T
@@ -51,7 +24,7 @@ OL,20, raum und glich aus. Said El Mala hatte
 OL,21, noch zwei Chancen,lie~ sie aber liegen.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 262
-PN,26103
+PN,26102
 SC,0002
 PS,8240
 CT,8,T

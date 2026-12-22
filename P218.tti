@@ -3,26 +3,28 @@ PN,21800
 SC,0000
 PS,8240
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G               Sport:FSkispringen
+OL,2,Q5]G                  Sport:FHandball
 OL,3,KJ
-OL,4,FJahresabschluss in der Bundesliga
+OL,4,FF}chse verlieren gegen Gummersbach
 OL,5,
-OL,6, In der Handball-Bundesliga steht heute
-OL,7, Abend das Verfolgerduell zwischen dem
-OL,8, VfL Gummersbach und den F}chsen Berlin
-OL,9, vor einer Rekordkulisse sowie das Kel-
-OL,10, lerduell in Eisenach im Mittelpunkt.
-OL,11,
-OL,12, Vor fast 20.000 Fans empf{ngt Gummers-
-OL,13, bach die F}chse in der K|lner Lanxess-
-OL,14, Arena. Am 18.Spieltag, dem letzten vor
-OL,15, der WM-Pause, treffen zudem in Hamburg
-OL,16, zwei Teams aufeinander, die zuletzt
-OL,17, selten punkteten. Der HC Erlangen, nach
-OL,18, nach f}nf Niederlagen in Folge eben-
-OL,19, falls im Abw{rtsstrudel, hat den SC
-OL,20,            Magdeburg zu Gast.       @65
+OL,6, Die F}chse Berlin haben das Verfolger-
+OL,7, duell in der Handball-Bundesliga verlo-
+OL,8, ren. Der Pokalsieger verlor die hoch-
+OL,9, intensive Partie vor 19.750 Zuschauern
+OL,10, in der ausverkauften Lanxess Arena in
+OL,11, K|ln gegen den VfL Gummersbach mit
+OL,12, 37:40 (16:20). Damit zieht Gummersbach
+OL,13, an den F}chsen auf Platz vier vorbei.
+OL,14,
+OL,15, Dem SC Magdeburg gelang mit einem 35:29
+OL,16, bei der HC Erlangen der 17.Erfolg im
+OL,17, 18.Ligaspiel. Der THW Kiel verabschie-
+OL,18, dete sich mit einem deutlichen Heimsieg
+OL,19, aus dem Spieljahr 2026: Gegen Frisch
+OL,20, Auf G|ppingen setzte sich der Rekord-
+OL,21,      meister mit 43:23 durch.       @65
 OL,22,KJ
 OL,23,A]G200 <-                       -> 219
+OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

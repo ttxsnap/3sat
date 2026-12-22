@@ -6,26 +6,28 @@ CT,8,T
 OL,1,Q5]G               ]AUntertitel D 1/10
 OL,2,Q5]G                 Vorschau
 OL,4,       CDienstag, 22. Dezember
-OL,5, 16:06  Rumpelstilzchen
-OL,6,F17:28  Der Froschk|nig
-OL,7, 19:00  heute
-OL,8,F20:00  Tagesschau
-OL,9, 20:15  Tief durchatmen, die Familie
-OL,10,        kommt
-OL,11,F21:45  Cornwall - Das echte Land der
-OL,12,       FRosamunde Pilcher
-OL,13, 22:00  ZIB 2
-OL,14,F22:29  Das Weihnachtsschnitzel
-OL,15, 00:57  Tief durchatmen, die Familie
-OL,16,        kommt
-OL,17,F02:27  Das Weihnachtsschnitzel
-OL,18, 03:55  Traumreise G|takanal
-OL,19,F05:25  Finnland - Wo das Gl}ck zuhause
-OL,20,       Fist
+OL,5, 22:29  Das Weihnachtsschnitzel
+OL,6,F00:57  Tief durchatmen, die Familie
+OL,7,       Fkommt
+OL,8, 02:27  Das Weihnachtsschnitzel
+OL,9,F03:55  Traumreise G|takanal
+OL,10, 05:25  Finnland - Wo das Gl}ck zuhause
+OL,11,        ist
+OL,12,       CMittwoch, 23. Dezember
+OL,13,F07:00  Handwerkskunst - Holzformen
+OL,14,       Fschnitzen und damit Springerle
+OL,15,       Fbacken
+OL,16, 08:00  ZIB
+OL,17,F08:30  ZIB
+OL,18, 09:00  ZIB
+OL,19,F09:15  Esel, Ochs' und Kind -
+OL,20,       FWeihnachtskrippen in Europa
+OL,21, 10:00  Glaskugeln, Strohsterne und
+OL,22,        Lametta - Eine
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|IQmJKHfBnjKHfRojLHF@pJPHF@qJPHfJsjP
-OL,26,AHfbuJQHF@vJQHfR|iQwJ@HfjyJAHfRzjAHfj{jB
-OL,26,BHfR{KCHFP
+OL,26,@}hc|IQmJQHfR|iQnJ@HfjpJAHfRqjAHfjrjBHfR
+OL,26,AujCHF@xJDHF@yJDHFXzjDHF@{jDHfJ}JHHF@}KH
+OL,26,BHfb
 PN,77602
 SC,0002
 PS,8240
@@ -33,28 +35,26 @@ CT,8,T
 OL,1,Q5]G               ]AUntertitel D 2/10
 OL,2,Q5]G                 Vorschau
 OL,4,       CMittwoch, 23. Dezember
-OL,5, 07:00  Handwerkskunst - Holzformen
-OL,6,        schnitzen und damit Springerle
-OL,7,        backen
-OL,8,F08:00  ZIB
-OL,9, 08:30  ZIB
-OL,10,F09:00  ZIB
-OL,11, 09:15  Esel, Ochs' und Kind -
-OL,12,        Weihnachtskrippen in Europa
-OL,13,F10:00  Glaskugeln, Strohsterne und
-OL,14,       FLametta - Eine
-OL,15, 10:45  Handwerkskunst - Wie man ein
-OL,16,        Schaukelpferd baut
-OL,17,F11:30  Handwerkskunst - Wie man
-OL,18,       FKrippenfiguren macht in S}dtirol
-OL,19, 12:15  Kanadas deutsche K}ste (1/2)
-OL,20,F13:00  Kanadas deutsche K}ste (2/2)
-OL,21, 13:45  Der Berg der B{ren - Yukons
-OL,22,        Grizzlys
+OL,5, 10:45  Handwerkskunst - Wie man ein
+OL,6,        Schaukelpferd baut
+OL,7,F11:30  Handwerkskunst - Wie man
+OL,8,       FKrippenfiguren macht in S}dtirol
+OL,9, 12:15  Kanadas deutsche K}ste (1/2)
+OL,10,F13:00  Kanadas deutsche K}ste (2/2)
+OL,11, 13:45  Der Berg der B{ren - Yukons
+OL,12,        Grizzlys
+OL,13,F14:30  Alle unter eine Tanne
+OL,14, 15:55  R}bezahls Schatz
+OL,15,F17:30  Dornr|schen
+OL,16, 19:00  heute
+OL,17,F20:00  Tagesschau
+OL,18, 20:15  Familie Bundschuh im
+OL,19,        Weihnachtschaos
+OL,20,F22:00  ZIB 2
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|iQmjCHF@pJDHF@qJDHFXrjDHF@sjDHfJuJH
-OL,26,AHF@wJHHfbyjHHFX{JIHfJ|jIHF@}jIHfb}KJHFX
-OL,26,B
+OL,26,@}hc|iQmJHHfbojHHFXqJIHfJrjIHF@sjIHfbuJJ
+OL,26,AHFXvjJHfjwjKHFXxjLHF@yJPHF@zJPHfJ|JQHF@
+OL,26,B|KQHfR
 PN,77603
 SC,0003
 PS,8240
@@ -62,57 +62,55 @@ CT,8,T
 OL,1,Q5]G               ]AUntertitel D 3/10
 OL,2,Q5]G                 Vorschau
 OL,4,       CMittwoch, 23. Dezember
-OL,5, 14:30  Alle unter eine Tanne
-OL,6,F15:55  R}bezahls Schatz
-OL,7, 17:30  Dornr|schen
-OL,8,F19:00  heute
-OL,9, 20:00  Tagesschau
-OL,10,F20:15  Familie Bundschuh im
-OL,11,       FWeihnachtschaos
-OL,12, 22:00  ZIB 2
-OL,13,F22:25  Ein (un)m|glicher H{rtefall
-OL,14, 00:25  ST\CKL
-OL,15,F01:25  Wie Weihnachten schmeckt - S}~es
-OL,16,       FBrauchtum in
-OL,17, 01:50  Handwerkskunst - Wie man ein
-OL,18,        Schaukelpferd baut
-OL,19,F02:35  Handwerkskunst - Wie man
+OL,5, 22:25  Ein (un)m|glicher H{rtefall
+OL,6,F00:25  ST\CKL
+OL,7, 01:25  Wie Weihnachten schmeckt - S}~es
+OL,8,        Brauchtum in
+OL,9,F01:50  Handwerkskunst - Wie man ein
+OL,10,       FSchaukelpferd baut
+OL,11, 02:35  Handwerkskunst - Wie man
+OL,12,        Krippenfiguren macht in S}dtirol
+OL,13,F03:05  Mit dem Camper durch die USA
+OL,14, 03:35  Kanadas deutsche K}ste (1/2)
+OL,15,F04:20  Kanadas deutsche K}ste (2/2)
+OL,16, 05:05  Der Berg der B{ren - Yukons
+OL,17,        Grizzlys
+OL,18,       CDonnerstag, 24. Dezember
+OL,19,F07:00  Handwerkskunst - Wie man
 OL,20,       FKrippenfiguren macht in S}dtirol
-OL,21, 03:05  Mit dem Camper durch die USA
-OL,22,F03:35  Kanadas deutsche K}ste (1/2)
+OL,21, 09:00  ZIB
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|iQmJJHFXnjJHfjojKHFXpjLHF@qJPHF@rJP
-OL,26,AHfJtJQHF@uJQHfR|IRvJ@HfRwj@HfRyj@HFh{JA
-OL,26,BHfZ}jAHfB~jAHfZ~KBHFP
+OL,26,@}hc|iQmJQHfR|IRnJ@HfRoj@HfRqj@HFhsJAHfZ
+OL,26,AujAHfBvjAHfZwJBHFPxjBHfBxkBHFh{jCHF@{kC
+OL,26,BHFX}jDHF@}kDHfB
 PN,77604
 SC,0004
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]AUntertitel D 4/10
 OL,2,Q5]G                 Vorschau
-OL,4,       CMittwoch, 23. Dezember
-OL,5, 04:20  Kanadas deutsche K}ste (2/2)
-OL,6,F05:05  Der Berg der B{ren - Yukons
-OL,7,       FGrizzlys
-OL,8,       CDonnerstag, 24. Dezember
-OL,9, 07:00  Handwerkskunst - Wie man
-OL,10,        Krippenfiguren macht in S}dtirol
-OL,11,F09:00  ZIB
-OL,12, 09:20  S}~e alte Zeit - Wiener Konfekt
-OL,13,        und Konfiserie
-OL,14,F10:00  Fr}her hat's geschneit
-OL,15, 11:30  Von Adventskranz bis Zimtstern -
-OL,16,        Das Weihnachts-ABC
-OL,17,F13:00  Single Bells
-OL,18, 14:30  O Palmenbaum
-OL,19,F16:00  Der Weihnachtshund
-OL,20, 17:30  Zwei Weihnachtshunde
-OL,21,F19:00  heute
-OL,22, 20:00  Tagesschau
+OL,4,       CDonnerstag, 24. Dezember
+OL,5, 09:20  S}~e alte Zeit - Wiener Konfekt
+OL,6,        und Konfiserie
+OL,7,F10:00  Fr}her hat's geschneit
+OL,8, 11:30  Von Adventskranz bis Zimtstern -
+OL,9,        Das Weihnachts-ABC
+OL,10,F13:00  Single Bells
+OL,11, 14:30  O Palmenbaum
+OL,12,F16:00  Der Weihnachtshund
+OL,13, 17:30  Zwei Weihnachtshunde
+OL,14,F19:00  heute
+OL,15, 20:00  Tagesschau
+OL,16,F20:15  Das ewige Lied
+OL,17, 22:15  Weihnachten ohne mich, mein
+OL,18,        Schatz!
+OL,19,F23:40  Stille N{chte
+OL,20, 01:10  Single Bells
+OL,21,F02:40  O Palmenbaum
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@tdKWOh}hc|IRmJBHFPnjBHfBnkBHFhqjCHF@qkC
-OL,26,AHFXsjDHF@tjDHFPvJHHF@wjHHFXyjIHF@zJJHFX
-OL,26,B{JKHF@|jKHFX}jLHF@~JPHF@~KPHfJ
+OL,26,@mdKWOh}hc|IRmjDHFPoJHHF@pjHHFXrjIHF@sJJ
+OL,26,AHFXtJKHF@ujKHFXvjLHF@wJPHF@xJPHfJyJQHfJ
+OL,26,B{jQHF`|iR|j@HFH}JAHF`}KBHFH
 PN,77605
 SC,0005
 PS,8240
@@ -120,28 +118,27 @@ CT,8,T
 OL,1,Q5]G               ]AUntertitel D 5/10
 OL,2,Q5]G                 Vorschau
 OL,4,       CDonnerstag, 24. Dezember
-OL,5, 20:15  Das ewige Lied
-OL,6,F22:15  Weihnachten ohne mich, mein
-OL,7,       FSchatz!
-OL,8, 23:40  Stille N{chte
-OL,9,F01:10  Single Bells
-OL,10, 02:40  O Palmenbaum
-OL,11,F04:10  Fr}her hat's geschneit!
-OL,12,       CFreitag, 25. Dezember
-OL,13, 05:40  Usedom im Winter
-OL,14,F07:05  Weihnachten im Kaiserhaus
-OL,15, 09:00  ZIB
-OL,16,F09:15  Lebkuchenreisen
-OL,17, 11:00  So sch|n klingt Weihnachten!
-OL,18,F12:00  Kein Tannenbaum ohne Lametta -
-OL,19,       FErinnerungen an Weihnachten
-OL,20, 12:30  Zauberwelt des
-OL,21,        Christbaumschmucks -
-OL,22,        Die Glasbl{ser von Lauscha
+OL,5, 04:10  Fr}her hat's geschneit!
+OL,6,       CFreitag, 25. Dezember
+OL,7,F05:40  Usedom im Winter
+OL,8, 07:05  Weihnachten im Kaiserhaus
+OL,9,F09:00  ZIB
+OL,10, 09:15  Lebkuchenreisen
+OL,11,F11:00  So sch|n klingt Weihnachten!
+OL,12, 12:00  Kein Tannenbaum ohne Lametta -
+OL,13,        Erinnerungen an Weihnachten
+OL,14,F12:30  Zauberwelt des
+OL,15,       FChristbaumschmucks -
+OL,16,       FDie Glasbl{ser von Lauscha
+OL,17, 13:05  Oh Tannenbaum
+OL,18,F16:00  Weihnachts-M{nner
+OL,19, 17:30  Die sch|nste Bescherung
+OL,20,F19:00  heute
+OL,21, 20:00  Tagesschau
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|IRmJPHfJnJQHfJpjQHF`|iRqj@HFHrJAHF`
-OL,26,AsJBHFHujBHF`vjCHfBvkCHFXwjDHF@xjDHfJxKH
-OL,26,BHF@yjHHF@zJIHF@|JIHFX|kIHfB
+OL,26,@}hc|iRmJBHFHojBHF`pjCHfBpkCHFXqjDHF@rjD
+OL,26,AHfJrKHHF@sjHHF@tJIHF@vJIHFXyjIHfByKJHFX
+OL,26,BzJKHF@{jKHFX|jLHF@}JPHF@}KPHFH
 PN,77606
 SC,0006
 PS,8240
@@ -149,29 +146,27 @@ CT,8,T
 OL,1,Q5]G               ]AUntertitel D 6/10
 OL,2,Q5]G                 Vorschau
 OL,4,       CFreitag, 25. Dezember
-OL,5, 13:05  Oh Tannenbaum
-OL,6,F16:00  Weihnachts-M{nner
-OL,7, 17:30  Die sch|nste Bescherung
-OL,8,F19:00  heute
-OL,9, 20:00  Tagesschau
-OL,10,F20:10  Erzgebirgskrimi - Ein Mord zu
-OL,11,       FWeihnachten
-OL,12, 21:40  James Bond 007 - Der Spion, der
-OL,13,        mich liebte
-OL,14,F23:40  Der Schatz der Azteken
-OL,15,       CSamstag, 26. Dezember
-OL,16, 05:40  Sylt im Winter
-OL,17,F07:00  So klingt der Himmel -
-OL,18,       FKirchenmusik im Wandel
-OL,19, 09:00  ZIB
-OL,20,F09:10  Der Gugelhupf - K|nig der Kuchen
-OL,21, 11:30  Heilig und lecker - Wie Religion
-OL,22,        unser Festessen pr{gt
+OL,5, 20:10  Erzgebirgskrimi - Ein Mord zu
+OL,6,        Weihnachten
+OL,7,F21:40  James Bond 007 - Der Spion, der
+OL,8,       Fmich liebte
+OL,9, 23:40  Der Schatz der Azteken
+OL,10,       CSamstag, 26. Dezember
+OL,11,F05:40  Sylt im Winter
+OL,12, 07:00  So klingt der Himmel -
+OL,13,        Kirchenmusik im Wandel
+OL,14,F09:00  ZIB
+OL,15, 09:10  Der Gugelhupf - K|nig der Kuchen
+OL,16,F11:30  Heilig und lecker - Wie Religion
+OL,17,       Funser Festessen pr{gt
+OL,18, 12:00  Norwegen erleben
+OL,19,F12:45  Lolland - D{nemarks s}dlichste
+OL,20,       FInsel
+OL,21, 14:15  Bach - Ein Weihnachtswunder
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}DMZOh}hc|iRmjIHfBmKJHFXnJKHF@ojKHFXpjL
-OL,26,AHF@qJPHF@rJPHFHtjPHF`vjQHF`vk@HfJ|ISxjB
-OL,26,BHF`yjCHF@ykCHFX{jDHF@|jDHFH|kDHfj}jHHFX
-OL,26,C}KIHF@
+OL,26,@xDMZOh}hc|iRmJPHFHojPHF`qjQHF`qk@HfJ|IS
+OL,26,AsjBHF`tjCHF@tkCHFXvjDHF@wjDHFHwkDHfjxjH
+OL,26,BHFXzJIHF@{JIHfb}JJHfJ}kJHfb
 PN,77607
 SC,0007
 PS,8240
@@ -179,28 +174,27 @@ CT,8,T
 OL,1,Q5]G               ]AUntertitel D 7/10
 OL,2,Q5]G                 Vorschau
 OL,4,       CSamstag, 26. Dezember
-OL,5, 12:00  Norwegen erleben
-OL,6,F12:45  Lolland - D{nemarks s}dlichste
-OL,7,       FInsel
-OL,8, 14:15  Bach - Ein Weihnachtswunder
-OL,9,F15:45  Der Schatz der Azteken
-OL,10, 17:25  Die Pyramide des Sonnengottes
-OL,11,F19:00  heute
-OL,12, 19:15  Tr{ume aus Schokolade - Die
-OL,13,        Kunst des Pralinenmachens
-OL,14,F20:00  Tagesschau
-OL,15, 20:15  Nord bei Nordwest: Ho Ho Ho!
-OL,16,F21:45  James Bond 007 - Im Geheimdienst
-OL,17,       FIhrer Majest{t
-OL,18, 00:00  Die Pyramide des Sonnengottes
-OL,19,F01:35  Nord bei Nordwest: Ho Ho Ho!
-OL,20, 03:05  Bach - Ein Weihnachtswunder
-OL,21,F04:35  Lolland - D{nemarks s}dlichste
-OL,22,       FInsel
+OL,5, 15:45  Der Schatz der Azteken
+OL,6,F17:25  Die Pyramide des Sonnengottes
+OL,7, 19:00  heute
+OL,8,F19:15  Tr{ume aus Schokolade - Die
+OL,9,       FKunst des Pralinenmachens
+OL,10, 20:00  Tagesschau
+OL,11,F20:15  Nord bei Nordwest: Ho Ho Ho!
+OL,12, 21:45  James Bond 007 - Im Geheimdienst
+OL,13,        Ihrer Majest{t
+OL,14,F00:00  Die Pyramide des Sonnengottes
+OL,15, 01:35  Nord bei Nordwest: Ho Ho Ho!
+OL,16,F03:05  Bach - Ein Weihnachtswunder
+OL,17, 04:35  Lolland - D{nemarks s}dlichste
+OL,18,        Insel
+OL,19,       CSonntag, 27. Dezember
+OL,20,F06:10  Zeitreise Heimat: M}nchen
+OL,21, 06:50  Vollweib sucht Halbtagsmann
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|ISmJIHF@nJIHfbpJJHfJqjJHfbrjKHfRsjL
-OL,26,AHF@tjLHfJvJPHF@wJPHfJxjPHfb|iSzJ@HF@{j@
-OL,26,BHfZ|jAHfB}JBHfZ}KCHFH
+OL,26,@}hc|ISmjJHfbnjKHfRojLHF@pjLHfJrJPHF@sJP
+OL,26,AHfJtjPHfb|iSvJ@HF@wj@HfZxjAHfByJBHfZ|JC
+OL,26,BHFH}JCHFh}KDHFP
 PN,77608
 SC,0008
 PS,8240
@@ -208,29 +202,29 @@ CT,8,T
 OL,1,Q5]G               ]AUntertitel D 8/10
 OL,2,Q5]G                 Vorschau
 OL,4,       CSonntag, 27. Dezember
-OL,5, 06:10  Zeitreise Heimat: M}nchen
-OL,6,F06:50  Vollweib sucht Halbtagsmann
-OL,7, 09:50  Liebe vergisst man nicht
-OL,8,F12:50  Das Gl}ck der Anderen
-OL,9, 14:20  Mein gebrauchter Mann
-OL,10,F15:50  Liebe verj{hrt nicht
-OL,11, 17:15  ...und dann kam Wanda
-OL,12,F18:45  Heute heiratet mein Mann
-OL,13, 20:15  Die Hochzeit meines besten
-OL,14,        Freundes
-OL,15,F23:20  Out of Sight
-OL,16, 01:10  Ein Augenblick Liebe
-OL,17,F03:50  Die Standesbeamtin
-OL,18,       CMontag, 28. Dezember
-OL,19, 10:40  Durch die Rote W}ste
-OL,20,        Westaustraliens - Karijini
-OL,21,        Nationalpark
-OL,22,F12:50  Mythos Australien
+OL,5, 09:50  Liebe vergisst man nicht
+OL,6,F12:50  Das Gl}ck der Anderen
+OL,7, 14:20  Mein gebrauchter Mann
+OL,8,F15:50  Liebe verj{hrt nicht
+OL,9, 17:15  ...und dann kam Wanda
+OL,10,F18:45  Heute heiratet mein Mann
+OL,11, 20:15  Die Hochzeit meines besten
+OL,12,        Freundes
+OL,13,F23:20  Out of Sight
+OL,14, 01:10  Ein Augenblick Liebe
+OL,15,F03:50  Die Standesbeamtin
+OL,16,       CMontag, 28. Dezember
+OL,17, 10:40  Durch die Rote W}ste
+OL,18,        Westaustraliens - Karijini
+OL,19,        Nationalpark
+OL,20,F12:50  Mythos Australien
+OL,21, 13:35  Traumorte - Von Sydney nach
+OL,22,        Melbourne
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|iSmJCHFHnJCHFhnKDHFPojDHFhokHHFPpJI
-OL,26,AHFhqJJHFPrjJHFhsjKHfJtJLHfbuJPHfJukPHFh
-OL,26,BwjQHFP|ITxj@HFHxKAHfRyjAHFhykBHfR{JHHF`
-OL,26,C{kHHfR~JIHFh~kIHfZ
+OL,26,@}hc|iSmjDHFhmkHHFPnJIHFhoJJHFPpjJHFhqjK
+OL,26,AHfJrJLHfbsJPHfJskPHFhujQHFP|ITvj@HFHvKA
+OL,26,BHfRwjAHFhwkBHfRyJHHF`ykHHfR|JIHFh}jIHfZ
+OL,26,C}KJHFP
 PN,77609
 SC,0009
 PS,8240
@@ -238,27 +232,27 @@ CT,8,T
 OL,1,Q5]G               ]AUntertitel D 9/10
 OL,2,Q5]G                 Vorschau
 OL,4,       CMontag, 28. Dezember
-OL,5, 13:35  Traumorte - Von Sydney nach
-OL,6,        Melbourne
-OL,7,F14:20  Traumorte - Queensland
-OL,8, 15:05  Faszination Erde: Brennendes
-OL,9,        Australien
-OL,10,F15:50  Unsere Kontinente: Australien
-OL,11,       Fund Ozeanien
-OL,12, 16:35  Wildes Neuseeland (1/3)
-OL,13,F17:20  Wildes Neuseeland (2/3)
-OL,14, 18:00  Wildes Neuseeland (3/3)
-OL,15,F18:45  Mit dem Zug durch Neuseeland
-OL,16,       F(1/2)
-OL,17, 19:30  Mit dem Zug durch Neuseeland
-OL,18,        (2/2)
-OL,19,F21:45  Brokenwood - Mord in Neuseeland:
-OL,20,       FIm freien Fall
-OL,21, 23:20  The Convert - Krieg der Maori
+OL,5, 14:20  Traumorte - Queensland
+OL,6,F15:05  Faszination Erde: Brennendes
+OL,7,       FAustralien
+OL,8, 15:50  Unsere Kontinente: Australien
+OL,9,        und Ozeanien
+OL,10,F16:35  Wildes Neuseeland (1/3)
+OL,11, 17:20  Wildes Neuseeland (2/3)
+OL,12,F18:00  Wildes Neuseeland (3/3)
+OL,13, 18:45  Mit dem Zug durch Neuseeland
+OL,14,        (1/2)
+OL,15,F19:30  Mit dem Zug durch Neuseeland
+OL,16,       F(2/2)
+OL,17, 21:45  Brokenwood - Mord in Neuseeland:
+OL,18,        Im freien Fall
+OL,19,F23:20  The Convert - Krieg der Maori
+OL,20, 01:05  Mit dem Zug durch Neuseeland
+OL,21,        (1/2)
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|ITmjIHfZoJJHFPpjJHfBrjJHFhtJKHfZujK
-OL,26,AHFPvJLHF@wJLHfbyjLHFX{JPHfJ{kPHFh}jQHFP
-OL,26,B}k@HfB
+OL,26,@}hc|ITmJJHFPnjJHfBpjJHFhrJKHfZsjKHFPtJL
+OL,26,AHF@uJLHfbwjLHFXyJPHfJykPHFh{jQHFP|iT|j@
+OL,26,BHfB|k@HFh
 PN,77610
 SC,0010
 PS,8240
@@ -266,19 +260,21 @@ CT,8,T
 OL,1,Q5]G               ]AUntertitel D10/10
 OL,2,Q5]G                 Vorschau
 OL,4,       CMontag, 28. Dezember
-OL,5, 01:05  Mit dem Zug durch Neuseeland
-OL,6,        (1/2)
-OL,7,F01:50  Mit dem Zug durch Neuseeland
-OL,8,       F(2/2)
-OL,9, 02:35  Wildes Neuseeland (1/3)
-OL,10,F03:20  Wildes Neuseeland (2/3)
-OL,11, 04:00  Wildes Neuseeland (3/3)
-OL,12,F04:45  Unsere Kontinente: Australien
-OL,13,       Fund Ozeanien
-OL,14,       CDienstag, 29. Dezember
-OL,15, 06:05  Im Zauber der Wildnis -
-OL,16,        Yellowstone
-OL,17,F06:50  Unsere Kontinente: Nordamerika
+OL,5, 01:50  Mit dem Zug durch Neuseeland
+OL,6,        (2/2)
+OL,7,F02:35  Wildes Neuseeland (1/3)
+OL,8, 03:20  Wildes Neuseeland (2/3)
+OL,9,F04:00  Wildes Neuseeland (3/3)
+OL,10, 04:45  Unsere Kontinente: Australien
+OL,11,        und Ozeanien
+OL,12,       CDienstag, 29. Dezember
+OL,13,F06:05  Im Zauber der Wildnis -
+OL,14,       FYellowstone
+OL,15, 06:50  Unsere Kontinente: Nordamerika
+OL,16,F18:10  Silverado
+OL,17, 20:15  Zwei ritten zusammen
+OL,18,F22:00  Feinde - Hostiles
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|iTmj@HfBoj@HFhqJAHfZrjAHFPsJBHF@tJB
-OL,26,AHfbwJCHfByJCHFhykCHFX
+OL,26,@}hc|iTmj@HFhoJAHfZpjAHFPqJBHF@rJBHfbuJC
+OL,26,AHfBwJCHFhwkCHFXxJLHFHyJPHfJzJQHF@zK@HF@
+OL,26,B
