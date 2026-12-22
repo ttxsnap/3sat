@@ -5,15 +5,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis DienstagabendG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis MittwochabendG
 OL,6,CTessin und EngadinG
-OL,7,GIm Tessin und im Misox gibt es heute
-OL,8,Gein Gemisch aus sonnigen Phasen und
-OL,9,Gdichteren Wolken. Im Engadin ist es
-OL,10,Gziemlich sonnig. H|chstwerte im Tessin
-OL,11,Gbei 8, im Engadin -3 bis 0 Grad.
-OL,22,FGaudenz Flury, SRF MeteoG
+OL,7,GIm Tessin und Misox ist es heute
+OL,8,GNachmittag wechselnd bew|lkt und lokal
+OL,9,Gsind ein paar Regentropfen m|glich. Um
+OL,10,G7 Grad. Im Engadin sowie im Bergell,
+OL,11,GPuschlav und M}nstertal scheint trotz
+OL,12,Gein paar Wolkenfeldern oft die Sonne.
+OL,13,GIm Engadin H|chstwerte zwischen -4 und
+OL,14,G0 Grad.
+OL,15,GMorgen scheint im Tessin zeitweise die
+OL,16,GSonne, ab und zu ziehen Wolkenfelder
+OL,17,Gvorbei. Um 9 Grad. In S}db}nden ist es
+OL,18,Gwechselnd bew|lkt mit sonnigen
+OL,19,GAbschnitten. Um 0 Grad.
+OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -22,23 +30,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CAussichten bis Heiligabend, 24. Dezembe
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CAussichten bis Weihnachten, 25. Dezembe
 OL,6,CAlpens}dseite und EngadinG
-OL,7,GAm Mittwoch ist es im Tessin trocken
-OL,8,Gund trotz Schleierwolken zeitweise
-OL,9,Gsonnig. Im Engadin hat es mehr Wolken
-OL,10,Gund die Sonne zeigt sich nur zeitweise.
-OL,11,GH|chstwerte im Tessin um 9 Grad, im
-OL,12,GEngadin -2 bis 0 Grad. In der Nacht im
-OL,13,GEngadin -12 bis -7 Grad.
-OL,15,GAn Heiligabend ist es im Tessin mit
-OL,16,GNordf|hn oft sonnig und mild. Im
-OL,17,GEngadin ist es meist bew|lkt und
-OL,18,Gzeitweise schneit es, im Unterengadin
-OL,19,Gteils bis 1400 m. H|chstwerte im Tessin
-OL,20,Gum 12 Grad, im Engadin um 2 Grad.
-OL,22,FGaudenz Flury, SRF MeteoG
+OL,7,GAn Heiligabend und an Weihnachten ist
+OL,8,Ges im Mittel- und S}dtessin ziemlich
+OL,9,Gsonnig. 10 bis lokal 17 Grad. Sonst ist
+OL,10,Ges wechselnd bew|lkt. Im Engadin gibt
+OL,11,Ges vor allem an Heiligabend l{ngere
+OL,12,Gsonnige Abschnitte. Zeitweise f{llt
+OL,13,GSchnee oder an Weihnachten unterhalb
+OL,14,Gvon 1000 bis 1600 m teilweise Regen. Im
+OL,15,GEngadin H|chstwerte zwischen 2 und 5
+OL,16,GGrad.
+OL,17,GAuf den Bergen jeweils starker bis
+OL,18,Gst}rmischer Nordwind. An Weihnachten
+OL,19,Gauch in den T{lern, wie beispielsweise
+OL,20,Gim Puschlav, teils windig.
+OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703
@@ -47,24 +56,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F21.30 (neu ca. 12.00)
-OL,5,CTrend bis Montag, 28. DezemberG
-OL,6,CSonniges Bergwetter am StephanstagG
-OL,7,GAm Weihnachtstag oft bedeckt und in den
-OL,8,Gzentralen und |stlichen Alpen zun{chst
-OL,9,GRegen oder ab 1000 bis 1500 m Schnee.
-OL,10,GAm Nachmittag in der Romandie und im
-OL,11,GWallis sonniger. Am Stephanstag in den
-OL,12,GBergen viel Sonne bei sehr milden 10
-OL,13,GGrad auf 2000 m. Im Flachland zuerst
-OL,14,GNebel, der sich meist aufl|st. Ab
-OL,15,GSonntag unsichere Entwicklung.
-OL,16,GWahrscheinlich nach etwas Niederschlag
-OL,17,Gin der Nacht auf Sonntag, am Sonntag
-OL,18,Gund Montag zeitweise sonnig. Im S}den
-OL,19,Gan all den Tagen ziemlich sonnig. Mild
-OL,20,Gbei 6 bis 11 Grad. Auf den Bergen
-OL,21,Gzeitweise starker S}dwestwind.
-OL,22,FJan Eitel, SRF MeteoG
+OL,4,G                 F12.00 (neu ca. 21.45)
+OL,5,CTrend bis Dienstag, 29. DezemberG
+OL,6,CHochdruckwetter mit kurzen PausenG
+OL,7,GAb Samstag (Stephanstag) ist unser
+OL,8,GWetter grunds{tzlich hochdruckbestimmt.
+OL,9,GAm Stephanstag sowie am Montag und
+OL,10,GDienstag scheint in den Alpen und im
+OL,11,GS}den meist die Sonne. Im Flachland
+OL,12,Gliegt teilweise Nebel. Am Sonntag
+OL,13,Gbringt eine St|rung aus Norden
+OL,14,Gvor}bergehend viele Wolken und
+OL,15,Ggebietsweise Niederschlag.
+OL,16,GWeiterhin mild: im Norden 5 bis 10
+OL,17,GGrad, am Stephanstag in den Bergen
+OL,18,Gaussergew|hnlich mild mit 10 Grad auf
+OL,19,G2000 m. Im S}den jeweils 9 bis 12 Grad.
+OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -6,16 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G                Fu~ball / Schweiz
 OL,3,KJ
-OL,4,FSamstag, 19.Dezember
-OL,5, Grasshoppers - FC Luzern .... 3:2 (1:2)
-OL,6, FC Lausanne - FC St.Gallen .. 2:2 (1:1)
-OL,7, FC Basel - FC Z}rich ........ abgebr.
-OL,9,FSonntag, 20.Dezember
-OL,10, FC Vaduz - FC Lugano ........ 2:2 (1:0)
-OL,11, FC Thun - FC Sion ........... 0:1 (0:0)
-OL,12, Servette Genf - YB Bern ..... 1:2 (0:1)
+OL,4,  1.YB Bern         18 13  4  1 53:29 43
+OL,5,  2.FC Lugano       18 13  4  1 45:22 43
+OL,6,  3.FC Sion         18 11  3  4 37:23 36
+OL,7,  4.FC St.Gallen    18  8  3  7 32:31 27
+OL,8,  5.FC Z}rich       17  6  7  4 32:33 25
+OL,9,  6.FC Luzern       18  5  6  7 34:38 21
+OL,10, F7.Servette Genf   18  5  4  9 21:25 19
+OL,11, F8.FC Thun         18  5  3 10 35:46 18
+OL,12, F9.Grasshoppers    18  4  6  8 25:39 18
+OL,13,F10.FC Vaduz        18  4  4 10 32:37 16
+OL,14,F11.FC Basel        17  4  4  9 25:33 16
+OL,15,F12.FC Lausanne     18  1  8  9 19:34 11
 OL,22,KJ
 OL,23,A]G200 <-         FB \sterreich -> 276
+OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
 PN,27502
 SC,0001
@@ -28,6 +33,7 @@ OL,4,FSamstag, 19.Dezember
 OL,5, Grasshoppers - FC Luzern .... 3:2 (1:2)
 OL,6, FC Lausanne - FC St.Gallen .. 2:2 (1:1)
 OL,7, FC Basel - FC Z}rich ........ abgebr.
+OL,8, I
 OL,9,FSonntag, 20.Dezember
 OL,10, FC Vaduz - FC Lugano ........ 2:2 (1:0)
 OL,11, FC Thun - FC Sion ........... 0:1 (0:0)

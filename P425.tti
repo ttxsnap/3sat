@@ -22,7 +22,7 @@ OL,16,GKlewenalp-  G 13/21 G  9/15Ggut     Gzu
 OL,17,GStockhuette
 OL,18,FKuessnacht- F  0/5  F  0/2 FS.ende  Fzu
 OL,19,FSeebodenalp
-OL,22,KJ                        22.12.26 11:03
+OL,22,KJ                        22.12.26 17:02
 OL,23,A]G420 <-                       -> 426
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42502
@@ -46,7 +46,7 @@ OL,14,GSattel-     G  0/1  G  1/4 Ggeschl. Gzu
 OL,15,GHochstuckli
 OL,16,FSoerenberg  F 24/42 F  7/12Fgut     F-
 OL,17,GStoos       G 23/35 G  8/8 Ggut     G-
-OL,22,KJ                        22.12.26 11:03
+OL,22,KJ                        22.12.26 17:02
 OL,23,A]G420 <-                       -> 426
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42503
@@ -57,12 +57,12 @@ OL,1,Q5]G               ]AWintersportD 3/4
 OL,2,Q5]G                 Pistenbericht CH
 OL,3,             CPist.km CAnlagCPisten CTal
 OL,4,COstschweiz / Liechtenstein
-OL,5,GAlt St.     G 16/40 G 14/14Ggut     G-
+OL,5,GAlt St.     G 18/40 G 14/14Ggut     G-
 OL,6,GJohann
 OL,7,G-Toggenburg
-OL,8,FAmden       F  1/16 F  2/7 Fk.Info  Fzu
+OL,8,FAmden       F  1/16 F  3/9 Fk.Info  Fzu
 OL,9,GAtzmaennig  G  0/8  G  0/5 Gk.Info  G-
-OL,10,FChaeserrug  F 16/40 F 14/14Fgut     F-
+OL,10,FChaeserrug  F 18/40 F 14/14Fgut     F-
 OL,11,FToggenburg
 OL,12,GDegersheim  G  0/3  G  0/3 Ggeschl. Gzu
 OL,13,FEbenalp     F  4/10 F  7/7 Fgut     Fzu
@@ -73,7 +73,7 @@ OL,17,GMalbun-Steg G 14/22 G  5/6 Ggut     Gok
 OL,18,GFL
 OL,19,FMollis-     F  0/12 F  0/3 Fk.Info  F-
 OL,20,FSchilt
-OL,22,KJ                        22.12.26 11:03
+OL,22,KJ                        22.12.26 17:02
 OL,23,A]G420 <-                       -> 426
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42504
@@ -91,6 +91,6 @@ OL,8,GUrnaesch/AR G  0/0  G  0/2 Ggeschl. Gzu
 OL,9,FWildhaus    F 11/28 F  6/6 Fgut     Fzu
 OL,10,F-Gamserrugg
 OL,11,GWolzenalp   G  0/12 G  1/6 Ggeschl. Gzu
-OL,22,KJ                        22.12.26 11:03
+OL,22,KJ                        22.12.26 17:02
 OL,23,A]G420 <-                       -> 426
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

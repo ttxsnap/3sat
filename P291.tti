@@ -6,20 +6,12 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ANKL
 OL,2,Q5]G
 OL,3,K
-OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
-OL,5,FDienstag, 22.12.2026
-OL,7,FRente }ber monatl. 10.000 Euro:
-OL,8, 0.927.705
-OL,10,FRente }ber monatl. 500 Euro:
-OL,11, 0.056.578 0.152.163 0.154.585
-OL,12, 0.170.937 0.282.897 0.519.633
-OL,13, 0.814.505 0.886.358 0.912.572
-OL,14, 1.077.898 1.094.929 1.404.308
-OL,15, 1.471.557 1.702.300 1.740.835
-OL,16, 1.745.678 1.905.110 2.127.530
-OL,17, 2.179.683 2.244.188 2.418.832
-OL,18, 2.545.534 2.563.786 2.692.746
-OL,19, 2.887.482
+OL,4,F157.Lotterie / 3.Runde
+OL,5,FExtra-Joker, Dienstag, 22.12.2026
+OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,8, 2.973.814
+OL,10,FBetrag in H|he von 20 Euro:
+OL,11, -.---.669
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
@@ -33,18 +25,12 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ANKL        D 1/2
 OL,2,Q5]G
 OL,3,K
-OL,4,F156.Lotterie / 1.Klasse
-OL,6,FJackpot-Ziehung vom 27.11.2026
-OL,8, Der Jackpot der 2. Klasse betrug 12
-OL,9, Millionen Euro. In der Vorziehung wurde
-OL,10, die Ziffer 8 gezogen.
-OL,12, Gem{~ Teil 1 @ 8 Abs. 3 der Amtlichen
-OL,13, Lotteriebestimmungen ist der Jackpot
-OL,14, deshalb auf die 3. Klasse }bertragen
-OL,15, worden. Der Jackpot der 3. Klasse
-OL,16, betr{gt dadurch 14 Millionen Euro.
-OL,18, Die Ziehung findet am 25. Dezember 2026
-OL,19, statt.
+OL,4,F157.Lotterie / 3.Runde
+OL,5,FExtra-Joker, Dienstag, 22.12.2026
+OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,8, 2.973.814
+OL,10,FBetrag in H|he von 20 Euro:
+OL,11, -.---.669
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
@@ -76,6 +62,48 @@ PN,29104
 SC,0002
 PS,8240
 CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ANKL        D 2/2
+OL,2,Q5]G
+OL,3,K
+OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
+OL,5,FDienstag, 22.12.2026
+OL,7,FRente }ber monatl. 10.000 Euro:
+OL,8, 0.927.705
+OL,10,FRente }ber monatl. 500 Euro:
+OL,11, 0.056.578 0.152.163 0.154.585
+OL,12, 0.170.937 0.282.897 0.519.633
+OL,13, 0.814.505 0.886.358 0.912.572
+OL,14, 1.077.898 1.094.929 1.404.308
+OL,15, 1.471.557 1.702.300 1.740.835
+OL,16, 1.745.678 1.905.110 2.127.530
+OL,17, 2.179.683 2.244.188 2.418.832
+OL,18, 2.545.534 2.563.786 2.692.746
+OL,19, 2.887.482
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,Q]G280 <-                       -> 292
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,29105
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ANKL        D 2/3
+OL,2,Q5]G
+OL,3,K
+OL,4,F157.Lotterie / 3.Runde
+OL,5,FExtra-Joker, Dienstag, 22.12.2026
+OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,8, 2.973.814
+OL,10,FBetrag in H|he von 20 Euro:
+OL,11, -.---.669
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,Q]G280 <-                       -> 292
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,29106
+SC,0002
+PS,8240
+CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ANKL        D 2/6
 OL,2,Q5]G
 OL,3,K
@@ -92,46 +120,6 @@ OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29105
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ANKL        D 2/3
-OL,2,Q5]G
-OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FLosnummern je 1 Million Euro:
-OL,9,FMittwoch, 16.12.2026
-OL,10, 0.581.904
-OL,12,FSamstag, 19.12.2026
-OL,13, 1.977.528
-OL,15,FMontag, 21.12.2026
-OL,16, 4.686.331
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,Q]G280 <-                       -> 292
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29106
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ANKL        D 3/4
-OL,2,Q5]G
-OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FEndziffern je 10.000 Euro:
-OL,9,FDienstag, 15.12.2026
-OL,10, -.-49.513  -.-59.760
-OL,12,FDonnerstag, 17.12.2026
-OL,13, -.-14.169  -.-15.141
-OL,15,FSonntag, 20.12.2026
-OL,16, -.-31.826  -.-56.756
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,Q]G280 <-                       -> 292
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,29107
 SC,0003
 PS,8240
@@ -142,17 +130,76 @@ OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
 OL,5,FT{gliche Ziehung
 OL,7,FEndziffern je 10.000 Euro:
-OL,9,FDienstag, 15.12.2026
-OL,10, -.-49.513  -.-59.760
-OL,12,FDonnerstag, 17.12.2026
-OL,13, -.-14.169  -.-15.141
-OL,15,FSonntag, 20.12.2026
-OL,16, -.-31.826  -.-56.756
+OL,9,FDonnerstag, 17.12.2026
+OL,10, -.-14.169  -.-15.141
+OL,12,FSonntag, 20.12.2026
+OL,13, -.-31.826  -.-56.756
+OL,15,FDienstag, 22.12.2026
+OL,16, -.-78.373  -.-93.357
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,29108
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ANKL        D 3/3
+OL,2,Q5]G
+OL,3,K
+OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
+OL,5,FDienstag, 22.12.2026
+OL,7,FRente }ber monatl. 10.000 Euro:
+OL,8, 0.927.705
+OL,10,FRente }ber monatl. 500 Euro:
+OL,11, 0.056.578 0.152.163 0.154.585
+OL,12, 0.170.937 0.282.897 0.519.633
+OL,13, 0.814.505 0.886.358 0.912.572
+OL,14, 1.077.898 1.094.929 1.404.308
+OL,15, 1.471.557 1.702.300 1.740.835
+OL,16, 1.745.678 1.905.110 2.127.530
+OL,17, 2.179.683 2.244.188 2.418.832
+OL,18, 2.545.534 2.563.786 2.692.746
+OL,19, 2.887.482
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,Q]G280 <-                       -> 292
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,29109
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ANKL        D 3/4
+OL,2,Q5]G
+OL,3,K
+OL,4,F157.Lotterie / 3.Runde
+OL,5,FExtra-Joker, Dienstag, 22.12.2026
+OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,8, 2.973.814
+OL,10,FBetrag in H|he von 20 Euro:
+OL,11, -.---.669
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,Q]G280 <-                       -> 292
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,29110
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ANKL        D 4/5
+OL,2,Q5]G
+OL,3,K
+OL,4,F157.Lotterie / 3.Runde
+OL,5,FExtra-Joker, Dienstag, 22.12.2026
+OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,8, 2.973.814
+OL,10,FBetrag in H|he von 20 Euro:
+OL,11, -.---.669
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,Q]G280 <-                       -> 292
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,29111
 SC,0004
 PS,8240
 CT,8,T
@@ -176,31 +223,32 @@ OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29109
+PN,29112
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]GGewinnzahlen   ]ANKL        D 4/5
+OL,1,Q5]GGewinnzahlen   ]ANKL        D 4/4
 OL,2,Q5]G
 OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FHauptziehung, Freitag, 18.12.2026
-OL,6,FLosnummer 1 Million Euro:
-OL,7, 3.433.554
-OL,9,FLosnummer je 100.000 Euro:
-OL,10, 0.505.069  2.176.885  4.840.922
-OL,12,FEndziffer je 10.000 Euro:
-OL,13, -.029.890
-OL,15,FEndziffer je 1.000 Euro:
-OL,16, -.-11.146  -.-37.786  -.-49.025
-OL,17, -.-55.681  -.-81.792  -.-95.100
-OL,19,FEndziffer je 160 Euro:
-OL,20, -.---.852
+OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
+OL,5,FDienstag, 22.12.2026
+OL,7,FRente }ber monatl. 10.000 Euro:
+OL,8, 0.927.705
+OL,10,FRente }ber monatl. 500 Euro:
+OL,11, 0.056.578 0.152.163 0.154.585
+OL,12, 0.170.937 0.282.897 0.519.633
+OL,13, 0.814.505 0.886.358 0.912.572
+OL,14, 1.077.898 1.094.929 1.404.308
+OL,15, 1.471.557 1.702.300 1.740.835
+OL,16, 1.745.678 1.905.110 2.127.530
+OL,17, 2.179.683 2.244.188 2.418.832
+OL,18, 2.545.534 2.563.786 2.692.746
+OL,19, 2.887.482
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29110
+PN,29113
 SC,0005
 PS,8240
 CT,8,T
@@ -217,7 +265,7 @@ OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,29111
+PN,29114
 SC,0006
 PS,8240
 CT,8,T
