@@ -5,7 +5,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CGrosswetterlageG
 OL,6,CAm Rand eines HochsG
 OL,7,GDie Schweiz liegt am Rand eines Hochs
@@ -29,23 +29,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis HeiligabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GAm Nachmittag lockern die Wolken zum
-OL,8,GTeil etwas auf. Besonders am
-OL,9,GJuras}dfuss und im westlichen
-OL,10,GMittelland gibt es sonnige Abschnitte.
-OL,11,GLokal f{llt noch etwas Regen oder
-OL,12,GSchnee. H|chstwerte zwischen 4 und 8
-OL,13,GGrad. Schwacher bis m{ssiger Westwind.
-OL,15,GMorgen ist es im Osten meist bew|lkt
-OL,16,Gund zeitweise f{llt etwas Regen,
-OL,17,Gbesonders gegen Abend und in der Nacht
-OL,18,Gauf Freitag. Im Westen gibt es sonnige
-OL,19,GAbschnitte. 6 bis 10 Grad. M{ssiger, in
-OL,20,Gerh|hten Lagen teils kr{ftiger
-OL,21,GWestwind.
+OL,7,GTiefstwerte in der Nacht zwischen 0 und
+OL,8,G4 Grad.
+OL,10,GAm Donnerstag ist es vielerorts bew|lkt
+OL,11,Gund im Osten f{llt zeitweise etwas
+OL,12,GRegen, besonders gegen Abend und in der
+OL,13,GNacht auf Freitag. Im Westen gibt es
+OL,14,Gtrotz Wolken l{ngere sonnige
+OL,15,GAbschnitte. 6 bis 10 Grad. M{ssiger, in
+OL,16,Gerh|hten Lagen teils kr{ftiger
+OL,17,GWestwind.
 OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -55,24 +51,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis HeiligabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GAm Nachmittag ist es meist bew|lkt, in
-OL,8,Gden zentralen und |stlichen Alpen f{llt
-OL,9,Gzeitweise etwas Schnee, unterhalb von
-OL,10,Grund 1000 m teils Regen. Inneralpin
-OL,11,Ggibt es Aufhellungen, besonders im
-OL,12,GWallis. Um 5 Grad, auf 2000 m -4 Grad.
-OL,13,GM{ssiger Westwind auf den Bergen.
-OL,14,GMorgen ist es oft bew|lkt, besonders in
-OL,15,Gden zentralen und |stlichen Alpen und
-OL,16,GVoralpen f{llt zeitweise Niederschlag.
-OL,17,GRichtung Westen und im Wallis gibt es
-OL,18,Gsonnige Abschnitte. Schneefallgrenze um
-OL,19,G1200 m, sp{ter steigend. 6 bis 10 Grad,
-OL,20,Gauf den Bergen st}rmischer
-OL,21,GNordwestwind.
+OL,7,GIn der Nacht f{llt in den zentralen und
+OL,8,G|stlichen Alpen oberhalb von rund 1000
+OL,9,Gm stellenweise Schnee. Tiefstwerte -1
+OL,10,Gbis +3 Grad.
+OL,12,GAm Donnerstag ist es oft bew|lkt,
+OL,13,Gbesonders in den zentralen und
+OL,14,G|stlichen Alpen und Voralpen f{llt
+OL,15,Gzeitweise Niederschlag. Richtung Westen
+OL,16,Gund besonders im Wallis gibt es l{ngere
+OL,17,Gsonnige Abschnitte. Schneefallgrenze
+OL,18,Gbei rund 1200 m, inneralpin teils
+OL,19,Gtiefer. 4 bis 8 Grad, auf 2000 m 2
+OL,20,GGrad, auf den Bergen Sturmb|en.
 OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -82,7 +76,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Samstag, Stephanstag, 26
 OL,6,CAlpennordseite und WallisG
 OL,7,GIn der Nacht auf Weihnachten ist es
@@ -92,14 +86,14 @@ OL,10,GAlpen noch zeitweise Niederschlag.
 OL,11,GSchneefallgrenze von 1200 m auf 1700 m
 OL,12,Gsteigend, im Osten zun{chst noch
 OL,13,Gtiefer. Aus Westen wird es zunehmend
-OL,14,Gtrocken und teilweise sonnig. Auf den
-OL,15,GBergen weiterhin Sturmb|en.
-OL,16,GAm Stephanstag scheint in den Alpen und
-OL,17,Gim Wallis meist die Sonne. Im Flachland
-OL,18,Gliegt teilweise z{her Nebel mit einer
-OL,19,GObergrenze um 800 m. Jeweils 7 bis 11
-OL,20,GGrad, auf 2000 m am Samstag
-OL,21,Gaussergew|hnlich milde 10 Grad.
+OL,14,Gtrocken. Auf den Bergen weiterhin
+OL,15,GSturmb|en.
+OL,16,GAm Stephanstag scheint in den Alpen
+OL,17,Gmeist die Sonne. In Graub}nden hat es
+OL,18,Gzun{chst Wolkenreste. Im Flachland
+OL,19,Gliegt unterhalb von 800 m vielerorts
+OL,20,GNebel. Jeweils 7 bis 11 Grad, auf 2000
+OL,21,Gm am Samstag milde 10 Grad.
 OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

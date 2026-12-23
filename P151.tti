@@ -3,7 +3,7 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/5
+OL,1,Q5]G               ]ANachrichtenD 1/3
 OL,2,Q5]G                 Schweiz
 OL,3,CCorona-Ansteckungen nehmen zu
 OL,4,FIn der Schweiz sind in der letzten
@@ -25,7 +25,7 @@ PN,15102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/5
+OL,1,Q5]G               ]ANachrichtenD 2/3
 OL,2,Q5]G                 Schweiz
 OL,3,CBundesgericht lehnt Revision ab
 OL,4,FDie fr}here Beziehung zwischen einer
@@ -50,7 +50,7 @@ PN,15103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/5
+OL,1,Q5]G               ]ANachrichtenD 3/3
 OL,2,Q5]G                 Schweiz
 OL,3,CHistorische Statuen in Blatten gefunden
 OL,4,FUnter den Tr}mmern der zerst|rten Kir-
@@ -71,78 +71,3 @@ OL,20,Fdert. Zun{chst sollen sie vollst{ndig
 OL,21,Ftrocknen. Anschliessend wird }ber m|g-
 OL,22,Fliche Restaurierungsmassnahmen ent-
 OL,23,Fschieden.
-PN,15104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/5
-OL,2,Q5]G                 Schweiz
-OL,3,CParmelin kritisiert SVP
-OL,4,FDer abtretende Bundespr{sident Guy Par-
-OL,5,Fmelin kritisiert seine Partei, die SVP.
-OL,6,FEr zeigte sich entt{uscht, weil die Ro-
-OL,7,Fmandie bei der Bundesratswahl vor zwei
-OL,8,FWochen verdr{ngt wurde.
-OL,10,GEr sei entt{uscht, dass die SVP keine
-OL,11,GWestschweizer Kandidatur vorgeschlagen
-OL,12,Ghabe, sagte Parmelin der "Finanz und
-OL,13,GWirtschaft". Bei der n{chsten Vakanz
-OL,14,Gm}sse dies korrigiert werden. Die Ro-
-OL,15,Gmandie mache rund ein Viertel der Be-
-OL,16,Gv|lkerung aus.
-OL,18,F"Inakzeptabel" findet Parmelin zudem,
-OL,19,Fwie ein Teil der SVP und der Deutsch-
-OL,20,Fschweizer Medien mit der Genfer Natio-
-OL,21,Fnalr{tin Celine Amaudruz umgegangen
-OL,22,Fsei. Er spricht von Aggressivit{t und
-OL,23,Ffehlender Objektivit{t.
-PN,15105
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/5
-OL,2,Q5]G                 Schweiz
-OL,3,CWaadt startet 2027 ohne Budget
-OL,4,FDer Kanton Waadt hat kein g}ltiges Bud-
-OL,5,Fget f}r das n{chste Jahr. Das Kan-
-OL,6,Ftonsparlament lehnte es nach einer fast
-OL,7,F50-st}ndigen Debatte knapp ab.
-OL,9,GGegenstimmen kamen vor allem von den
-OL,10,Glinken Parteien, die sich gegen Spar-
-OL,11,Gmassnahmen wehrten. Sparen wollte die
-OL,12,GRegierung vor allem im Sozial- und Ge-
-OL,13,Gsundheitsbereich sowie beim Staatsper-
-OL,14,Gsonal. Ein Grund daf}r ist eine Steuer-
-OL,15,Gsenkung, die das Stimmvolk beschlossen
-OL,16,Ghatte.
-OL,18,FDie Kantonsregierung schreibt, sie wer-
-OL,19,Fde alle bisherigen Verpflichtungen er-
-OL,20,Ff}llen, also etwa L|hne zahlen. Geplan-
-OL,21,Fte neue Ausgaben w}rden aber eingefro-
-OL,22,Fren. Es ist das erste Mal, dass die
-OL,23,FWaadt kein Budget hat.
-PN,15106
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/6
-OL,2,Q5]G                 Schweiz
-OL,3,CWaadt startet 2027 ohne Budget
-OL,4,FDer Kanton Waadt hat kein g}ltiges Bud-
-OL,5,Fget f}r das n{chste Jahr. Das Kan-
-OL,6,Ftonsparlament lehnte es nach einer fast
-OL,7,F50-st}ndigen Debatte knapp ab.
-OL,9,GGegenstimmen kamen vor allem von den
-OL,10,Glinken Parteien, die sich gegen Spar-
-OL,11,Gmassnahmen wehrten. Sparen wollte die
-OL,12,GRegierung vor allem im Sozial- und Ge-
-OL,13,Gsundheitsbereich sowie beim Staatsper-
-OL,14,Gsonal. Ein Grund daf}r ist eine Steuer-
-OL,15,Gsenkung, die das Stimmvolk beschlossen
-OL,16,Ghatte.
-OL,18,FDie Kantonsregierung schreibt, sie wer-
-OL,19,Fde alle bisherigen Verpflichtungen er-
-OL,20,Ff}llen, also etwa L|hne zahlen. Geplan-
-OL,21,Fte neue Ausgaben w}rden aber eingefro-
-OL,22,Fren. Es ist das erste Mal, dass die
-OL,23,FWaadt kein Budget hat.

@@ -3,7 +3,7 @@ PN,42301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AWintersportD 1/4
+OL,1,Q5]G               ]AWintersportD 1/6
 OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 23.12.2026
 OL,4,COber|sterreich           Schnee/Loipen
@@ -11,19 +11,19 @@ OL,5,GBad Ischl/Katrin ......   0- 80/  0 km
 OL,6,FBad Leonfelden ........  20- 30/  0 km
 OL,7,GB|hmerwald ............  15- 15/ 15 km
 OL,8,FFeuerkogel - Ebensee ..  65-100/  0 km
-OL,9,CSalzburg                 Schnee/Loipen
-OL,10,GAbtenau - Karkogel ....  15- 40/  0 km
-OL,11,FAltenmarkt/Radstadt ...  40- 80/  0 km
-OL,12,GAnnaberg - Dachstein We  70-100/  0 km
-OL,13,FDienten - Hochk|nig ...  65-125/  0 km
-OL,14,GKitzsteinhorn - Maiskog  80-120/  0 km
-OL,15,FSchischaukel Bad Gastei  20- 82/  0 km
-OL,16,CK{rnten                  Schnee/Loipen
-OL,17,GAnkogel/Mallnitz ......  60- 80/  0 km
-OL,18,FBad Kleinkirchheim ....  40- 90/  0 km
-OL,19,GDreil{ndereck .........  10- 30/  0 km
-OL,20,FEmberger Alm ..........  20- 80/  0 km
-OL,21,GKoralpe (K) ...........  10- 15/  0 km
+OL,9,GGaflenz/Forsteralm ....  20- 40/  0 km
+OL,10,FHansberg/St. Johann ...  10- 10/  0 km
+OL,11,CSalzburg                 Schnee/Loipen
+OL,12,GAbtenau - Karkogel ....  15- 40/  0 km
+OL,13,FAltenmarkt/Radstadt ...  40- 80/  0 km
+OL,14,GAnnaberg - Dachstein We  70-100/  0 km
+OL,15,FDienten - Hochk|nig ...  65-125/  0 km
+OL,16,GEben - monte popolo ...  50- 90/  0 km
+OL,17,FFageralm - Forstau  ...  30- 80/  0 km
+OL,18,GFilzmoos .............. 100-130/  0 km
+OL,19,FGosau - Dachstein West   70-100/  0 km
+OL,20,GKitzsteinhorn - Maiskog  80-120/  0 km
+OL,21,FSchischaukel Bad Gastei  20- 82/  0 km
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -31,27 +31,27 @@ PN,42302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AWintersportD 2/4
+OL,1,Q5]G               ]AWintersportD 2/6
 OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 23.12.2026
-OL,4,CTirol                    Schnee/Loipen
-OL,5,GAchenkirch am Achensee   15- 40/  2 km
-OL,6,FAlpbachtal - Ski Juwel   40- 90/  0 km
-OL,7,GAxamer Lizum ..........  80- 90/  0 km
-OL,8,FBergbahnen Mayrhofen ..   0- 90/  0 km
-OL,9,GBergwelt Hahnenkamm ...   5- 70/  0 km
-OL,10,FBiberwier .............  45- 50/  0 km
-OL,11,GEhrwald ...............  55- 95/  0 km
-OL,12,FErpfendorf/L{rchenhof .  40- 40/ 87 km
-OL,13,GFieberbrunn  -  Skicirc  30- 80/  0 km
-OL,14,FHochzillertal-Kaltenbac   0- 80/  0 km
-OL,15,GHopfgarten - Ski  Welt   40-100/ 14 km
-OL,16,FKaltenbach ............   0- 80/  0 km
-OL,17,GKaunertaler Gletscher . 130-180/  0 km
-OL,18,FKirchdorf .............  35- 35/ 87 km
-OL,19,GMaurach/Achensee ......   0- 60/  0 km
-OL,20,FPertisau ..............   0- 40/ 24 km
-OL,21,GPitztaler Gletscher ...  30-200/  0 km
+OL,4,CK{rnten                  Schnee/Loipen
+OL,5,GAnkogel/Mallnitz ......  60- 80/  0 km
+OL,6,FBad Kleinkirchheim ....  40- 90/  0 km
+OL,7,GBodental ..............   0-  0/  0 km
+OL,8,FDreil{ndereck .........  10- 30/  0 km
+OL,9,GEmberger Alm ..........  20- 80/  0 km
+OL,10,FFalkert ...............  30- 60/  0 km
+OL,11,GFlattnitz .............  40- 40/  0 km
+OL,12,FHebalm (K) ............  15- 20/  0 km
+OL,13,GHeiligenblut/Gro~glockn  40-130/  0 km
+OL,14,FKoralpe (K) ...........  10- 15/  0 km
+OL,15,GM|lltaler Gletscher ...   3-105/  0 km
+OL,16,CTirol                    Schnee/Loipen
+OL,17,FAchenkirch am Achensee   15- 40/  2 km
+OL,18,GAlpbachtal - Ski Juwel   40- 90/  0 km
+OL,19,FAxamer Lizum ..........  80- 90/  0 km
+OL,20,GBergbahnen Mayrhofen ..   0- 90/  0 km
+OL,21,FBergbahnen Pillersee -   35- 75/  0 km
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -59,27 +59,27 @@ PN,42303
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AWintersportD 3/4
+OL,1,Q5]G               ]AWintersportD 3/6
 OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 23.12.2026
 OL,4,CTirol (Forts.)           Schnee/Loipen
-OL,5,GScheffau/Wilder Kaiser   40-100/ 14 km
-OL,6,FSkiwelt Brixen im Thale  40-100/ 14 km
-OL,7,GSkiwelt Ellmau ........  40-100/ 14 km
-OL,8,FSkiwelt Going .........  40-100/ 14 km
-OL,9,GSkiwelt S|ll ..........  40-100/ 14 km
-OL,10,FSkiwelt Westendorf ....  40-100/ 14 km
-OL,11,GSt.Anton-St.Christoph-S  55-210/22000 k
-OL,12,FSt.Johann in Tirol - Ob  30- 60/ 87 km
-OL,13,GSteinberg/Achensee ....   5- 40/  0 km
-OL,14,FWiesing ...............   0-  0/  0 km
-OL,15,CVorarlberg               Schnee/Loipen
-OL,16,GDam}ls-Mellau-Faschina   60- 90/  0 km
-OL,17,FDiedamskopf ...........  30-120/  0 km
-OL,18,GSilvretta Montafon ....  10-105/  0 km
-OL,19,CNieder|sterreich         Schnee/Loipen
-OL,20,FAnnaberg ..............  50- 80/  0 km
-OL,21,GJauerling .............  20- 40/  0 km
+OL,5,FBergwelt Hahnenkamm ...  50- 70/  0 km
+OL,6,GBiberwier .............  45- 65/  0 km
+OL,7,FBrixen im Thale - SkiWe  40-100/  0 km
+OL,8,GEhrwald ...............  55- 95/  0 km
+OL,9,FErpfendorf/L{rchenhof .  40- 40/ 87 km
+OL,10,GFendels ...............  45- 75/  0 km
+OL,11,FFieberbrunn  -  Skicirc  30- 80/  0 km
+OL,12,GF}gen/Spieljoch .......  45- 90/  0 km
+OL,13,FGalt}r ................  50- 85/  0 km
+OL,14,GHintertuxer Gletscher .  80-140/  0 km
+OL,15,FHochzillertal-Kaltenbac   0- 80/  0 km
+OL,16,GHopfgarten - Ski  Welt   40-100/ 14 km
+OL,17,FKaltenbach ............   0- 80/  0 km
+OL,18,GKaunertaler Gletscher . 130-180/  0 km
+OL,19,FKirchdorf .............  35- 35/ 87 km
+OL,20,GMaurach/Achensee ......   0- 60/  0 km
+OL,21,FPertisau ..............   0- 40/ 24 km
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -87,20 +87,69 @@ PN,42304
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AWintersportD 4/4
+OL,1,Q5]G               ]AWintersportD 4/6
 OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 23.12.2026
-OL,4,CSteiermark               Schnee/Loipen
-OL,5,GAlmenland .............  45- 45/  0 km
-OL,6,FDachstein Gletscher ...   0-  0/  0 km
-OL,7,GDachstein Gletscher ...   0-209/  0 km
-OL,8,FHauereck- Waldheimat ..  30- 30/  0 km
-OL,9,GM|nichwald ............  40- 40/  0 km
-OL,10,FSt.Jakob/Joglland .....  20- 50/ 27 km
-OL,11,GSt.Kathrein ...........  30- 30/  0 km
-OL,12,FStrallegg .............  30- 30/  0 km
-OL,13,CS}dtirol                 Schnee/Loipen
-OL,14,GGr|den ................  50- 90/ 33 km
+OL,4,CTirol (Forts.)           Schnee/Loipen
+OL,5,FPitztaler Gletscher - R  80-130/  0 km
+OL,6,GScheffau/Wilder Kaiser   40-100/ 14 km
+OL,7,FSkiwelt Brixen im Thale  40-100/ 14 km
+OL,8,GSkiwelt Ellmau ........  40-100/ 14 km
+OL,9,FSkiwelt Going .........  40-100/ 14 km
+OL,10,GSkiwelt S|ll ..........  40-100/ 14 km
+OL,11,FSkiwelt Westendorf ....  40-100/ 14 km
+OL,12,GSt.Anton-St.Christoph-S  55-210/22000 k
+OL,13,FSt.Johann in Tirol - Ob  30- 60/ 87 km
+OL,14,GSteinberg/Achensee ....   5- 40/  0 km
+OL,15,FWiesing ...............   0-  0/  0 km
+OL,16,CVorarlberg               Schnee/Loipen
+OL,17,GBergbahnen Brandnertal   20- 80/  0 km
+OL,18,FDam}ls-Mellau-Faschina   60- 90/  0 km
+OL,19,GDiedamskopf ...........  30-120/  0 km
+OL,20,FGolm-Vandas ...........  10- 70/  0 km
+OL,21,GHeum|serlifte Ebnit ...  10- 20/  0 km
+OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
+OL,23,A]G420 <-           Lawinen AUT -> 442
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,42305
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWintersportD 5/6
+OL,2,Q5]G                 Schneeh|hen
+OL,3,KJ                     Stand: 23.12.2026
+OL,4,CVorarlberg (Forts.)      Schnee/Loipen
+OL,5,GSilvretta Montafon ....  10-105/  0 km
+OL,6,CNieder|sterreich         Schnee/Loipen
+OL,7,FAnnaberg ..............  50- 80/  0 km
+OL,8,GGutenbrunn ............   0-  0/  0 km
+OL,9,FHarmanschlag ..........  30- 30/  0 km
+OL,10,GJauerling .............  20- 40/  0 km
+OL,11,FSemmering/Hirschenkogel  45- 55/  0 km
+OL,12,CSteiermark               Schnee/Loipen
+OL,13,GAlmenland .............  45- 45/  0 km
+OL,14,FDachstein Gletscher ...   0-  0/  0 km
+OL,15,GDachstein Gletscher ...   0-209/  0 km
+OL,16,FFladnitz/Teichalm .....  45- 45/  0 km
+OL,17,GHauereck- Waldheimat ..  30- 30/  0 km
+OL,18,FM|nichwald ............  40- 40/  0 km
+OL,19,GSt.Jakob/Joglland .....  20- 50/ 27 km
+OL,20,FSt.Kathrein ...........  30- 30/  0 km
+OL,21,GStrallegg .............  30- 30/  0 km
+OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
+OL,23,A]G420 <-           Lawinen AUT -> 442
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,42306
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWintersportD 6/6
+OL,2,Q5]G                 Schneeh|hen
+OL,3,KJ                     Stand: 23.12.2026
+OL,4,CS}dtirol                 Schnee/Loipen
+OL,5,FGr|den ................   0- 90/  0 km
+OL,6,COsttirol                 Schnee/Loipen
+OL,7,GGG-Resort Kals-Matrei .  50-100/  0 km
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
