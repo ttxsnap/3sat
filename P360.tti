@@ -1,7 +1,8 @@
 DE,3sat HD
-PN,36000
+PN,36001
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]GProgramm       ]AMorgen
 OL,2,Q5]GMittwoch, 23. Dezember
 OL,3,                       EX1D107X231226Xss
@@ -29,3 +30,21 @@ OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36002
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GMittwoch, 23. Dezember
+OL,3,                       EX1D107X231226Xss
+OL,4,  08:33 - 09:00 Uhr          EXVPSX0833G
+OL,5,FFAlpenpanorama
+OL,7, "Alpenpanorama" zeigt }ber zahlreiche
+OL,8, Web- und Panoramakameras t{glich Live-
+OL,9, bilder aus ausgew{hlten Urlaubsorten.
+OL,10, schaft, Wissenschaft, Kultur und Chro-
+OL,11,FDie Sendung informiert auch }ber Tempe-
+OL,12,Fratur- und Wetterbedingungen vor Ort.
+OL,13,FReportagen und Hintergrundberichte ver-
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

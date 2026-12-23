@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 23:00h
+OL,3,                           Stand: 05:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GWien/Innere Stadt (WIE 178m) ..   8,2`C
-OL,7,GGross Enzersdorf (NOE 153m) ...   7,7`C
-OL,8,GEisenstadt/Nordost (BGL 192m) .   7,7`C
-OL,9,GGumpoldskirchen (NOE 223m) ....   7,6`C
-OL,10,GWien/Hohe Warte (WIE 208m) ....   7,5`C
-OL,11,GDonaufeld (WIE 161m) ..........   7,5`C
-OL,12,GWien/Schwechat (NOE 183m) .....   7,3`C
+OL,6,GPodersdorf (BGL 116m) .........   7,2`C
+OL,7,GEisenstadt/Nordost (BGL 192m) .   7,2`C
+OL,8,GNeusiedl/See (BGL 119m) .......   7,0`C
+OL,9,GLutzmannsburg (BGL 210m) ......   7,0`C
+OL,10,GAndau (BGL 122m) ..............   6,9`C
+OL,11,GSeibersdorf (NOE 186m) ........   6,8`C
+OL,12,GWien/Innere Stadt (WIE 178m) ..   6,7`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GSeefeld (TIR 1182m) ...........  -5,3`C
-OL,16,GSaalbach (SBG 974m) ...........  -5,2`C
-OL,17,GRauris (SBG 935m) .............  -4,8`C
-OL,18,GBad Gastein (SBG 1089m) .......  -4,6`C
-OL,19,GVirgen (TIR 1198m) ............  -4,3`C
-OL,20,GKirchdorf (TIR 637m) ..........  -4,2`C
-OL,21,GSteinach/Tirol (TIR 1025m) ....  -4,0`C
+OL,15,GSt. Michael/Lungau (SBG 1094m).  -6,3`C
+OL,16,GSillian (TIR 1081m) ...........  -6,2`C
+OL,17,GBad Gastein (SBG 1089m) .......  -4,3`C
+OL,18,GD|llach (KAE 1011m) ...........  -4,1`C
+OL,19,GDellach (KAE 625m) ............  -4,1`C
+OL,20,GBad Bleiberg (KAE 922m) .......  -3,9`C
+OL,21,GRauris (SBG 935m) .............  -3,9`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
