@@ -21,7 +21,7 @@ OL,16,FAnzere           F1  F  0  Fzu    Fk.A
 OL,17,GBellwald-Famili- G1  G  0  Gzu    Gk.A
 OL,18,Genpark Goms
 OL,19,FBlatten Belalp   F1  F  0  Fzu    Fk.A
-OL,22,KJ                        22.12.26 19:33
+OL,22,KJ                        23.12.26 11:03
 OL,23,A]G420 <-             Loipen CH -> 434
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43302
@@ -43,9 +43,9 @@ OL,12,FOvronnaz         F1  F  0  Fzu    Fk.A
 OL,13,GSaas Almagell    G0  G  0  Gzu    Gk.A
 OL,14,FSaas Grund       F1  F  0  Fzu    Fk.A
 OL,15,GSaas-Fee         G0  G  0  Gzu    Gk.A
-OL,16,FThyon-4 Vallees  F11 F  0  Foffen Fk.A
-OL,17,GVerbier          G2  G  0  Gzu    Gk.A
+OL,16,FThyon-4 Vallees  F11 F  1  Foffen Fk.A
+OL,17,GVerbier          G2  G  1  Gzu    Gk.A
 OL,18,FVercorin         F1  F  0  Fzu    Fk.A
-OL,22,KJ                        22.12.26 19:33
+OL,22,KJ                        23.12.26 11:03
 OL,23,A]G420 <-             Loipen CH -> 434
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

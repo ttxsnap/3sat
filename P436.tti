@@ -17,13 +17,13 @@ OL,12,FAnzere            F  0/3   F   k.InfoF
 OL,13,GBlatten Belalp   G  k.Info   G  0/1  G
 OL,14,FChampex-Lac       A  3/12    A  3/12 F
 OL,15,GCrans-Montana     A  4/18    A  4/18 G
-OL,16,FGrimentz-Zinal/   C  7/13    C  7/13 F
+OL,16,FGrimentz-Zinal/   C 13/13    C 13/13 F
 OL,17,FAnniviers
 OL,18,GLa Fouly          B  9/10    B  9/10 G
 OL,19,FLauchernalp/      F  0/9     F  0/9  F*
 OL,20,FLoetschental
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        22.12.26 19:33
+OL,22,KJ                        23.12.26 11:03
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43602
@@ -50,7 +50,7 @@ OL,18,CGenferseegebiet
 OL,19,GGlacier 3000      B  7/7     B  7/7  G
 OL,20,FGstaad            B 51/110   B 51/112F
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        22.12.26 19:33
+OL,22,KJ                        23.12.26 11:03
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43603
@@ -77,7 +77,7 @@ OL,18,GLes Genevez       A  0/19    A  0/19 G
 OL,19,FMont-Soleil       A  0/32    A  0/32 F
 OL,20,F/Mont-Crosin
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        22.12.26 19:33
+OL,22,KJ                        23.12.26 11:03
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43604
@@ -96,9 +96,9 @@ OL,9,FVallee de La      A  0/103   A  0/103F
 OL,10,FBrevine
 OL,11,GVallee de la      A  0/66    A  0/66 G
 OL,12,GSagne
-OL,13,FVue des Alpes-    C 21/48    C 21/48 F
+OL,13,FVue des Alpes-    C 25/48    C 25/48 F
 OL,14,FTete de Ran
 OL,21,BgutCgut-fahrbarAgeschl.G* Beleuchtung
-OL,22,KJ                        22.12.26 19:33
+OL,22,KJ                        23.12.26 11:03
 OL,23,A]G420 <-                       -> 437
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

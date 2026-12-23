@@ -1,50 +1,42 @@
 DE,3sat HD
 PN,36001
-SC,0000
+SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GMittwoch, 23. Dezember
-OL,3,                       EX1D107X231226Xss
-OL,4,  08:30 - 08:33 Uhr          EXVPSX0830G
-OL,5,FFZIBCUT
-OL,6,
-OL,7, Die "Fr}h-ZIB" informiert von Montag
-OL,8, bis Freitag }ber das aktuelle Geschehen
-OL,9, aus Innen- und Au~enpolitik, Wirt-
-OL,10, schaft, Wissenschaft, Kultur und Chro-
-OL,11, nik.
-OL,12,
-OL,13,FReportagen und Hintergrundberichte ver-
-OL,14,Ftiefen das Verst{ndnis der aktuellen
-OL,15,FEreignisse.
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GDonnerstag, 24. Dezember
+OL,3,                       EX1D107X241226Xss
+OL,4,  09:20 - 10:00 Uhr          EXVPSX0920G
+OL,5,FFS}~e alte Zeit - Wiener Konfekt und
+OL,6,FFKonfiserieCUT
+OL,8, Manner, Heller, Aida, Demel, Pischinger
+OL,9, - viele der Namen, die man heute noch
+OL,10, mit s}~em Vergn}gen assoziiert, haben
+OL,11, ihre Anf{nge in der ausgehenden Donau-
+OL,12, monarchie.
+OL,14,FAuch wenn die letzten sieben Jahrzehnte
+OL,15,Fein Asket auf dem Habsburger Thron sa~,
+OL,16,Ff}r den der Schratt-Gugelhupf schon das
+OL,17,Fh|chste aller Gef}hle war, geh|rte die
+OL,18,Fzuckerhaltige Nachspeise schon dank der
+OL,19,Fb|hmischen Wurzeln der Wiener K}che zum
+OL,20,FHofstaat dazu.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@mdHQOhqd@AOh
 PN,36002
-SC,0000
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GMittwoch, 23. Dezember
-OL,3,                       EX1D107X231226Xss
-OL,4,  08:33 - 09:00 Uhr          EXVPSX0833G
-OL,5,FFAlpenpanorama
-OL,7, "Alpenpanorama" zeigt }ber zahlreiche
-OL,8, Web- und Panoramakameras t{glich Live-
-OL,9, bilder aus ausgew{hlten Urlaubsorten.
-OL,10, schaft, Wissenschaft, Kultur und Chro-
-OL,11,FDie Sendung informiert auch }ber Tempe-
-OL,12,Fratur- und Wetterbedingungen vor Ort.
-OL,13,FReportagen und Hintergrundberichte ver-
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GDonnerstag, 24. Dezember
+OL,3,                       EX1D107X241226Xss
+OL,4,  09:20 - 10:00 Uhr          EXVPSX0920G
+OL,5,FFS}~e alte Zeit - Wiener Konfekt und
+OL,6,FFKonfiserieCUT
+OL,8,FRegie: Stefan Gavac
+OL,9,FBuch/Autor: Carola Augustin, Andreas
+OL,10,FAugustin
 OL,23,A]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@mdHQOh

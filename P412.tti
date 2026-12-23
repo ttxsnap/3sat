@@ -5,25 +5,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 1/2
 OL,2,Q5]G                  Extremwerte CH
-OL,3,F                  19:00 (neu ca. 08:30)
+OL,3,F                  07:00 (neu ca. 20:30)
 OL,4,CDie vergangenen 24 Stunden
 OL,5,C             TempMax   TempMin Niedersl
-OL,6,GAltdorf..........  6 .....  -2 ...   0
-OL,7,FBasel............  7 .....   0 ...   0
+OL,6,GAltdorf..........  6 .....  -1 ...   0
+OL,7,FBasel............  7 .....   0 ...   1
 OL,8,GBern.............  5 .....   1 ...   0
 OL,9,FChur.............  6 .....   2 ...   0
 OL,10,GDisentis.........  3 .....  -3 ...   0
-OL,11,FGenf.............  6 .....   1 ...   2
-OL,12,GJungfraujoch.....-10 ..... -15 ...   -
-OL,13,FLa-Chx-de-Fds....  2 .....  -0 ...   0
+OL,11,FGenf.............  6 .....   3 ...   2
+OL,12,GJungfraujoch.....-10 ..... -14 ...   -
+OL,13,FLa-Chx-de-Fds....  2 .....   1 ...   0
 OL,14,GLoc.-Magadino....  6 .....   2 ...   0
-OL,15,FLuzern...........  6 .....  -1 ...   0
-OL,16,GNeuenburg........  6 .....   4 ...   0
-OL,17,FS{ntis........... -6 .....  -9 ...   2
-OL,18,GSamedan.......... -2 ..... -16 ...   0
-OL,19,FSitten...........  8 .....   0 ...   0
+OL,15,FLuzern...........  5 .....  -1 ...   0
+OL,16,GNeuenburg........  6 .....   4 ...   1
+OL,17,FS{ntis........... -6 .....  -8 ...   0
+OL,18,GSamedan.......... -5 ..... -16 ...   0
+OL,19,FSitten...........  8 .....  -0 ...   0
 OL,20,GSt. Gallen.......  4 .....  -1 ...   0
-OL,21,FZ}rich...........  5 .....  -1 ...   0
+OL,21,FZ}rich...........  4 .....  -1 ...   0
 OL,23,A]G401 <-          Extremwerte AUT >>>
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,41202
@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 05:00h
+OL,3,                           Stand: 11:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GPodersdorf (BGL 116m) .........   7,2`C
-OL,7,GEisenstadt/Nordost (BGL 192m) .   7,2`C
-OL,8,GNeusiedl/See (BGL 119m) .......   7,0`C
-OL,9,GLutzmannsburg (BGL 210m) ......   7,0`C
-OL,10,GAndau (BGL 122m) ..............   6,9`C
-OL,11,GSeibersdorf (NOE 186m) ........   6,8`C
-OL,12,GWien/Innere Stadt (WIE 178m) ..   6,7`C
+OL,6,GBerndorf (NOE 339m) ...........   9,3`C
+OL,7,GWiener Neustadt/Fl. (NOE 288m).   8,8`C
+OL,8,GNeusiedl/See (BGL 119m) .......   8,5`C
+OL,9,GMattersburg (BGL 287m) ........   8,5`C
+OL,10,GAndau (BGL 122m) ..............   8,5`C
+OL,11,GEisenstadt/Nordost (BGL 192m) .   8,4`C
+OL,12,GLutzmannsburg (BGL 210m) ......   8,3`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GSt. Michael/Lungau (SBG 1094m).  -6,3`C
-OL,16,GSillian (TIR 1081m) ...........  -6,2`C
-OL,17,GBad Gastein (SBG 1089m) .......  -4,3`C
-OL,18,GD|llach (KAE 1011m) ...........  -4,1`C
-OL,19,GDellach (KAE 625m) ............  -4,1`C
-OL,20,GBad Bleiberg (KAE 922m) .......  -3,9`C
-OL,21,GRauris (SBG 935m) .............  -3,9`C
+OL,15,GSillian (TIR 1081m) ...........  -5,1`C
+OL,16,GSt. Michael/Lungau (SBG 1094m).  -4,8`C
+OL,17,GDellach (KAE 625m) ............  -3,8`C
+OL,18,GBad Bleiberg (KAE 922m) .......  -3,6`C
+OL,19,GMariapfarr (SBG 1153m) ........  -3,2`C
+OL,20,GGm}nd in K{rnten (KAE 735m) ...  -3,0`C
+OL,21,GD|llach (KAE 1011m) ...........  -2,6`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

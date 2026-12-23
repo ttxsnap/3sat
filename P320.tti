@@ -1,36 +1,31 @@
 DE,3sat HD
-PN,32001
-SC,0001
+PN,32000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 1/2
-OL,2,Q5]GDienstag, 22. Dezember
-OL,3,                       EX1D107X221226Xss
-OL,4,  09:28 - 10:14 Uhr          EEVPSE0930G
-OL,5,FFDer Strudel - Ein Hauch von Teig
-OL,7, In ihrer filmischen Reise f}hrt Anita
-OL,8, Lackenberger durch die Kulturgeschichte
-OL,9, des Strudelteigs - vom heutigen Mittel-
-OL,10, europa bis zu den Wurzeln des Strudels
-OL,11, im Orient.
-OL,13,FEs ist eine gro~e Kunst, einen Strudel-
-OL,14,Fteig so hauchd}nn auszuziehen, dass man
-OL,15,Fdarunter eine Zeitung lesen kann. Die
-OL,16,FF}llungen k|nnen s}~ oder pikant sein
-OL,17,Fund etwa aus [pfeln, N}ssen, Mohn, Top-
-OL,18,Ffen oder aus K{se, Spinat, Kraut, Zwie-
-OL,19,Fbeln und Speck bestehen.
+OL,1,Q5]GProgramm       ]AHeute
+OL,2,Q5]GMittwoch, 23. Dezember
+OL,3,                       EX1D107X231226Xss
+OL,4,  10:46 - 11:32 Uhr          EEVPSE1045G
+OL,5,FFHandwerkskunst - Wie man ein
+OL,6,FFSchaukelpferd bautCUT
+OL,7,
+OL,8, Schaukelpferde geh|ren seit Jahrhunder-
+OL,9, ten zu den Lieblingsspielzeugen der
+OL,10, Kleinen. F}r Schreiner Peter Haist aus
+OL,11, Engstingen auf der Schw{bischen Alb
+OL,12, sind sie auch f}r gr|~ere Kinder.
+OL,13,
+OL,14,FEr baut besonders gro~e Unikate, auf
+OL,15,Fdenen auch diese noch ihren Spa~ haben.
+OL,16,FBei der Auswahl des Holzes folgt er
+OL,17,Fseiner eigenen Philosophie. Kirschbaum
+OL,18,Fist der Rohstoff, aus dem seine Schau-
+OL,19,Fkelpferde in vielen Arbeitsschritten
+OL,20,Fentstehen.
+OL,21,
+OL,22,
 OL,23,Q]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 2/2
-OL,2,Q5]GDienstag, 22. Dezember
-OL,3,                       EX1D107X221226Xss
-OL,4,  09:28 - 10:14 Uhr          EEVPSE0930G
-OL,5,FFDer Strudel - Ein Hauch von Teig
-OL,7,FRegie: Anita Lackenberger
-OL,23,Q]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

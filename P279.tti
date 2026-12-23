@@ -3,104 +3,69 @@ PN,27901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 1/5
+OL,1,Q5]G               ]ASport AUT  D 1/3
 OL,2,Q5]G                        Eishockey
-OL,4,FBlack Wings r}cken Bozen n{her
-OL,6, Die Black Wings Linz r}ckten mit einem
-OL,7, 4:3 nach Penaltyschie~en gegen Inns-
-OL,8, bruck Tabellenf}hrer Bozen, das 2:5 ge-
-OL,9, gen Ljubljana verlor, bis auf 2 Punkte
-OL,10, nahe. Die Tiroler f}hrten schon 3:1,
-OL,11, ehe die Ober|sterreicher ausglichen und
-OL,12, die Verl{ngerung erzwangen. Im Penalty-
-OL,13, schie~en traf St-Amant als einziger.
-OL,15, Der KAC schlitterte in eine 1:5-Heim-
-OL,16, pleite gegen Vorarlberg, das zuvor aus-
-OL,17, w{rts noch nie punktete. Die K{rntner
-OL,18, gaben 51 Torsch}sse ab, die Pioneers
-OL,19, 15. Der VSV feierte nach 0:3-R}ckstand
-OL,20, mit einem 6:5 bei Budapest den 1.Aus-
-OL,21, w{rtssieg nach 10 erfolglosen Versu-
-OL,22, chen. Siege gab es f}r Caps und Graz.
+OL,4,FGruppe A
+OL,5, Langnau     - Mannheim     Sa,15.10h
+OL,6, Ilves       - Lang./Mann.  So,15.10h
+OL,7, Lang./Mann. - Ilves        Mo,15.10h
+OL,8,FGruppe B
+OL,9, Fr|lunda    - US College   Sa,20.15h
+OL,10, Davos       - Fr|l./US C.  So,20.15h
+OL,11, Fr|l./US C. - Davos        Mo,20.15h
+OL,13,FViertelfinale
+OL,14, 2A          - 3B           Di,15.10h
+OL,15, 2B          - 3A           Di,20.15h
+OL,17,FHalbfinale
+OL,18, 1B          - 2A/3B        Mi,15.10h
+OL,19, 1A          - 2B/3A        Mi,20.15h
+OL,21,FFinale
+OL,22, Halbfinal-Sieger           Do,12.10h
 OL,23,A]G200 <-          Gewinnzahlen -> 280
 PN,27902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 2/5
+OL,1,Q5]G               ]ASport AUT  D 2/3
 OL,2,Q5]G                        Eishockey
-OL,4,CSonntag
-OL,5,FMilanoI   - GrazI       1:2 n.V.
-OL,6, 2.700;                 G1:0 0:0 0:1 0:1
-OL,7, Madaschi 10.; Swaney 50., Currie 62.;
-OL,8, Strafminuten: 4 bzw. 6
-OL,10,FLinzI     - Innsbruck   4:3 n.P.
-OL,11, 3.850;             G1:1 0:2 2:0 0:0 1:0
-OL,12, Tschofen 3.,44., Erne 45., St-Amant
-OL,13, (entscheidender Penalty);
-OL,14, Messner 16./PP, Foo 25./SH, Mayer 34.;
-OL,15, Strafminuten: 8 bzw. 14
-OL,17,FKACI      - Vorarlberg  1:5G0:2 0:1 1:2
-OL,18, 3.450; Fraser 43.; Murray 14./PP, Van
-OL,19, Nes 20.,36.,60./SH/EN, Summer 45.;
-OL,20, Strafminuten: 8 bzw. 6
-OL,22,FBozenI    - LjubljanaI  2:5G0:1 1:3 1:1
+OL,4,CDienstag
+OL,6,FVSV        - Fehervar   1:3G1:1 0:2 0:0
+OL,7, 2.850; Teasdale 1.; Cheek 20.,34./PP,
+OL,8, Gerlach 36.;
+OL,9, Strafminuten: 10 bzw. 8
+OL,11,FLjubljana  - Capitals   6:2G1:0 2:2 3:0
+OL,12, 2.130; Urbas 19./PP,31.,Boychuk 27./PP,
+OL,13, Meyer 45., Douglas 53., Jeglic 57.;
+OL,14, Lilja 21., Gregoire 37.;
+OL,15, Strafminuten: 12 bzw. 8
+OL,17,FVorarlberg - Bozen      4:3 n.P.
+OL,18, 1.200;              0:1 2:2 1:0 0:0 2:0
+OL,19, Serdachny 28., van Nes 37., Bergmanis
+OL,20, 55., entscheidender Penalty: Serdachny;
+OL,21, Frigo 8.,26., Gazley 25./PP;
+OL,22, Strafminuten: 4 bzw. 4
 OL,23,A]G200 <-          Gewinnzahlen -> 280
 PN,27903
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 3/5
-OL,2,Q5]G                        Eishockey
-OL,4,CSonntag
-OL,5,FBudapestI - VSVI        5:6G3:0 1:3 1:3
-OL,6, 1.700; Dobos 5./PP, Tammela 8.,
-OL,7, Heljanko 9., Savoie 27., Kestila 60.;
-OL,8, Cramarossa 21., Wieltschnig 26.,
-OL,9, Hancock 30./PP,55./PP, Rauchenwald 41.,
-OL,10, Rebernig 42.; Strafminuten: 6 bzw. 6
-OL,12,FViennaI   - Salzburg    4:3G2:1 0:1 2:1
-OL,13, 7.000; Bourque 7., Bailen 11./PP,
-OL,14, Gersich 52., Gregoire 56./PP;
-OL,15, Rattie 18., M.Raffl 35., Falk 60./PP;
-OL,16, Strafminuten: 13 bzw. 15
-OL,18,FFehervarI - Pustertal   1:5G1:1 0:4 0:0
-OL,23,A]G200 <-          Gewinnzahlen -> 280
-PN,27904
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 4/5
-OL,2,Q5]G                        Eishockey
-OL,4,CDienstag
-OL,5, Graz       - Pustertal   18.30h
-OL,6, Linz       - Milano      19.15h
-OL,7, VSV        - Fehervar    19.15h
-OL,8, Innsbruck  - Ferencvaros 19.15h *
-OL,9, Ljubljana  - Capitals    19.15h
-OL,10, Vorarlberg - S}dtirol    19.30h
-OL,23,A]G200 <-          Gewinnzahlen -> 280
-PN,27905
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 5/5
+OL,1,Q5]G               ]ASport AUT  D 3/3
 OL,2,Q5]G                       GEishockey
 OL,4,FGrunddurchgang
-OL,5,  1.Bozen S}dtirol Alp.  31 19 3 3 6  66
-OL,6,  2.Steinbach BW Linz    32 17 6 1 8  64
-OL,7,  3.Olimpija Ljubljana   33 19 3 0 11 63
-OL,8,  4.Falkensteiner Pust.  31 18 3 2 8  62
-OL,9,G 5.Moser Medical 99ers  31 15 6 5 5  62
+OL,5,  1.Bozen S}dtirol Alp.  32 19 3 4 6  67
+OL,6,  2.Olimpija Ljubljana   34 20 3 0 11 66
+OL,7,  3.Steinbach BW Linz    33 17 7 1 8  66
+OL,8,  4.Falkensteiner Pust.  32 19 3 2 8  65
+OL,9,G 5.Moser Medical 99ers  32 15 6 5 6  62
 OL,10,  6.EC KAC               33 18 2 3 10 61
 OL,11,F 7.Red Bull Salzburg    32 14 2 3 13 49
-OL,12,F 8.Ferencvaros Budapest 30 13 3 2 12 47
-OL,13,F 9.iDM W{rmepumpen VSV  30 10 3 4 13 40
-OL,14,F10.Vienna Capitals      30 10 3 2 15 38
-OL,15, 11.HC Milano            31  9 1 8 13 37
-OL,16, 12.Hydro Fehervar AV    31  7 3 3 18 30
-OL,17, 13.TIWAG Innsbruck Haie 31  5 3 4 19 25
-OL,18, 14.Pioneers Vorarlberg  32  3 1 2 26 13
+OL,12,F 8.Ferencvaros Budapest 31 13 3 2 13 47
+OL,13,F 9.iDM W{rmepumpen VSV  31 10 3 4 14 40
+OL,14,F10.Vienna Capitals      31 10 3 2 16 38
+OL,15, 11.HC Milano            32  9 1 9 13 38
+OL,16, 12.Hydro Fehervar AV    32  8 3 3 18 33
+OL,17, 13.TIWAG Innsbruck Haie 32  6 3 4 19 28
+OL,18, 14.Pioneers Vorarlberg  33  3 2 2 26 15
 OL,20,F1-6:G im Viertelfinale (best of 7)
 OL,22,F7-10:Gim Pre-Play-off (best of 3)
 OL,23,A]G200 <-          Gewinnzahlen -> 280

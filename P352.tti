@@ -3,28 +3,28 @@ PN,35200
 SC,0000
 PS,8240
 OL,1,Q5]GProgramm       ]AMorgen in 3sat
-OL,2,Q5]GMittwoch, 23. Dezember
+OL,2,Q5]GDonnerstag, 24. Dezember
 OL,3,
-OL,4, 15:55  R}bezahls SchatzCUT AD 5.1  G372
-OL,5,F17:30  Dornr|schenCUT 4:3F.........F373
-OL,6, 19:00  heuteCUTG...................G374
-OL,7,F19:18  3sat-Wetter ................F375
-OL,8, 19:20  Kaminer Inside: K|lner Dom  G376
-OL,9,F20:00  TagesschauCUT
-OL,10, 20:15  Familie Bundschuh im
-OL,11,        Weihnachtschaos ............G377
-OL,12,        Kom|die D/2020CUT AD
-OL,13,F21:45  Ein Schloss in den Rocky
-OL,14,       FMountains ..................F378
-OL,15, 22:00  ZIB 2CUT
-OL,16,F22:25  Ein (un)m|glicher H{rtefall F379
-OL,17,       FUSA/2003CUT 5.1
-OL,18, 00:00  10 vor 10
-OL,19,F00:25  ST\CKLCUTF..................F380
-OL,20, 01:25  Wie Weihnachten schmeckt - S}~es
-OL,21,        Brauchtum inCUTG............G381
+OL,4, 17:30  Zwei Weihnachtshunde .......G366
+OL,5,        AUT/D/2005CUT
+OL,6,F19:00  heuteCUTF...................F367
+OL,7, 19:14  3sat-Wetter ................G368
+OL,8,F19:15  Sch|nbrunner
+OL,9,       FWeihnachtsgeschichten ......F369
+OL,10, 20:00  TagesschauCUT
+OL,11,F20:15  Das ewige Lied .............F370
+OL,12,       FAUT/D/1997CUT AD
+OL,13, 22:15  Weihnachten ohne mich, mein
+OL,14,        Schatz! ....................G371
+OL,15,        D/2011CUT AD 5.1
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
 OL,22,
-OL,23,A]G300 <-          ab 01:50 Uhr -> 353
+OL,23,A]G300 <-          ab 23:40 Uhr -> 353
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

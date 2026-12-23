@@ -5,20 +5,16 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis MittwochabendG
 OL,6,CTessin und EngadinG
-OL,7,GMehrheitlich klare Nacht mit
-OL,8,GTiefstwerten im Tessin zwischen -1 und
-OL,9,G2 Grad, in Samedan -16 Grad.
-OL,10,GAm Mittwoch scheint im Tessin zeitweise
-OL,11,Gdie Sonne, ab und zu ziehen
-OL,12,GWolkenfelder vorbei. Um 9 Grad. In
-OL,13,GS}db}nden ist es wechselnd bew|lkt. Vor
-OL,14,Gallem am Vormittag gibt es l{ngere
-OL,15,Gsonnige Abschnitte. H|chstwerte um 0
-OL,16,GGrad.
-OL,22,FLuzian Schmassmann, SRF MeteoG
+OL,7,GHeute scheint im Tessin zeitweise die
+OL,8,GSonne, ab und zu ziehen Wolkenfelder
+OL,9,Gvorbei. Um 9 Grad.
+OL,10,GIn S}db}nden ist es wechselnd bew|lkt.
+OL,11,GSonnige Abschnitte sind m|glich.
+OL,12,GH|chstwerte um 0 Grad.
+OL,22,FGaudenz Flury, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -27,7 +23,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Weihnachten, 25. Dezembe
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAn Heiligabend und an Weihnachten ist
@@ -45,7 +41,7 @@ OL,18,Gbis st}rmischer Nordwind. An
 OL,19,GWeihnachten auch in den T{lern, wie
 OL,20,Gbeispielsweise im Puschlav, teils
 OL,21,Gst}rmische B|en.
-OL,22,FLuzian Schmassmann, SRF MeteoG
+OL,22,FGaudenz Flury, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703

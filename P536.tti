@@ -3,68 +3,7 @@ PN,53601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/6
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FDienstag, 22.12.
-OL,6,FEisenstadt / Schloss Esterhazy
-OL,7,CBach, Mozart, Mendelssohn, Beethoven
-OL,8, Violine: Julian Rachlin u.a.    F11.00h
-OL,9,CProkofjew, Tschaikowsky, Brahms
-OL,10, Violine: Julian Rachlin u.a.    F15.00h
-OL,11,CSibelius, Berg, Schostakowitsch
-OL,12, Violine: Julian Rachlin u.a.    F19.30h
-OL,14,FAmstetten / Stadtbrauhof, Feinspitz
-OL,15, Mostviertler BlechMusikanten    F18.00h
-OL,17,FWolkersdorf / bab}G
-OL,18, Pia Baresch & Bernhard Krinner  F20.30h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/6
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FDienstag, 22.12.
-OL,6,FGraz / Congress (Stefaniensaal)
-OL,7,CBach: Weihnachtsoratorium (1-3)
-OL,8, Recreation - Das Orchester
-OL,9, Camerata Styria
-OL,10, Mezzosopran: Maria Hegele
-OL,11, Tenor: Aco Visvevic
-OL,12, Bariton: Damien Gastl
-OL,13, Dirigent: Michael Hofstetter    F18.00h
-OL,15,FSalzburg / Jazzit
-OL,16,CJam Session
-OL,17, Upper Register                  F20.30h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53603
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/6
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FDienstag, 22.12.
-OL,6,FKlagenfurt / Konzerthaus
-OL,7,CEd Sheeran / Coldplay
-OL,8, NSQ Streichquartett             F18.00h
-OL,9,CQueen / ABBAD
-OL,10, NSQ Streichquartett             F20.30h
-OL,12,FKrumpendorf / GemeindesaalG
-OL,13, BraMoS                          F20.00h
-OL,15,FInnsbruck / Treibhaus
-OL,16, Saxofour                        F20.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53604
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/6
+OL,1,Q5]G               ]AKultur     D 1/4
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FMittwoch, 23.12.
@@ -78,11 +17,11 @@ OL,14, Kalliota / Grazer Grant / Nothammer
 OL,15,G/GLie To Confess / Mirelia Luz  F17.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53605
-SC,0005
+PN,53602
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/6
+OL,1,Q5]G               ]AKultur     D 2/4
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FMittwoch, 23.12.
@@ -99,11 +38,11 @@ OL,17,FKrumpendorf / Gemeindesaal
 OL,18, Nosso Quarteto                  F20.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53606
-SC,0006
+PN,53603
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/6
+OL,1,Q5]G               ]AKultur     D 3/4
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FMittwoch, 23.12.
@@ -117,5 +56,20 @@ OL,14, Gordy & Friends                 F19.30h
 OL,16,FG|tzis / Kulturb}hne Ambach
 OL,17, Bigbandclub Dornbirn
 OL,18, & Viola PfefferkornG            F20.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53604
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 4/4
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FDonnerstag, 24.12.
+OL,6,FLinz / Kapu
+OL,7, IchthyoVenator                  F23.00h
+OL,9,FOberndorf / Stille Nacht Kapelle
+OL,10,CStille Nacht Gedenkfeier
+OL,11, Liedertafel & Bl{sergruppen     F17.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
