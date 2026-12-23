@@ -1,33 +1,5 @@
 DE,3sat HD
 PN,40201
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AWetter
-OL,2,Q5]G                 D aktuell
-OL,3,KJ
-OL,4,FDeutschland heute
-OL,6, AmFMittwochGist der Himmel oft wolken-
-OL,7, verhangen, anfangs gibt es im Osten
-OL,8, auch Nebel. Die Sonne findet nur hier
-OL,9, und da L}cken. Gebietsweise regnet oder
-OL,10, nieselt es. In den s}dlichen und |stli-
-OL,11, chen H|henlagen ist oberhalb von 700
-OL,12, bis 1000 Metern etwas Schnee m|glich.
-OL,13, Die H|chstwerte reichen von 2 Grad im
-OL,14, Bayerischen Wald bis 9 Grad am Rhein.
-OL,15, Der Wind kommt am Mittwoch aus s}dwest-
-OL,16, licher Richtung. Er lebt auf. Vor allem
-OL,17, vom Nordwesten bis in die Mitte wird er
-OL,18, heute schon ab und zu frisch mit star-
-OL,19, ken B|en. In der Nacht gibt es dann |f-
-OL,20, ter starke, besonders an den K}sten und
-OL,21, im Bergland auch st}rmische B|en. Auf
-OL,22,KJ
-OL,23,A]G401 <-            Aussichten -> 403
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40202
 SC,0001
 PS,8240
 CT,8,T
@@ -54,7 +26,7 @@ OL,21, im Bergland auch st}rmische B|en. Auf
 OL,22,KJ
 OL,23,A]G401 <-            Aussichten -> 403
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40203
+PN,40202
 SC,0002
 PS,8240
 CT,8,T

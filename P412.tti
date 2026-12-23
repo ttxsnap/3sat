@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GBerndorf (NOE 339m) ...........   9,3`C
-OL,7,GWiener Neustadt/Fl. (NOE 288m).   8,8`C
-OL,8,GNeusiedl/See (BGL 119m) .......   8,5`C
-OL,9,GMattersburg (BGL 287m) ........   8,5`C
-OL,10,GAndau (BGL 122m) ..............   8,5`C
-OL,11,GEisenstadt/Nordost (BGL 192m) .   8,4`C
-OL,12,GLutzmannsburg (BGL 210m) ......   8,3`C
+OL,6,GWagna-Leibnitz (STM 267m) .....   8,3`C
+OL,7,GHartberg (STM 337m) ...........   7,9`C
+OL,8,GEisenstadt/Nordost (BGL 192m) .   7,8`C
+OL,9,GPottschach (NOE 415m) .........   7,7`C
+OL,10,GReichenau/Rax (NOE 485m) ......   7,6`C
+OL,11,GGleisdorf (STM 379m) ..........   7,5`C
+OL,12,GWien/Innere Stadt (WIE 178m) ..   7,4`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GSillian (TIR 1081m) ...........  -5,1`C
-OL,16,GSt. Michael/Lungau (SBG 1094m).  -4,8`C
-OL,17,GDellach (KAE 625m) ............  -3,8`C
-OL,18,GBad Bleiberg (KAE 922m) .......  -3,6`C
-OL,19,GMariapfarr (SBG 1153m) ........  -3,2`C
-OL,20,GGm}nd in K{rnten (KAE 735m) ...  -3,0`C
-OL,21,GD|llach (KAE 1011m) ...........  -2,6`C
+OL,15,GBad Bleiberg (KAE 922m) .......  -3,3`C
+OL,16,GSillian (TIR 1081m) ...........  -2,2`C
+OL,17,GDellach (KAE 625m) ............  -1,4`C
+OL,18,GArriach (KAE 870m) ............  -0,9`C
+OL,19,GLoibl/Tunnel (KAE 1096m) ......  -0,8`C
+OL,20,GWei~ensee (KAE 954m) ..........  -0,8`C
+OL,21,GFresach (KAE 681m) ............  -0,7`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

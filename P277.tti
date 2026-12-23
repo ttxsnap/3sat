@@ -6,19 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 1/5
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL/SL
-OL,5,CNL (22.12.)
-OL,6,FAjoie   -Lakers  BnPFI5:4 (0:1 4:3 0:0)
-OL,7,GDavos   -Biel       GI4:2 (0:0 1:2 3:0)
-OL,8,FKloten  -ZSC L.     FI1:4 (1:0 0:2 0:2)
-OL,9,GLugano  -Ambri   BnPGI3:4 (2:0 0:2 1:1)
-OL,10,FZug     -Bern       FI5:1 (3:0 1:0 1:1)
+OL,5,CNL (23.12.)
+OL,6,FAmbri   -Davos       FMI 19.45 Uhr
+OL,7,GBern    -Freiburg    GMI 19.45 Uhr
+OL,8,FGenf    -Kloten      FMI 19.45 Uhr
+OL,9,GLakers  -Zug         GMI 19.45 Uhr
+OL,10,FLausanne-Ajoie       FMI 19.45 Uhr
+OL,11,GSCL T.  -Lugano      GMI 19.45 Uhr
+OL,12,FZSC L.  -Biel        FMI 19.45 Uhr
 OL,15,CSL (22.-23.12.)
 OL,16,FChx-Fds -Sierre     FI0:3 (0:1 0:2 0:0)
 OL,17,GOlten   -Arosa      GI6:5 (1:3 0:2 5:0)
 OL,18,FChur    -GCK L.     FI3:2 (1:0 2:1 0:1)
 OL,19,GBasel   -Bellinz.    GMI 19.45 Uhr
 OL,20,FThurgau -Visp        FMI 19.45 Uhr
-OL,22,CStand: 23.12.26 10:49
+OL,22,CStand: 23.12.26 13:00
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27702
 SC,0002
@@ -83,19 +85,19 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 5/5
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL/SL
-OL,5,CNL (23.12.)
-OL,6,FAmbri   -Davos       FMI 19.45 Uhr
-OL,7,GBern    -Freiburg    GMI 19.45 Uhr
-OL,8,FGenf    -Kloten      FMI 19.45 Uhr
-OL,9,GLakers  -Zug         GMI 19.45 Uhr
-OL,10,FLausanne-Ajoie       FMI 19.45 Uhr
-OL,11,GSCL T.  -Lugano      GMI 19.45 Uhr
-OL,12,FZSC L.  -Biel        FMI 19.45 Uhr
+OL,5,CNL (02.01.)
+OL,6,FGenf    -Bern        FSA 14.00 Uhr
+OL,7,GAjoie   -Davos       GSA 19.45 Uhr
+OL,8,FAmbri   -Lausanne    FSA 19.45 Uhr
+OL,9,GBiel    -SCL T.      GSA 19.45 Uhr
+OL,10,FKloten  -Freiburg    FSA 19.45 Uhr
+OL,11,GLakers  -Lugano      GSA 19.45 Uhr
+OL,12,FZSC L.  -Zug         FSA 19.45 Uhr
 OL,15,CSL (27.12.)
 OL,16,FSierre  -Visp        FSO 16.00 Uhr
 OL,17,GThurgau -Basel       GSO 16.00 Uhr
 OL,18,FArosa   -Bellinz.    FSO 17.00 Uhr
 OL,19,GChx-Fds -GCK L.      GSO 17.00 Uhr
 OL,20,FOlten   -Chur        FSO 17.30 Uhr
-OL,22,CStand: 21.12.26 14:26
+OL,22,CStand: 23.12.26 12:59
 OL,23,A]G200 <-           Eishockey D -> 278

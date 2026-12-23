@@ -6,21 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachmittagGim S}den und im
-OL,6,Gwindigen Osten recht sonnig.
-OL,7,GBest{ndiger Nebel aber in Unter-
-OL,8,Gk{rnten. Von Vorarlberg bis ins
-OL,9,Gwestliche Nieder|sterreich Wolken,
-OL,10,Getwas Regen, ab etwa 700m Schneefall.
-OL,11,G0 bis 6, im O und SO bis 10 Grad.
-OL,13,FMorgen, Heiliger Abend,Gteils starker
-OL,14,GRegen oder Schneefall. Die Schnee-
-OL,15,Gfallgrenze steigt von Tallagen auf
-OL,16,G800 bis 1300m. Weitgehend trocken und
-OL,17,Getwas Sonne im S}dosten. Kr{ftiger
-OL,18,Gbis st}rmischer W-Wind. HW: 2 bis 9
-OL,19,GGrad, am mildesten im Osten.
-OL,22,F                             ORF 10:00h
+OL,5,FHeute NachtGzun{chst und dann wieder
+OL,6,Gin den fr}hen Morgenstunden von Vor-
+OL,7,Garlberg bis Wien Regen, oberhalb von
+OL,8,G500 bis 900m Schneefall. Dazu lebhaf-
+OL,9,Gter bis kr{ftiger W-Wind. Weitgehend
+OL,10,Gtrocken im S}den. Tiefstwerte: meist
+OL,11,G0 bis 6, im S}dwesten bis -6 Grad.
+OL,12,FMorgen, Heiliger Abend,Gteils starker
+OL,13,GRegen oder Schneefall. Die Schnee-
+OL,14,Gfallgrenze steigt von Tallagen auf
+OL,15,G800 bis 1300m. Weitgehend trocken und
+OL,16,Getwas Sonne im S}dosten. Kr{ftiger
+OL,17,Gbis st}rmischer W-Wind. H|chstwerte:
+OL,18,G2 bis 9 Grad, am mildesten im Osten.
+OL,19,GIn 2000m H|he -3 bis 0 Grad.
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -46,7 +47,7 @@ OL,17,Gund bis }ber Mittag Regen, Schneefall
 OL,18,Gerst ab dem Mittelgebirge. Sonst ist
 OL,19,Goder wird es sonnig. 4 bis 11 Grad,
 OL,20,Gbis zu 11 Grad im Westen.
-OL,21,F                             ORF 10:00h
+OL,21,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -67,6 +68,6 @@ OL,13,FMo:GVoraussichtlich kr{ftiger W-Wind.
 OL,14,GDazu wechseln Sonne und Wolken, es
 OL,15,Gbleibt aber weitgehend trocken.
 OL,16,GH|chstwert zwischen 4 und 11 Grad.
-OL,22,F                             ORF 10:00h
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -1,33 +1,5 @@
 DE,3sat HD
 PN,40301
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AWetter
-OL,2,Q5]G                 D Aussichten
-OL,3,KJ
-OL,4,FDeutschland morgen
-OL,6, wolkenverhangen weiter und gebietsweise
-OL,7, f{llt Regen. Von den mittleren Landes-
-OL,8, teilen bis in den S}dosten gibt es zum
-OL,9, Teil kr{ftige Regenf{lle. In den Alpen
-OL,10, und im Bayerischen Wald f{llt teilweise
-OL,11, noch Schnee, die Schneefallgrenze
-OL,12, steigt aber an und liegt tags}ber meist
-OL,13, zwischen 1100 und 1500 Metern. Von den
-OL,14, K}sten bis in den Osten kann sich ab
-OL,15, und zu die Sonne zeigen und es gibt
-OL,16, trockene Abschnitte. Auch im S}dwesten
-OL,17, ist es zum Teil l{nger trocken, aber
-OL,18, meist wolkenverhangen. Windig, im Berg-
-OL,19, land auch st}rmisch. H|chstwerte von 4
-OL,20, Grad im Bayerischen Wald bis 12 Grad am
-OL,21, Niederrhein. Am Donnerstag kommt der
-OL,22,KJ
-OL,23,A]G401 <-     Wetter \sterreich -> 404
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40302
 SC,0001
 PS,8240
 CT,8,T
@@ -35,25 +7,25 @@ OL,1,Q5]G               ]AWetter     D 1/2
 OL,2,Q5]G                 D Aussichten
 OL,3,KJ
 OL,4,FDeutschland morgen
-OL,6, In derFNachtGzum Donnerstag kommt es
-OL,7, bei meist dichter Bew|lkung verbreitet
-OL,8, zu Regen. Am wenigsten Regen gibt es im
-OL,9, S}dwesten. Sonst regnet es teilweise
-OL,10, kr{ftig. In den s}d|stlichen H|henlagen
-OL,11, f{llt vor allem im Bayerischen Wald und
-OL,12, in den Alpen auch Schnee. In der zwei-
-OL,13, ten Nachth{lfte sind im Norden einzelne
-OL,14, Gewitter m|glich, daf}r k|nnen sich
-OL,15, hier dann ein paar Auflockerungen ein-
-OL,16, stellen. Die Tiefstwerte reichen von 9
-OL,17, Grad am Niederrhein bis 0 Grad im s}d-
-OL,18, |stlichen Bergland und werden schon zu
-OL,19, Beginn der Nacht erreicht.
+OL,6, In derFNachtGzum Donnerstag f{llt es
+OL,7, bei meist dichter Bew|lkung von Nordwe-
+OL,8, sten her verbreitet Regen. Am wenigsten
+OL,9, Regen gibt es im S}dwesten. Sonst reg-
+OL,10, net es teilweise kr{ftig. In den s}d-
+OL,11, |stlichen H|henlagen f{llt vor allem im
+OL,12, Bayerischen Wald und in den Alpen auch
+OL,13, Schnee. In der zweiten Nachth{lfte sind
+OL,14, im Norden einzelne Gewitter m|glich,
+OL,15, daf}r kann es hier dann ein paar Auf-
+OL,16, lockerungen geben. Die Tiefstwerte rei-
+OL,17, chen von 9 Grad am Niederrhein bis 0
+OL,18, Grad im s}d|stlichen Bergland und wer-
+OL,19, den schon zu Beginn der Nacht erreicht.
 OL,21, AmFDonnerstagG(Heiligabend) geht es oft
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40303
+PN,40302
 SC,0002
 PS,8240
 CT,8,T
@@ -70,13 +42,13 @@ OL,11, noch Schnee, die Schneefallgrenze
 OL,12, steigt aber an und liegt tags}ber meist
 OL,13, zwischen 1100 und 1500 Metern. Von den
 OL,14, K}sten bis in den Osten kann sich ab
-OL,15, und zu die Sonne zeigen und es gibt
-OL,16, trockene Abschnitte. Auch im S}dwesten
-OL,17, ist es zum Teil l{nger trocken, aber
-OL,18, meist wolkenverhangen. Windig, im Berg-
-OL,19, land auch st}rmisch. H|chstwerte von 4
-OL,20, Grad im Bayerischen Wald bis 12 Grad am
-OL,21, Niederrhein. Am Donnerstag kommt der
+OL,15, und zu die Sonne zeigen und es gibt ne-
+OL,16, ben ein paar Schauern l{ngere trockene
+OL,17, Abschnitte. Auch im S}dwesten ist es
+OL,18, zum Teil l{nger trocken, aber meist
+OL,19, wolkenverhangen. Es ist windig, im Ber-
+OL,20, gland auch st}rmisch. Die H|chstwerte
+OL,21, reichen von 4 Grad im Bayerischen Wald
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
