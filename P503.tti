@@ -1,5 +1,30 @@
 DE,3sat HD
 PN,50301
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur
+OL,2,Q5]G                 Nachrichten
+OL,3,KJ
+OL,4,FPortr{t: Clint Eastwood
+OL,6,G"Ich habe Gl}ck, dass ich noch arbeiten
+OL,7,Gkann", bedankte sich das Multitalent in
+OL,8,Gder Oscar-Nacht 2005 bescheiden f}r
+OL,9,Gseinen doppelten Sieg.
+OL,11,GDanach brachte Eastwood fast jedes Jahr
+OL,12,Gein neues Regiewerk heraus, darunter
+OL,13,Gdie Kriegsdramen "Letters From Iwo
+OL,14,GJima" und "Flags of our Fathers", den
+OL,15,GPolit-Film "Invictus - Unbezwungen",
+OL,16,Gdas Scharfsch}tzendrama "American
+OL,17,GSniper" oder "Sully" mit Tom Hanks als
+OL,18,GPilot Chesley Sullenberger, dem 2009
+OL,19,Geine spektakul{re Notwasserung gelang.
+OL,22,KJ
+OL,23,Q]G500 <-                       -> 504
+OL,26,@
+FL,2FF,2FF,2FF,2FF,2FF,2FF
+PN,50302
 SC,0001
 PS,8240
 CT,8,T
@@ -23,7 +48,7 @@ OL,18,Glos" den Oscar f}r die beste Regie und
 OL,19,Gden besten Film.
 OL,22,KJ
 OL,23,Q]G500 <-                       -> 504
-PN,50302
+PN,50303
 SC,0002
 PS,8240
 CT,8,T
@@ -49,7 +74,7 @@ OL,20,Gverr}ckt. (...) Es gab keinen zweiten
 OL,21,GClint Eastwood".
 OL,22,KJ
 OL,23,Q]G500 <-                       -> 504
-PN,50303
+PN,50304
 SC,0003
 PS,8240
 CT,8,T
@@ -62,6 +87,7 @@ OL,7,Gkarger Revolverheld in Italo-Western
 OL,8,Gbegann, hinterl{sst ein vielseitiges
 OL,9,GWerk wie kaum eine andere Hollywood-
 OL,10,GGr|~e.
+OL,11,G
 OL,12,GIn dem Film "Cry Macho" (2021) }bernahm
 OL,13,GEastwood die Regie und spielte die
 OL,14,GHauptrolle eines Rodeoreiters in den
@@ -74,7 +100,31 @@ OL,20,GJewell beim Bombenattentat bei den
 OL,21,GOlympischen Spielen 1996 in Atlanta.
 OL,22,KJ
 OL,23,Q]G500 <-                       -> 504
-PN,50304
+PN,50305
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 3/4
+OL,2,Q5]G                 Nachrichten
+OL,3,KJ
+OL,4,FPortr{t: Clint Eastwood
+OL,6,GIm liberalen Hollywood war Eastwood
+OL,7,Gaber zeitlebens ein Au~enseiter, der
+OL,8,Gvon "politischer Korrektheit" nichts
+OL,9,Gwissen wollte.
+OL,10,G
+OL,11,GIn den 80er Jahren wurde er B}rgermeis-
+OL,12,Gter des kalifornischen K}stenortes
+OL,13,GCarmel, weitab von der Filmmetropole.
+OL,14,GZwar setzte er sich f}r liberale Anlie-
+OL,15,Ggen wie die Homo-Ehe ein, andererseits
+OL,16,Gunterst}tzte er traditionell die Re-
+OL,17,Gpublikaner, im Wahlkampf 2016 auch
+OL,18,GDonald Trump, von dem er sich sp{ter
+OL,19,Gdistanzierte.
+OL,22,KJ
+OL,23,Q]G500 <-                       -> 504
+PN,50306
 SC,0004
 PS,8240
 CT,8,T
@@ -99,7 +149,31 @@ OL,19,Gals Darsteller und Regisseur eine ein-
 OL,20,Gf}hlsame und komplexere Seite.
 OL,22,KJ
 OL,23,Q]G500 <-                       -> 504
-PN,50305
+PN,50307
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 4/5
+OL,2,Q5]G                 Nachrichten
+OL,3,KJ
+OL,4,FPortr{t: Clint Eastwood
+OL,6,GIm liberalen Hollywood war Eastwood
+OL,7,Gaber zeitlebens ein Au~enseiter, der
+OL,8,Gvon "politischer Korrektheit" nichts
+OL,9,Gwissen wollte.
+OL,10,G
+OL,11,GIn den 80er Jahren wurde er B}rgermeis-
+OL,12,Gter des kalifornischen K}stenortes
+OL,13,GCarmel, weitab von der Filmmetropole.
+OL,14,GZwar setzte er sich f}r liberale Anlie-
+OL,15,Ggen wie die Homo-Ehe ein, andererseits
+OL,16,Gunterst}tzte er traditionell die Re-
+OL,17,Gpublikaner, im Wahlkampf 2016 auch
+OL,18,GDonald Trump, von dem er sich sp{ter
+OL,19,Gdistanzierte.
+OL,22,KJ
+OL,23,Q]G500 <-                       -> 504
+PN,50308
 SC,0005
 PS,8240
 CT,8,T
@@ -125,7 +199,31 @@ OL,20,Gknapp 40 Tagen mit einem Budget von nur
 OL,21,G30 Millionen Dollar im Kasten.
 OL,22,KJ
 OL,23,Q]G500 <-                       -> 504
-PN,50306
+PN,50309
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 5/6
+OL,2,Q5]G                 Nachrichten
+OL,3,KJ
+OL,4,FPortr{t: Clint Eastwood
+OL,6,GIm liberalen Hollywood war Eastwood
+OL,7,Gaber zeitlebens ein Au~enseiter, der
+OL,8,Gvon "politischer Korrektheit" nichts
+OL,9,Gwissen wollte.
+OL,10,G
+OL,11,GIn den 80er Jahren wurde er B}rgermeis-
+OL,12,Gter des kalifornischen K}stenortes
+OL,13,GCarmel, weitab von der Filmmetropole.
+OL,14,GZwar setzte er sich f}r liberale Anlie-
+OL,15,Ggen wie die Homo-Ehe ein, andererseits
+OL,16,Gunterst}tzte er traditionell die Re-
+OL,17,Gpublikaner, im Wahlkampf 2016 auch
+OL,18,GDonald Trump, von dem er sich sp{ter
+OL,19,Gdistanzierte.
+OL,22,KJ
+OL,23,Q]G500 <-                       -> 504
+PN,50310
 SC,0006
 PS,8240
 CT,8,T
@@ -137,7 +235,6 @@ OL,6,G"Ich habe Gl}ck, dass ich noch arbeiten
 OL,7,Gkann", bedankte sich das Multitalent in
 OL,8,Gder Oscar-Nacht 2005 bescheiden f}r
 OL,9,Gseinen doppelten Sieg.
-OL,10,G
 OL,11,GDanach brachte Eastwood fast jedes Jahr
 OL,12,Gein neues Regiewerk heraus, darunter
 OL,13,Gdie Kriegsdramen "Letters From Iwo
@@ -149,7 +246,7 @@ OL,18,GPilot Chesley Sullenberger, dem 2009
 OL,19,Geine spektakul{re Notwasserung gelang.
 OL,22,KJ
 OL,23,Q]G500 <-                       -> 504
-PN,50307
+PN,50311
 SC,0007
 PS,8240
 CT,8,T
@@ -173,7 +270,7 @@ OL,18,GDonald Trump, von dem er sich sp{ter
 OL,19,Gdistanzierte.
 OL,22,KJ
 OL,23,Q]G500 <-                       -> 504
-PN,50308
+PN,50312
 SC,0008
 PS,8240
 CT,8,T

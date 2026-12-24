@@ -46,7 +46,7 @@ OL,18,G12.Davos     32  9  3  2 18  74: 98  35
 OL,19,C---------------------------------------
 OL,20,G13.Kloten    33  9  2  3 19  79:117  34
 OL,21,G14.Biel      31  8  1  4 18  93:124  30
-OL,22,CStand: 23.12.26 22:17
+OL,22,CStand: 24.12.26 04:15
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27703
 SC,0003
@@ -66,7 +66,7 @@ OL,13,G 8.Bellinz.  28  8  2  3 15  71:101  31
 OL,14,C---------------------------------------
 OL,15,G 9.GCK L.    29  5  2  4 18  71:105  23
 OL,16,G10.Arosa     26  3  1  0 22  45:129  11
-OL,22,CStand: 23.12.26 22:05
+OL,22,CStand: 24.12.26 04:16
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27704
 SC,0004
@@ -76,17 +76,17 @@ OL,1,Q5]G               ]ASport      D 4/5
 OL,2,Q5]G                 Eishockey CH
 OL,4,CThurgau -Visp    BnVCI4:3 (0:1 2:2 1:0)
 OL,5,G2'Romanenghi (Burgener) 0:1,
-OL,6,G22'Nilsson 0:2,
-OL,7,G31'Jansen (Lehmann) 0:3,
+OL,6,G22'Nilsson (Perrenoud, Ryser) 0:2,
+OL,7,G31'Jansen (Lehmann, M.Forrer) 0:3,
 OL,8,G33'Lekic (Binias, Rundqvist) 1:3,
-OL,9,G37'Truog 2:3,
+OL,9,G37'Truog (M}nger, Deussen) 2:3,
 OL,10,G47'Okabe (Haas, Ljunggren) 3:3,
 OL,11,G61'Murer (Ljunggren, Truog) 4:3.
 OL,13,FG}ttingersreuti:G2396 Zuschauer
 OL,14,FSR:GM}ller, Weber; Dufner, H}sler
 OL,15,FStr. (T):G5x2'
 OL,16,FStr. (V):G3x2', 1x10'
-OL,22,CStand: 23.12.26 22:05
+OL,22,CStand: 24.12.26 00:16
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27705
 SC,0005

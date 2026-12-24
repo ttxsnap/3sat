@@ -6,22 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachtGzun{chst und dann wieder
-OL,6,Gin den fr}hen Morgenstunden von Vor-
-OL,7,Garlberg bis Wien Regen, oberhalb von
-OL,8,G500 bis 900m Schneefall. Dazu lebhaf-
-OL,9,Gter bis kr{ftiger W-Wind. Weitgehend
-OL,10,Gtrocken im S}den. Tiefstwerte: meist
-OL,11,G0 bis 6, im S}dwesten bis -6 Grad.
-OL,12,FMorgen, Heiliger Abend,Gteils starker
-OL,13,GRegen oder Schneefall. Die Schnee-
-OL,14,Gfallgrenze steigt von Tallagen auf
-OL,15,G800 bis 1300m. Weitgehend trocken und
-OL,16,Getwas Sonne im S}dosten. Kr{ftiger
-OL,17,Gbis st}rmischer W-Wind. H|chstwerte:
-OL,18,G2 bis 9 Grad, am mildesten im Osten.
-OL,19,GIn 2000m H|he -3 bis 0 Grad.
-OL,22,F                             ORF 16:00h
+OL,5,FHeute, Heiliger Abend,Gteils starker
+OL,6,GRegen oder Schneefall. Schneefall-
+OL,7,Ggrenze von Tallagen auf 800 bis 1300m
+OL,8,Gsteigend. Weitgehend trocken und
+OL,9,Getwas Sonne im S}dosten. Kr{ftiger
+OL,10,Gbis st}rmischer W-Wind. H|chstwerte:
+OL,11,G2 bis 9 Grad. In 2000m -3 bis 0 Grad.
+OL,12,FMorgen, Christtag,Gverbreitet Regen
+OL,13,Gund Schneefall, am meisten von Nord-
+OL,14,Gtirol bis ins Salzkammergut. Schnee-
+OL,15,Gfallgrenze: 800 bis 1300, im Westen
+OL,16,G}ber 1500m. Nur einzelne Schauer und
+OL,17,Getwas Sonne im S}den. Lebhafter, auf
+OL,18,Gden Bergen st}rmischer NW-Wind. Max.
+OL,19,G2 bis 7, im O und SO bis 10 Grad.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -31,23 +31,20 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FFr, Christtag:GEs regnet und schneit
-OL,6,Gverbreitet, am meisten vom Tiroler
-OL,7,GUnterland bis ins Salzkammergut.
-OL,8,GSchneefallgrenze: meist in 800 bis
-OL,9,G1300m, im Westen auf }ber 1500m. Nur
-OL,10,Geinzelne Schauer und etwas Sonne vom
-OL,11,GWaldviertel bis ins Burgenland sowie
-OL,12,Gim S}dosten. Lebhafter, am Alpen-
-OL,13,Ghauptkamm st}rmischer NW-Wind. 2 bis
-OL,14,G7, im O und SO bis 10 Grad.
-OL,15,FSa, Stefanitag:GVon Salzburg bis ins
-OL,16,Gwestliche Nieder|sterreich lange tr}b
-OL,17,Gund bis }ber Mittag Regen, Schneefall
-OL,18,Gerst ab dem Mittelgebirge. Sonst ist
-OL,19,Goder wird es sonnig. 4 bis 11 Grad,
-OL,20,Gbis zu 11 Grad im Westen.
-OL,21,F                             ORF 16:00h
+OL,5,FSa, Stefanitag:GVon Salzburg bis ins
+OL,6,Gwestliche Nieder|sterreich lange tr}b
+OL,7,Gund bis }ber Mittag Regen, Schneefall
+OL,8,Gerst ab dem Mittelgebirge. Sonst ist
+OL,9,Goder wird es sonnig. 4 bis 11 Grad,
+OL,10,Gbis zu 11 Grad im Westen.
+OL,12,FSo:GVon Nordwesten her Wolken und
+OL,13,GRegenschauer, Schneeschauer ab etwa
+OL,14,G1000m H|he. Etwas Sonne vor allem
+OL,15,Ganfangs im S}den. Teils lebhafter,
+OL,16,Gvon den Tauern bis zum Wienerwald
+OL,17,Gstarker Wind aus W bis NW. Die
+OL,18,GH|chstwerte: 1 bis 9 Grad.
+OL,21,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -57,17 +54,10 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FSo:GVon Nordwesten her Wolken und
-OL,6,GRegenschauer, Schneeschauer ab etwa
-OL,7,G1000m H|he. Etwas Sonne vor allem
-OL,8,Ganfangs im S}den. Teils lebhafter,
-OL,9,Gvon den Tauern bis zum Wienerwald
-OL,10,Gstarker Wind aus W bis NW. Die
-OL,11,GH|chstwerte: 1 bis 9 Grad.
-OL,13,FMo:GVoraussichtlich kr{ftiger W-Wind.
-OL,14,GDazu wechseln Sonne und Wolken, es
-OL,15,Gbleibt aber weitgehend trocken.
-OL,16,GH|chstwert zwischen 4 und 11 Grad.
-OL,22,F                             ORF 16:00h
+OL,5,FMo:GVoraussichtlich kr{ftiger W-Wind.
+OL,6,GDazu wechseln Sonne und Wolken, es
+OL,7,Gbleibt aber weitgehend trocken.
+OL,8,GH|chstwert zwischen 4 und 11 Grad.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

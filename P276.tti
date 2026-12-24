@@ -1,5 +1,24 @@
 DE,3sat HD
 PN,27601
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G             Fu~ball / \sterreich
+OL,3,KJ
+OL,4,FFreitag, 22.Januar
+OL,5, Austria Wien - Grazer AK .... -:- (-:-)
+OL,7,FSamstag, 23.Januar
+OL,8, SV Ried - SCR Altach ........ -:- (-:-)
+OL,9, WSG Tirol - Linzer ASK ...... -:- (-:-)
+OL,11,FSonntag, 24.Januar
+OL,12, Sturm Graz - Wolfsberg.AC ... -:- (-:-)
+OL,13, A.Lustenau - RB Salzburg .... -:- (-:-)
+OL,14, TSV Hartberg - Rapid Wien ... -:- (-:-)
+OL,22,KJ
+OL,23,A]G200 <-           Eishockey D -> 278
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,27602
 SC,0001
 PS,8240
 CT,8,T
@@ -8,18 +27,16 @@ OL,2,Q5]G             Fu~ball / \sterreich
 OL,3,KJ
 OL,4,FFreitag, 22.Januar
 OL,5, Austria Wien - Grazer AK .... -:- (-:-)
-OL,6, I
 OL,7,FSamstag, 23.Januar
 OL,8, SV Ried - SCR Altach ........ -:- (-:-)
 OL,9, WSG Tirol - Linzer ASK ...... -:- (-:-)
-OL,10, I
 OL,11,FSonntag, 24.Januar
 OL,12, Sturm Graz - Wolfsberg.AC ... -:- (-:-)
 OL,13, A.Lustenau - RB Salzburg .... -:- (-:-)
 OL,14, TSV Hartberg - Rapid Wien ... -:- (-:-)
 OL,22,KJ
 OL,23,A]G200 <-           Eishockey D -> 278
-PN,27602
+PN,27603
 SC,0002
 PS,8240
 CT,8,T
