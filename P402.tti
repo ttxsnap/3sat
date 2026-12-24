@@ -1,36 +1,5 @@
 DE,3sat HD
 PN,40201
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AWetter
-OL,2,Q5]G                 D aktuell
-OL,3,KJ
-OL,4,FDeutschland heute
-OL,5,
-OL,6, rischen Wald bis 12 Grad am Nieder-
-OL,7, rhein. Der Wind kommt am Donnerstag aus
-OL,8, westlichen Richtungen. Er weht oft m{-
-OL,9, ~ig bis frisch mit starken bis st}rmi-
-OL,10, schen B|en. Auf den Bergen gibt es
-OL,11, Sturmb|en, in exponierten Gipfellagen
-OL,12, auch schwere Sturmb|en und einzelne or-
-OL,13, kanartige B|en. Ab dem Abend l{sst der
-OL,14, Wind nach.
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,KJ
-OL,23,A]G401 <-            Aussichten -> 403
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,40202
 SC,0001
 PS,8240
 CT,8,T
@@ -38,42 +7,16 @@ OL,1,Q5]G               ]AWetter     D 1/2
 OL,2,Q5]G                 D aktuell
 OL,3,KJ
 OL,4,FDeutschland heute
-OL,6, AmFDonnerstagG(Heiligabend) ist der
-OL,7, Himmel vielfach wolkenverhangen ge-
-OL,8, bietsweise f{llt Regen. Von den mittle-
-OL,9, ren Landesteilen bis in den S}dosten
-OL,10, gibt es zum Teil kr{ftige Regenf{lle.
-OL,11, Nur in den Hochlagen des S}dosten f{llt
-OL,12, auch Schnee, wobei die Schneefallgrenze
-OL,13, hier zwischen 1000 und 1500 Metern
-OL,14, liegt. Von den K}sten bis in den Osten
-OL,15, kann sich ab und zu die Sonne zeigen
-OL,16, und neben ein paar Schauern ist es
-OL,17, teilweise l{nger trocken. Auch im S}d-
-OL,18, westen ist es zum Teil l{nger trocken,
-OL,19, aber meist wolkenverhangen. Es ist win-
-OL,20, dig, im Bergland auch st}rmisch. Die
-OL,21, H|chstwerte reichen von 4 Grad im Baye-
 OL,22,KJ
 OL,23,A]G401 <-            Aussichten -> 403
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40203
+PN,40202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 D aktuell
 OL,3,KJ
-OL,4,FDeutschland heute
-OL,6, rischen Wald bis 12 Grad am Nieder-
-OL,7, rhein. Der Wind kommt am Donnerstag aus
-OL,8, westlichen Richtungen. Er weht oft m{-
-OL,9, ~ig bis frisch mit starken bis st}rmi-
-OL,10, schen B|en. Auf den Bergen gibt es
-OL,11, Sturmb|en, in exponierten Gipfellagen
-OL,12, auch schwere Sturmb|en und einzelne or-
-OL,13, kanartige B|en. Ab dem Abend l{sst der
-OL,14, Wind nach.
 OL,22,KJ
 OL,23,A]G401 <-            Aussichten -> 403
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

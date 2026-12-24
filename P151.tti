@@ -3,7 +3,7 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/8
+OL,1,Q5]G               ]ANachrichtenD 1/7
 OL,2,Q5]G                 Schweiz
 OL,3,CVS: Kanton will weitere W|lfe schiessen
 OL,4,FDer Kanton Wallis hat beim Bund bean-
@@ -26,7 +26,7 @@ PN,15102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/8
+OL,1,Q5]G               ]ANachrichtenD 2/7
 OL,2,Q5]G                 Schweiz
 OL,3,CSO: F}nf Jugendliche festgenommen
 OL,4,FBeim Hauptbahnhof in Solothurn ist am
@@ -51,7 +51,7 @@ PN,15103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/8
+OL,1,Q5]G               ]ANachrichtenD 3/7
 OL,2,Q5]G                 Schweiz
 OL,3,CVogelgrippefall im Kanton Schaffhausen
 OL,4,FIm Kanton Schaffhausen ist ein Fall von
@@ -76,7 +76,7 @@ PN,15104
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/8
+OL,1,Q5]G               ]ANachrichtenD 4/7
 OL,2,Q5]G                 Schweiz
 OL,3,CIttigen: Keine Skilager wegen Notbudget
 OL,4,FWegen des budgetlosen Zustands hat die
@@ -101,7 +101,7 @@ PN,15105
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/8
+OL,1,Q5]G               ]ANachrichtenD 5/7
 OL,2,Q5]G                 Schweiz
 OL,3,CZH: Streit um Computer-Betriebssystem
 OL,4,FIm Kanton Z}rich ist ein Streit um die
@@ -126,7 +126,7 @@ PN,15106
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/8
+OL,1,Q5]G               ]ANachrichtenD 6/7
 OL,2,Q5]G                 Schweiz
 OL,3,CBund ruft Spielzeugsets zur}ck
 OL,4,FDer Bund warnt vor mehreren Spielzeug-
@@ -149,29 +149,7 @@ PN,15107
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/8
-OL,2,Q5]G                 Schweiz
-OL,3,CCorona-Ansteckungen nehmen zu
-OL,4,FIn der Schweiz sind in der letzten
-OL,5,FWoche rund 1500 Corona-F{lle neu regis-
-OL,6,Ftriert worden. Das sind so viele wie
-OL,7,Fseit drei Jahren nicht mehr innerhalb
-OL,8,Feiner Woche. Das meldet das Bundesamt
-OL,9,Ff}r Gesundheit.
-OL,11,GAuch die Zahl der neuen Grippef{lle ist
-OL,12,Ggestiegen. Allerdings gibt es deutlich
-OL,13,Gweniger Grippef{lle als im letzten Jahr
-OL,14,Gzur gleichen Zeit.
-OL,16,FDie Spit{ler sind unterschiedlich stark
-OL,17,Fgefordert. Am Genfer Unispital seien
-OL,18,Fdie Intensivstationen im Moment fast
-OL,19,Fvoll und die Notaufnahme sei }berlas-
-OL,20,Ftet, sagt eine Mediensprecherin.
-PN,15108
-SC,0008
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 8/8
+OL,1,Q5]G               ]ANachrichtenD 7/7
 OL,2,Q5]G                 Schweiz
 OL,3,CPerson stirbt auf A1
 OL,4,FAuf der Autobahn A1 ist am Mittwocha-

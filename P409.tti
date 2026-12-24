@@ -5,23 +5,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/2
 OL,2,Q5]G                 Wetterwerte CH
-OL,3,F                  13:00 (neu ca. 19:35)
+OL,3,F                  19:00 (neu ca. 01:35)
 OL,4,CWetterwerte Schweiz
 OL,5,C                              l/qm*  `C
-OL,6,GAltdorf... bew|lkt............  0.0   6
-OL,7,FBasel..... leicht bew|lkt.....  0.0   9
+OL,6,GAltdorf... leicht bew|lkt.....  0.0   5
+OL,7,FBasel..... leicht bew|lkt.....  0.0   7
 OL,8,GBern...... bew|lkt............  0.0   6
-OL,9,FBiel...... bew|lkt............  0.0   7
-OL,10,GChur...... leicht bew|lkt.....  0.0   6
-OL,11,FGenf...... bew|lkt............  0.0   6
-OL,12,GChx-de-Fds bew|lkt............  0.0   5
-OL,13,FLocarno... zum Teil bew|lkt...  0.0   8
-OL,14,GLuzern.... stark bew|lkt......  0.0   6
-OL,15,FSamedan... bew|lkt............  0.0   2
-OL,16,GS{ntis.... stark bew|lkt......  0.2  -4
-OL,17,FSitten.... bew|lkt............  0.0   5
-OL,18,GSt.Gallen. stark bew|lkt......  0.0   6
-OL,19,FZ}rich.... stark bew|lkt......  0.0   5
+OL,9,FBiel...... bew|lkt............  0.0   6
+OL,10,GChur...... m{ssiger Regen.....  0.7   5
+OL,11,FGenf...... bew|lkt............  0.0   4
+OL,12,GChx-de-Fds bew|lkt............  0.0   3
+OL,13,FLocarno... sch|n..............  0.0  14
+OL,14,GLuzern.... stark bew|lkt......  0.0   5
+OL,15,FSamedan... vereisender Regen..  1.1   4
+OL,16,GS{ntis.... stark bew|lkt......  1.2  -4
+OL,17,FSitten.... bew|lkt............  0.0   3
+OL,18,GSt.Gallen. stark bew|lkt......  0.0   8
+OL,19,FZ}rich.... stark bew|lkt......  0.0   7
 OL,20,C* Niederschlag letzte Stunde
 OL,21,CAutomat. Messstationen, L}cken m|glich
 OL,22,KJ
@@ -32,15 +32,15 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 Wetterwerte A
-OL,3,                                  17:00h
-OL,6,FWien/H. WarteC17h Gstark bew|lktF  7,8`
-OL,7,FEisenstadt   C17h G      l.RegenF  7,1`
-OL,8,FSt. P|lten   C17h Gstark bew|lktF  6,5`
-OL,10,FLinz         C17h G      l.RegenF  6,8`
-OL,11,FSalzburg     C17h G      l.RegenF  7,2`
-OL,12,FInnsbruck/Un.C17h G        RegenF  5,4`
-OL,14,FBregenz      C17h G      l.RegenF  6,4`
-OL,15,FGraz/Stra~ga.C17h Gstark bew|lktF  4,0`
-OL,16,FKlagenfurt/H.C17h Gstark bew|lktF  1,8`
+OL,3,                                  23:00h
+OL,6,FWien/H. WarteC23h G       wolkigF  7,2`
+OL,7,FEisenstadt   C23h G       wolkigF  8,5`
+OL,8,FSt. P|lten   C23h G    wolkenlosF  6,6`
+OL,10,FLinz         C23h G  l.Regensch.F  7,1`
+OL,11,FSalzburg     C23h G        RegenF  6,2`
+OL,12,FInnsbruck/Un.C23h G        RegenF  3,6`
+OL,14,FBregenz      C23h G      l.RegenF  8,4`
+OL,15,FGraz/Stra~ga.C23h Gstark bew|lktF  0,0`
+OL,16,FKlagenfurt/H.C23h Gstark bew|lktF  1,0`
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte Europa -> 410
