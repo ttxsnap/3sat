@@ -6,26 +6,24 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,CSport-Club Freiburg - VfB Stuttgart
-OL,5, Tore         F    2G-F1
-OL,6, Torsch}sse   F   18G-F13
-OL,7, Exp. Goals   F2,440G-F1,556
-OL,8, P{sse        F  467G-F499
-OL,9, Ecken        F    5G-F9
-OL,10, Fouls        F    6G-F5
-OL,11, Laufstrecke  F123,8G-F119,2
-OL,12, in Kilometern
-OL,14, Meiste Sch}sse
-OL,15,F           Suzuki 5G-F3 Demirovic
-OL,16, Meiste P{sse
-OL,17,F        Lienhart 75G-F72 Stiller
-OL,18, Schnellster Spieler (km/h)
-OL,19,F       Suzuki 34,57G-F34,05 Assignon
-OL,20, Am weitesten gelaufen (km)
-OL,21,F         Treu 12,60G-F12,36 Karazor
+OL,4,FSC Freiburg - VfB Stuttgart . 2:1 (1:0)
+OL,6, Zu Beginn dr{ngte Stuttgart, doch die
+OL,7, Freiburger lie~en keine Torchancen zu -
+OL,8, und gingen dann in F}hrung. K}bler
+OL,9, bediente Suzuki, der VfB-Verteidiger
+OL,10, Jeltsch umkurvte und zum 1:0 traf.
+OL,11, Freiburg h{tte mehrfach erh|hen k|nnen.
+OL,13, Nach dem Seitenwechsel wurde Stuttgart
+OL,14, gef{hrlicher. Demirovic scheiterte aus
+OL,15, kurzer Distanz (48.), dann jagte Mit-
+OL,16, telst{dt den Ball aus spitzem Winkel
+OL,17, zum 1:1 ins Eck. Nun war es ein offenes
+OL,18, Spiel. Das 2:1 der Freiburger durch
+OL,19, K}bler wurde wegen Abseits nicht aner-
+OL,20, kannt. Gotos Last-Minute-Treffer sorgte
+OL,21, f}r Riesen-Jubel auf Freiburgs R{ngen.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 268
-OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
 PN,26702
 SC,0001

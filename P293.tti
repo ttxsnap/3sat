@@ -86,6 +86,31 @@ PN,29305
 SC,0002
 PS,8240
 CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ADeutsche   D 2/2
+OL,2,Q5]G                 Fernsehlotterie
+OL,3,KJ
+OL,4,FDeutsche Fernsehlotterie
+OL,5,FDas MEGA-LOS
+OL,7,FW|chentliche Pr{mienziehung
+OL,8, - Geldgewinne von 10,- bis 1,5 Mio.Euro
+OL,9,FHauptziehung
+OL,10, - alle 6 Wochen Geldgewinne von 10,-
+OL,11,   bis 1 Million Euro
+OL,12, - monatliche Sofort-Rente von bis zu
+OL,13,   5.000,- Euro
+OL,14,FWochenziehungen
+OL,15, - jede Woche Geldgewinne in den
+OL,16, Staffelungen 100.000 / 10.000 und 5.000
+OL,17, Euro.
+OL,18, Aus Gr}nden des Datenschutzes werden
+OL,19, nur die Endziffern bekannt gegeben.
+OL,21,                         - ohne Gew{hr -
+OL,22,KJ
+OL,23,Q]G280 <-                       -> 294
+PN,29306
+SC,0002
+PS,8240
+CT,8,T
 OL,1,Q5]GGewinnzahlen   ]ADeutsche   D 2/3
 OL,2,Q5]G                 Fernsehlotterie
 OL,3,KJ
@@ -101,7 +126,7 @@ OL,18,           98             10,- Euro
 OL,21,                         - ohne Gew{hr -
 OL,22,KJ
 OL,23,Q]G280 <-                       -> 294
-PN,29306
+PN,29307
 SC,0003
 PS,8240
 CT,8,T
@@ -120,7 +145,32 @@ OL,18,           98             10,- Euro
 OL,21,                         - ohne Gew{hr -
 OL,22,KJ
 OL,23,Q]G280 <-                       -> 294
-PN,29307
+PN,29308
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]GGewinnzahlen   ]ADeutsche   D 3/3
+OL,2,Q5]G                 Fernsehlotterie
+OL,3,KJ
+OL,4,FDeutsche Fernsehlotterie
+OL,5,FDas MEGA-LOS
+OL,7,FW|chentliche Pr{mienziehung
+OL,8, - Geldgewinne von 10,- bis 1,5 Mio.Euro
+OL,9,FHauptziehung
+OL,10, - alle 6 Wochen Geldgewinne von 10,-
+OL,11,   bis 1 Million Euro
+OL,12, - monatliche Sofort-Rente von bis zu
+OL,13,   5.000,- Euro
+OL,14,FWochenziehungen
+OL,15, - jede Woche Geldgewinne in den
+OL,16, Staffelungen 100.000 / 10.000 und 5.000
+OL,17, Euro.
+OL,18, Aus Gr}nden des Datenschutzes werden
+OL,19, nur die Endziffern bekannt gegeben.
+OL,21,                         - ohne Gew{hr -
+OL,22,KJ
+OL,23,Q]G280 <-                       -> 294
+PN,29309
 SC,0004
 PS,8240
 CT,8,T

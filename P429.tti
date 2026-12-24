@@ -14,16 +14,16 @@ OL,8,GArolla      G 25/35 G  5/7 Ggut     Gok
 OL,9,FBellwald-   F  0/19 F  0/5 Fk.Info  F-
 OL,10,FFamilienpark
 OL,11,FGoms
-OL,12,GBlatten Bel-G 13/44 G  5/10Ggut     Gzu
+OL,12,GBlatten Bel-G 13/44 G  4/10Ggut     Gzu
 OL,13,Galp
 OL,14,FBruson      F 32/35 F  4/4 Fgut     Fzu
-OL,15,GChampery    G 77/688G 33/21Ggut     Gok
+OL,15,GChampery    G 41/688G  7/21Ggut     Gok
 OL,16,GRegion Dents
 OL,17,Gdu Midi
 OL,18,FChampex-Lac F 14/15 F  4/4 Fgut     Fok
 OL,19,GCrans-Mon-  G 83/141G 21/24Ggut-fhrbGzu
 OL,20,Gtana
-OL,22,P5G                       24.12.26 11:03
+OL,22,P5G                       24.12.26 17:03
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42902
@@ -47,9 +47,9 @@ OL,14,GLauchernalp/G 22/39 G  7/7 Ggut     Gzu
 OL,15,GLoetschental
 OL,16,FLes Marecot-F 20/26 F  4/4 Fgut     Fzu
 OL,17,Ftes Salvan
-OL,18,GLeukerbad   G 21/53 G 13/16Ggut     Gzu
+OL,18,GLeukerbad   G 21/53 G  0/16Ggut     Gzu
 OL,19,FLoipe Goms  F  3/3  F  4/5 Fgut     F-
-OL,22,P5G                       24.12.26 11:03
+OL,22,P5G                       24.12.26 17:03
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42903
@@ -65,17 +65,17 @@ OL,6,FNax/Mont-   F 32/35 F  5/5 Fgut     Fok
 OL,7,FNoble
 OL,8,GNendaz-4    G 49/59 G 20/23Gk.Info  G-
 OL,9,GVallees
-OL,10,FOvronnaz    F 24/30 F  6/7 Fgut     Fok
-OL,11,GRosswald    G  5/19 G  5/6 Ggut     Gzu
-OL,12,FRothwald-   F 10/25 F  1/2 Ffhrb-gutFok
+OL,10,FOvronnaz    F 24/30 F  7/7 Fgut     Fok
+OL,11,GRosswald    G  5/19 G  4/6 Ggut     Gzu
+OL,12,FRothwald-   F  8/25 F  1/2 Ffahrbar Ffb
 OL,13,FWasenalp
 OL,14,GSaas Alma-  G  9/15 G  4/7 Ggut     Gok
 OL,15,Ggell
 OL,16,FSaas Grund  F 12/26 F  7/8 Fgut     Fzu
 OL,17,GSaas-Fee    G  5/101G  3/23Ggut     Gok
-OL,18,FSt.Luc      F 42/60 F 15/15Fgut     Fok
+OL,18,FSt.Luc      F 43/60 F 15/15Fgut     Fok
 OL,19,F/Chandolin
-OL,22,P5G                       24.12.26 11:03
+OL,22,P5G                       24.12.26 17:03
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42904
@@ -87,21 +87,21 @@ OL,2,Q5]G                 Pistenbericht CH
 OL,3,             CPist.km CAnlagCPisten CTal
 OL,4,GStaldenried-G  0/5  G  0/2 Gk.Info  Gzu
 OL,5,GGspon
-OL,6,FThyon-4 Val-F262/297F 65/70Fgut     Fok
+OL,6,FThyon-4 Val-F271/297F 66/70Fgut     Fok
 OL,7,Flees
 OL,8,GTorgon/P.du G  0/25 G  0/12Gk.Info  G-
 OL,9,GSoleil
 OL,10,FUnterbaech- F 10/19 F  7/7 Fgut     Fzu
 OL,11,FBranalp
-OL,12,GVerbier     G262/297G 65/70Ggut     Gfb
+OL,12,GVerbier     G271/297G 66/70Ggut     Gfb
 OL,13,FVercorin    F 23/35 F  9/9 Fgut-fhrbFzu
-OL,14,GVeysonnaz-4 G 80/94 G 35/38Ggut     Gok
+OL,14,GVeysonnaz-4 G 89/94 G 36/38Ggut     Gok
 OL,15,GVallees
 OL,16,FVicheres-   F 14/15 F  5/5 Fk.Info  F-
 OL,17,FLiddes
 OL,18,GVispertermi-G  1/19 G  4/5 Ggeschl. Gzu
 OL,19,Gnen
-OL,22,P5G                       24.12.26 11:03
+OL,22,P5G                       24.12.26 17:03
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42905
@@ -111,8 +111,8 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 5/5
 OL,2,Q5]G                 Pistenbericht CH
 OL,3,             CPist.km CAnlagCPisten CTal
-OL,4,FZermatt     F 53/361F 14/33Fgut     F-
+OL,4,FZermatt     F  0/361F  1/33Fgut     Fzu
 OL,5,F-Matterhorn
-OL,22,P5G                       24.12.26 11:03
+OL,22,P5G                       24.12.26 17:03
 OL,23,A]G420 <-           Funsport CH -> 430
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GReutte (TIR 853m) .............  10,1`C
-OL,7,GTannheim (TIR 1101m) ..........   7,9`C
-OL,8,GKrems (NOE 204m) ..............   7,8`C
-OL,9,GGumpoldskirchen (NOE 223m) ....   7,8`C
-OL,10,GWien/Innere Stadt (WIE 178m) ..   7,6`C
-OL,11,GReichenau/Rax (NOE 485m) ......   7,6`C
-OL,12,GWien/Unterlaa (WIE 199m) ......   7,3`C
+OL,6,GKrems (NOE 204m) ..............   8,7`C
+OL,7,GGross Enzersdorf (NOE 153m) ...   8,6`C
+OL,8,GWien/Innere Stadt (WIE 178m) ..   8,5`C
+OL,9,GDonaufeld (WIE 161m) ..........   8,3`C
+OL,10,GSeibersdorf (NOE 186m) ........   8,3`C
+OL,11,GGumpoldskirchen (NOE 223m) ....   8,2`C
+OL,12,GGleisdorf (STM 379m) ..........   8,2`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GDellach (KAE 625m) ............  -3,3`C
-OL,16,GWei~ensee (KAE 954m) ..........  -2,7`C
-OL,17,GNeumarkt Steiermark (STM 870m).  -2,5`C
-OL,18,GHermagor (KAE 558m) ...........  -2,5`C
-OL,19,GK|tschach-Mauthen (KAE 706m) ..  -1,8`C
-OL,20,GMurau (STM 813m) ..............  -1,7`C
-OL,21,GPreitenegg (KAE 1035m) ........  -1,6`C
+OL,15,GPreitenegg (KAE 1035m) ........  -1,4`C
+OL,16,GRamsau am Dachste. (STM 1209m).  -0,1`C
+OL,17,GNeumarkt Steiermark (STM 870m).  -0,1`C
+OL,18,GVirgen (TIR 1198m) ............  -0,1`C
+OL,19,GMurau (STM 813m) ..............   0,0`C
+OL,20,GMariazell/St. Seba. (STM 867m).   0,1`C
+OL,21,GFerlach (KAE 464m) ............   0,1`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

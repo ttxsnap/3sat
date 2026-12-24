@@ -6,26 +6,25 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,C        Bay.M}nchen - Werder Bremen
-OL,5, Tore         F    2G-F0
-OL,6, Torsch}sse   F   18G-F6
-OL,7, Exp. Goals   F1,996G-F0,662
-OL,8, P{sse        F  803G-F465
-OL,9, Ecken        F    8G-F1
-OL,10, Fouls        F    3G-F4
-OL,11, Laufstrecke  F126,0G-F125,2
-OL,12, in Kilometern
-OL,14, Meiste Sch}sse
-OL,15,F           Gnabry 5G-F1 F}llkrug
-OL,16, Meiste P{sse
-OL,17,F        Bischof 122G-F69 Reis
-OL,18, Schnellster Spieler (km/h)
-OL,19,F       Davies 33,72G-F33,66 Njinmah
-OL,20, Am weitesten gelaufen (km)
-OL,21,F      Bischof 13,35G-F13,02 Lynen
+OL,4,FBay.M}nchen - Werder Bremen . 2:0 (1:0)
+OL,6, Die M}nchner erk{mpften sich Chance um
+OL,7, Chance. Nachdem ein Schuss von Karl
+OL,8, noch ans Aluminium geknallt war (12.),
+OL,9, tanzte Diaz die Werder-Reihen aus und
+OL,10, lie~ die Gastgeber jubeln. Werder-Tor-
+OL,11, h}ter Hein rettete stark gegen Gnabry
+OL,12, (17.). Eine Flanke von Diaz h{tte
+OL,13, Schmetgens fast ins eigene Tor gelenkt
+OL,14, (36.). Kurz vor der Pause hatte aber
+OL,15, Njinmah den Ausgleich auf dem Fu~.
+OL,17, Nach dem Wechsel wurde Bremen frecher.
+OL,18, Doch Upamecano setzte dem ein Ende, als
+OL,19, er nach einer Ecke per Kopf das 2:0 be-
+OL,20, sorgte. In der Schlussphase rettete
+OL,21, Urbig gl{nzend gegen Reis (80.).
 OL,22,KJ
 OL,23,A]G200 <-                       -> 256
-OL,26,@
+OL,26,@qdDIrt
 FL,5FF,5FF,5FF,5FF,5FF,5FF
 PN,25502
 SC,0001

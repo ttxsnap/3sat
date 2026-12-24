@@ -7,7 +7,7 @@ OL,1,Q5]G               ]AWintersportD 1/5
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
 OL,4,CLuzern - Vierwaldst{ttersee
-OL,5,GAndermatt-      G 47/50 Gkm G1  G`C
+OL,5,GAndermatt-      G 44/50 Gkm G1  G`C
 OL,6,GSedrun
 OL,7,FDallenwil Wirz- F  4/4  Fkm F8  F`C
 OL,8,Fweli
@@ -15,14 +15,14 @@ OL,9,GEinsiedeln      G  0/6  Gkm G8  G`C
 OL,10,GBolzberg-Trach
 OL,11,FEngelberg-      F  0/24 Fkm F2  F`C
 OL,12,FBrunni
-OL,13,GEngelberg-Tit-  G 35/60 Gkm G-6 G`C
+OL,13,GEngelberg-Tit-  G 33/60 Gkm G-6 G`C
 OL,14,Glis
 OL,15,FGiswil-Moerli-  F  0/2  Fkm F6  F`C
 OL,16,Falp
 OL,17,GIbergeregg      G  0/10 Gkm G5  G`C
 OL,18,FKlewenalp-      F  4/51 Fkm F4  F`C
 OL,19,FStockhuette
-OL,22,KJ                        24.12.26 11:03
+OL,22,KJ                        24.12.26 17:03
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44002
@@ -46,8 +46,8 @@ OL,14,FSoerenberg      F 58/58 Fkm F1  F`C
 OL,15,GStoos           G 17/17 Gkm G2  G`C
 OL,16,FStuden/SZ       F 20/20 Fkm F7  F`C
 OL,18,CBerner Oberland
-OL,19,GAdelboden       G113/115Gkm G8  G`C
-OL,22,KJ                        24.12.26 11:03
+OL,19,GAdelboden       G115/115Gkm G8  G`C
+OL,22,KJ                        24.12.26 17:03
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44003
@@ -74,7 +74,7 @@ OL,17,GJaunpass-Bolti- G 11/11 Gkm G6  G`C
 OL,18,Ggen
 OL,19,FKandersteg      F 15/15 Fkm F4  F`C
 OL,20,GLauterbrunnen   G  0/16 Gkm G1  G`C
-OL,22,KJ                        24.12.26 11:03
+OL,22,KJ                        24.12.26 17:03
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44004
@@ -98,7 +98,7 @@ OL,14,GWengen          G 10/105Gkm G1  G`C
 OL,15,FWiriehorn       F  8/8  Fkm F8  F`C
 OL,16,GZweisimmen-Spa- G 14/14 Gkm G7  G`C
 OL,17,Grenmoos
-OL,22,KJ                        24.12.26 11:03
+OL,22,KJ                        24.12.26 17:03
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,44005
@@ -115,6 +115,6 @@ OL,7,FGantrisch Rif-  F  0/3  Fkm F8  F`C
 OL,8,Ffenmatt
 OL,10,CZ}rich Region
 OL,11,GMettmen           Gk.A.     G4  G`C
-OL,22,KJ                        24.12.26 11:03
+OL,22,KJ                        24.12.26 17:03
 OL,23,A]G420 <-                       -> 441
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

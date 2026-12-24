@@ -3,7 +3,30 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/6
+OL,1,Q5]G               ]ANachrichtenD 1/8
+OL,2,Q5]G                 Schweiz
+OL,3,CVS: Kanton will weitere W|lfe schiessen
+OL,4,FDer Kanton Wallis hat beim Bund bean-
+OL,5,Ftragt, dass ein weiteres Wolfsrudel
+OL,6,Fteilweise geschossen werden darf. Es
+OL,7,Fgeht um das "Monte-Teggiolo-Rudel".
+OL,8,FKonkret sollen dort Jungtiere get|tet
+OL,9,Fwerden.
+OL,11,GEs handelt sich bereits um das achte
+OL,12,Gkantonale Regulierungsgesuch f}r die
+OL,13,GPeriode 2026 bis 2027, wie der Kanton
+OL,14,GWallis mitteilte.
+OL,16,FInsgesamt erlegten die Verantwortlichen
+OL,17,Fim Rahmen der laufenden Periode bisher
+OL,18,F31 W|lfe. Mit der Regulierung und den
+OL,19,Fpr{ventiven Eingriffen, sollen Nutz-
+OL,20,Ftierrisse in Konfliktgebieten verrin-
+OL,21,Fgert werden.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/8
 OL,2,Q5]G                 Schweiz
 OL,3,CSO: F}nf Jugendliche festgenommen
 OL,4,FBeim Hauptbahnhof in Solothurn ist am
@@ -24,11 +47,11 @@ OL,20,Fihnen sollen vor knapp einer Woche an
 OL,21,F]bergriffen auf zwei M{nner in der Per-
 OL,22,Fsonenunterf}hrung des Bahnhofs mitge-
 OL,23,Fwirkt haben.
-PN,15102
-SC,0002
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/6
+OL,1,Q5]G               ]ANachrichtenD 3/8
 OL,2,Q5]G                 Schweiz
 OL,3,CVogelgrippefall im Kanton Schaffhausen
 OL,4,FIm Kanton Schaffhausen ist ein Fall von
@@ -49,11 +72,61 @@ OL,20,Fstellt. Kurz zuvor hatte der Bund nach
 OL,21,Fzwei Vogelgrippef{llen nahe der Schwei-
 OL,22,Fzer Grenze ein Beobachtungsgebiet fest-
 OL,23,Fgelegt.
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/6
+OL,1,Q5]G               ]ANachrichtenD 4/8
+OL,2,Q5]G                 Schweiz
+OL,3,CIttigen: Keine Skilager wegen Notbudget
+OL,4,FWegen des budgetlosen Zustands hat die
+OL,5,FGemeinde Ittigen/BE mehrere Veranstal-
+OL,6,Ftungen abgesagt, so auch die Schnee-
+OL,7,Fsportlager der Oberstufenklassen.
+OL,9,GHintergrund ist die R}ckweisung des
+OL,10,GBudgets 2027 durch die Gemeindeversamm-
+OL,11,Glung. Ab dem 1. Januar tritt ein Not-
+OL,12,Gbudget in Kraft, wie die Gemeinde auf
+OL,13,Gihrer Website mitteilte. Gem{ss den
+OL,14,GVorgaben des Kantons darf die Verwal-
+OL,15,Gtung bis zur Genehmigung einer neuen
+OL,16,GBudgetvorlage nur noch unumg{ngliche
+OL,17,GVerpflichtungen eingehen.
+OL,19,FDie Gemeindeversammlung hatte das Bud-
+OL,20,Fget 2027 am 9. Dezember zur}ckgewiesen.
+OL,21,FSp{testens im Juni 2027 soll den Stimm-
+OL,22,Fberechtigten eine }berarbeitete Vorlage
+OL,23,Fzur Genehmigung unterbreitet werden.
+PN,15105
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 5/8
+OL,2,Q5]G                 Schweiz
+OL,3,CZH: Streit um Computer-Betriebssystem
+OL,4,FIm Kanton Z}rich ist ein Streit um die
+OL,5,FComputer-Nutzung an einer Kantonsschule
+OL,6,Fbis vor das Verwaltungsgericht gelangt.
+OL,8,GEs ging um die Frage, ob eine Sch}lerin
+OL,9,Gauch Linux nutzen darf. Die Kantons-
+OL,10,Gschule macht zwar keine Vorgaben zu den
+OL,11,GComputer-Modellen, aber zum Betriebs-
+OL,12,Gsystem: Erlaubt sind nur Windows und
+OL,13,GApple. F}r andere Systeme werde kein
+OL,14,GSupport geleistet. Dagegen hatten sich
+OL,15,Gdie Eltern einer Sch}lerin bei der Z}r-
+OL,16,Gcher Bildungsdirektion beschwert und
+OL,17,Gzogen bis vor das Verwaltungsgericht.
+OL,19,FDie Bildungsdirektion habe das Verfah-
+OL,20,Fren verschleppt, so der Vorwurf der El-
+OL,21,Ftern. Das Verwaltungsgericht weist die-
+OL,22,Fsen zur}ck. Das Urteil ist noch nicht
+OL,23,Frechtskr{ftig.
+PN,15106
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 6/8
 OL,2,Q5]G                 Schweiz
 OL,3,CBund ruft Spielzeugsets zur}ck
 OL,4,FDer Bund warnt vor mehreren Spielzeug-
@@ -69,12 +142,14 @@ OL,14,GTrack".
 OL,16,FKinder unter drei Jahren sollten diese
 OL,17,FSpielzeuge nicht verwenden, r{t der
 OL,18,FBund. Der Hersteller habe einen R}ckruf
-OL,19,Fgestartet.
-PN,15104
-SC,0004
+OL,19,Fgestartet. Das Spielzeug sei an ver-
+OL,20,Fschiedenen Verkaufsstellen in der
+OL,21,FSchweiz verkauft worden.
+PN,15107
+SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/6
+OL,1,Q5]G               ]ANachrichtenD 7/8
 OL,2,Q5]G                 Schweiz
 OL,3,CCorona-Ansteckungen nehmen zu
 OL,4,FIn der Schweiz sind in der letzten
@@ -92,53 +167,19 @@ OL,17,Fgefordert. Am Genfer Unispital seien
 OL,18,Fdie Intensivstationen im Moment fast
 OL,19,Fvoll und die Notaufnahme sei }berlas-
 OL,20,Ftet, sagt eine Mediensprecherin.
-PN,15105
-SC,0005
+PN,15108
+SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/6
+OL,1,Q5]G               ]ANachrichtenD 8/8
 OL,2,Q5]G                 Schweiz
-OL,3,CBundesgericht lehnt Revision ab
-OL,4,FDie fr}here Beziehung zwischen einer
-OL,5,FRichterin und einem Richter besch{ftigt
-OL,6,Fdas Bundesgericht weiter. Es hat ein
-OL,7,Fzweites Revisionsgesuch abgelehnt.
-OL,9,GWegen der Beziehung am Gericht hatte
-OL,10,Gjemand verlangt, dass ein Urteil vom
-OL,11,GSeptember aufgehoben wird. Das Bundes-
-OL,12,Ggericht hat das aber abgelehnt, weil
-OL,13,Gdie Richterin f}r den Fall bestimmt
-OL,14,Gworden sei, als sie schon mehrere Mona-
-OL,15,Gte vom Richter getrennt war.
-OL,17,FBei einem fr}heren Revisionsgesuch hat-
-OL,18,Fte das Bundesgericht noch anders ent-
-OL,19,Fschieden. In jenem Fall waren die bei-
-OL,20,Fden noch ein Paar, als die Richterin
-OL,21,Fzugewiesen wurde. Das Bundesgericht sah
-OL,22,Fdarum die Regeln zur Besetzung des Ge-
-OL,23,Frichts verletzt.
-PN,15106
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/6
-OL,2,Q5]G                 Schweiz
-OL,3,CHistorische Statuen in Blatten gefunden
-OL,4,FUnter den Tr}mmern der zerst|rten Kir-
-OL,5,Fche von Blatten/VS sind drei histori-
-OL,6,Fsche Statuen entdeckt worden. Die Figu-
-OL,7,Fren haben den Bergsturz }berstanden.
-OL,9,GEnde November bargen Arbeiter die drei
-OL,10,GFiguren unter rund zehn Metern Schutt
-OL,11,Gin einem kleinen Hohlraum. Sie werden
-OL,12,Gderzeit in einer spezialisierten Werk-
-OL,13,Gstatt in Brig untersucht.
-OL,15,FBei den geborgenen Figuren handelt es
-OL,16,Fsich um Darstellungen des heiligen An-
-OL,17,Ftonius, des heiligen Mauritius und des
-OL,18,Fheiligen Josef. Die Statuen stammen
-OL,19,Fvermutlich aus dem fr}hen 18. Jahrhun-
-OL,20,Fdert. Zun{chst sollen sie vollst{ndig
-OL,21,Ftrocknen. Anschliessend wird }ber m|g-
-OL,22,Fliche Restaurierungsmassnahmen ent-
-OL,23,Fschieden.
+OL,3,CPerson stirbt auf A1
+OL,4,FAuf der Autobahn A1 ist am Mittwocha-
+OL,5,Fbend eine Person ums Leben gekommen,
+OL,6,Fweil sie von Sattelschleppern }berrollt
+OL,7,Fwurde. Die Person sei im Kanton Solo-
+OL,8,Fthurn zwischen der Verzweigung Luter-
+OL,9,Fbach und Kriegstetten auf die Fahrbahn
+OL,10,Fgeraten, schreibt die Polizei. Warum,
+OL,11,Fsei nicht klar. Die Autobahn war mehre-
+OL,12,Fre Stunden lang gesperrt.

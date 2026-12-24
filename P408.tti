@@ -5,21 +5,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Wetterwerte D
-OL,4,FBeobachtungen      CDo 24.12.26 10 Uhr
-OL,5,FA - D                   GNeu um 11 Uhr
-OL,7,GAachen         Regen           F  9,8`C
-OL,8,GAngerm}nde     wolkig          F  7,6`C
-OL,9,GAugsburg       Nieselregen     F  6,3`C
-OL,10,GBerlin         Regen           F  7,7`C
-OL,12,GBoltenhagen    leicht bew|lkt  F  8,2`C
-OL,13,GBraunschweig   leicht bew|lkt  F  9,1`C
-OL,14,GBremen         leicht bew|lkt  F  8,6`C
-OL,15,GBremerhaven    wolkenlos       F  8,5`C
-OL,16,GBrocken        st}rmisch       F  1,5`C
-OL,18,GChemnitz       leichter Regen  F  6,4`C
-OL,19,GCottbus        leichter Regen  F  7,3`C
-OL,20,GDresden        Regen           F  6,3`C
-OL,21,GD}sseldorf     leichter Regen  F 10,3`C
+OL,4,FBeobachtungen      CDo 24.12.26 16 Uhr
+OL,5,FA - D                   GNeu um 17 Uhr
+OL,7,GAachen         bedeckt         F 11,6`C
+OL,8,GAngerm}nde     Regen           F  7,2`C
+OL,9,GAugsburg       leichter Regen  F  6,8`C
+OL,10,GBerlin         bedeckt         F  9,0`C
+OL,12,GBoltenhagen    Nieselregen     F  8,2`C
+OL,13,GBraunschweig   wolkig          F  9,2`C
+OL,14,GBremen         leicht bew|lkt  F  9,4`C
+OL,15,GBremerhaven    leicht bew|lkt  F  8,5`C
+OL,16,GBrocken        st}rmisch       F  1,1`C
+OL,18,GChemnitz       stark bew|lkt   F  6,5`C
+OL,19,GCottbus        Regen           F  8,7`C
+OL,20,GDresden        Regen           F  8,0`C
+OL,21,GD}sseldorf     stark bew|lkt   F 11,8`C
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte CH/AUT -> 409
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -29,21 +29,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Wetterwerte D
-OL,4,FBeobachtungen      CDo 24.12.26 10 Uhr
-OL,5,FE - K                   GNeu um 11 Uhr
-OL,7,GEmden          bedeckt         F  9,1`C
-OL,8,GErfurt         leichter Regen  F  8,1`C
-OL,9,GEssen          leichter Regen  F  9,5`C
-OL,10,GFrankfurt      leichter Regen  F  9,3`C
-OL,12,GF}rstenzell    leichter Regen  F  4,2`C
-OL,13,GGera           Nieselregen     F  7,5`C
-OL,14,GGie~en         leichter Regen  F  8,6`C
-OL,15,GG|rlitz        Regen           F  6,7`C
-OL,16,GGreifswald     Nieselregen     F  7,2`C
-OL,18,GHamburg        wolkig          F  8,5`C
-OL,19,GHannover       wolkig          F  9,3`C
-OL,20,GHof            leichter Regen  F  5,1`C
-OL,21,GKap Arkona     stark bew|lkt   F  6,3`C
+OL,4,FBeobachtungen      CDo 24.12.26 16 Uhr
+OL,5,FE - K                   GNeu um 17 Uhr
+OL,7,GEmden          wolkig          F  9,2`C
+OL,8,GErfurt         Regen           F  7,1`C
+OL,9,GEssen          leicht bew|lkt  F 10,4`C
+OL,10,GFrankfurt      leichter Regen  F  9,6`C
+OL,12,GF}rstenzell    Nieselregen     F  5,9`C
+OL,13,GGera           stark bew|lkt   F  7,6`C
+OL,14,GGie~en         Nieselregen     F  9,5`C
+OL,15,GG|rlitz        stark bew|lkt   F  7,7`C
+OL,16,GGreifswald     stark bew|lkt   F  7,5`C
+OL,18,GHamburg        stark bew|lkt   F  8,1`C
+OL,19,GHannover       stark bew|lkt   F  9,2`C
+OL,20,GHof            stark bew|lkt   F  6,0`C
+OL,21,GKap Arkona     Regen           F  5,5`C
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte CH/AUT -> 409
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -53,21 +53,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Wetterwerte D
-OL,4,FBeobachtungen      CDo 24.12.26 10 Uhr
-OL,5,FK - N                   GNeu um 11 Uhr
-OL,7,GKarlsruhe      Regen           F  8,3`C
-OL,8,GKassel         Regen           F  8,1`C
-OL,9,GKempten        leicht bew|lkt  F  4,9`C
-OL,10,GKiel           Regen           F  8,2`C
-OL,12,GK|ln/Bonn      leichter Regen  F 10,1`C
-OL,13,GKonstanz       wolkig          F  5,8`C
-OL,14,GLeipzig        Regen           F  7,8`C
-OL,15,GMagdeburg      leicht bew|lkt  F  9,0`C
-OL,16,GM}nchen        Regen           F  7,0`C
-OL,18,GM}nster        leichter Regen  F  9,1`C
-OL,19,GNeubrandenburg Nieselregen     F  7,4`C
-OL,20,GNeuruppin      stark bew|lkt   F  7,3`C
-OL,21,GN}rnberg       Nieselregen     F  6,9`C
+OL,4,FBeobachtungen      CDo 24.12.26 16 Uhr
+OL,5,FK - N                   GNeu um 17 Uhr
+OL,7,GKarlsruhe      Regen           F  9,6`C
+OL,8,GKassel         leichter Regen  F  8,2`C
+OL,9,GKempten        Regen           F  4,6`C
+OL,10,GKiel           leicht bew|lkt  F  7,5`C
+OL,12,GK|ln/Bonn      leicht bew|lkt  F 11,0`C
+OL,13,GKonstanz       leicht bew|lkt  F  8,1`C
+OL,14,GLeipzig        wolkig          F  9,2`C
+OL,15,GMagdeburg      wolkig          F  8,9`C
+OL,16,GM}nchen        leichter Regen  F  6,0`C
+OL,18,GM}nster        leichter Regen  F 10,0`C
+OL,19,GNeubrandenburg Regen           F  7,5`C
+OL,20,GNeuruppin      Nieselregen     F  7,8`C
+OL,21,GN}rnberg       Nieselregen     F  8,2`C
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte CH/AUT -> 409
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -77,21 +77,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Wetterwerte D
-OL,4,FBeobachtungen      CDo 24.12.26 10 Uhr
-OL,5,FO - Z                   GNeu um 11 Uhr
-OL,7,GOberstdorf     wolkig          F  4,0`C
-OL,8,GOffenburg      stark bew|lkt   F  8,0`C
-OL,9,GOsnabr}ck      wolkig          F  9,3`C
-OL,10,GRostock        leicht bew|lkt  F  7,2`C
-OL,12,GSaarbr}cken    Regen           F  7,4`C
-OL,13,GSchwerin       wolkig          F  8,3`C
-OL,14,GSt. Peter O.   Dunst           F  7,2`C
-OL,15,GStraubing      leichter Regen  F  6,2`C
-OL,16,GStuttgart      wolkig          F  7,1`C
-OL,18,GTrier          leicht bew|lkt  F  9,2`C
-OL,19,GWeiden         Regen           F  5,7`C
-OL,20,GW}rzburg       Nieselregen     F  7,6`C
-OL,21,GZugspitze      Schneefall      F -6,8`C
+OL,4,FBeobachtungen      CDo 24.12.26 16 Uhr
+OL,5,FO - Z                   GNeu um 17 Uhr
+OL,7,GOberstdorf     Nieselregen     F  4,0`C
+OL,8,GOffenburg      leicht bew|lkt  F  9,1`C
+OL,9,GOsnabr}ck      Regen           F  8,6`C
+OL,10,GRostock        Regen           F  6,9`C
+OL,12,GSaarbr}cken    bedeckt         F  7,6`C
+OL,13,GSchwerin       wolkig          F  8,1`C
+OL,14,GSt. Peter O.   Dunst           F  7,3`C
+OL,15,GStraubing      leichter Regen  F  7,1`C
+OL,16,GStuttgart      Nieselregen     F  7,4`C
+OL,18,GTrier          stark bew|lkt   F  9,0`C
+OL,19,GWeiden         leichter Regen  F  6,1`C
+OL,20,GW}rzburg       leichter Regen  F  8,8`C
+OL,21,GZugspitze      Nebel           F -8,1`C
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte CH/AUT -> 409
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

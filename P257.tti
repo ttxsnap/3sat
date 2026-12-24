@@ -6,25 +6,26 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,FB.Leverkusen - E.Frankfurt .. 4:1 (1:0)
-OL,6, Die Gastgeber aus Leverkusen starteten
-OL,7, mit breiter Brust. Schick kam per Kopf
-OL,8, zur ersten Chance (5.). Frankfurts
-OL,9, Schlussmann Santos parierte stark. Die
-OL,10, Werkself bestimmte weiter die Partie
-OL,11, und ging durch Moreira in F}hrung. Die
-OL,12, Eintracht war um eine Antwort bem}ht:
-OL,13, Uzun versuchte es per Fernschuss (35.).
-OL,15, Die G{ste aus Frankfurt kamen besser
-OL,16, aus der Kabine. Dann brach Schick durch
-OL,17, die Frankfurter Abwehr, Baum zog die
-OL,18, Notbremse und sah die Rote Karte (63.).
-OL,19, Schick traf verwandelte eiskalt. Morei-
-OL,20, ra schn}rte einen Doppelpack, Pimpong
-OL,21, sorgte f}r den Ehrentreffer.
+OL,4,C       B.Leverkusen - Ein.Frankfurt
+OL,5, Tore         F    4G-F1
+OL,6, Torsch}sse   F   15G-F17
+OL,7, Exp. Goals   F2,644G-F1,133
+OL,8, P{sse        F  426G-F437
+OL,9, Ecken        F    6G-F5
+OL,10, Fouls        F    5G-F10
+OL,11, Laufstrecke  F115,1G-F113,5
+OL,12, in Kilometern
+OL,14, Meiste Sch}sse
+OL,15,F           Schick 3G-F4 Uzun
+OL,16, Meiste P{sse
+OL,17,F  Garcia Serrano 78G-F62 Brassier
+OL,18, Schnellster Spieler (km/h)
+OL,19,F      Quansah 32,99G-F34,90 Knauff
+OL,20, Am weitesten gelaufen (km)
+OL,21,F     Carballo 11,91G-F12,41 Uzun
 OL,22,KJ
 OL,23,A]G200 <-                       -> 258
-OL,26,@
+OL,26,@ydCGrt
 FL,5FF,5FF,5FF,5FF,5FF,5FF
 PN,25702
 SC,0001

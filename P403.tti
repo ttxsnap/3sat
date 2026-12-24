@@ -1,5 +1,36 @@
 DE,3sat HD
 PN,40301
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter
+OL,2,Q5]G                 D Aussichten
+OL,3,KJ
+OL,4,FDeutschland morgen
+OL,5,
+OL,6, In derFNachtGzum Freitag (Heilige
+OL,7, Nacht) ist es verbreitet dicht bew|lkt
+OL,8, und zeitweise regnet oder nieselt es.
+OL,9, Vor allem im Stau der Berge regnet es
+OL,10, auch kr{ftig. Am Alpenrand gibt es er-
+OL,11, giebige Niederschl{ge. In den Hochlagen
+OL,12, des S}dosten f{llt oberhalb von 1000
+OL,13, bis 1500 Meter Schnee. Im Nordosten ist
+OL,14, es von einzelnen Schauern abgesehen
+OL,15, trocken und neben Wolken zeigen sich
+OL,16, zum Teil die Sterne, gefolgt von |rtli-
+OL,17, chem Nebel. Die Tiefstwerte liegen zwi-
+OL,18, schen 11 Grad am Niederrhein und 2 Grad
+OL,19, an den Alpen.
+OL,20,
+OL,21, AmFFreitagG(1. Weihnachtsfeiertag) ist
+OL,22,KJ
+OL,23,A]G401 <-     Wetter \sterreich -> 404
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,40302
 SC,0001
 PS,8240
 CT,8,T
@@ -17,15 +48,15 @@ OL,12, des S}dosten f{llt oberhalb von 1000
 OL,13, bis 1500 Meter Schnee. Im Nordosten ist
 OL,14, es von einzelnen Schauern abgesehen
 OL,15, trocken und neben Wolken zeigen sich
-OL,16, zum Teil die Sterne. Vor allem im Nord-
-OL,17, osten bilden sich Nebelfelder. Die
-OL,18, Tiefstwerte liegen zwischen 11 Grad am
-OL,19, Niederrhein und 2 Grad an den Alpen.
-OL,21, AmFFreitagG(1. Weihnachtsfeiertag) im
+OL,16, zum Teil die Sterne, gefolgt von |rtli-
+OL,17, chem Nebel. Die Tiefstwerte liegen zwi-
+OL,18, schen 11 Grad am Niederrhein und 2 Grad
+OL,19, an den Alpen.
+OL,21, AmFFreitagG(1. Weihnachtsfeiertag) ist
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40302
+PN,40303
 SC,0002
 PS,8240
 CT,8,T
@@ -33,13 +64,21 @@ OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 D Aussichten
 OL,3,KJ
 OL,4,FDeutschland morgen
-OL,6, ganzen Land meist dichte Wolken und vor
-OL,7, allem in der Osth{lfte ab und zu Regen
-OL,8, oder Nieselregen. Im S}dosten am h{u-
-OL,9, figsten nass und an den Alpen ergiebige
-OL,10, Niederschl{ge. H|chstwerte von 5 Grad
-OL,11, im Bayerischen Wald bis zu sehr milden
-OL,12, 14 Grad im Westen.
+OL,6, der Himmel nahezu im ganzen Land be-
+OL,7, deckt und vor allem in der Osth{lfte
+OL,8, f{llt gebietsweise Regen, w{hrend es in
+OL,9, der Westh{lfte neben l{ngeren trockenen
+OL,10, Phasen nur gelegentlich nieselt. Im
+OL,11, S}dosten regnet es l{ngere Zeit und an
+OL,12, den Alpen ergiebig. Die Schneefallgren-
+OL,13, ze steigt noch weiter auf 1400 bis 1700
+OL,14, Meter. Richtung Oder und Nei~e ist es
+OL,15, trocken und zum Teil auch mal aufge-
+OL,16, lockert. Die H|chstwerte reichen von 5
+OL,17, Grad im Bayerischen Wald bis 14 Grad im
+OL,18, Westen. Der Wind weht schwach bis m{-
+OL,19, ~ig, im Bergland mitunter frisch aus
+OL,20, S}d bis West.
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
