@@ -1,30 +1,81 @@
 DE,3sat HD
-PN,50600
+PN,50601
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]AKultur
 OL,2,Q5]G                 Nachrichten
 OL,3,KJ
-OL,4,FWeihnachtskonzert im Prager Bahnhof
+OL,4,FFilmlegende Eastwood gestorben
 OL,5,
-OL,6,GBesinnliche Weihnachtsmusik an einem
-OL,7,Gungew|hnlichen Ort: In der Abferti-
-OL,8,Ggungshalle des Prager Hauptbahnhofs ist
-OL,9,Gdie B|hmische Hirtenmesse des Komponis-
-OL,10,Gten Jakub Jan Ryba (1765-1815) aufge-
-OL,11,Gf}hrt worden. Jeder durfte mitsingen
-OL,12,Gund, wenn entsprechend begabt, mit
-OL,13,Gmusizieren.
+OL,6,GEr war einer der letzten gro~en Holly-
+OL,7,Gwoodstars - nun ist Clint Eastwood im
+OL,8,GAlter von 96 Jahren gestorben. Wie eine
+OL,9,GSprecherin der Familie berichtete,
+OL,10,Gstarb der aus Filmen wie "Dirty Harry"
+OL,11,Gund "Million Dollar Baby" bekannte
+OL,12,GSchauspieler und Regisseur auf seiner
+OL,13,GRanch in Carmel in Kalifornien.
 OL,14,
-OL,15,GDie Veranstaltung fand erstmals 2001
-OL,16,Gstatt. Die Hirtenmesse - im Volksmund
-OL,17,Gnach dem Namen des Komponisten
-OL,18,G"rybovka" genannt - entstand 1796. F}r
-OL,19,Gviele Tschechen hat sie einen {hnlichen
-OL,20,GRang wie Bachs Weihnachtsoratorium in
-OL,21,GDeutschland.
+OL,15,GMit seinen Rollen als knallharter Cow-
+OL,16,Gboy oder Cop wurde Eastwood weltbe-
+OL,17,Gkannt, mit den von ihm inszenierten
+OL,18,GFilmen galt er als einer der ganz Gro-
+OL,19,G~en in Hollywood. In seiner jahrzehnte-
+OL,20,Glangen Karriere spielte er in mehr als
+OL,21,Ghundert Filmen oder f}hrte Regie.
 OL,22,KJ
 OL,23,Q]G500 <-                       -> 507
 OL,24,
 OL,26,@
 FL,2FF,2FF,2FF,2FF,2FF,2FF
+PN,50602
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 1/8
+OL,2,Q5]G                 Nachrichten
+OL,3,KJ
+OL,4,FPortr{t: Clint Eastwood
+OL,6,GClint Eastwood wurde 1930 in San Fran-
+OL,7,Gcisco geboren. Seinen Durchbruch in der
+OL,8,GFilmbranche hatte Eastwood in den 60er
+OL,9,GJahren als Darsteller in "Spaghetti-
+OL,10,GWestern" wie "F}r eine Handvoll Dollar"
+OL,11,Gunter der Regie von Sergio Leone. In
+OL,12,Gden 70er Jahren festigte er mit der
+OL,13,GKriminal-Filmreihe "Dirty Harry" sein
+OL,14,GImage als Rauhbein.
+OL,15,G
+OL,16,G1993 gewann Eastwood f}r den brutalen
+OL,17,Gund verst|renden Western "Erbarmungs-
+OL,18,Glos" den Oscar f}r die beste Regie und
+OL,19,Gden besten Film.
+OL,22,KJ
+OL,23,Q]G500 <-                       -> 507
+PN,50603
+SC,0008
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 8/8
+OL,2,Q5]G                 Nachrichten
+OL,3,KJ
+OL,4,FPortr{t: Clint Eastwood
+OL,6,GDer zweifach geschiedene Vater hinter-
+OL,7,Gl{sst acht Kinder mit sechs Partnerin-
+OL,8,Gnen. Als Eastwood 2018 die Premiere
+OL,9,Gseines Films "The Mule" feierte, brach-
+OL,10,Gte er unter anderem seine S|hne Scott
+OL,11,Gund Kyle, Tochter Alison, Ex-Frau
+OL,12,GMaggie Johnson, eine Enkeltochter und
+OL,13,Gseine Freundin Christina Sandera zu dem
+OL,14,GEmpfang in Los Angeles mit.
+OL,15,G
+OL,16,GSie waren zehn Jahren zusammen, als
+OL,17,GSandera im Juli 2024 mit 61 Jahren an
+OL,18,Geinem Herzinfarkt starb. "Christina war
+OL,19,Geine reizende, liebevolle Frau und ich
+OL,20,Gwerde sie sehr vermissen", schrieb
+OL,21,GEastwood in einer Mitteilung.
+OL,22,KJ
+OL,23,Q]G500 <-                       -> 507

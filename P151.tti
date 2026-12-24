@@ -3,7 +3,78 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/3
+OL,1,Q5]G               ]ANachrichtenD 1/6
+OL,2,Q5]G                 Schweiz
+OL,3,CSO: F}nf Jugendliche festgenommen
+OL,4,FBeim Hauptbahnhof in Solothurn ist am
+OL,5,FDienstagabend ein 16-j{hriger Jugendli-
+OL,6,Fcher von einer zun{chst unbekannten
+OL,7,FGruppe angegriffen und erheblich ver-
+OL,8,Fletzt worden. Einen Tag danach nahm die
+OL,9,FPolizei f}nf mutmassliche T{ter im Al-
+OL,10,Fter von 15 Jahren vorl{ufig fest.
+OL,12,GLaut Mitteilung der Kantonspolizei So-
+OL,13,Glothurn vom Donnerstag habe sich der
+OL,14,Gverletzte Jugendliche selbstst{ndig in
+OL,15,Gein Spital begeben k|nnen.
+OL,17,FDie Festgenommenen werden gem{ss der
+OL,18,FPolizei verd{chtigt, an weiteren Delik-
+OL,19,Ften beteiligt gewesen zu sein. Zwei von
+OL,20,Fihnen sollen vor knapp einer Woche an
+OL,21,F]bergriffen auf zwei M{nner in der Per-
+OL,22,Fsonenunterf}hrung des Bahnhofs mitge-
+OL,23,Fwirkt haben.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/6
+OL,2,Q5]G                 Schweiz
+OL,3,CVogelgrippefall im Kanton Schaffhausen
+OL,4,FIm Kanton Schaffhausen ist ein Fall von
+OL,5,FVogelgrippe entdeckt worden. Eine
+OL,6,FStockente sei an der ansteckenden In-
+OL,7,Ffektionskrankheit gestorben, teilt der
+OL,8,FKanton mit.
+OL,10,GAls Folge hat der Bund entlang des
+OL,11,GRheins eine Kontrollzone angeordnet. In
+OL,12,Gdieser Zone muss Gefl}gel im Stall oder
+OL,13,Gin einem sicheren Aussenbereich gehal-
+OL,14,Gten werden, damit Wildv|gel nicht in
+OL,15,Gdie Gehege eindringen k|nnen.
+OL,17,FDer erste Vogelgrippe-Fall der Saison
+OL,18,Fin der Schweiz wurde vor zehn Tagen am
+OL,19,FBodensee im Kanton Thurgau festge-
+OL,20,Fstellt. Kurz zuvor hatte der Bund nach
+OL,21,Fzwei Vogelgrippef{llen nahe der Schwei-
+OL,22,Fzer Grenze ein Beobachtungsgebiet fest-
+OL,23,Fgelegt.
+PN,15103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 3/6
+OL,2,Q5]G                 Schweiz
+OL,3,CBund ruft Spielzeugsets zur}ck
+OL,4,FDer Bund warnt vor mehreren Spielzeug-
+OL,5,Fsets der Marke "Heros". Dies, weil sich
+OL,6,FKleinteile l|sen k|nnen und dadurch Er-
+OL,7,Fstickungsgefahr bestehe.
+OL,9,GBetroffen sind laut dem Bundesamt f}r
+OL,10,GLebensmittelsicherheit und Veterin{rwe-
+OL,11,Gsen die Produkte "My First Game Amazing
+OL,12,GAnimals", "Play and Learn Small
+OL,13,GStacking Toy" und "Play and Learn Race
+OL,14,GTrack".
+OL,16,FKinder unter drei Jahren sollten diese
+OL,17,FSpielzeuge nicht verwenden, r{t der
+OL,18,FBund. Der Hersteller habe einen R}ckruf
+OL,19,Fgestartet.
+PN,15104
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 4/6
 OL,2,Q5]G                 Schweiz
 OL,3,CCorona-Ansteckungen nehmen zu
 OL,4,FIn der Schweiz sind in der letzten
@@ -21,11 +92,11 @@ OL,17,Fgefordert. Am Genfer Unispital seien
 OL,18,Fdie Intensivstationen im Moment fast
 OL,19,Fvoll und die Notaufnahme sei }berlas-
 OL,20,Ftet, sagt eine Mediensprecherin.
-PN,15102
-SC,0002
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/3
+OL,1,Q5]G               ]ANachrichtenD 5/6
 OL,2,Q5]G                 Schweiz
 OL,3,CBundesgericht lehnt Revision ab
 OL,4,FDie fr}here Beziehung zwischen einer
@@ -46,11 +117,11 @@ OL,20,Fden noch ein Paar, als die Richterin
 OL,21,Fzugewiesen wurde. Das Bundesgericht sah
 OL,22,Fdarum die Regeln zur Besetzung des Ge-
 OL,23,Frichts verletzt.
-PN,15103
-SC,0003
+PN,15106
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/3
+OL,1,Q5]G               ]ANachrichtenD 6/6
 OL,2,Q5]G                 Schweiz
 OL,3,CHistorische Statuen in Blatten gefunden
 OL,4,FUnter den Tr}mmern der zerst|rten Kir-

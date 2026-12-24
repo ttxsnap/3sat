@@ -3,7 +3,7 @@ PN,70201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 1/11
+OL,1,Q5]G               ]AService    D 1/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FDonnerstag, 24. Dezember
@@ -25,34 +25,7 @@ PN,70202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 2/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FGeburtstage: 24.Dezember
-OL,6,C1959FIrene Fischer (Schauspielerin)
-OL,7,      Als Anna Ziegler f}hrte sie ab
-OL,8,      1987 eine bewegtes "Lindenstra-
-OL,9,      ~en"-Rollenleben
-OL,10,C1954FUlrike Kriener (Schauspielerin)
-OL,11,      Entdeckt wurde sie von Berengar
-OL,12,      Pfahl ("Britta"). Bis zur Kom|die
-OL,13,      "M{nner" dauerte es noch etwas
-OL,14,C1951FBeppo Pohlmann (Liedermacher)
-OL,15,      Er gr}ndete u.a. mit J}rgen von
-OL,16,      der Lippe die Gebr}der Blattschuss
-OL,17,      und sang }ber "Kreuzberger N{chte"
-OL,18,C1944FErhard Keller (Eisschnelll{ufer)
-OL,19,      Der Zahnarzt wurde nach Olympia-
-OL,20,      Gold in Grenoble und Sapporo er-
-OL,21,      folgreicher Sportprofi
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70203
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D 3/11
+OL,1,Q5]G               ]AService    D 2/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FGeburtstage: 24.Dezember
@@ -74,11 +47,11 @@ OL,20,      tet (+25.1.1990)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70204
-SC,0004
+PN,70203
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 4/11
+OL,1,Q5]G               ]AService    D 3/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FGeburtstage: 24.Dezember
@@ -101,38 +74,11 @@ OL,21,      (+10.9.1898)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70205
-SC,0005
+PN,70204
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 5/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FTodestage: 24.Dezember
-OL,6,C2021FBirgit Vanderbeke (Schriftstell.)
-OL,7,      Mit einem Auszug aus ihrem Erfolg
-OL,8,      "Das Muschelessen" gewann sie 1990
-OL,9,      den Ingeborg-Bachmann-Wettbewerb
-OL,10,      in Klagenfurt (*8.8.1956)
-OL,11,C2011FJohannes Heesters (Schausp./S{ng.)
-OL,12,      Bei den "Comedian Harmonists" fing
-OL,13,      er nicht an, weil es zun{chst kein
-OL,14,      Geld geben sollte (*5.12.1903)
-OL,15,C2008FSamuel P.Huntington (Politikwiss.)
-OL,16,      Er z{hlte Kulturr{ume auf und
-OL,17,      brachte diese gegeneinander in
-OL,18,      Stellung in seinem Buch "The Clash
-OL,19,      of civilizations". Das war eing{n-
-OL,20,      gig genug, um damit weithin be-
-OL,21,      kannt zu werden (18.4.1927)
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70206
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D 6/11
+OL,1,Q5]G               ]AService    D 4/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FTodestage: 24.Dezember
@@ -155,11 +101,11 @@ OL,21,      aber sp{ter (*3.10.1897)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70207
-SC,0007
+PN,70205
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 7/11
+OL,1,Q5]G               ]AService    D 5/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FTodestage: 24.Dezember
@@ -181,38 +127,11 @@ OL,20,      trug (*19.5.1795)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70208
-SC,0008
+PN,70206
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 8/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FHistorische Daten: 24.Dezember
-OL,6,C2020GNach langen Verhandlungen einigen
-OL,7,      sich EU und Gro~britannien auf ein
-OL,8,      Handelsabkommen. Ein harter Bre-
-OL,9,      xit-Ausstieg wird vermieden
-OL,10,C2008GEin verkleideter "Weihnachtsmann"
-OL,11,      l{uft Amok in Los Angeles und
-OL,12,      erschie~t neun Menschen
-OL,13,C2002GEisregen behindert den Stra~en-
-OL,14,      und Bahnverkehr in Deutschland.
-OL,15,      Stundenlang stehen Z}ge auf freier
-OL,16,      Strecke
-OL,17,C2001GMinusrekord in Deutschland: Am
-OL,18,      Funtensee werden -45,9`C gemessen
-OL,19,C1979GDie erste europ{ische Tr{gerrakete
-OL,20,      "Ariane" startet vom Weltraumbahn-
-OL,21,      hof Kourou in Franz|sisch-Guayana
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70209
-SC,0009
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D 9/11
+OL,1,Q5]G               ]AService    D 6/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FHistorische Daten: 24.Dezember
@@ -235,11 +154,11 @@ OL,21,      der Westfront zusammen Weihnachten
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70210
-SC,0010
+PN,70207
+SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D10/11
+OL,1,Q5]G               ]AService    D 7/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FHistorische Daten: 24.Dezember
@@ -262,11 +181,11 @@ OL,21,      Nordsee }ber 10.000 Menschen
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70211
-SC,0011
+PN,70208
+SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D11/11
+OL,1,Q5]G               ]AService    D 8/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FGedenk- und Feiertage: 24.Dezember

@@ -1,31 +1,39 @@
 DE,3sat HD
-PN,36100
-SC,0000
+PN,36101
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GDonnerstag, 24. Dezember
-OL,3,                       EX1D107X241226Xss
-OL,4,  10:03 - 11:33 Uhr          EEVPSE1000G
-OL,5,FFFr}her hat's geschneitCUT
-OL,6,
-OL,7, Hat es tats{chlich fr}her zu Weihnach-
-OL,8, ten |fter geschneit, oder verkl{ren wir
-OL,9, die Vergangenheit? Wie besinnlich war
-OL,10, die Weihnachtszeit in Berlin in den
-OL,11, vergangenen Jahrzehnten?
-OL,12,
-OL,13,FDer Lichterzauber am Ku'damm, die Ro-
-OL,14,Fdelbahn am Teufelsberg oder das Ver-
-OL,15,Fkehrschaos zu Heiligabend am Bahnhof
-OL,16,FZoo: Der Film blickt zur}ck auf die
-OL,17,F1960er-, 1970er-, 1980er- und 1990er-
-OL,18,FJahre und zeigt vergessene Aufnahmen
-OL,19,Faus dem Berliner Weihnachtsalltag.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GFreitag, 25. Dezember
+OL,3,                       EX1D107X251226Xss
+OL,4,  11:00 - 12:00 Uhr          EXVPSX1100G
+OL,5,FFSo sch|n klingt Weihnachten!CUT
+OL,7, Der Advent und das Weihnachtsfest sind
+OL,8, f}r viele Menschen untrennbar mit dem
+OL,9, Besuch von Konzerten, musikalischer
+OL,10, Einstimmung oder eigenem Musizieren
+OL,11, verbunden.
+OL,13,FEine musikalisch vielseitige Reise
+OL,14,Fdurch Deutschland, unter anderen mit
+OL,15,Fder Sopranistin Hanna-Elisabeth M}ller,
+OL,16,Fdem Entertainer Tom Gaebel, dem Pops{n-
+OL,17,Fger Sasha, dem Windsbacher Knabenchor
+OL,18,Fsowie den Opernstars Ludovic Tezier und
+OL,19,FCassandre Berthon.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@zdO_rr
+PN,36102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GFreitag, 25. Dezember
+OL,3,                       EX1D107X251226Xss
+OL,4,  11:00 - 12:00 Uhr          EXVPSX1100G
+OL,5,FFSo sch|n klingt Weihnachten!CUT
+OL,7,FRegie: Elisabeth Malzer
+OL,8,FMusik: MDR-Kinderchor & Orchester, Berg
+OL,9,FHoboisten Aue
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

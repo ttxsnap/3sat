@@ -28,22 +28,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport AUT  D 2/3
 OL,2,Q5]G                        Eishockey
-OL,4,CDienstag
-OL,6,FGraz       - PustertalF 2:3G1:1 0:0 1:2
-OL,7, 3.050; Swaney 16./PP, Collins 60.;
-OL,8, Lobis 20., Osmanski 53., Fontaine 54.;
-OL,9, Strafminuten: 8 bzw. 10
-OL,11,FInnsbruck  - Budapest   4:2G2:0 1:0 1:2
-OL,12, 1.500; Messner 6./PP, Davis 7., Kerber
-OL,13, 34., Witting 60./EN; Ortenszky 48.,
-OL,14, Tammela 60.; Strafminuten: 6 bzw. 10
-OL,16,FLinz       - Milano     5:4 n.P.
-OL,17,                     3:1 1:1 0:2 0:0 2:1
-OL,18, 3.810; Lebler 9., Gaffal 12., St-Amant
-OL,19, 19., 36., Entscheidender Penalty: Shaw;
-OL,20, Dal Colle 18., McLaughlin 25., Finoro
-OL,21, 52., Pietroniro 52.;
-OL,22, Strafminuten: 6 bzw. 4
+OL,4,CSamstag
+OL,5, Capitals   - Budapest   17.30h
+OL,6, Pustertal  - VSV        18.00h
+OL,7, Ljubljana  - Salzburg   18.00h
+OL,8, Vorarlberg - Milano     18.00h
+OL,9, Linz       - Fehervar   18.00h
+OL,10, Bozen      - Innsbruck  19.45h
+OL,12,CSonntag
+OL,13, Graz       - KAC        15.30h
+OL,14, F(live in ORF1)
+OL,16,CMontag, 28.Dezember
+OL,17, Graz       - Ljubljana  18.30h
+OL,18, VSV        - Capitals   19.15h
+OL,19, Innsbruck  - Vorarlberg 19.15h
+OL,20, Fehervar   - Budapest   19.15h
+OL,21, Bozen      - Salzburg   19.45h
+OL,22, Mailand    - Pustertal  19.45h
 OL,23,A]G200 <-          Gewinnzahlen -> 280
 PN,27903
 SC,0003

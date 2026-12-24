@@ -8,11 +8,11 @@ OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
 OL,5,FHeute, Heiliger Abend,Gteils starker
 OL,6,GRegen oder Schneefall. Schneefall-
-OL,7,Ggrenze von Tallagen auf 800 bis 1300m
-OL,8,Gsteigend. Weitgehend trocken und
-OL,9,Getwas Sonne im S}dosten. Kr{ftiger
-OL,10,Gbis st}rmischer W-Wind. H|chstwerte:
-OL,11,G2 bis 9 Grad. In 2000m -3 bis 0 Grad.
+OL,7,Ggrenze von Tallagen auf 1000 bis
+OL,8,G1400m steigend. Weitgehend trocken
+OL,9,Gund etwas Sonne im SO. Kr{ftiger bis
+OL,10,Gst}rmischer W-Wind. H|chstwerte:
+OL,11,G1 bis 9 Grad. In 2000m -3 bis 0 Grad.
 OL,12,FMorgen, Christtag,Gverbreitet Regen
 OL,13,Gund Schneefall, am meisten von Nord-
 OL,14,Gtirol bis ins Salzkammergut. Schnee-
@@ -21,7 +21,7 @@ OL,16,G}ber 1500m. Nur einzelne Schauer und
 OL,17,Getwas Sonne im S}den. Lebhafter, auf
 OL,18,Gden Bergen st}rmischer NW-Wind. Max.
 OL,19,G2 bis 7, im O und SO bis 10 Grad.
-OL,22,F                             ORF 00:00h
+OL,22,F                             ORF 06:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -44,7 +44,7 @@ OL,15,Ganfangs im S}den. Teils lebhafter,
 OL,16,Gvon den Tauern bis zum Wienerwald
 OL,17,Gstarker Wind aus W bis NW. Die
 OL,18,GH|chstwerte: 1 bis 9 Grad.
-OL,21,F                             ORF 00:00h
+OL,21,F                             ORF 06:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -58,6 +58,6 @@ OL,5,FMo:GVoraussichtlich kr{ftiger W-Wind.
 OL,6,GDazu wechseln Sonne und Wolken, es
 OL,7,Gbleibt aber weitgehend trocken.
 OL,8,GH|chstwert zwischen 4 und 11 Grad.
-OL,22,F                             ORF 00:00h
+OL,22,F                             ORF 06:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

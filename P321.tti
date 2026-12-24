@@ -1,31 +1,45 @@
 DE,3sat HD
-PN,32100
-SC,0000
+PN,32101
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMittwoch, 23. Dezember
-OL,3,                       EX1D107X231226Xss
-OL,4,  11:32 - 12:03 Uhr          EEVPSE1130G
-OL,5,FFHandwerkskunst - Wie man
-OL,6,FFKrippenfiguren macht in S}dtirolCUT
-OL,7,
-OL,8, "Ein bisschen ersch|pft" darf Maria
-OL,9, auch wirken, findet Romina Demetz,
-OL,10, schlie~lich habe sie "schon viel voll-
-OL,11, bracht". Dabei tupft sie winzige Pupil-
-OL,12, len ins Auge der Krippenfigur.
-OL,13,
-OL,14,FKonzentration und Ruhe helfen der Ex-
-OL,15,FBiathletin und gelernten Kunstmalerin.
-OL,16,FNach einem Modell ihres Bruders Gerald
-OL,17,Fhat Vater Heinrich den Kopf geschnitzt,
-OL,18,Fder mit einem speziellen Verfahren auf
-OL,19,FAhornkl|tze in unterschiedlicher Gr|~e
-OL,20,F}bertragen werden kann.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDonnerstag, 24. Dezember
+OL,3,                       EX1D107X241226Xss
+OL,4,  17:29 - 19:00 Uhr          EEVPSE1730G
+OL,5,FFZwei WeihnachtshundeCUT
+OL,6,FFAUT/D/2005
+OL,8, Vor einem Jahr haben sich Katrin und
+OL,9, Max mit Unterst}tzung des phlegmati-
+OL,10, schen Bassethundes Kurt kennen- und
+OL,11, lieben gelernt. Sollen sie es nun ihren
+OL,12, Freunden gleichtun und heiraten?
+OL,14,FZun{chst sieht es nicht vielverspre-
+OL,15,Fchend aus: Katrin k{mpft um einen Job
+OL,16,Fin London, und Max ist st{ndig weg, er
+OL,17,Fscheint andere Frauen zu treffen. Da
+OL,18,Fbraucht es schon die Hilfe eines zwei-
+OL,19,Ften Weihnachtshunds, um das Schicksal
+OL,20,Fin die richtigen Bahnen zu lenken.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDonnerstag, 24. Dezember
+OL,3,                       EX1D107X241226Xss
+OL,4,  17:29 - 19:00 Uhr          EEVPSE1730G
+OL,5,FFZwei WeihnachtshundeCUT
+OL,6,FFAUT/D/2005
+OL,8, Max ............... Florian Fitz
+OL,9, Katrin ............ Nadeshda Brennicke
+OL,10, Nathalie .......... Ursula Strauss
+OL,11, Ernestine ......... Adele Neuhauser
+OL,12, Gottlieb .......... Fritz von Friedl
+OL,14,FRegie: Lenard Fritz Krawinkel
+OL,15,FBuch/Autor: Eduard Habsburg, Lenard
+OL,16,FFritz Krawinkel
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

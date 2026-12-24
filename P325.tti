@@ -1,31 +1,48 @@
 DE,3sat HD
-PN,32500
-SC,0000
+PN,32501
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMittwoch, 23. Dezember
-OL,3,                       EX1D107X231226Xss
-OL,4,  13:46 - 14:30 Uhr          EEVPSE1345G
-OL,5,FFDer Berg der B{ren - Yukons Grizzlys
-OL,6,CCUT AD
-OL,7,
-OL,8, Die Filmemacher haben eine junge Grizz-
-OL,9, lyb{rfamilie mehr als ein Jahr lang
-OL,10, durch alle Jahreszeiten begleitet. Im
-OL,11, Nationalpark Yukon werden die Grizzlys
-OL,12, im Winter auch als Eisb{ren bezeichnet.
-OL,13,
-OL,14,FDenn bei extremer K{lte setzen sich
-OL,15,FTausende von Eiskristallen in ihrem
-OL,16,FFell fest. Der Film dokumentiert, wie
-OL,17,Fclever Grizzlys sind und wie schnell
-OL,18,Fsie sich neuen Herausforderungen der
-OL,19,FNatur stellen.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDonnerstag, 24. Dezember
+OL,3,                       EX1D107X241226Xss
+OL,4,  22:14 - 23:43 Uhr          EEVPSE2215G
+OL,5,FFWeihnachten ohne mich, mein Schatz!CUT
+OL,6,CCAD 5.1
+OL,7,FFD/2011
+OL,9, Nach fast 30 Ehejahren, die Johanna
+OL,10, Welser als brave Hausfrau und Mutter an
+OL,11, der Seite ihres Mannes Ruprecht ver-
+OL,12, brachte, ist das Ma~ voll, und ein un-
+OL,13, heiliges Weihnachten entwickelt sich.
+OL,15,FNachdem Ruprecht sie am Flughafen ver-
+OL,16,Fgessen hat und keine Reue zeigt, wei-
+OL,17,Fgert sich Johanna, ihn zu einer Veran-
+OL,18,Fstaltung zu begleiten, bleibt stattdes-
+OL,19,Fsen im Taxi sitzen und l{sst sich von
+OL,20,Fder jungen Fahrerin Ellie Pietschek auf
+OL,21,Feigenes Gehei~ in die Nacht entf}hren.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDonnerstag, 24. Dezember
+OL,3,                       EX1D107X241226Xss
+OL,4,  22:14 - 23:43 Uhr          EEVPSE2215G
+OL,5,FFWeihnachten ohne mich, mein Schatz!CUT
+OL,6,CCAD 5.1
+OL,7,FFD/2011
+OL,9, Johanna Welser .... Jutta Speidel
+OL,10, Ruprecht Welser ... Henry H}bchen
+OL,11, Ellie Pietschek ... Gesine Cukrowski
+OL,12, Ramona Heyer ...... Angela Roy
+OL,13, Leo Welser ........ Stephan Kampwirth
+OL,14, Opa Friedrich ..... Edgar Bessen
+OL,16,FRegie: Dennis Satin
+OL,17,FBuch/Autor: T.O. Walendy, Gabriele
+OL,18,FKreis
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

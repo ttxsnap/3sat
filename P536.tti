@@ -3,66 +3,7 @@ PN,53601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/4
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FMittwoch, 23.12.
-OL,6,FObersch}tzen / Kulturzentrum
-OL,7, Triffnix-Horns                  F19.30h
-OL,9,FWels / Alter Schl8hof
-OL,10, Djaro & Die Anonymen Melancholiker
-OL,11, / T.Thunder / Fideck            F15.00h
-OL,13,FGraz / Explosiv
-OL,14, Kalliota / Grazer Grant / Nothammer
-OL,15,G/GLie To Confess / Mirelia Luz  F17.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/4
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FMittwoch, 23.12.
-OL,6,FGraz / Mariahilferkirche
-OL,7,CZelenka, Bach, Kuhnau, Graupner
-OL,8, Capella Leopoldina
-OL,9, bach XXI vocal
-OL,10, Gesang: Catalina Paz, Justina Vaitkute,
-OL,11, Gernot Heinrich, Wilfried Zelinka
-OL,12, Dirigent: Josef M.Doeller       F20.00h
-OL,14,FKlagenfurt / Villa For Forest
-OL,15, Michael Erian & Fabian Mang     F20.00h
-OL,17,FKrumpendorf / Gemeindesaal
-OL,18, Nosso Quarteto                  F20.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53603
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/4
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FMittwoch, 23.12.
-OL,6,FInnsbruck / Treibhaus
-OL,7, Jesse & Die alte Band von fr}herF20.00h
-OL,9,FKufstein / KulturFabrik
-OL,10, The Officers                    F20.00h
-OL,12,FSt.Johann in Tirol / Alte Gerberei
-OL,13,CJam Session
-OL,14, Gordy & Friends                 F19.30h
-OL,16,FG|tzis / Kulturb}hne Ambach
-OL,17, Bigbandclub Dornbirn
-OL,18, & Viola PfefferkornG            F20.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53604
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/4
+OL,1,Q5]G               ]AKultur     D 1/2
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FDonnerstag, 24.12.
@@ -71,5 +12,24 @@ OL,7, IchthyoVenator                  F23.00h
 OL,9,FOberndorf / Stille Nacht Kapelle
 OL,10,CStille Nacht Gedenkfeier
 OL,11, Liedertafel & Bl{sergruppen     F17.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 2/2
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FFreitag, 25.12.
+OL,6,FBad Ischl / Trinkhalle
+OL,7,COperettensalon
+OL,8, Ischler Symphoniker
+OL,9, Sopran: Martina Fender
+OL,10, Bassbariton: Matthias Kofler    F15.30h
+OL,12,FFrauental / Bluegarage
+OL,13, Southern Comfort                F20.00h
+OL,15,FTelfs / Kulturweberei
+OL,16, Jesse & Die alte Band von fr}herF21.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

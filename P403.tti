@@ -7,21 +7,21 @@ OL,1,Q5]G               ]AWetter     D 1/2
 OL,2,Q5]G                 D Aussichten
 OL,3,KJ
 OL,4,FDeutschland morgen
-OL,6, In derFNachtGzum Donnerstag f{llt es
-OL,7, bei meist dichter Bew|lkung von Nordwe-
-OL,8, sten her verbreitet Regen. Am wenigsten
-OL,9, Regen gibt es im S}dwesten. Sonst reg-
-OL,10, net es teilweise kr{ftig. In den s}d-
-OL,11, |stlichen H|henlagen f{llt vor allem im
-OL,12, Bayerischen Wald und in den Alpen auch
-OL,13, Schnee. In der zweiten Nachth{lfte sind
-OL,14, im Norden einzelne Gewitter m|glich,
-OL,15, daf}r kann es hier dann ein paar Auf-
-OL,16, lockerungen geben. Die Tiefstwerte rei-
-OL,17, chen von 9 Grad am Niederrhein bis 0
-OL,18, Grad im s}d|stlichen Bergland und wer-
-OL,19, den schon zu Beginn der Nacht erreicht.
-OL,21, AmFDonnerstagG(Heiligabend) geht es oft
+OL,6, In derFNachtGzum Freitag (Heilige
+OL,7, Nacht) ist es verbreitet dicht bew|lkt
+OL,8, und zeitweise regnet oder nieselt es.
+OL,9, Vor allem im Stau der Berge regnet es
+OL,10, auch kr{ftig. Am Alpenrand gibt es er-
+OL,11, giebige Niederschl{ge. In den Hochlagen
+OL,12, des S}dosten f{llt oberhalb von 1000
+OL,13, bis 1500 Meter Schnee. Im Nordosten ist
+OL,14, es von einzelnen Schauern abgesehen
+OL,15, trocken und neben Wolken zeigen sich
+OL,16, zum Teil die Sterne. Vor allem im Nord-
+OL,17, osten bilden sich Nebelfelder. Die
+OL,18, Tiefstwerte liegen zwischen 11 Grad am
+OL,19, Niederrhein und 2 Grad an den Alpen.
+OL,21, AmFFreitagG(1. Weihnachtsfeiertag) im
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -33,22 +33,13 @@ OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 D Aussichten
 OL,3,KJ
 OL,4,FDeutschland morgen
-OL,6, wolkenverhangen weiter und gebietsweise
-OL,7, f{llt Regen. Von den mittleren Landes-
-OL,8, teilen bis in den S}dosten gibt es zum
-OL,9, Teil kr{ftige Regenf{lle. In den Alpen
-OL,10, und im Bayerischen Wald f{llt teilweise
-OL,11, noch Schnee, die Schneefallgrenze
-OL,12, steigt aber an und liegt tags}ber meist
-OL,13, zwischen 1100 und 1500 Metern. Von den
-OL,14, K}sten bis in den Osten kann sich ab
-OL,15, und zu die Sonne zeigen und es gibt ne-
-OL,16, ben ein paar Schauern l{ngere trockene
-OL,17, Abschnitte. Auch im S}dwesten ist es
-OL,18, zum Teil l{nger trocken, aber meist
-OL,19, wolkenverhangen. Es ist windig, im Ber-
-OL,20, gland auch st}rmisch. Die H|chstwerte
-OL,21, reichen von 4 Grad im Bayerischen Wald
+OL,6, ganzen Land meist dichte Wolken und vor
+OL,7, allem in der Osth{lfte ab und zu Regen
+OL,8, oder Nieselregen. Im S}dosten am h{u-
+OL,9, figsten nass und an den Alpen ergiebige
+OL,10, Niederschl{ge. H|chstwerte von 5 Grad
+OL,11, im Bayerischen Wald bis zu sehr milden
+OL,12, 14 Grad im Westen.
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

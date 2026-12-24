@@ -10,7 +10,7 @@ OL,4, FPapst zelebriert Christmette
 OL,6, GPapst Leo XIV. wird heute die Christ-
 OL,7, Gmette im Petersdom feiern. Die Mette
 OL,8, Gbeginnt heuer um 22.00 Uhr. Am morgi-
-OL,9, Ggeg Christtag wird der Papst die
+OL,9, Ggen Christtag wird der Papst die
 OL,10, GWeihnachtsmesse zelebrieren und den
 OL,11, Gtraditionellen Segen "Urbi et Orbi",
 OL,12, Gder Stadt und dem Erdkreis, spenden.
@@ -25,37 +25,6 @@ OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15002
 SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4,FGesundheitsreform in Begutachtung
-OL,5,
-OL,6, Die Regierung hat die gesetzlichen
-OL,7, Bestimmungen zur Gesundheitsreform in
-OL,8, Begutachtung geschickt. Die Eckpunkte
-OL,9, waren im Rahmen der Reformpartnerschaft
-OL,10, vor zwei Wochen fixiert worden. Das
-OL,11, Paket umfasst etwa den Aufbau von neuen
-OL,12, Gesundheitskliniken, eine Steigerung
-OL,13, der Zahl der Prim{rversorgungszentren
-OL,14, und neue Teilkassenvertr{ge. Die
-OL,15, vierw|chige Frist f}r die Begutachtung
-OL,16, l{uft bis zum 18.J{nner.
-OL,17,
-OL,18, Gesetzlich festgeschrieben ist in dem
-OL,19, Entwurf auch, dass der Dachverband der
-OL,20, Sozialversicherungstr{ger bis 1.J{nner
-OL,21, 2028 eine bundesweite Terminservice-
-OL,22, plattform einrichten muss.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15003
-SC,0003
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichten
@@ -85,14 +54,15 @@ OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15004
-SC,0004
+PN,15003
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/10
+OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
 OL,4,FSporrer: Mehr Planstellen
+OL,5,
 OL,6, Justizministerin Sporrer (SP\) stellt
 OL,7, f}r 2028 weitere Planstellen f}r Rich-
 OL,8, ter und Staatsanw{lte durch Umschich-
@@ -101,6 +71,7 @@ OL,10, optimistisch, dass es dann nicht 25
 OL,11, weitere Planstellen f}r die Richter-
 OL,12, schaft sind, sondern mehr", sagte
 OL,13, Sporrer im APA-Gespr{ch.
+OL,14,
 OL,15, Das Projekt Bundesstaatsanwaltschaft
 OL,16, will Sporrer anders als der Koalitions-
 OL,17, partner \VP noch nicht endg}ltig
@@ -110,7 +81,41 @@ OL,20, herau~en, aber "f}r mich ist die
 OL,21, Diskussion nicht beendet", so die
 OL,22, Ministerin.
 OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,15004
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichten
+OL,2,Q5]G                 \sterreich
+OL,3,JK
+OL,4,F]berwachung: Richter-Kritik an Karner
+OL,5,
+OL,6, Die Vereinigung der Richter/innen }bt
+OL,7, heute Kritik an Innenminister Karner
+OL,8, (\VP), der die Aufhebung von Teilaspek-
+OL,9, ten des Gesetzes zur Messenger-]berwa-
+OL,10, chung durch den Verfassungsgerichtshof
+OL,11, (VfGH) als "mutlos" bezeichnet hatte.
+OL,12,
+OL,13, Es sei nicht Aufgabe des VfGH, "mutige"
+OL,14, Entscheidungen zu treffen, sondern
+OL,15, dar}ber zu wachen, dass die Verfassung
+OL,16, eingehalten werde, so Richtervereini-
+OL,17, gungs-Pr{sident Kanduth per Aussendung.
+OL,18, Abgesehen von seinem "mutlos"-Sager
+OL,19, betonte Karner gestern, das Erkenntnis
+OL,20, des VfGH werde selbstverst{ndlich
+OL,21, akzeptiert. Ein }berarbeiteter Entwurf
+OL,22, soll im 1.Quartal 2027 vorliegen.
+OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@sDFLOUSOU
+FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15005
 SC,0005
 PS,8240
@@ -119,10 +124,10 @@ OL,1,Q5]G               ]ANachrichtenD 5/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
 OL,4, FSpendenshow f}r "Licht ins Dunkel"
-OL,6, GZum insgesamt 54. Mal ruft der ORF am
+OL,6, GZum insgesamt 54.Mal ruft der ORF am
 OL,7, GHeiligen Abend zum Spenden auf - zum
-OL,8, G49. Mal mit der "Licht ins Dunkel"-
-OL,9, GSpendenshow.Ab 9.05 Uhr steht ORF2 im
+OL,8, G49.Mal mit der "Licht ins Dunkel"-
+OL,9, GGala. Seit 9.05 Uhr steht ORF2 im
 OL,10, GZeichen des Spendensammelns zugunsten
 OL,11, Gbehinderter Kinder und Familien mit
 OL,12, GKindern in Not in \sterreich.
@@ -131,7 +136,7 @@ OL,15, GProminente nehmen Zusagen an den
 OL,16, GSpendentelefonenF(0800 664 24 12)
 OL,17, Gentgegen. Spendenzusagen sind auch
 OL,18, Gonline m|glich.
-OL,19, Flichtinsdunkel.orf.at    Details
+OL,19, Flichtinsdunkel.orf.at   Details
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15006
@@ -141,25 +146,25 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,F\3-Weihnachtswunder geht ins Finale
+OL,4,FRekordsumme bei \3-Weihnachtswunder
 OL,5,
-OL,6, Das \3-Weihnachtswunder mit dem
-OL,7, Moderationstrio Philipp Hansa, Tina
-OL,8, Ritschl und Andi Knoll geht ins Finale.
-OL,9, Seit vergangenem Samstag senden sie
-OL,10, live aus dem gl{sernen \3-Studio am
-OL,11, Stadtplatz in Steyr und erf}llen
-OL,12, Musikw}nsche gegen Spenden f}r den
-OL,13, "Licht ins Dunkel"-Soforthilfefonds.
-OL,14,
-OL,15, Am heutigen Heiligen Abend begleitet
-OL,16, zun{chst Cesar Sampson mit den
-OL,17, sch|nsten traditionellen Weihnachtslie-
-OL,18, dern durch den Morgen und um 10.00 Uhr
-OL,19, wird das Spendenergebnis des \3-
-OL,20, Weihnachtswunders 2026 verk}ndet.
-OL,21,
-OL,22,
+OL,6, Das \3-Weihnachtswunder 2026 aus Steyr
+OL,7, wurde wahr: 7.086.873 Euro f}r Familien
+OL,8, in Not in \sterreich - das ist das
+OL,9, bisher h|chste Spendenergebnis.
+OL,10,
+OL,11, 120 Stunden lang haben Philipp Hansa,
+OL,12, Tina Ritschl und Andi Knoll aus der \3-
+OL,13, Wunschh}tte in Steyr die Musikw}nsche
+OL,14, der \3-Gemeinde gegen Spenden f}r den
+OL,15, Licht ins Dunkel-Soforthilfefonds
+OL,16, erf}llt. Heute Vormittag wurde das
+OL,17, beeindruckende Ergebnis pr{sentiert.
+OL,18, Verk}ndet wurde auch eine erste
+OL,19, Zwischenbilanz der \3-Wundert}te 2026:
+OL,20, 500.000 Euro f}r Familien in Not in
+OL,21, \sterreich sind bisher durch gespendete
+OL,22, Handys zusammengekommen.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -172,25 +177,56 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 7/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FCyberangriff auf Kelag: Datenklau
-OL,5, GBei einem Cyberangriff auf die Web-
-OL,6, Gseite des K{rntner Energieversorgers
-OL,7, GKelag haben sich Unbekannte Zugriff
-OL,8, Gauf Kundendaten verschafft. Laut
-OL,9, GFirma k|nnen bis zu 240.000 Kunden-
-OL,10, GDatens{tze betroffen sein. Von 121
-OL,11, GKunden wurden auch Bankdaten abge-
-OL,12, Ggriffen. Betroffene wurden schon
-OL,13, Gpers|nlich kontaktiert.
-OL,15, GKunden sollen bei verd{chtigen Nach-
-OL,16, Grichten, die vermeintlich von der
-OL,17, GKelag stammen, besonders vorsichtig
-OL,18, Gsein, keine Links |ffnen und keine
-OL,19, Gvertraulichen Daten weitergeben.
+OL,4, FAdventm{rkte: 570 Mio Euro Umsatz
+OL,5, GDie heimischen Adventm{rkte bringen
+OL,6, Glaut einer Studie im Auftrag der
+OL,7, GWirtschaftskammer heuer 570 Mio Euro
+OL,8, GUmsatz, 2025 waren es noch 420 Mio.
+OL,10, GF}r den Anstieg gibt es mehrere Gr}n-
+OL,11, Gde: Die Menschen seien bereit, mehr
+OL,12, GGeld f}r positive Emotionen auszuge-
+OL,13, Gben, so die Konsumtrend-Expertin
+OL,14, GRomina Jenei. Zudem w{chst die Zahl
+OL,15, Gder heimischen Adventm{rkte und mit
+OL,16, Gihr die Zahl der Touristen. Vor allem
+OL,17, Gdie Gastronomie profitiert - 75 Pro-
+OL,18, Gzent des Umsatzes entfallen auf
+OL,19, GEssen und Trinken.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15008
 SC,0008
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichten
+OL,2,Q5]G                 \sterreich
+OL,3,JK
+OL,4,FCyberangriff auf Kelag: Datenklau
+OL,5,
+OL,6, Bei einem Cyberangriff vergangenen
+OL,7, Sonntag haben sich Unbekannte Zugriff
+OL,8, auf die Homepage des K{rntner Energie-
+OL,9, versorgers Kelag verschafft. Dabei
+OL,10, haben sie personenbezogene Kundendaten
+OL,11, von der Website abgesaugt. Laut Kelag
+OL,12, k|nnten bis zu 240.000 Datens{tze davon
+OL,13, betroffen sein. Auch Bankdaten von 121
+OL,14, Kund/innen seien abgegriffen worden.
+OL,15,
+OL,16, Die Betroffenen wurden bereits pers|n-
+OL,17, lich kontaktiert. Sie sollen bei ver-
+OL,18, d{chtigen Nachrichten, die vermeintlich
+OL,19, von der Kelag stammen, besonders
+OL,20, vorsichtig sein. Es d}rften keine Links
+OL,21, ge|ffnet und keine vertraulichen Daten
+OL,22, weitergeben werden.
+OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,15009
+SC,0009
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichten
@@ -215,37 +251,6 @@ OL,19, Vertragsgeb}hren. Es gebe ein Ermitt-
 OL,20, lungsverfahren gegen einen Ex-Signa-
 OL,21, Manager und "noch auszuforschende
 OL,22, Dritte", hie~ es weiter.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15009
-SC,0009
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4,FUSA und China verl{ngern Handelspakt
-OL,5,
-OL,6, USA verl{ngern nach Angaben von US-
-OL,7, Pr{sident Donald Trump ihre Pause in
-OL,8, ihrem Zoll- und Handelsstreit um ein
-OL,9, halbes Jahr. Das sagte Trump in einer
-OL,10, Rede in Florida.
-OL,11,
-OL,12, Die zuletzt verl{ngerte Frist w{re am
-OL,13, 10. J{nner ausgelaufen. Das Abkommen
-OL,14, soll unter anderem eine Eskalation der
-OL,15, Importz|lle auf Produkte des jeweils
-OL,16, anderen Landes verhindern, sowie eine
-OL,17, Ausweitung der chinesischen Exportkon-
-OL,18, trollen auf seltene Erden. US-Regie-
-OL,19, rungsvertreter haben jedoch wiederholt
-OL,20, beklagt, dass US-Unternehmen nicht
-OL,21, ausreichend kritische Rohstoffe aus
-OL,22, China beziehen k|nnten.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

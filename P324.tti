@@ -1,31 +1,43 @@
 DE,3sat HD
-PN,32400
-SC,0000
+PN,32401
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMittwoch, 23. Dezember
-OL,3,                       EX1D107X231226Xss
-OL,4,  13:02 - 13:46 Uhr          EEVPSE1300G
-OL,5,FFKanadas deutsche K}ste (2/2)CUT
-OL,6,FFNew Brunswick und die Bay of Fundy
-OL,7,
-OL,8, Die kanadische Provinz New Brunswick
-OL,9, wurde nach dem K|nigshaus der Welfen in
-OL,10, Braunschweig benannt. Auch viele
-OL,11, Menschen aus Norddeutschland wanderten
-OL,12, in die Neue Welt an der Ostk}ste aus.
-OL,13,
-OL,14,FNew Brunswick und die "Bay of Fundy"
-OL,15,Foffenbaren ein anderes Kanada mit lie-
-OL,16,Fbenswerten Bewohnern und einer zu den
-OL,17,Fsieben Naturwundern Nordamerikas z{h-
-OL,18,Flenden spektakul{ren Meeresbucht. Ein
-OL,19,FKanada, wie man es noch nicht kennt.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDonnerstag, 24. Dezember
+OL,3,                       EX1D107X241226Xss
+OL,4,  20:15 - 22:14 Uhr          EXVPSX2015G
+OL,5,FFDas ewige LiedCUT AD
+OL,6,FFAUT/D/1997
+OL,8, Hilfspfarrer Josef Mohr kommt 1818 nach
+OL,9, Oberndorf bei Salzburg. In einer Zeit
+OL,10, politischer Umbr}che und wirtschaftli-
+OL,11, cher Not schreibt er zusammen mit dem
+OL,12, Lehrer Franz Gruber ein Weihnachtslied.
+OL,14,FDie Hauptrollen in Franz Xaver Bogners
+OL,15,Ffiktiver Entstehungsgeschichte des wohl
+OL,16,Fber}hmtesten Weihnachtslieds der Welt,
+OL,17,F"Das ewige Lied", spielen Tobias Moret-
+OL,18,Fti, Heio von Stetten und Erwin Stein-
+OL,19,Fhauer.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDonnerstag, 24. Dezember
+OL,3,                       EX1D107X241226Xss
+OL,4,  20:15 - 22:14 Uhr          EXVPSX2015G
+OL,5,FFDas ewige LiedCUT AD
+OL,6,FFAUT/D/1997
+OL,8, Josef Mohr ........ Tobias Moretti
+OL,9, Franz Gruber ...... Heio von Stetten
+OL,10, N|stler ........... Erwin Steinhauer
+OL,11, Schlagerer ........ Michael Mendl
+OL,12, Johann Burgschwaige J|rg Hube
+OL,14,FRegie: Franz Xaver Bogner
+OL,15,FBuch/Autor: Franz Xaver Bogner
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
