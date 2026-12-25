@@ -1,32 +1,5 @@
 DE,3sat HD
 PN,26901
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,FUnion Berlin - TSG Hoffenheim 1:5 (0:3)
-OL,6, Die TSG startete furios: R|nnow lenkte
-OL,7, einen Hlozek-Schuss an die Latte, Wim-
-OL,8, mers Nachschuss blockte Rothe, aber Da-
-OL,9, ghims schob den Ball ins Tor. Auch beim
-OL,10, 2:0 parierte der Union-Keeper zun{chst,
-OL,11, diesmal staubte Hlozek im F}nfmeterraum
-OL,12, ab. Danach kam die Heimelf etwas besser
-OL,13, ins Spiel, aber die Kopfb{lle von Latte
-OL,14, Lath (14.) und Ilic (27.) gingen nicht
-OL,15, rein. Daghim schoss stattdessen aus der
-OL,16, Distanz das vorentscheidende 3:0.
-OL,18, Nach der Pause dr}ckte Union, aber vorm
-OL,19, ersten eigenen Tor fiel das vierte der
-OL,20, TSG per direkt verwandelter Ecke. Tho-
-OL,21, rup hat nun alle drei Spiele verloren.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 270
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,26902
 SC,0001
 PS,8240
 CT,8,T
@@ -51,7 +24,7 @@ OL,20, TSG per direkt verwandelter Ecke. Tho-
 OL,21, rup hat nun alle drei Spiele verloren.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 270
-PN,26903
+PN,26902
 SC,0002
 PS,8240
 CT,8,T

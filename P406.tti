@@ -5,23 +5,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CGrosswetterlageG
-OL,6,CWarmfront auf FreitagG
+OL,6,CWarmfrontG
 OL,7,GDie Schweiz liegt am Ostrand eines
 OL,8,GHochs. Eingebettet in eine starke
-OL,9,GNordweststr|mung erreicht uns heute
-OL,10,GNacht eine Warmfront. Im S}den bleibt
-OL,11,Ges mit Nordf|hn trocken. Am Stephanstag
-OL,12,Ggewinnt schliesslich das Hoch an
-OL,13,GEinfluss. Am Sonntag erreicht uns
-OL,14,Gvoraussichtlich aus Westen eine
-OL,15,GKaltfront.
-OL,17,CTops und Flops morgenG
-OL,18,GAm w{rmsten: Biasca/TI, 17 Grad
+OL,9,GNordweststr|mung zieht heute eine
+OL,10,GWarmfront }ber uns. Am Stephanstag
+OL,11,Ggewinnt schliesslich das Hoch an
+OL,12,GEinfluss. Am Sonntag erreicht uns
+OL,13,Gvoraussichtlich aus Westen eine
+OL,14,GKaltfront.
+OL,17,CTops und Flops heuteG
+OL,18,GAm w{rmsten: Biasca/TI, 18 Grad
 OL,19,GAm meisten Schnee: Samnaun, 25 cm
 OL,20,GAm meisten Sonne: S}dtessin
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40602
@@ -30,20 +29,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis FreitagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GIn der Nacht kommt verbreitet
-OL,8,GRegen auf. Tiefstwerte um 5 Grad.
-OL,10,GIn den fr}hen Morgenstunden trocknet es
-OL,11,Gvon Nordwesten her bereits wieder ab.
-OL,12,GTags}ber regnet es h|chstens noch ganz
-OL,13,Gim Osten. Es bleibt aber meistens grau.
-OL,14,GDie Sonne zeigt sich am ehesten in der
-OL,15,GRomandie.
-OL,16,GSehr mild: 8 bis 11 Grad. Schwacher bis
-OL,17,Gm{ssiger S}dwestwind.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GAm Vormittag regnet es vor allem im
+OL,8,Gzentralen und |stlichen  Mittelland
+OL,9,Gnoch. Tags}ber ist im Osten etwas Regen
+OL,10,Gm|glich. Dazu ist es meist bew|lkt.
+OL,11,GSonnige Abschnitte gibt es vor allem im
+OL,12,GWesten.
+OL,13,GSehr mild: 8 bis 11 Grad. Schwacher bis
+OL,14,Gm{ssiger S}dwestwind, besonders im
+OL,15,G|stlichen Mittelland.
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40603
@@ -52,24 +50,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis FreitagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GIn der Nacht f{llt verbreitet
-OL,8,GNiederschlag. Die Schneefallgrenze
-OL,9,Gsteigt liegt zun{chst bei 800 bis 1100
-OL,10,GMeter und steigt allm{hlich gegen 1400
-OL,11,Gbis 1800 m. Tiefstwerte 3 bis 6 Grad.
-OL,13,GAm Freitag in der Fr}h l{sst der
-OL,14,GNiederschlag von Westen her nach.
-OL,15,GTags}ber regnet und schneit es vor
-OL,16,Gallem noch in den zentralen und
-OL,17,G|stlichen Bergen, am l{ngsten in
-OL,18,GGraub}nden. Im Wallis gibt es sonnige
-OL,19,GPhasen. Milde 7 bis 10 Grad. Auf 2000 m
-OL,20,Gum 4 Grad. In der H|he starker bis
-OL,21,Gst}rmischer Nordwind.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute ist es bew|lkt. Sonnige
+OL,8,GAbschnitte gibt es vor allem im Wallis,
+OL,9,Gim Berner Oberland oder in den
+OL,10,GWaadtl{nder Alpen.
+OL,12,GRegen oder Schnee f{llt vor allem in
+OL,13,Gden zentralen und |stlichen Bergen, am
+OL,14,Gl{ngsten in Graub}nden. Die
+OL,15,GSchneefallgrenze liegt tags}ber
+OL,16,Gzwischen 1500 und 1800 m.
+OL,17,GMilde 7 bis 10 Grad. Auf 2000 m um 4
+OL,18,GGrad. In der H|he starker bis
+OL,19,Gst}rmischer Nordwind.
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40604
@@ -78,7 +74,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Sonntag, 27. DezemberG
 OL,6,CAlpennordseite und WallisG
 OL,7,GAm Stephanstag liegt im Flachland und
@@ -91,9 +87,10 @@ OL,13,Gmit rund 10 Grad. Aussergew|hnlich mild
 OL,14,Ginsbesondere in der H|he: auch auf 2000
 OL,15,Gm bis 11 Grad.
 OL,17,GAm Sonntag ziehen voraussichtlich aus
-OL,18,GWesten Wolken und sp{ter Niederschlag
-OL,19,Gauf. Schnee ab 1000 bis 1500 m.
-OL,20,GH|chstwerte um 6 Grad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,18,GNordwesten Wolken und sp{ter
+OL,19,GNiederschlag auf. Schneefallgrenze
+OL,20,Gsinkt auf 1000 bis 800 m. H|chstwerte
+OL,21,Gum 6 Grad.
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

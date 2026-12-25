@@ -6,21 +6,6 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 1/2
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
-OL,4,FDonnerstag, 24.12.
-OL,6,FLinz / Kapu
-OL,7, IchthyoVenator                  F23.00h
-OL,9,FOberndorf / Stille Nacht Kapelle
-OL,10,CStille Nacht Gedenkfeier
-OL,11, Liedertafel & Bl{sergruppen     F17.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/2
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
 OL,4,FFreitag, 25.12.
 OL,6,FBad Ischl / Trinkhalle
 OL,7,COperettensalon
@@ -31,5 +16,23 @@ OL,12,FFrauental / Bluegarage
 OL,13, Southern Comfort                F20.00h
 OL,15,FTelfs / Kulturweberei
 OL,16, Jesse & Die alte Band von fr}herF21.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 2/2
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FSamstag, 26.12.
+OL,6,FEnns / d'Zuckerfabrik
+OL,7,CTribute To Black Sabbath
+OL,8, Heaven2Hell                     F20.00h
+OL,10,FInnsbruck / p.m.k.
+OL,11, Gilewicz / Nenda / Chamaleon    F19.30h
+OL,13,FW|rgl / VZ Komma
+OL,14, Oyce / Fels / Useless / Crunchy Biscuit
+OL,15,                                 F19.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

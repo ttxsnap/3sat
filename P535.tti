@@ -3,31 +3,7 @@ PN,53501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/2
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FDonnerstag, 24.12.
-OL,6,FHaus der MusikG(1., Seilerst{tte 30)
-OL,7,C"Der gestiefelte Kater"
-OL,8, Gernot Kranner          F10.00 & 14.00h
-OL,10,FJazzclub Porgy & BessG(1., Riemerg.11)
-OL,11, Wiener Tschuschenkapelle        F22.00h
-OL,13,FJazzcafe ZWEG(2., Flo~g.4)
-OL,14, Ray Aichinger's Christmas Delight
-OL,15,                                 F20.00h
-OL,16,FEhrbar SaalG(4., M}hlg.30)
-OL,17,CVivaldi, Gruber, Fam.Strauss,
-OL,18,CPuccini,CDonizetti, Verdi
-OL,19, Artpassion Orchester
-OL,20, Tenor: Valon Imeri
-OL,21, Violine: Viktor Andriichenko    F19.15h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/2
+OL,1,Q5]G               ]AKultur     D 1/3
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FFreitag, 25.12.
@@ -35,5 +11,42 @@ OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
 OL,7, Kollegium Kalksburg             F20.30h
 OL,9,FJazzcafe ZWEG(2., Flo~g.4)
 OL,10, Dusha Connection                F20.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 2/3
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FSamstag, 26.12.
+OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
+OL,7, Die Gew}rztraminer & Da Gmischte Satz
+OL,8,                                 F20.30h
+OL,9,FJazzlandG(1., Franz-Josefs-Kai 29)
+OL,10, Big Joe's New Orleans Band      F21.00h
+OL,12,FJazzcafe ZWEG(2., Flo~g.4)
+OL,13, Katarina Kochetova Quartet      F20.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53503
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 3/3
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FSamstag, 26.12.
+OL,6,FEhrbar SaalG(4., M}hlg.30)
+OL,7,CMozart, J.Strauss, Sieczynski, Verdi,
+OL,8,CBeethoven, Lehar, Puccini, Kalman
+OL,9, Artpassion Orchester
+OL,10, Sopran: Katharina Melnikova
+OL,11, Tenor: Valon Imeri
+OL,12, Ballett:
+OL,13, Anastasia Markina & Sascha Tkachenko
+OL,14, Dirigent, Violine: Rainer Sulzgruber
+OL,15,                                 F19.15h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -1,33 +1,5 @@
 DE,3sat HD
 PN,26301
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,C      SV Elversberg - Hamburger SV
-OL,5, Tore         F    1G-F1
-OL,6, Torsch}sse   F   20G-F4
-OL,7, Exp. Goals   F2,717G-F0,908
-OL,8, P{sse        F  488G-F293
-OL,9, Ecken        F    6G-F5
-OL,10, Fouls        F    7G-F17
-OL,11, Laufstrecke  F110,5G-F114,1
-OL,12, in Kilometern
-OL,14, Meiste Sch}sse
-OL,15,F          G}nther 4G-F1 Bornauw
-OL,16, Meiste P{sse
-OL,17,F            Rohr 83G-F38 Tangvik
-OL,18, Schnellster Spieler (km/h)
-OL,19,F       Petkov 34,08G-F34,39 Taboas
-OL,20, Am weitesten gelaufen (km)
-OL,21,F       Keidel 11,56G-F11,40 Taboas
-OL,22,KJ
-OL,23,A]G262 <-                       -> 264
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,26302
 SC,0001
 PS,8240
 CT,8,T
@@ -53,7 +25,7 @@ OL,21, SVE Krattenmacher (89.) den Sieg.
 OL,22,KJ
 OL,23,A]G262 <-                       -> 264
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,26303
+PN,26302
 SC,0002
 PS,8240
 CT,8,T

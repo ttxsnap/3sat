@@ -5,23 +5,18 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis FreitagabendG
 OL,6,CTessin und EngadinG
-OL,7,GIn der Nacht f{llt vom Nordtessin bis
-OL,8,Gzum Unterengadin Niederschlag. Die
-OL,9,GSchneefallgrenze liegt zwischen 1300
-OL,10,Gund 1800 m. Tiefstwerte im Tessin
-OL,11,Gzwischen 1 und 6 Grad, im Engadin um 0
-OL,12,GGrad.
-OL,14,GAm Freitag lassen Regen und Schneefall
-OL,15,Gallm{hlich nach und am Nachmittag sind
-OL,16,GAufhellungen m|glich. Im Mittel- und
-OL,17,GS}dtessin ist es oft sonnig. Im Tessin
-OL,18,Gmit Nordf|hn 14 bis lokal 17 Grad, im
-OL,19,GEngadin um 4 Grad. In der H|he starker
-OL,20,Gbis st}rmischer Nordwind.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute ist es im Tessin, Bergell, Misox
+OL,8,Gund Puschlav oft sonnig. Sonst ist es
+OL,9,Gmehrheitlich bew|lkt mit Aufhellungen.
+OL,10,GZeitweise f{llt Schnee, unterhalb von
+OL,11,G1500 bis 1800 m auch Regen.
+OL,13,GIm Tessin mit Nordf|hn 14 bis lokal 18
+OL,14,GGrad, im Engadin 3 bis 6 Grad. In der
+OL,15,GH|he starker bis st}rmischer Nordwind.
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -30,19 +25,20 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Sonntag, 27. DezemberG
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAm Stephanstag scheint }berall die
 OL,8,GSonne. Im Tessin steigen die
 OL,9,GTemperaturen auf 11, im Engadin auf 3
 OL,10,Gbis 6 Grad. Der Nordwind l{sst nach und
-OL,11,Gbl{st in der H|he nur noch m{ssig.
+OL,11,Gbl{st in der H|he noch m{ssig.
 OL,13,GAm Sonntag scheint zun{chst die Sonne,
-OL,14,Gtags}ber ziehen voraussichtlich Wolken
-OL,15,Gauf. H|chstwerte im Tessin um 10 Grad,
-OL,16,Gim Engadin um 3 Grad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,14,Gtags}ber ziehen Wolken auf. Im Engadin
+OL,15,Gbringen sie am Abend etwas Schnee.
+OL,16,GH|chstwerte im Tessin um 10 Grad, im
+OL,17,GEngadin um 3 Grad.
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703

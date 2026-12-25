@@ -1,31 +1,41 @@
 DE,3sat HD
-PN,37500
-SC,0000
+PN,37501
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GFreitag, 25. Dezember
-OL,3,                       EX1D107X261226Xss
-OL,4,  02:02 - 02:46 Uhr          EEVPSE0200G
-OL,5,FFDie au~ergew|hnlichsten Hotels der
-OL,6,FFWelt (2/6)
-OL,7,FFVersteckte R}ckzugsorte
-OL,8,
-OL,9, Ein W}sten-Luxus-Resort in den Verei-
-OL,10, nigten Arabischen Emiraten oder ein
-OL,11, verspiegeltes Retreat hoch }ber Norwe-
-OL,12, gens Fjorden: Wo finden Reisende jen-
-OL,13, seits des Trubels Ruhe?
-OL,14,
-OL,15,FDiese Folge wirft einen Blick hinter
-OL,16,Fdie Kulissen: Betreiber, Architekten
-OL,17,Fund Mitarbeiter zeigen au~ergew|hnliche
-OL,18,FUnterk}nfte. Geheimtipps - fernab vom
-OL,19,FMassentourismus. Orte, die sich inmit-
-OL,20,Ften der Natur neu erfinden.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSamstag, 26. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  03:05 - 04:35 Uhr          EXVPSX0305G
+OL,5,FFBach - Ein WeihnachtswunderCUT AD 5.1
+OL,7, Der historische Event-Familienfilm er-
+OL,8, z{hlt von der Entstehung des Weih-
+OL,9, nachtsoratoriums von Johann Sebastian
+OL,10, Bach in den Tagen vor Heiligabend 1734.
+OL,12,FDrehbuchautor Christian Schnalke rich-
+OL,13,Ftet den Fokus auf den nahbaren Bach,
+OL,14,Fder inbr}nstig davon }berzeugt ist, den
+OL,15,FGl{ubigen die Geschichte von der Geburt
+OL,16,FJesu mit Musik n{herbringen zu k|nnen,
+OL,17,Fals es das Wort jemals vermochte.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zDMZOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,37502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSamstag, 26. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  03:05 - 04:35 Uhr          EXVPSX0305G
+OL,5,FFBach - Ein WeihnachtswunderCUT AD 5.1
+OL,7, Johann S. Bach .... Devid Striesow
+OL,8, Anna Magdalena Bach Verena Altenberger
+OL,9, Carl P. E. Bach ... Ludwig Simon
+OL,10, Friedemann Bach ... Dominic M. Singer
+OL,11, Gottfried Bach .... German von Beug
+OL,12, S. C. Stieglitz ... Thorsten Merten
+OL,14,FRegie: Florian Baxmeyer
+OL,15,FBuch/Autor: Christian Schnalke
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

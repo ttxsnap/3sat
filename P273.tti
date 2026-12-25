@@ -1,25 +1,5 @@
 DE,3sat HD
 PN,27301
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,FGesperrt am 15.Spieltag
-OL,6,FRot
-OL,7, Waldemar Anton (Dortmund/3 Spiele)
-OL,8, Elias Baum (Frankfurt/noch ohne Urteil)
-OL,10,FGelb-Rot
-OL,11, Julian Ryerson (Dortmund)
-OL,12, Angelo Stiller (VfB Stuttgart)
-OL,14,FGelb
-OL,15, ---
-OL,22,KJ
-OL,23,A]G200 <-                       -> 274
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,27302
 SC,0001
 PS,8240
 CT,8,T
@@ -42,7 +22,7 @@ OL,20, F6 ToreGJonathan Burkardt (Frankfurt)
 OL,21,         Romulo (Leipzig)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 274
-PN,27303
+PN,27302
 SC,0002
 PS,8240
 CT,8,T

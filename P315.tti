@@ -1,42 +1,31 @@
 DE,3sat HD
-PN,31501
-SC,0001
+PN,31500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 1/2
-OL,2,Q5]GDonnerstag, 24. Dezember
-OL,3,                       EX1D107X241226Xss
-OL,4,  09:19 - 10:03 Uhr          EEVPSE0920G
-OL,5,FFS}~e alte Zeit - Wiener Konfekt und
-OL,6,FFKonfiserieCUT
-OL,8, Manner, Heller, Aida, Demel, Pischinger
-OL,9, - viele der Namen, die man heute noch
-OL,10, mit s}~em Vergn}gen assoziiert, haben
-OL,11, ihre Anf{nge in der ausgehenden Donau-
-OL,12, monarchie.
-OL,14,FAuch wenn die letzten sieben Jahrzehnte
-OL,15,Fein Asket auf dem Habsburger Thron sa~,
-OL,16,Ff}r den der Schratt-Gugelhupf schon das
-OL,17,Fh|chste aller Gef}hle war, geh|rte die
-OL,18,Fzuckerhaltige Nachspeise schon dank der
-OL,19,Fb|hmischen Wurzeln der Wiener K}che zum
-OL,20,FHofstaat dazu.
+OL,1,Q5]GProgramm       ]AHeute
+OL,2,Q5]GFreitag, 25. Dezember
+OL,3,                       EX1D107X251226Xss
+OL,4,  10:02 - 11:03 Uhr          EEVPSE1000G
+OL,5,FFSWR3 Weihnachtskonzert 2025 - Leony
+OL,6,
+OL,7, Leony geh|rt zu den erfolgreichsten
+OL,8, Popstars der letzten Jahre. Sie singt
+OL,9, nicht nur, sondern schreibt auch noch
+OL,10, viele Hits. Leony ist vor allem auch
+OL,11, ein sehr nahbarer Star.
+OL,12,
+OL,13,FDie Verbindung zu ihren Fans ist auch
+OL,14,Fw{hrend ihrer Konzerte sp}rbar. Im
+OL,15,F"SWR3 Weihnachtskonzert 2025" pr{sen-
+OL,16,Ftiert sie ihre gro~en Hits wie "Remedy"
+OL,17,Fund "Friendships" - auch mal akustisch
+OL,18,Fumgesetzt. Dazu gibt es auch Christmas-
+OL,19,FHits im Leony-Stil.
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@mdHQOhqd@AOh
-PN,31502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 2/2
-OL,2,Q5]GDonnerstag, 24. Dezember
-OL,3,                       EX1D107X241226Xss
-OL,4,  09:19 - 10:03 Uhr          EEVPSE0920G
-OL,5,FFS}~e alte Zeit - Wiener Konfekt und
-OL,6,FFKonfiserieCUT
-OL,8,FRegie: Stefan Gavac
-OL,9,FBuch/Autor: Carola Augustin, Andreas
-OL,10,FAugustin
-OL,23,Q]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@mdHQOh
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -38,7 +38,7 @@ OL,4,CK{rnten                  Schnee/Loipen
 OL,5,GAnkogel/Mallnitz ......  60- 80/  0 km
 OL,6,FBad Kleinkirchheim ....  40- 90/  0 km
 OL,7,GBodental ..............   0-  0/  0 km
-OL,8,FDreil{ndereck .........  10- 30/  0 km
+OL,8,FDreil{ndereck .........  20- 30/  0 km
 OL,9,GEmberger Alm ..........  20- 80/  0 km
 OL,10,FFalkert ...............  30- 60/  0 km
 OL,11,GFlattnitz .............  40- 40/  0 km
@@ -47,7 +47,7 @@ OL,13,GHeiligenblut/Gro~glockn  40-130/  0 km
 OL,14,FKoralpe (K) ...........  10- 15/  0 km
 OL,15,GM|lltaler Gletscher ...   3-105/  0 km
 OL,16,CTirol                    Schnee/Loipen
-OL,17,FAchenkirch am Achensee    5- 40/  2 km
+OL,17,FAchenkirch am Achensee   15- 40/  0 km
 OL,18,GAlpbachtal - Ski Juwel   40- 90/  0 km
 OL,19,FAxamer Lizum ..........  80- 90/  0 km
 OL,20,GBergbahnen Mayrhofen ..   0- 90/  0 km
@@ -67,19 +67,19 @@ OL,5,FBergwelt Hahnenkamm ...  50- 70/  0 km
 OL,6,GBiberwier .............  45- 65/  0 km
 OL,7,FBrixen im Thale - SkiWe  40-100/  0 km
 OL,8,GEhrwald ...............  55- 95/  0 km
-OL,9,FErpfendorf/L{rchenhof .  40- 40/ 26 km
+OL,9,FErpfendorf/L{rchenhof .  40- 45/  9 km
 OL,10,GFendels ...............  45- 75/  0 km
 OL,11,FFieberbrunn  -  Skicirc  30- 80/  0 km
 OL,12,GF}gen/Spieljoch .......  45- 90/  0 km
 OL,13,FGalt}r ................  50- 85/  0 km
 OL,14,GHintertuxer Gletscher .  80-140/  0 km
-OL,15,FHochzillertal-Kaltenbac   0- 80/  0 km
-OL,16,GHopfgarten - Ski  Welt   40-100/ 14 km
-OL,17,FKaltenbach ............   0- 80/  0 km
-OL,18,GKaunertaler Gletscher . 130-180/  0 km
-OL,19,FKirchdorf .............  35- 35/ 26 km
+OL,15,FHochzillertal-Kaltenbac   0-180/  0 km
+OL,16,GHopfgarten - Ski  Welt   40-110/ 14 km
+OL,17,FKaltenbach ............   0-130/  0 km
+OL,18,GKaunertaler Gletscher . 170-220/  0 km
+OL,19,FKirchdorf .............  35- 40/  9 km
 OL,20,GMaurach/Achensee ......   0- 60/  0 km
-OL,21,FPertisau ..............   5- 40/ 17 km
+OL,21,FPertisau ..............  15- 40/ 17 km
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -92,15 +92,15 @@ OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 25.12.2026
 OL,4,CTirol (Forts.)           Schnee/Loipen
 OL,5,FPitztaler Gletscher - R   0- 65/  0 km
-OL,6,GScheffau/Wilder Kaiser   40-100/ 14 km
-OL,7,FSkiwelt Brixen im Thale  40-100/ 14 km
-OL,8,GSkiwelt Ellmau ........  40-100/ 14 km
-OL,9,FSkiwelt Going .........  40-100/ 14 km
-OL,10,GSkiwelt S|ll ..........  40-100/ 14 km
-OL,11,FSkiwelt Westendorf ....  40-100/ 14 km
-OL,12,GSt.Anton-St.Christoph-S  55-210/22000 k
-OL,13,FSt.Johann in Tirol - Ob  35- 60/ 26 km
-OL,14,GSteinberg/Achensee ....   5- 40/  0 km
+OL,6,GScheffau/Wilder Kaiser   40-110/ 14 km
+OL,7,FSkiwelt Brixen im Thale  40-110/ 14 km
+OL,8,GSkiwelt Ellmau ........  40-110/ 14 km
+OL,9,FSkiwelt Going .........  40-110/ 14 km
+OL,10,GSkiwelt S|ll ..........  40-110/ 14 km
+OL,11,FSkiwelt Westendorf ....  40-110/ 14 km
+OL,12,GSt.Anton-St.Christoph-S  55-210/2500 km
+OL,13,FSt.Johann in Tirol - Ob  45- 75/  9 km
+OL,14,GSteinberg/Achensee ....  15- 40/  0 km
 OL,15,FWiesing ...............   0-  0/  0 km
 OL,16,CVorarlberg               Schnee/Loipen
 OL,17,GBergbahnen Brandnertal   20- 80/  0 km
@@ -119,16 +119,16 @@ OL,1,Q5]G               ]AWintersportD 5/6
 OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 25.12.2026
 OL,4,CVorarlberg (Forts.)      Schnee/Loipen
-OL,5,GSilvretta Montafon ....   5-105/  0 km
+OL,5,GSilvretta Montafon ....   5-135/  0 km
 OL,6,CNieder|sterreich         Schnee/Loipen
 OL,7,FAnnaberg ..............  50- 80/  0 km
 OL,8,GGutenbrunn ............   0-  0/  0 km
 OL,9,FHarmanschlag ..........  30- 30/  0 km
-OL,10,GSemmering/Hirschenkogel  45- 55/  0 km
+OL,10,GSemmering/Hirschenkogel  60- 70/  0 km
 OL,11,CSteiermark               Schnee/Loipen
 OL,12,FAlmenland .............  45- 45/  0 km
 OL,13,GDachstein Gletscher ...   0-  0/  0 km
-OL,14,FDachstein Gletscher ...   0-220/  0 km
+OL,14,FDachstein Gletscher ...   0-267/  0 km
 OL,15,GFladnitz/Teichalm .....  45- 45/  0 km
 OL,16,FHauereck- Waldheimat ..  30- 30/  0 km
 OL,17,GM|nichwald ............  40- 40/  0 km
