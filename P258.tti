@@ -1,7 +1,8 @@
 DE,3sat HD
-PN,25800
+PN,25801
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
@@ -27,4 +28,33 @@ OL,22,KJ
 OL,23,A]G200 <-                       -> 259
 OL,24,
 OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,25802
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/2
+OL,2,Q5]G              Fu~ball:FBundesliga
+OL,3,KJ
+OL,4,C        FC Augsburg - SC Paderborn 07
+OL,5, Tore         F    3G-F2
+OL,6, Torsch}sse   F   17G-F9
+OL,7, Exp. Goals   F1,626G-F0,965
+OL,8, P{sse        F  466G-F509
+OL,9, Ecken        F    6G-F0
+OL,10, Fouls        F    4G-F13
+OL,11, Laufstrecke  F124,0G-F124,3
+OL,12, in Kilometern
+OL,13, (61. Fellhauer), Rieder,CBehrens,GKade,
+OL,14, Meiste Sch}sse
+OL,15,F      Gregoritsch 5G-F3 Pieringer
+OL,16, Meiste P{sse
+OL,17,F          Rieder 53G-F68 Scheller
+OL,18, Schnellster Spieler (km/h)
+OL,19,F     Massengo 33,48G-F33,07 ter Horst
+OL,20, Am weitesten gelaufen (km)
+OL,21,F      Behrens 12,25G-F12,18 Castaneda
+OL,22,KJ
+OL,23,A]G200 <-                       -> 260
+OL,26,@}DQbTw
 FL,5FF,5FF,5FF,5FF,5FF,5FF

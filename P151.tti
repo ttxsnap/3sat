@@ -3,7 +3,30 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/10
+OL,1,Q5]G               ]ANachrichtenD 1/7
+OL,2,Q5]G                 Schweiz
+OL,3,CMehrere Einbr}che an Heiligabend
+OL,4,FAn Heiligabend und am fr}hen Weih-
+OL,5,Fnachtsmorgen ist es im Kanton St. Gal-
+OL,6,Flen zu zahlreichen Einbr}chen gekommen.
+OL,8,GDie Kantonspolizei listet in einer Mit-
+OL,9,Gteilung mehrere Einbr}che in Wohnungen,
+OL,10,GEinfamilienh{user und Gesch{fte in ver-
+OL,11,Gschiedenen St. Galler Gemeinden auf.
+OL,12,GNach einem Wohnungseinbruch in Uzwil
+OL,13,Gwurden zwei verd{chtige Frauen aus Ser-
+OL,14,Gbien festgenommen.
+OL,16,FUnbekannte T{ter brachen in Gossau zu-
+OL,17,Fdem in ein Waffengesch{ft ein und
+OL,18,Fstahlen mehrere Sport- und Luftgewehre
+OL,19,Fsowie Sportpistolen im Wert von mehre-
+OL,20,Fren zehntausend Franken. Den T{tern ge-
+OL,21,Flang die Flucht mit einem Auto.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/7
 OL,2,Q5]G                 Schweiz
 OL,3,CRegierung gegen Bundesplatz-Beschattung
 OL,4,FDie Berner Stadtregierung spricht sich
@@ -23,14 +46,14 @@ OL,19,Fsei es f}r gewisse Personen im Sommer
 OL,20,Fnur eingeschr{nkt m|glich, an Kundge-
 OL,21,Fbungen teilzunehmen, argumentierten die
 OL,22,FBef}rworterinnen und Bef}rworter.
-PN,15102
-SC,0002
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/10
+OL,1,Q5]G               ]ANachrichtenD 3/7
 OL,2,Q5]G                 Schweiz
 OL,3,CTI: Mann st}rzt mit Auto in Schlucht
-OL,4,FIn Tenero-Contra/TI ist ein Mann am
+OL,4,FEin Mann ist in Tenero-Contra/TI am
 OL,5,FDonnerstagabend mit seinem Auto rund
 OL,6,F100 Meter tief in eine Schlucht ge-
 OL,7,Fst}rzt. Er hat den Absturz }berlebt,
@@ -47,11 +70,11 @@ OL,19,Fkonnte noch nicht ermittelt werden. Im
 OL,20,FEinsatz standen neben Polizei und Ret-
 OL,21,Ftungsdienst auch die Rega, die Alpine
 OL,22,FRettung Schweiz und die Feuerwehr.
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/10
+OL,1,Q5]G               ]ANachrichtenD 4/7
 OL,2,Q5]G                 Schweiz
 OL,3,CAuto erfasst Frau & Kind auf Spielplatz
 OL,4,FEine Frau und ein Kleinkind sind bei
@@ -72,11 +95,36 @@ OL,20,Fbeide Verletzten ins Spital geflogen.
 OL,21,FDie Autofahrerin blieb unverletzt. Das
 OL,22,FGebiet rund um den Unfallort war zeit-
 OL,23,Fweise komplett gesperrt.
-PN,15104
-SC,0004
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/10
+OL,1,Q5]G               ]ANachrichtenD 5/7
+OL,2,Q5]G                 Schweiz
+OL,3,CLinux an Schule? Streit vor Gericht
+OL,4,FEin Streit um die Computernutzung an
+OL,5,Feiner Kantonsschule ist im Kanton Z}-
+OL,6,Frich bis vor das Verwaltungsgericht ge-
+OL,7,Flangt.
+OL,9,GEs ging um die Frage, ob eine Sch}lerin
+OL,10,Gauch Linux nutzen darf. Die Kantons-
+OL,11,Gschule macht keine Vorgaben zu den Com-
+OL,12,Gputermodellen, aber zum Betriebssystem:
+OL,13,GErlaubt sind Windows und Apple. F}r an-
+OL,14,Gdere Systeme gibt es keinen Support.
+OL,15,GDagegen hatten sich die Eltern bei der
+OL,16,GZ}rcher Bildungsdirektion beschwert und
+OL,17,Gzogen bis vor das Verwaltungsgericht.
+OL,19,FDie Bildungsdirektion habe das Verfah-
+OL,20,Fren verschleppt, so der Vorwurf der El-
+OL,21,Ftern. Das Verwaltungsgericht weist die-
+OL,22,Fsen zur}ck. Das Urteil ist noch nicht
+OL,23,Frechtskr{ftig.
+PN,15106
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 6/7
 OL,2,Q5]G                 Schweiz
 OL,3,CVS: Kanton will weitere W|lfe schiessen
 OL,4,FDer Kanton Wallis hat beim Bund bean-
@@ -92,137 +140,14 @@ OL,14,GWallis mitteilte.
 OL,16,FInsgesamt erlegten die Verantwortlichen
 OL,17,Fim Rahmen der laufenden Periode bisher
 OL,18,F31 W|lfe. Mit der Regulierung und den
-OL,19,Fpr{ventiven Eingriffen, sollen Nutz-
-OL,20,Ftierrisse in Konfliktgebieten verrin-
-OL,21,Fgert werden.
-PN,15105
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/10
-OL,2,Q5]G                 Schweiz
-OL,3,CSO: F}nf Jugendliche festgenommen
-OL,4,FBeim Hauptbahnhof in Solothurn ist am
-OL,5,FDienstagabend ein 16-j{hriger Jugendli-
-OL,6,Fcher von einer zun{chst unbekannten
-OL,7,FGruppe angegriffen und erheblich ver-
-OL,8,Fletzt worden. Einen Tag danach nahm die
-OL,9,FPolizei f}nf mutmassliche T{ter im Al-
-OL,10,Fter von 15 Jahren vorl{ufig fest.
-OL,12,GLaut Mitteilung der Kantonspolizei So-
-OL,13,Glothurn vom Donnerstag habe sich der
-OL,14,Gverletzte Jugendliche selbstst{ndig in
-OL,15,Gein Spital begeben k|nnen.
-OL,17,FDie Festgenommenen werden gem{ss der
-OL,18,FPolizei verd{chtigt, an weiteren Delik-
-OL,19,Ften beteiligt gewesen zu sein. Zwei von
-OL,20,Fihnen sollen vor knapp einer Woche an
-OL,21,F]bergriffen auf zwei M{nner in der Per-
-OL,22,Fsonenunterf}hrung des Bahnhofs mitge-
-OL,23,Fwirkt haben.
-PN,15106
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/10
-OL,2,Q5]G                 Schweiz
-OL,3,CVogelgrippefall im Kanton Schaffhausen
-OL,4,FIm Kanton Schaffhausen ist ein Fall von
-OL,5,FVogelgrippe entdeckt worden. Eine
-OL,6,FStockente sei an der ansteckenden In-
-OL,7,Ffektionskrankheit gestorben, teilt der
-OL,8,FKanton mit.
-OL,10,GAls Folge hat der Bund entlang des
-OL,11,GRheins eine Kontrollzone angeordnet. In
-OL,12,Gdieser Zone muss Gefl}gel im Stall oder
-OL,13,Gin einem sicheren Aussenbereich gehal-
-OL,14,Gten werden, damit Wildv|gel nicht in
-OL,15,Gdie Gehege eindringen k|nnen.
-OL,17,FDer erste Vogelgrippe-Fall der Saison
-OL,18,Fin der Schweiz wurde vor zehn Tagen am
-OL,19,FBodensee im Kanton Thurgau festge-
-OL,20,Fstellt. Kurz zuvor hatte der Bund nach
-OL,21,Fzwei Vogelgrippef{llen nahe der Schwei-
-OL,22,Fzer Grenze ein Beobachtungsgebiet fest-
-OL,23,Fgelegt.
+OL,19,Fpr{ventiven Eingriffen sollen Nutztier-
+OL,20,Frisse in Konfliktgebieten verringert
+OL,21,Fwerden.
 PN,15107
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/10
-OL,2,Q5]G                 Schweiz
-OL,3,CIttigen: Keine Skilager wegen Notbudget
-OL,4,FWegen des budgetlosen Zustands hat die
-OL,5,FGemeinde Ittigen/BE mehrere Veranstal-
-OL,6,Ftungen abgesagt, so auch die Schnee-
-OL,7,Fsportlager der Oberstufenklassen.
-OL,9,GHintergrund ist die R}ckweisung des
-OL,10,GBudgets 2027 durch die Gemeindeversamm-
-OL,11,Glung. Ab dem 1. Januar tritt ein Not-
-OL,12,Gbudget in Kraft, wie die Gemeinde auf
-OL,13,Gihrer Website mitteilte. Gem{ss den
-OL,14,GVorgaben des Kantons darf die Verwal-
-OL,15,Gtung bis zur Genehmigung einer neuen
-OL,16,GBudgetvorlage nur noch unumg{ngliche
-OL,17,GVerpflichtungen eingehen.
-OL,19,FDie Gemeindeversammlung hatte das Bud-
-OL,20,Fget 2027 am 9. Dezember zur}ckgewiesen.
-OL,21,FSp{testens im Juni 2027 soll den Stimm-
-OL,22,Fberechtigten eine }berarbeitete Vorlage
-OL,23,Fzur Genehmigung unterbreitet werden.
-PN,15108
-SC,0008
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 8/10
-OL,2,Q5]G                 Schweiz
-OL,3,CZH: Streit um Computer-Betriebssystem
-OL,4,FIm Kanton Z}rich ist ein Streit um die
-OL,5,FComputer-Nutzung an einer Kantonsschule
-OL,6,Fbis vor das Verwaltungsgericht gelangt.
-OL,8,GEs ging um die Frage, ob eine Sch}lerin
-OL,9,Gauch Linux nutzen darf. Die Kantons-
-OL,10,Gschule macht zwar keine Vorgaben zu den
-OL,11,GComputer-Modellen, aber zum Betriebs-
-OL,12,Gsystem: Erlaubt sind nur Windows und
-OL,13,GApple. F}r andere Systeme werde kein
-OL,14,GSupport geleistet. Dagegen hatten sich
-OL,15,Gdie Eltern einer Sch}lerin bei der Z}r-
-OL,16,Gcher Bildungsdirektion beschwert und
-OL,17,Gzogen bis vor das Verwaltungsgericht.
-OL,19,FDie Bildungsdirektion habe das Verfah-
-OL,20,Fren verschleppt, so der Vorwurf der El-
-OL,21,Ftern. Das Verwaltungsgericht weist die-
-OL,22,Fsen zur}ck. Das Urteil ist noch nicht
-OL,23,Frechtskr{ftig.
-PN,15109
-SC,0009
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 9/10
-OL,2,Q5]G                 Schweiz
-OL,3,CBund ruft Spielzeugsets zur}ck
-OL,4,FDer Bund warnt vor mehreren Spielzeug-
-OL,5,Fsets der Marke "Heros". Dies, weil sich
-OL,6,FKleinteile l|sen k|nnen und dadurch Er-
-OL,7,Fstickungsgefahr bestehe.
-OL,9,GBetroffen sind laut dem Bundesamt f}r
-OL,10,GLebensmittelsicherheit und Veterin{rwe-
-OL,11,Gsen die Produkte "My First Game Amazing
-OL,12,GAnimals", "Play and Learn Small
-OL,13,GStacking Toy" und "Play and Learn Race
-OL,14,GTrack".
-OL,16,FKinder unter drei Jahren sollten diese
-OL,17,FSpielzeuge nicht verwenden, r{t der
-OL,18,FBund. Der Hersteller habe einen R}ckruf
-OL,19,Fgestartet. Das Spielzeug sei an ver-
-OL,20,Fschiedenen Verkaufsstellen in der
-OL,21,FSchweiz verkauft worden.
-PN,15110
-SC,0010
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD10/10
+OL,1,Q5]G               ]ANachrichtenD 7/7
 OL,2,Q5]G                 Schweiz
 OL,3,CPerson stirbt auf A1
 OL,4,FAuf der Autobahn A1 ist am Mittwocha-

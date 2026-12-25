@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GNeusiedl/See (BGL 119m) .......   8,8`C
-OL,7,GWien/Stammersdorf (WIE 200m) ..   8,6`C
-OL,8,GDonaufeld (WIE 161m) ..........   8,5`C
-OL,9,GWien/Innere Stadt (WIE 178m) ..   8,5`C
-OL,10,GKrems (NOE 204m) ..............   8,5`C
-OL,11,GEisenstadt/Nordost (BGL 192m) .   8,5`C
-OL,12,GGross Enzersdorf (NOE 153m) ...   8,4`C
+OL,6,GObervellach (KAE 688m) ........  10,6`C
+OL,7,GLienz (TIR 659m) ..............  10,0`C
+OL,8,GWien/Innere Stadt (WIE 178m) ..   8,9`C
+OL,9,GGleisdorf (STM 379m) ..........   8,8`C
+OL,10,GDornbirn (VBG 411m) ...........   8,6`C
+OL,11,GWien/Hohe Warte (WIE 208m) ....   8,5`C
+OL,12,GGraz/Strassgang (STM 355m) ....   8,5`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GHochfilzen (TIR 960m) .........   0,0`C
-OL,16,GSemmering (NOE 993m) ..........   0,1`C
-OL,17,GBischofshofen (SBG 548m) ......   0,2`C
-OL,18,GNeustift (TIR 993m) ...........   0,2`C
-OL,19,GS|ll (TIR 697m) ...............   0,3`C
-OL,20,GKrimml (SBG 1009m) ............   0,3`C
-OL,21,GGrossarltal (SBG 900m) ........   0,3`C
+OL,15,GRamsau am Dachste. (STM 1209m).   0,2`C
+OL,16,GHochfilzen (TIR 960m) .........   0,3`C
+OL,17,GRadstadt (SBG 836m) ...........   0,4`C
+OL,18,GBischofshofen (SBG 548m) ......   0,7`C
+OL,19,GGrossarltal (SBG 900m) ........   0,7`C
+OL,20,GKirchdorf (TIR 637m) ..........   0,7`C
+OL,21,GBad Mitterndorf (STM 803m) ....   0,7`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

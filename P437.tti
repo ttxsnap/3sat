@@ -12,7 +12,7 @@ OL,6,FArosa Lenzer-F  3/5 F 13kmFk.Info  F-
 OL,7,Fheide
 OL,8,GBergbahnen   G  5/5 G 15kmGgut     Gms
 OL,9,GSpluegen
-OL,10,FBerguen Fili-F  1/2 F 10kmFgut     Fm
+OL,10,FBerguen Fili-F  2/2 F 10kmFgut     Fm
 OL,11,Fsur
 OL,12,GBever-EngadinG  0/1 G  1kmGgut     Gl
 OL,13,FBivio        F  1/2 F  2kmFgut     Fl
@@ -23,7 +23,7 @@ OL,17,Fbruesch
 OL,18,GDavos        G  0/8 G 23kmGk.Info  G-
 OL,19,FDavos Riner- F  0/1 F  3kmFS.ende  F-
 OL,20,Fhorn
-OL,22,KJ                        25.12.26 11:03
+OL,22,KJ                        25.12.26 17:03
 OL,23,A]G420 <-       Rodelbericht CH -> 438
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43702
@@ -49,7 +49,7 @@ OL,16,FHeuberge     F  1/1 F 12kmFgut-fhrbFm
 OL,17,GKlosters     G  0/8 G 23kmGk.Info  G-
 OL,18,FKlosters     F  0/1 F  7kmFgeschl. F-
 OL,19,FMadrisa
-OL,22,KJ                        25.12.26 11:03
+OL,22,KJ                        25.12.26 17:03
 OL,23,A]G420 <-       Rodelbericht CH -> 438
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43703
@@ -72,11 +72,11 @@ OL,13,FSamedan Enga-F  0/1 F 200mFgut     Fm
 OL,14,Fdin
 OL,15,GSamnaun Ischgl  1/2 G  3kmGgut     G-
 OL,16,FSan Bernardino  0/2 F 270mFgeschl. Fl
-OL,17,GSavognin     G  2/4 G 21kmGgut     G-
+OL,17,GSavognin     G  3/4 G 21kmGgut     G-
 OL,18,FSedrun Ander-F  2/3 F 10kmFgut     Fl
 OL,19,Fmatt
 OL,20,GSils-Engadin G  0/1 G 800mGgut     Gl
-OL,22,KJ                        25.12.26 11:03
+OL,22,KJ                        25.12.26 17:03
 OL,23,A]G420 <-       Rodelbericht CH -> 438
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43704
@@ -101,7 +101,7 @@ OL,16,FEngelberg-   F  1/2 F  3kmFfhrb-gutFm
 OL,17,FBrunni
 OL,18,GEngelberg-Tit-  2/5 G  7kmGgut     Glm
 OL,19,Glis
-OL,22,KJ                        25.12.26 11:03
+OL,22,KJ                        25.12.26 17:03
 OL,23,A]G420 <-       Rodelbericht CH -> 438
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43705
@@ -127,7 +127,7 @@ OL,16,FSoerenberg   F  0/2 F  7kmFgeschl. Fms
 OL,17,GStoos        G  1/1 G  2kmGgut     Gms
 OL,19,COstschweiz - Liechtenstein
 OL,20,GAmden        G  0/1 G 680mGgeschl. G-
-OL,22,KJ                        25.12.26 11:03
+OL,22,KJ                        25.12.26 17:03
 OL,23,A]G420 <-       Rodelbericht CH -> 438
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43706
@@ -154,7 +154,7 @@ OL,17,GRagaz - Wangs
 OL,18,FToggenburg   F  0/7 F 16kmFgeschl. Fs
 OL,19,GWeissenberge-G  1/1 G  3kmGgut     Gm
 OL,20,GMatt
-OL,22,KJ                        25.12.26 11:03
+OL,22,KJ                        25.12.26 17:03
 OL,23,A]G420 <-       Rodelbericht CH -> 438
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43707
@@ -180,7 +180,7 @@ OL,17,GWengen
 OL,18,FGstaad       F  2/9 F 29kmFgut     Flm
 OL,19,GHabkern      G  1/1 G 250mGgut     Glm
 OL,20,FKandersteg   F  0/2 F  1kmFgeschl. Fl
-OL,22,KJ                        25.12.26 11:03
+OL,22,KJ                        25.12.26 17:03
 OL,23,A]G420 <-       Rodelbericht CH -> 438
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43708
@@ -202,6 +202,6 @@ OL,12,FWengen       F  1/34F 96kmFgut     Fm
 OL,13,GWiriehorn    G  0/2 G  6kmGfahrbar Gl
 OL,14,FZweisimmen-  F  1/1 F  2kmFfahrbar Fl
 OL,15,FSparenmoos
-OL,22,KJ                        25.12.26 11:03
+OL,22,KJ                        25.12.26 17:03
 OL,23,A]G420 <-       Rodelbericht CH -> 438
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -6,22 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeuteGvielerorts Regen und Schnee-
-OL,6,Gfall, am meisten vom Tiroler Unter-
-OL,7,Gland bis ins Salzkammergut. SG
-OL,8,Gvorerst bei 700 bis 1400m, sp{ter von
-OL,9,GWesten her auf 1000 bis 1700m
-OL,10,Gsteigend. Im S}den und ganz im Osten
-OL,11,Gdagegen teilweise trocken. Zum Teil
-OL,12,Gkr{ftiger Wind und 2 bis 10 Grad.
-OL,13,FMorgenGviele Wolken und Nebel. Vom
-OL,14,GRaum Kufstein bis ins westliche
-OL,15,GNieder|sterreich zun{chst noch etwas
-OL,16,GRegen, am l{ngsten im Mostviertel. Im
-OL,17,GWesten und S}den abseits des Nebels
-OL,18,Gaber zunehmend sonnig. HW: 3 bis 11,
-OL,19,Gin 2000m von O nach W -1 bis +7 Grad.
-OL,22,FWarnseite beachten >> 624    ORF 08:00h
+OL,5,FHeute Abend und in der NachtGvom
+OL,6,GTiroler Unterland bis in die Ober-
+OL,7,Gsteiermark weiter nass, Intensit{t
+OL,8,Gaber abnehmend, Schneefallgrenze auf
+OL,9,G1200 bis 1800m H|he steigend. Sonst
+OL,10,Gmeist trocken, teilweise auch klar.
+OL,11,GNachlassender Wind, Tiefstwerte -2
+OL,12,Gbis +7 Grad.
+OL,13,FMorgenGmeist bew|lkt oder nebelig.
+OL,14,GVom Kufstein bis St. P|lten noch
+OL,15,Getwas Regen, am l{ngsten im Most-
+OL,16,Gviertel. Im Westen und S}den abseits
+OL,17,Gdes Nebels zunehmend sonnig.
+OL,18,GAm Nachmittag 3 bis 11, in 2000m H|he
+OL,19,Gvon Ost nach West -1 bis +7 Grad.
+OL,22,FWarnseite beachten >> 624    ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -32,23 +32,22 @@ OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
 OL,5,FSo:GIn den Niederungen zun{chst ein-
-OL,6,Giges an Nebel und Hochnebel, sonst
-OL,7,Gnoch recht sonnig. Von Westen her
-OL,8,Gaber rasch dichtere Wolken und von
-OL,9,GVorarlberg bis Ober|sterreich und
-OL,10,GOberk{rnten ein paar Regen-, oberhalb
-OL,11,Gvon 800 bis 1200m Schneeschauer.
-OL,12,GAllm{hlich wieder teils lebhafter bis
-OL,13,Gkr{ftiger W-Wind und 2 bis 9 Grad. In
-OL,14,G2000m Abk}hlung auf -2 bis -6 Grad.
-OL,15,FMo:GVor allem in Ober- und Nieder-
-OL,16,G|sterreich sowie auf einigen Bergen
-OL,17,Glebhafter bis starker W-Wind. Dazu
-OL,18,Geinige Wolkenfelder, im Norden ein-
-OL,19,Gzelne Schauer. Zeitweise sonnig dage-
-OL,20,Ggen im Westen, sp{ter auch im S}den.
-OL,21,GH|chstwerte: 2 bis 9 Grad.
-OL,22,FWarnseite beachten >> 624    ORF 08:00h
+OL,6,Giges an Nebel, sonst recht sonnig.
+OL,7,GVon Westen und Nordwesten tags}ber
+OL,8,Gdichtere Wolken und ein paar Regen-,
+OL,9,Goberhalb von 800 bis 1200m H|he
+OL,10,GSchneeschauer. Allm{hlich wieder
+OL,11,Gteils lebhafter bis kr{ftiger W-Wind.
+OL,12,GMaximal 2 bis 9 Grad, in 2000m
+OL,13,GAbk}hlung auf -2 bis -6 Grad.
+OL,14,FMo:GVor allem in Ober- und Nieder-
+OL,15,G|sterreich sowie auf einigen Bergen
+OL,16,Glebhafter bis starker W-Wind. Dazu
+OL,17,GWolkenfelder und im Norden einzelne
+OL,18,GSchauer. Zeitweise sonnig im Westen,
+OL,19,Gsp{ter auch im S}den. H|chstwerte:
+OL,20,G2 bis 9 Grad.
+OL,21,FWarnseite beachten >> 624    ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -60,7 +59,7 @@ OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
 OL,5,FDi:GZeitweise sonnig. In manchen
 OL,6,GT{lern und Becken aber f}r einige
-OL,7,GZeit nebelig und vor allem im Norden
+OL,7,GZeit nebelig, vor allem im Norden
 OL,8,Gauch ein paar Wolkenfelder. In Ober-
 OL,9,Gund Nieder|sterreich sowie auf den
 OL,10,GNordalpen lebhafter bis kr{ftiger
@@ -70,11 +69,10 @@ OL,13,Gt{lern aber nicht mehr als 0 Grad.
 OL,14,FMi:GWechselnd bew|lkt, stellenweise
 OL,15,Gl{nger nebelig, teilweise aber auch
 OL,16,Gsonnig. Dichtere Wolken vom Tiroler
-OL,17,GAlpenhauptkamm bis nach K{rnten, im
-OL,18,GS}den ev. auch ein bisschen Regen
-OL,19,Goder Schneefall. Auf den Bergen teils
-OL,20,Gkr{ftiger Wind aus S bis W.
-OL,21,GH|chstwerte: 0 bis 10 Grad.
-OL,22,FWarnseite beachten >> 624    ORF 08:00h
+OL,17,GAlpenhauptkamm bis nach K{rnten,
+OL,18,Gim S}den ev. kurze Schauer. Auf den
+OL,19,GBergen teils kr{ftiger S- bis W-Wind.
+OL,20,GH|chstwerte: 0 bis 10 Grad.
+OL,21,FWarnseite beachten >> 624    ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

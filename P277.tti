@@ -6,21 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 1/5
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL/SL
-OL,5,CNL (23.12.)
-OL,6,FAmbri   -Davos      FI5:1 (3:0 2:0 0:1)
-OL,7,GBern    -Freiburg   GI2:0 (0:0 2:0 0:0)
-OL,8,FGenf    -Kloten  BnPFI2:1 (0:1 1:0 0:0)
-OL,9,GLakers  -Zug        GI4:9 (1:3 3:4 0:2)
-OL,10,FLausanne-Ajoie      FI0:5 (0:2 0:1 0:2)
-OL,11,GSCL T.  -Lugano  BnVGI4:3 (2:1 0:1 1:1)
-OL,12,FZSC L.  -Biel    BnVFI3:4 (1:1 1:2 1:0)
-OL,15,CSL (22.-23.12.)
-OL,16,FChx-Fds -Sierre     FI0:3 (0:1 0:2 0:0)
-OL,17,GOlten   -Arosa      GI6:5 (1:3 0:2 5:0)
-OL,18,FChur    -GCK L.     FI3:2 (1:0 2:1 0:1)
-OL,19,GBasel   -Bellinz.   GI2:3 (0:1 1:1 1:1)
-OL,20,FThurgau -Visp    BnVFI4:3 (0:1 2:2 1:0)
-OL,22,CStand: 23.12.26 22:17
+OL,5,CNL (02.01.)
+OL,6,FGenf    -Bern        FSA 14.00 Uhr
+OL,7,GAjoie   -Davos       GSA 19.45 Uhr
+OL,8,FAmbri   -Lausanne    FSA 19.45 Uhr
+OL,9,GBiel    -SCL T.      GSA 19.45 Uhr
+OL,10,FKloten  -Freiburg    FSA 19.45 Uhr
+OL,11,GLakers  -Lugano      GSA 19.45 Uhr
+OL,12,FZSC L.  -Zug         FSA 19.45 Uhr
+OL,15,CSL (27.12.)
+OL,16,FSierre  -Visp        FSO 16.00 Uhr
+OL,17,GThurgau -Basel       GSO 16.00 Uhr
+OL,18,FArosa   -Bellinz.    FSO 17.00 Uhr
+OL,19,GChx-Fds -GCK L.      GSO 17.00 Uhr
+OL,20,FOlten   -Chur        FSO 17.30 Uhr
+OL,22,CStand: 25.12.26 14:40
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27702
 SC,0002
@@ -74,19 +74,9 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport      D 4/5
 OL,2,Q5]G                 Eishockey CH
-OL,4,CThurgau -Visp    BnVCI4:3 (0:1 2:2 1:0)
-OL,5,G2'Romanenghi (Burgener) 0:1,
-OL,6,G22'Nilsson (Perrenoud, Ryser) 0:2,
-OL,7,G31'Jansen (Lehmann, M.Forrer) 0:3,
-OL,8,G33'Lekic (Binias, Rundqvist) 1:3,
-OL,9,G37'Truog (M}nger, Deussen) 2:3,
-OL,10,G47'Okabe (Haas, Ljunggren) 3:3,
-OL,11,G61'Murer (Ljunggren, Truog) 4:3.
-OL,13,FG}ttingersreuti:G2396 Zuschauer
-OL,14,FSR:GM}ller, Weber; Dufner, H}sler
-OL,15,FStr. (T):G5x2'
-OL,16,FStr. (V):G3x2', 1x10'
-OL,22,CStand: 24.12.26 00:16
+OL,4,COlten   -Chur        SO 17.30 Uhr
+OL,6,FKleinholz
+OL,22,CStand: 25.12.26 15:16
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27705
 SC,0005
@@ -95,19 +85,18 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 5/5
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL/SL
-OL,5,CNL (02.01.)
-OL,6,FGenf    -Bern        FSA 14.00 Uhr
-OL,7,GAjoie   -Davos       GSA 19.45 Uhr
-OL,8,FAmbri   -Lausanne    FSA 19.45 Uhr
-OL,9,GBiel    -SCL T.      GSA 19.45 Uhr
-OL,10,FKloten  -Freiburg    FSA 19.45 Uhr
-OL,11,GLakers  -Lugano      GSA 19.45 Uhr
-OL,12,FZSC L.  -Zug         FSA 19.45 Uhr
-OL,15,CSL (27.12.)
-OL,16,FSierre  -Visp        FSO 16.00 Uhr
-OL,17,GThurgau -Basel       GSO 16.00 Uhr
-OL,18,FArosa   -Bellinz.    FSO 17.00 Uhr
-OL,19,GChx-Fds -GCK L.      GSO 17.00 Uhr
-OL,20,FOlten   -Chur        FSO 17.30 Uhr
-OL,22,CStand: 23.12.26 12:59
+OL,5,CNL (03.-04.01.)
+OL,6,FBern    -Kloten      FSO 15.45 Uhr
+OL,7,GDavos   -Biel        GSO 15.45 Uhr
+OL,8,FFreiburg-Lakers      FSO 15.45 Uhr
+OL,9,GLugano  -Ajoie       GSO 15.45 Uhr
+OL,10,FSCL T.  -Ambri       FSO 15.45 Uhr
+OL,11,GZug     -Genf        GSO 15.45 Uhr
+OL,12,FLausanne-ZSC L.      FMO 19.45 Uhr
+OL,15,CSL (29.-30.12.)
+OL,16,FArosa   -Chur        FDI 19.30 Uhr
+OL,17,GVisp    -Sierre      GDI 19.30 Uhr
+OL,18,FBasel   -Olten       FDI 19.45 Uhr
+OL,19,GChur    -Arosa       GMI 18.00 Uhr
+OL,22,CStand: 25.12.26 14:39
 OL,23,A]G200 <-           Eishockey D -> 278
