@@ -26,37 +26,6 @@ PN,27702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G       Eishockey - DEL Bundesliga
-OL,3,KJ
-OL,4,
-OL,5,  1.EHC M}nchen          29  99:74   66
-OL,6,  2.Eisb{ren Berlin      29 102:66   57
-OL,7,  3.N}rnberg Ice Tigers  30 101:72   56
-OL,8,  4.Adler Mannheim       30  99:84   53
-OL,9,  5.Augsburger Panther   29  96:90   48
-OL,10,  6.ERC Ingolstadt       30  97:98   45
-OL,11, C7.Straubing Tigers     29  85:83   44
-OL,12, C8.Pinguins Bremerhaven 29  77:78   43
-OL,13, C9.K|lner Haie          30  95:101  41
-OL,14,C10.Iserlohn Roosters    29  77:99   37
-OL,15, 11.Schwenninger Wild    31  80:105  37
-OL,16, 12.Grizzlys Wolfsburg   30  78:95   34
-OL,17, 13.Krefeld Pinguine     30  76:91   32
-OL,18,F14.L|wen Frankfurt      29  64:90   28
-OL,19,
-OL,20,
-OL,21,
-OL,22,KJ
-OL,23,A]G200 <-         Eishockey AUT -> 279
-OL,24,
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,27703
-SC,0002
-PS,8240
-CT,8,T
 OL,1,Q5]G               ]ASport      D 2/5
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL Klassement Qualifikation
@@ -77,9 +46,9 @@ OL,18,G12.Davos     32  9  3  2 18  74: 98  35
 OL,19,C---------------------------------------
 OL,20,G13.Kloten    33  9  2  3 19  79:117  34
 OL,21,G14.Biel      31  8  1  4 18  93:124  30
-OL,22,CStand: 24.12.26 04:15
+OL,22,CStand: 25.12.26 04:15
 OL,23,A]G200 <-           Eishockey D -> 278
-PN,27704
+PN,27703
 SC,0003
 PS,8240
 CT,8,T
@@ -97,9 +66,9 @@ OL,13,G 8.Bellinz.  28  8  2  3 15  71:101  31
 OL,14,C---------------------------------------
 OL,15,G 9.GCK L.    29  5  2  4 18  71:105  23
 OL,16,G10.Arosa     26  3  1  0 22  45:129  11
-OL,22,CStand: 24.12.26 04:16
+OL,22,CStand: 25.12.26 04:16
 OL,23,A]G200 <-           Eishockey D -> 278
-PN,27705
+PN,27704
 SC,0004
 PS,8240
 CT,8,T
@@ -119,7 +88,7 @@ OL,15,FStr. (T):G5x2'
 OL,16,FStr. (V):G3x2', 1x10'
 OL,22,CStand: 24.12.26 00:16
 OL,23,A]G200 <-           Eishockey D -> 278
-PN,27706
+PN,27705
 SC,0005
 PS,8240
 CT,8,T

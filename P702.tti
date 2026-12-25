@@ -3,20 +3,20 @@ PN,70201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 1/8
+OL,1,Q5]G               ]AService    D 1/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FDonnerstag, 24. Dezember
-OL,6, 52. Kalenderwoche / 358.Tag des Jahres
-OL,7, Noch 7 Tage bis zum Jahresende
+OL,4,FFreitag, 25. Dezember
+OL,6, 52. Kalenderwoche / 359.Tag des Jahres
+OL,7, Noch 6 Tage bis zum Jahresende
 OL,9,FSternzeichen:   GSteinbock
-OL,11,FNamenstag:      GAdam, Eva, Adelbert,
-OL,12,                  Hans, Erko, Irmina
-OL,13,                 FHeiligabend
+OL,11,FNamenstag:      GPetrus, Anastasia
+OL,12,                 F1.Weihnachtstag
+OL,13,                 FRaunacht
 OL,15,FSonnenaufgang:  G08:26 Uhr
-OL,16,FSonnenuntergang:G16:18 Uhr
-OL,18,FMondaufgang:    G16:28 Uhr
-OL,19,FMonduntergang:  GMorgen 09:58 Uhr
+OL,16,FSonnenuntergang:G16:19 Uhr
+OL,18,FMondaufgang:    G17:59 Uhr
+OL,19,FMonduntergang:  GMorgen 10:28 Uhr
 OL,21,                  MEZ (Kassel)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
@@ -25,25 +25,25 @@ PN,70202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 2/8
+OL,1,Q5]G               ]AService    D 2/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 24.Dezember
-OL,6,C1941FHans Eichel (Politiker)
-OL,7,      Er hatte einen Schreibtisch voller
-OL,8,      Sparschweine und nahm so viele
-OL,9,      Schulden auf wie kein Bundesfi-
-OL,10,      nanzminister vor ihm
-OL,11,C1931FMauricio Kagel (Komponist)
-OL,12,      Der eigenwillige Argentinier nutz-
-OL,13,      te auch mal eine Klosp}lung als
-OL,14,      Instrument. Sein Film "Ludwig van"
-OL,15,      regte viele auf (+18.9.2008)
-OL,16,C1922FAva Gardner (Schauspielerin)
-OL,17,      Bekannt durch "Schnee auf dem Ki-
-OL,18,      limandscharo", war sie unter an-
-OL,19,      derem mit Frank Sinatra verheira-
-OL,20,      tet (+25.1.1990)
+OL,4,FGeburtstage: 25.Dezember
+OL,6,C1954FAnnie Lennox (Musikerin)
+OL,7,      Die Schottin war eine H{lfte der
+OL,8,      "Eurythmics". Solo gewann sie 2004
+OL,9,      den Oscar f}r den Titelsong des
+OL,10,      dritten "Herr-der-Ringe"-Films
+OL,11,C1943FHanna Schygulla (Schauspielerin)
+OL,12,      Mit Fassbinders "Katzelmacher" und
+OL,13,      "Liebe ist k{lter als der Tod" war
+OL,14,      sie lange festgelegt; sp{ter auch
+OL,15,      als Chansons{ngerin unterwegs
+OL,16,C1913FHenri Nannen (Verleger)
+OL,17,      ]ber 30 Jahre war er Chefredakteur
+OL,18,      des "Stern". In seiner Heimatstadt
+OL,19,      Emden ist seine Kunstsammlung zu
+OL,20,      sehen (+13.10.1996)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -51,26 +51,26 @@ PN,70203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 3/8
+OL,1,Q5]G               ]AService    D 3/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 24.Dezember
-OL,6,C1914FHerbert Reinecker (Autor)
-OL,7,      Vor allem Drehb}cher zu den Serien
-OL,8,      "Der Kommissar" und "Derrick"
-OL,9,      machten ihn bekannt (+27.1.2007)
-OL,10,C1868FEmanuel Lasker (Mathematiker)
-OL,11,      Der in Berlinchen geborene Schach-
-OL,12,      Profi behielt den WM-Titel so lang
-OL,13,      wie kein anderer (1894-1921)
-OL,14,      (+11.1.1941)
-OL,15,C1837FElisabeth (Kaiserin)
-OL,16,      Das sie ihrer Schwester Helene den
-OL,17,      "Franzl" wegschnappte, ist wohl
-OL,18,      nur Legende. Dem |sterreichischen
-OL,19,      Kaiser gefiel die 15-j{hrige Cou-
-OL,20,      sine aus Bayern auf Anhieb
-OL,21,      (+10.9.1898)
+OL,4,FGeburtstage: 25.Dezember
+OL,6,C1906FErnst Ruska (Ingenieur)
+OL,7,      Schon als Student entdeckte er das
+OL,8,      Prinzip der Elektronenmikroskope.
+OL,9,      Den Physik-Nobelpreis gab's erst
+OL,10,      1986 (+27.5.1988)
+OL,11,C1899FHumphrey Bogart (Schauspieler)
+OL,12,      Man denkt an "Casablanca" mit dem
+OL,13,      Cafe Americain, "As Time Goes By"
+OL,14,      und Ingrid Bergman. 1999 wurde er
+OL,15,      zum "gr|~ten m{nnlichen Filmstar
+OL,16,      aller Zeiten" gew{hlt (+14.1.1957)
+OL,17,C1872FHelena Rubinstein (Unternehmerin)
+OL,18,      Sie wanderte als 20-J{hrige nach
+OL,19,      Australien aus. Aus dem Krakauer
+OL,20,      Hautcreme-Rezept schuf sie ein
+OL,21,      Kosmetik-Imperium (+1.4.1965)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -78,26 +78,25 @@ PN,70204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 4/8
+OL,1,Q5]G               ]AService    D 4/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 24.Dezember
-OL,6,C2008FHarold Pinter (Schriftsteller)
-OL,7,      Sp{t gab es den Nobelpreis (2005).
-OL,8,      Den Durchbruch hatte er schon 1960
-OL,9,      mit "Der Hausmeister"(*10.10.1930)
-OL,10,C1992FPierre "Peyo" Culliford (Zeichner)
-OL,11,      Der Belgier erfand 1958 die
-OL,12,      Schl}mpfe. Im Original hie~en sie
-OL,13,      "Les Schtroumpfs" (*25.6.1928)
-OL,14,C1986FKarla Runkehl (Schauspielerin)
-OL,15,      In DEFA-Filmen ("Ernst Th{lmann")
-OL,16,      verk|rperte sie das sozialistische
-OL,17,      Frauenbild (*7.11.1930)
-OL,18,C1982FLouis Aragon (Schriftsteller)
-OL,19,      Er begr}ndete mit Andre Breton den
-OL,20,      "Surrealismus", distanzierte sich
-OL,21,      aber sp{ter (*3.10.1897)
+OL,4,FGeburtstage: 25.Dezember
+OL,6,C1867FAlfred Kerr (Kritiker)
+OL,7,      Seine scharfen Verrisse von Thea-
+OL,8,      terauff}hrungen waren gef}rchtet.
+OL,9,      1933 ging er ins Exil, seine B}-
+OL,10,      cher wurden verbrannt(+12.10.1948)
+OL,11,C1837FCosima Wagner (Festspielleiterin)
+OL,12,      Die Tochter von Franz Liszt leite-
+OL,13,      te nach dem Tod ihres Mannes 23
+OL,14,      Jahre die Festspiele in Bayreuth
+OL,15,      (+1.4.1930)
+OL,16,C1821FClara Barton (P{dagogin)
+OL,17,      Die US-Amerikanerin pflegte Solda-
+OL,18,      ten im B}rgerkrieg und gr}ndete
+OL,19,      dann das Amerikanische Rote Kreuz
+OL,20,      (+12.4.1912)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -105,25 +104,25 @@ PN,70205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 5/8
+OL,1,Q5]G               ]AService    D 5/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 24.Dezember
-OL,6,C1979FRudi Dutschke (Studentenf}hrer)
-OL,7,      Er k{mpfte f}r einen marxistisch
-OL,8,      gepr{gten Sozialismus und tr{umte
-OL,9,      vom blockfreien, entmilitarisier-
-OL,10,      ten Gesamtdeutschland (*7.3.1940)
-OL,11,C1938FBruno Taut (Architekt)
-OL,12,      Mehrere von ihm gebaute Siedlungen
-OL,13,      wurden in die UNESCO-Weltkultur-
-OL,14,      erbe-Liste aufgenommen (*4.5.1880)
-OL,15,C1873FJohns Hopkins (Unternehmer)
-OL,16,      Ein Krankenhaus und eine Universi-
-OL,17,      t{t wurden aus der Hinterlassen-
-OL,18,      schaft des Amerikaners gegr}ndet,
-OL,19,      der wirklich ein "s" im Vornamen
-OL,20,      trug (*19.5.1795)
+OL,4,FTodestage: 25.Dezember
+OL,6,C2025FPeter Sattmann (Schauspieler)
+OL,7,      Oft war er im Fernsehen der zuvor-
+OL,8,      kommende Mann von Welt, gern an
+OL,9,      der Seite von Suzanne von Borsody
+OL,10,      oder Simone Thomalla (*26.12.1947)
+OL,11,C2016FGeorge Michael (Musiker)
+OL,12,      Der Brite gr}ndete mit Schulfreund
+OL,13,      Andrew Ridgeley das Duo "Wham!"
+OL,14,      und schenkte uns den Ohrwurm "Last
+OL,15,      Christmas" (*25.6.1963)
+OL,16,C2008FEartha Kitt (S{ngerin)
+OL,17,      Das "Santa Baby" der "K|nigin der
+OL,18,      Nachtclubs" ist unvergessen. Ge-
+OL,19,      nauso ihr Fauchen und Schnurren
+OL,20,      als Catwoman (*17.1.1927)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -131,26 +130,26 @@ PN,70206
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 6/8
+OL,1,Q5]G               ]AService    D 6/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 24.Dezember
-OL,6,C1979GAfghanistan: Die UdSSR marschiert
-OL,7,      in das vom B}rgerkrieg ersch}tter-
-OL,8,      te Land ein
-OL,9,C1968GDer Mond wird von Apollo 8 mit den
-OL,10,      Astronauten Borman, Lovell und An-
-OL,11,      ders umkreist
-OL,12,C1951GDie italienische Kolonie Libyen
-OL,13,      wird als konstitutionelle Monar-
-OL,14,      chie unabh{ngig
-OL,15,C1933GBei einem Zugungl}ck |stlich von
-OL,16,      Paris sterben rund 200 Menschen
-OL,17,C1930GManfred von Ardenne pr{sentiert
-OL,18,      in Berlin das erste Fernsehbild
-OL,19,C1914GErster Weltkrieg: Verfeindete Sol-
-OL,20,      daten feiern im Niemandsland an
-OL,21,      der Westfront zusammen Weihnachten
+OL,4,FTodestage: 25.Dezember
+OL,6,C2006FJames Brown (S{nger)
+OL,7,      Nicht nur Mick Jagger guckte sich
+OL,8,      viele seiner Bewegungen vom "God-
+OL,9,      father of Soul" ab. Mit "Living in
+OL,10,      America" schuf er eine inoffiziel-
+OL,11,      le Nationalhymne (*3.5.1933)
+OL,12,C1995FDean Martin (Schauspieler, S{nger)
+OL,13,      Im Duo mit Jerry Lewis gab er den
+OL,14,      eleganten Stoiker. Kein anderer im
+OL,15,      "Rat Pack" war auch betrunken noch
+OL,16,      so sehr Gentleman (*7.6.1917)
+OL,17,C1993FBlandine Ebinger (Schausp./S{ng.)
+OL,18,      Viele Lieder und Rollen bekam sie
+OL,19,      sp{ter von Ehe mann Friedrich
+OL,20,      Hollaender auf den Leib geschrie-
+OL,21,      ben (*4.11.1899)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -158,51 +157,131 @@ PN,70207
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 7/8
+OL,1,Q5]G               ]AService    D 7/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 24.Dezember
-OL,6,C1871GIn Kairo wird Giuseppe Verdis Oper
-OL,7,      "Aida" uraufgef}hrt
-OL,8,C1818G"Stille Nacht, heilige Nacht" von
-OL,9,      Joseph Mohr bekommt von Franz
-OL,10,      Xaver Gruber eine Melodie und wird
-OL,11,      am selben Tag bei Salzburg erst-
-OL,12,      mals in der Kirche gesungen
-OL,13,C1851GEin Feuer vernichtet mehr als die
-OL,14,      H{lfte des B}cherbestands der Kon-
-OL,15,      gressbibliothek in Washington
-OL,16,C1814GDer Friede von Gent: Die USA und
-OL,17,      Gro~britannien beenden ihren Krieg
-OL,18,C1777GJames Cook nennt die gerade ent-
-OL,19,      deckten Inseln "Weihnachtsinseln"
-OL,20,C1717GEine Sturmflut fordert an der
-OL,21,      Nordsee }ber 10.000 Menschen
+OL,4,FTodestage: 25.Dezember
+OL,6,C1983FJoan Miro (Maler)
+OL,7,      Der Freund von Max Ernst malte
+OL,8,      seine verspielten Bilder in star-
+OL,9,      ken Farben und Formen (*20.4.1893)
+OL,10,C1977FSir Charlie Chaplin (Schauspieler)
+OL,11,      Melone und Zweifingerschnurrbart,
+OL,12,      die Kleidung eines Obdachlosen und
+OL,13,      die W}rde eines Gentleman: Mit der
+OL,14,      Rolle als "Tramp" wurde der Brite
+OL,15,      ein Star. Mit "The great dictator"
+OL,16,      ging's in den Tonfilm (*16.4.1889)
+OL,17,C1957FK{the Dorsch (Schauspielerin)
+OL,18,      Zum 100.Geburtstag ehrte die Bun-
+OL,19,      despost die Burgtheater-Frau mit
+OL,20,      einer Briefmarke (*29.12.1890)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@nDGNqw
 PN,70208
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 8/8
+OL,1,Q5]G               ]AService    D 8/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGedenk- und Feiertage: 24.Dezember
-OL,6,FHeiligabend
-OL,8, Eine Messe l{utet am Vorabend das Weih-
-OL,9, nachtsfest ein, an dem die Kirche die
-OL,10, Geburt Jesu feiert. In Predigten und
-OL,11, Krippenspiele wird die Geschichte aus
-OL,12, Bethlehem erz{hlt. In Deutschland ver-
-OL,13, sammeln sich traditionell die Familien,
-OL,14, um Geschenke zu }berreichen und gemein-
-OL,15, sam zu essen und zu feiern.
-OL,17, Der Brauch des geschm}ckten Weihnachts-
-OL,18, baumes setzte sich im 19.Jahrhundert
-OL,19, durch. Schon im Mittelalter war es }b-
-OL,20, lich, immergr}ne Zweige als Symbol der
-OL,21, Wiederkehr der Natur aufzuh{ngen.
+OL,4,FHistorische Daten: 25.Dezember
+OL,6,C2021GWeltraumteleskop James Webb er-
+OL,7,      folgreich ins All gestartet / soll
+OL,8,      Vorg{nger Hubble abl|sen
+OL,9,C2013GWhistleblower Edward Snowden warnt
+OL,10,      in einer TV-Weihnachtsansprache
+OL,11,      vor totaler ]berwachung
+OL,12,C2006GChina verurteilt den Dissidenten
+OL,13,      Liu Xiaobo wegen Agitation zu elf
+OL,14,      Jahren Haft
+OL,15,C1991GMichail Gorbatschow tritt als
+OL,16,      letzter amtierender Pr{sident der
+OL,17,      aufgel|sten Sowjetunion zur}ck
+OL,18,C1989GRum{niens Diktator Ceausescu und
+OL,19,      seine Frau werden von einem Tribu-
+OL,20,      nal zum Tode verurteilt und stand-
+OL,21,      rechtlich erschossen
+OL,22,KJ
+OL,23,A]G700 <-              Horoskop -> 703
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,70209
+SC,0009
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 9/11
+OL,2,Q5]G                 Kalendarium
+OL,3,KJ
+OL,4,FHistorische Daten: 25.Dezember
+OL,6,C1978GVietnamesische Truppen marschieren
+OL,7,      in das von Pol Pot beherrschte
+OL,8,      Kambodscha ein
+OL,9,C1974GAustralien: Die Stadt Port Darwin
+OL,10,      wird durch einen Wirbelsturm zer-
+OL,11,      st|rt. Fast 50 Menschen sterben
+OL,12,C1952GDer Nordwestdeutsche Rundfunk
+OL,13,      (NWDR) nimmt seinen Sendebetrieb
+OL,14,      auf: Sendezeit t{glich 2 Stunden
+OL,15,C1944GZweiter Weltkrieg: Die Schlacht um
+OL,16,      Budapest beginnt. Sie dauert bis
+OL,17,      M{rz
+OL,18,C1932GEin Erdbeben im nordwestlichen
+OL,19,      China kostet in der Provinz Gansu
+OL,20,      rund 70.000 Menschen das Leben
+OL,22,KJ
+OL,23,A]G700 <-              Horoskop -> 703
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,70210
+SC,0010
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D10/11
+OL,2,Q5]G                 Kalendarium
+OL,3,KJ
+OL,4,FHistorische Daten: 25.Dezember
+OL,6,C1926GThronfolger Hirohito wird nach dem
+OL,7,      Tod von Vater Yoshihito zum japa-
+OL,8,      nischen Kaiser gekr|nt
+OL,9,C1925GIrans Parlament bestimmt Reza
+OL,10,      Pahlevi zum neuen Schah
+OL,11,C1758GDer Halleysche Komet erscheint,
+OL,12,      wie vom Namensgeber 1705 vorherge-
+OL,13,      sagt
+OL,14,C1734GLeipzig: Die erste Kantate von
+OL,15,      Bachs "Weihnachtsoratorium" wird
+OL,16,      uraufgef}hrt
+OL,17,C1492GDas Flaggschiff von Christoph Ko-
+OL,18,      lumbus, "Santa Maria", erleidet
+OL,19,      vor Hispaniola Schiffbruch
+OL,20,C1066GLondon: William der Eroberer wird
+OL,21,      zum K|nig von England gekr|nt
+OL,22,KJ
+OL,23,A]G700 <-              Horoskop -> 703
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,70211
+SC,0011
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D11/11
+OL,2,Q5]G                 Kalendarium
+OL,3,KJ
+OL,4,FGedenk- und Feiertage: 25.Dezember
+OL,6,FErster Weihnachtsfeiertag
+OL,8, Im Mittelpunkt steht die Geburt Jesu,
+OL,9, nach christlichem Glauben die Mensch-
+OL,10, werdung Gottes. Es ist neben Ostern und
+OL,11, Pfingsten eines der drei Hauptfeste des
+OL,12, Kirchenjahres.
+OL,14, Der Papst legte im 4.Jahrhundert das
+OL,15, Datum der Geburt Jesu auf den 25.Dezem-
+OL,16, ber. Wie es dazu kam, ist unklar. Doch
+OL,17, vereinnahmte die Kirche damit auch
+OL,18, heidnische Br{uche, die sich um das
+OL,19, Datum rankten. Schon Germanen, R|mer
+OL,20, und [gypter feierten die Wiederkehr des
+OL,21, Lichts nach der Wintersonnenwende.
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

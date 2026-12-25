@@ -6,22 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FIn der ChristnachtGvon Unterk{rnten
-OL,6,G}ber die s}dliche Steiermark bis Wien
-OL,7,Gam Abend l{ngere trockene Phasen.
-OL,8,GAnsonsten teils kr{ftiger Regen und
-OL,9,Gab 900 bis 1400m H|he Schneefall. Im
-OL,10,GFlachland teils etwas weniger Wind.
-OL,11,GTiefstwerte: -1 bis +6 Grad.
-OL,12,FMorgen, Christtag,Gvon Vorarlberg bis
-OL,13,Gin die Obersteiermark h{ufig und
-OL,14,Gteils kr{ftiger Regen oder Schneefall
-OL,15,Gbei einer Schneefallgrenze zwischen
-OL,16,G1000 und 1700m. Nur einzelne Schauer
-OL,17,Gund kurze Sonnenfenster im Osten und
-OL,18,Gim S}den. Lebhafter W- bis NW-Wind
-OL,19,G2 bis 10, in 2000m um -3 bis 0 Grad.
-OL,22,F                             ORF 16:00h
+OL,5,FHeute, Christtag,Gvon Vorarlberg bis
+OL,6,Gin die Obersteiermark teils kr{ftiger
+OL,7,GRegen oder Schneefall bei einer
+OL,8,GSchneefallgrenze zwischen 1000 und
+OL,9,G1700m. Einzelne Schauer im Osten und
+OL,10,Gim S}den. Lebhafter W- bis NW-Wind. 2
+OL,11,Gbis 10, in 2000m -3 bis 0 Grad.
+OL,12,FAm StefanitagGvom Tiroler Unterland
+OL,13,Gbis Nieder|sterreich bis zum fr}hen
+OL,14,GNachmittag viele Wolken und zeitweise
+OL,15,GRegen, erst ab 1400 bis 1800m Schnee-
+OL,16,Gfall. Abseits davon Nebel und Sonne.
+OL,17,GAllm{hlich auch im Osten einige
+OL,18,GWolken. Max. 3 bis 11 Grad von Ost
+OL,19,Gnach West. Teils lebhafter W-Wind.
+OL,22,FWarnseite beachten >> 624    ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -31,23 +31,20 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FSa, Stefanitag:GVor allem vom Tiroler
-OL,6,GUnterland bis Nieder|sterreich bis
-OL,7,Gzum fr}hen Nachmittag viele Wolken
-OL,8,Gund zeitweise Regen, allm{hlich erst
-OL,9,Gab 1400 bis 1800m H|he Schneefall.
-OL,10,GAbseits davon teils nebelig, teils
-OL,11,Gsonnig. Allm{hlich auch im Osten
-OL,12,Geinige Wolken. H|chstwerte: 3 bis 11
-OL,13,GGrad von Ost nach West. Teils lebhaf-
-OL,14,Gter W-Wind.
-OL,15,FSo:GZun{chst teils sonnig, in tiefen
-OL,16,GLagen allerdings z{her Nebel. Im Lauf
-OL,17,Gdes Tages von NW her einige Wolken
-OL,18,Gund ein paar Schauer bei einer
-OL,19,GSchneefallgrenze um 1200m. H|chstens
-OL,20,G1 bis 9 Grad. M{~iger W- bis NW-Wind.
-OL,21,F                             ORF 16:00h
+OL,5,FSo:GZun{chst teils sonnig, in tiefen
+OL,6,GLagen allerdings z{her Nebel. Im Lauf
+OL,7,Gdes Tages von NW her einige Wolken
+OL,8,Gund ein paar Schauer bei einer
+OL,9,GSchneefallgrenze um 1200m. H|chstens
+OL,10,G1 bis 9 Grad. M{~iger W- bis NW-Wind.
+OL,12,FMo:GVor allem auf den Bergen sowie in
+OL,13,GOber- und Nieder|sterreich lebhafter
+OL,14,Gbis kr{ftiger W-Wind. Weitgehend tro-
+OL,15,Gcken und eine Mischung aus sonnigen
+OL,16,Gund bew|lkten Phasen. Am meisten
+OL,17,GSonnenschein nach Westen zu. H|chst-
+OL,18,Gwerte zwischen 2 und 10 Grad.
+OL,19,FWarnseite beachten >> 624    ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -57,18 +54,11 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FMo:GVor allem auf den Bergen sowie in
-OL,6,GOber- und Nieder|sterreich lebhafter
-OL,7,Gbis kr{ftiger W-Wind. Weitgehend tro-
-OL,8,Gcken und eine Mischung aus sonnigen
-OL,9,Gund bew|lkten Phasen. Am meisten
-OL,10,GSonnenschein nach Westen zu. H|chst-
-OL,11,Gwerte zwischen 2 und 10 Grad.
-OL,13,FDi:GVoraussichtlich zeitweise sonnig,
-OL,14,Gzeitweise bew|lkt. Im Donauraum wei-
-OL,15,Gterhin lebhafter W-Wind, abseits
-OL,16,Gdavon nur wenig Wind. Am Nachmittag
-OL,17,G3 bis 11 Grad.
-OL,21,F                             ORF 16:00h
+OL,5,FDi:GVoraussichtlich zeitweise sonnig,
+OL,6,Gzeitweise bew|lkt. Im Donauraum wei-
+OL,7,Gterhin lebhafter W-Wind, abseits
+OL,8,Gdavon nur wenig Wind. Am Nachmittag
+OL,9,G3 bis 11 Grad.
+OL,21,FWarnseite beachten >> 624    ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

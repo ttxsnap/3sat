@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 23:00h
+OL,3,                           Stand: 05:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GReutte (TIR 853m) .............   9,7`C
-OL,7,GBregenz (VBG 440m) ............   9,3`C
-OL,8,GRohrspitz (VBG 398m) ..........   9,1`C
-OL,9,GEisenstadt/Nordost (BGL 192m) .   8,5`C
-OL,10,GDornbirn (VBG 411m) ...........   8,5`C
-OL,11,GSeibersdorf (NOE 186m) ........   8,2`C
-OL,12,GWien/Innere Stadt (WIE 178m) ..   8,1`C
+OL,6,GWien/Innere Stadt (WIE 178m) ..   7,6`C
+OL,7,GAmstetten (NOE 270m) ..........   7,4`C
+OL,8,GEisenstadt/Nordost (BGL 192m) .   7,4`C
+OL,9,GLinz/Stadt (OOE 265m) .........   7,3`C
+OL,10,GSeibersdorf (NOE 186m) ........   7,1`C
+OL,11,GSch{rding (OOE 314m) ..........   7,1`C
+OL,12,GGumpoldskirchen (NOE 223m) ....   7,1`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GGraz Flughafen (STM 340m) .....  -1,8`C
-OL,16,GG}ssing (BGL 219m) ............  -1,5`C
-OL,17,GBad Tatzmannsdorf (BGL 340m) ..  -1,4`C
-OL,18,GBad Gleichenberg (STM 282m) ...  -1,3`C
-OL,19,GPreitenegg (KAE 1035m) ........  -1,3`C
-OL,20,GKleinzicken (BGL 267m) ........  -1,1`C
-OL,21,GStift Zwettl (NOE 505m) .......  -0,5`C
+OL,15,GSemmering (NOE 993m) ..........  -0,2`C
+OL,16,GBad Gastein (SBG 1089m) .......  -0,1`C
+OL,17,GAflenz (STM 774m) .............   0,0`C
+OL,18,GFischbach (STM 1050m) .........   0,1`C
+OL,19,GNeumarkt Steiermark (STM 870m).   0,1`C
+OL,20,GHochfilzen (TIR 960m) .........   0,1`C
+OL,21,GM}rzzuschlag (STM 700m) .......   0,2`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
