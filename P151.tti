@@ -3,7 +3,7 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/7
+OL,1,Q5]G               ]ANachrichtenD 1/5
 OL,2,Q5]G                 Schweiz
 OL,3,CMehrere Einbr}che an Heiligabend
 OL,4,FAn Heiligabend und am fr}hen Weih-
@@ -11,8 +11,8 @@ OL,5,Fnachtsmorgen ist es im Kanton St. Gal-
 OL,6,Flen zu zahlreichen Einbr}chen gekommen.
 OL,8,GDie Kantonspolizei listet in einer Mit-
 OL,9,Gteilung mehrere Einbr}che in Wohnungen,
-OL,10,GEinfamilienh{user und Gesch{fte in ver-
-OL,11,Gschiedenen St. Galler Gemeinden auf.
+OL,10,GEinfamilienh{usern und Gesch{ften in
+OL,11,Gverschiedenen St. Galler Gemeinden auf.
 OL,12,GNach einem Wohnungseinbruch in Uzwil
 OL,13,Gwurden zwei verd{chtige Frauen aus Ser-
 OL,14,Gbien festgenommen.
@@ -26,7 +26,32 @@ PN,15102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/7
+OL,1,Q5]G               ]ANachrichtenD 2/5
+OL,2,Q5]G                 Schweiz
+OL,3,CGR: Personen in Eis eingebrochen
+OL,4,FMehrere Menschen sind am Freitagnach-
+OL,5,Fmittag auf dem zugefrorenen St. Morit-
+OL,6,Fzersee in Graub}nden ins Eis eingebro-
+OL,7,Fchen. Sie geh|rten zu einer Gruppe mit
+OL,8,Frund zehn Personen aus Italien.
+OL,10,GDie Kantonspolizei Graub}nden erfuhr
+OL,11,Glaut Mitteilung gegen 13:50 Uhr, dass
+OL,12,GPersonen auf dem St. Moritzersee im Eis
+OL,13,Geingebrochen seien. Daraufhin wurden
+OL,14,Gdie Feuerwehr St. Moritz, die Rega, Po-
+OL,15,Glizeipatrouillen der Kantons- und der
+OL,16,GGemeindepolizei sowie Ambulanzteams
+OL,17,Gaufgeboten. Die Einsatzkr{fte konnten
+OL,18,Galle Betroffenen an Land bringen und
+OL,19,Gvor Ort erstversorgen.
+OL,21,FEinige Personen wurden schliesslich mit
+OL,22,Fleichten Verletzungen ins Spital nach
+OL,23,FSamedan gebracht.
+PN,15103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 3/5
 OL,2,Q5]G                 Schweiz
 OL,3,CRegierung gegen Bundesplatz-Beschattung
 OL,4,FDie Berner Stadtregierung spricht sich
@@ -46,11 +71,11 @@ OL,19,Fsei es f}r gewisse Personen im Sommer
 OL,20,Fnur eingeschr{nkt m|glich, an Kundge-
 OL,21,Fbungen teilzunehmen, argumentierten die
 OL,22,FBef}rworterinnen und Bef}rworter.
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/7
+OL,1,Q5]G               ]ANachrichtenD 4/5
 OL,2,Q5]G                 Schweiz
 OL,3,CTI: Mann st}rzt mit Auto in Schlucht
 OL,4,FEin Mann ist in Tenero-Contra/TI am
@@ -70,11 +95,11 @@ OL,19,Fkonnte noch nicht ermittelt werden. Im
 OL,20,FEinsatz standen neben Polizei und Ret-
 OL,21,Ftungsdienst auch die Rega, die Alpine
 OL,22,FRettung Schweiz und die Feuerwehr.
-PN,15104
-SC,0004
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/7
+OL,1,Q5]G               ]ANachrichtenD 5/5
 OL,2,Q5]G                 Schweiz
 OL,3,CAuto erfasst Frau & Kind auf Spielplatz
 OL,4,FEine Frau und ein Kleinkind sind bei
@@ -95,67 +120,3 @@ OL,20,Fbeide Verletzten ins Spital geflogen.
 OL,21,FDie Autofahrerin blieb unverletzt. Das
 OL,22,FGebiet rund um den Unfallort war zeit-
 OL,23,Fweise komplett gesperrt.
-PN,15105
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/7
-OL,2,Q5]G                 Schweiz
-OL,3,CLinux an Schule? Streit vor Gericht
-OL,4,FEin Streit um die Computernutzung an
-OL,5,Feiner Kantonsschule ist im Kanton Z}-
-OL,6,Frich bis vor das Verwaltungsgericht ge-
-OL,7,Flangt.
-OL,9,GEs ging um die Frage, ob eine Sch}lerin
-OL,10,Gauch Linux nutzen darf. Die Kantons-
-OL,11,Gschule macht keine Vorgaben zu den Com-
-OL,12,Gputermodellen, aber zum Betriebssystem:
-OL,13,GErlaubt sind Windows und Apple. F}r an-
-OL,14,Gdere Systeme gibt es keinen Support.
-OL,15,GDagegen hatten sich die Eltern bei der
-OL,16,GZ}rcher Bildungsdirektion beschwert und
-OL,17,Gzogen bis vor das Verwaltungsgericht.
-OL,19,FDie Bildungsdirektion habe das Verfah-
-OL,20,Fren verschleppt, so der Vorwurf der El-
-OL,21,Ftern. Das Verwaltungsgericht weist die-
-OL,22,Fsen zur}ck. Das Urteil ist noch nicht
-OL,23,Frechtskr{ftig.
-PN,15106
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 6/7
-OL,2,Q5]G                 Schweiz
-OL,3,CVS: Kanton will weitere W|lfe schiessen
-OL,4,FDer Kanton Wallis hat beim Bund bean-
-OL,5,Ftragt, dass ein weiteres Wolfsrudel
-OL,6,Fteilweise geschossen werden darf. Es
-OL,7,Fgeht um das "Monte-Teggiolo-Rudel".
-OL,8,FKonkret sollen dort Jungtiere get|tet
-OL,9,Fwerden.
-OL,11,GEs handelt sich bereits um das achte
-OL,12,Gkantonale Regulierungsgesuch f}r die
-OL,13,GPeriode 2026 bis 2027, wie der Kanton
-OL,14,GWallis mitteilte.
-OL,16,FInsgesamt erlegten die Verantwortlichen
-OL,17,Fim Rahmen der laufenden Periode bisher
-OL,18,F31 W|lfe. Mit der Regulierung und den
-OL,19,Fpr{ventiven Eingriffen sollen Nutztier-
-OL,20,Frisse in Konfliktgebieten verringert
-OL,21,Fwerden.
-PN,15107
-SC,0007
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/7
-OL,2,Q5]G                 Schweiz
-OL,3,CPerson stirbt auf A1
-OL,4,FAuf der Autobahn A1 ist am Mittwocha-
-OL,5,Fbend eine Person ums Leben gekommen,
-OL,6,Fweil sie von Sattelschleppern }berrollt
-OL,7,Fwurde. Die Person sei im Kanton Solo-
-OL,8,Fthurn zwischen der Verzweigung Luter-
-OL,9,Fbach und Kriegstetten auf die Fahrbahn
-OL,10,Fgeraten, schreibt die Polizei. Warum,
-OL,11,Fsei nicht klar. Die Autobahn war mehre-
-OL,12,Fre Stunden lang gesperrt.

@@ -5,25 +5,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 1/2
 OL,2,Q5]G                  Extremwerte CH
-OL,3,F                  07:00 (neu ca. 20:30)
+OL,3,F                  19:00 (neu ca. 08:30)
 OL,4,CDie vergangenen 24 Stunden
 OL,5,C             TempMax   TempMin Niedersl
-OL,6,GAltdorf..........  8 .....   4 ...  12
-OL,7,FBasel............  9 .....   6 ...   8
-OL,8,GBern.............  8 .....   3 ...   5
-OL,9,FChur.............  7 .....   3 ...  16
-OL,10,GDisentis.........  5 .....  -1 ...  13
-OL,11,FGenf.............  8 .....  -0 ...   0
-OL,12,GJungfraujoch..... -6 ..... -12 ...   -
-OL,13,FLa-Chx-de-Fds....  6 .....   1 ...   2
-OL,14,GLoc.-Magadino.... 18 .....   3 ...   0
-OL,15,FLuzern........... 12 .....   4 ...   6
-OL,16,GNeuenburg........ 11 .....   5 ...   2
-OL,17,FS{ntis........... -2 .....  -6 ...  64
-OL,18,GSamedan..........  6 .....  -8 ...   7
-OL,19,FSitten...........  6 .....   0 ...   0
-OL,20,GSt. Gallen....... 10 .....   4 ...  15
-OL,21,FZ}rich...........  8 .....   4 ...   7
+OL,6,GAltdorf..........  9 .....   4 ...  16
+OL,7,FBasel............ 10 .....   6 ...   8
+OL,8,GBern............. 11 .....   5 ...   5
+OL,9,FChur.............  6 .....   2 ...  23
+OL,10,GDisentis.........  4 .....  -0 ...  19
+OL,11,FGenf............. 12 .....   1 ...   0
+OL,12,GJungfraujoch..... -5 ..... -11 ...   -
+OL,13,FLa-Chx-de-Fds....  8 .....   2 ...   2
+OL,14,GLoc.-Magadino.... 21 .....  11 ...   0
+OL,15,FLuzern........... 12 .....   5 ...   7
+OL,16,GNeuenburg........ 11 .....   6 ...   2
+OL,17,FS{ntis........... -2 .....  -6 ...  67
+OL,18,GSamedan..........  5 .....  -0 ...  11
+OL,19,FSitten........... 10 .....   3 ...   1
+OL,20,GSt. Gallen....... 10 .....   4 ...  18
+OL,21,FZ}rich...........  8 .....   5 ...   8
 OL,23,A]G401 <-          Extremwerte AUT >>>
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,41202
@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 17:00h
+OL,3,                           Stand: 23:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GObervellach (KAE 688m) ........  10,6`C
-OL,7,GLienz (TIR 659m) ..............  10,0`C
-OL,8,GWien/Innere Stadt (WIE 178m) ..   8,9`C
-OL,9,GGleisdorf (STM 379m) ..........   8,8`C
-OL,10,GDornbirn (VBG 411m) ...........   8,6`C
-OL,11,GWien/Hohe Warte (WIE 208m) ....   8,5`C
-OL,12,GGraz/Strassgang (STM 355m) ....   8,5`C
+OL,6,GKals (TIR 1363m) ..............   8,6`C
+OL,7,GD|llach (KAE 1011m) ...........   8,6`C
+OL,8,GMicheldorf Ober|st. (OOE 458m).   8,3`C
+OL,9,GRanshofen (OOE 390m) ..........   7,9`C
+OL,10,GAspach (OOE 431m) .............   7,9`C
+OL,11,GReichersberg (OOE 353m) .......   7,8`C
+OL,12,GSt. Wolfgang (OOE 542m) .......   7,8`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GRamsau am Dachste. (STM 1209m).   0,2`C
-OL,16,GHochfilzen (TIR 960m) .........   0,3`C
-OL,17,GRadstadt (SBG 836m) ...........   0,4`C
-OL,18,GBischofshofen (SBG 548m) ......   0,7`C
-OL,19,GGrossarltal (SBG 900m) ........   0,7`C
-OL,20,GKirchdorf (TIR 637m) ..........   0,7`C
-OL,21,GBad Mitterndorf (STM 803m) ....   0,7`C
+OL,15,GGraz Flughafen (STM 340m) .....  -1,5`C
+OL,16,GDeutschlandsberg (STM 356m) ...  -1,0`C
+OL,17,GV|lkermarkt (KAE 466m) ........  -0,8`C
+OL,18,GK|flach (STM 462m) ............  -0,4`C
+OL,19,GWagna-Leibnitz (STM 267m) .....  -0,4`C
+OL,20,GGleisdorf (STM 379m) ..........  -0,1`C
+OL,21,GGraz/Strassgang (STM 355m) ....   0,0`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

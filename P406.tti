@@ -5,19 +5,18 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CGrosswetterlageG
 OL,6,CZwischenhoch am StephanstagG
-OL,7,GDie Warmfront zieht am Weihnachtstag
-OL,8,Gallm{hlich nach Osten weiter. Morgen
-OL,9,Gbringt ein Zwischenhoch trockene Luft,
-OL,10,Gnur im Mittelland bleibt Nebelluft
-OL,11,Gzur}ck. Am Sonntagvormittag }berquert
-OL,12,Guns eine St|rung, dahinter folgt aus
-OL,13,GWesten wieder etwas trockenere Luft. Am
-OL,14,GMontag n{hert sich im Norden die
-OL,15,Gn{chste St|rung, in den Alpen und im
-OL,16,GS}den bleibt die Luft trockener.
+OL,7,GDie Warmfront zieht nach Osten weiter.
+OL,8,GAm Stephanstag bringt ein Zwischenhoch
+OL,9,Gtrockene Luft, nur im Mittelland bleibt
+OL,10,GNebelluft zur}ck. Am Sonntagvormittag
+OL,11,G}berquert uns eine St|rung, dahinter
+OL,12,Gfolgt aus Westen wieder trockenere
+OL,13,GLuft. Am Montag n{hert sich im Norden
+OL,14,Gdie n{chste St|rung, in den Alpen und
+OL,15,Gim S}den bleibt die Luft trockener.
 OL,17,CTops und Flops morgenG
 OL,18,GAm sonnigsten: Alpen
 OL,19,GZ{hes Nebelgrau: Mittelland
@@ -31,22 +30,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis StephanstagG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GHeute Nachmittag scheint zeitweise die
-OL,8,GSonne. In der Nordwestschweiz und im
-OL,9,G|stlichen Mittelland bleiben die Wolken
-OL,10,Gzahlreicher und die Sonne zeigt sich
-OL,11,Gnur stellenweise. Um 10 Grad mild, in
-OL,12,Gder Nacht Abk}hlung auf 5 bis 3 Grad.
-OL,14,GAm Stephanstag liegt verbreitet Nebel
-OL,15,Gund Hochnebel mit einer Obergrenze um
-OL,16,G800 m. In der Nordwestschweiz wird es
-OL,17,Gtags}ber sonnig, sonst bleibt das
-OL,18,GNebelgrau vielerorts z{h. In der H|he
-OL,19,Gscheint ganztags die Sonne. Bei Nebel
-OL,20,Gbis 5 Grad, sonst 8 bis 12 Grad mild.
+OL,7,GIn der Nacht lockern die Wolken aus
+OL,8,GWesten auf. Sp{ter breitet sich Nebel
+OL,9,Gund Hochnebel aus. Temperaturr}ckgang
+OL,10,Gauf 5 bis 3 Grad.
+OL,12,GAm Stephanstag liegt verbreitet Nebel
+OL,13,Gund Hochnebel mit einer Obergrenze bei
+OL,14,G700 bis 900 m. In der Nordwestschweiz
+OL,15,Gwird es tags}ber sonnig, sonst bleibt
+OL,16,Gdas Nebelgrau vielerorts z{h. In der
+OL,17,GH|he scheint ganztags die Sonne. Unter
+OL,18,Gdem Nebel um 6 Grad, an der Sonne 8 bis
+OL,19,G12 Grad mild.
 OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -56,24 +54,20 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis StephanstagG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GHeute Nachmittag dominiert in den
-OL,8,GWestschweizer Alpen und im Wallis die
-OL,9,GSonne. Sonst wird es vor allem auf den
-OL,10,GBergen ab 2000 bis 2500 m zunehmend
-OL,11,Gsonnig, in den tieferen Schichten
-OL,12,Gbleiben hochnebelartige Wolken zur}ck.
-OL,13,GVor allem in Graub}nden kann es auch
-OL,14,Gnoch nass werden. 8 bis 10 Grad, in der
-OL,15,GNacht Temperaturr}ckgang auf 5 bis 0
-OL,16,GGrad.
-OL,17,GAm Stephanstag ist es sonnig mit guter
-OL,18,GFernsicht auf den Bergen. In den
-OL,19,GVoralpen bleibt es unterhalb von etwa
-OL,20,G800 m oft grau durch Nebel. 6 bis 11
-OL,21,GGrad, auch auf 2000 m bis 11 Grad mild.
+OL,7,GIn der ersten Nachth{lfte ist es im
+OL,8,GOsten noch lokal nass. Sonst wird es
+OL,9,Gaus Westen zunehmend klar. Es k}hlt auf
+OL,10,G 5 bis 0 Grad ab.
+OL,12,GAm Stephanstag ist es sonnig mit guter
+OL,13,GFernsicht auf den Bergen. Es wird 8 bis
+OL,14,G12 Grad mild, auch auf 2000 m H|he gibt
+OL,15,Ges bis 11 Grad. Der Nordwind auf den
+OL,16,GBergen flaut ab. In den Voralpen bleibt
+OL,17,Ges unterhalb von etwa 800 m oft grau
+OL,18,Gdurch Nebel bei maximal 6 Grad.
 OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -83,21 +77,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Montag, 28. DezemberG
 OL,6,CAlpennordseite und WallisG
 OL,7,GAm Sonntagvormittag ziehen dichte
 OL,8,GWolken mit Regen von West nach Ost, die
-OL,9,GSchneefallgrenze sinkt auf 1000 bis 800
-OL,10,Gm. Am Nachmittag schneit es in den
-OL,11,GAlpen noch weiter. Sonst gibt es nur
-OL,12,Gnoch lokale Schauer und einige sonnige
-OL,13,GAbschnitte.
+OL,9,GSchneefallgrenze sinkt auf 1000 bis 600
+OL,10,Gm. Am Nachmittag schneit es am
+OL,11,GAlpennordhang noch weiter. Sonst gibt
+OL,12,Ges nur noch lokale Schauer und einige
+OL,13,Gsonnige Abschnitte.
 OL,14,GAm Montag ist es im Jura und im
 OL,15,GMittelland wechselnd bew|lkt, die Sonne
 OL,16,Gzeigt sich nur stellenweise. In den
 OL,17,GVoralpen scheint zeitweise und in den
-OL,18,GAlpen meist die Sonne.
+OL,18,GAlpen am Nachmittag meist die Sonne.
 OL,19,GAn beiden Tagen H|chstwerte um 6 Grad.
 OL,20,GDazu zeitweise m{ssiger und auf den
 OL,21,GBergen starker Westwind.

@@ -5,21 +5,20 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis StephanstagG
 OL,6,CTessin und EngadinG
-OL,7,GHeute Nachmittag scheint im Tessin und
-OL,8,Gin den B}ndner S}dt{lern oft die Sonne.
-OL,9,GIn den T{lern mit starkem bis
-OL,10,Gst}rmischem Nordf|hn bis 21 Grad. Im
-OL,11,GMittel- und S}dtessin etwa 15 Grad. Im
-OL,12,GEngadin und im M}nstertal bleiben die
-OL,13,GWolken zahlreicher, 3 bis 7 Grad.
-OL,15,GAm Stephanstag scheint meist die Sonne.
-OL,16,GVor allem in den Morgenstunden hat es
-OL,17,Geinige ausgedehnte hohe Wolkenfelder.
-OL,18,GIm Tessin etwa 11 Grad, im Engadin 4
-OL,19,Gbis 6 Grad. Der Nordf|hn flaut ab.
+OL,7,GIn der Nacht verziehen sich die Wolken
+OL,8,Gauch im Engadin. Bei meist klarem
+OL,9,GHimmel liegen die Tiefstwerte im Tessin
+OL,10,Gzwischen 1 und 6 Grad, im Engadin bei -
+OL,11,G6 bis -1 Grad. Der Nordf|hn wird
+OL,12,Gallm{hlich schw{cher.
+OL,14,GAm Stephanstag scheint meist die Sonne.
+OL,15,GVor allem in den Morgenstunden hat es
+OL,16,Geinige ausgedehnte hohe Wolkenfelder.
+OL,17,GIm Tessin etwa 11 Grad, im Engadin 4
+OL,18,Gbis 6 Grad.
 OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -29,16 +28,16 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Montag, 28. DezemberG
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAm Sonntagvormittag ziehen Wolken auf,
 OL,8,Gvor allem in S}db}nden f{llt tags}ber
-OL,9,Gzeitweise Regen und ab 1200 m Schnee.
+OL,9,Gzeitweise Regen und ab 1100 m Schnee.
 OL,10,GIm Tessin und im Misox wird es im Laufe
 OL,11,Gdes Nachmittags mit Nordf|hn wieder
-OL,12,Gsonniger. Im Tessin bis 11 Grad, im
-OL,13,GEngadin 0 bis 2 Grad.
+OL,12,Gsonniger. Im Tessin bis 12 Grad, im
+OL,13,GEngadin um 0 Grad.
 OL,15,GAm Montag scheint oft die Sonne. Vor
 OL,16,Gallem am Vormittag ziehen noch einige
 OL,17,GWolkenfelder vor}ber. Um 10 Grad im
@@ -52,7 +51,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 21.45)
+OL,4,G                 F21.30 (neu ca. 12.00)
 OL,5,CTrend bis Neujahr, 1. Januar 2027G
 OL,6,CZum Jahreswechsel Schneefall m|glichG
 OL,7,GAm Dienstag ist es im Jura und im

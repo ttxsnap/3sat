@@ -1,5 +1,27 @@
 DE,3sat HD
 PN,40301
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter
+OL,2,Q5]G                 D Aussichten
+OL,3,KJ
+OL,4,FDeutschland morgen
+OL,6, sich dort aber noch am h{ufigsten die
+OL,7, Sonne. In der Mitte gibt es stellenwei-
+OL,8, se etwas Sonne. Im S}dosten regnet es
+OL,9, anfangs noch gebietsweise, sp{ter
+OL,10, bleibt es dann generell meist trocken.
+OL,11, Die H|chstwerte reichen von 7 Grad im
+OL,12, Bayerischen Wald bis 14 Grad im Westen.
+OL,13, Der Wind weht am Samstag meist nur
+OL,14, schwach aus s}dlichen Richtungen, im
+OL,15, Nordwesten bl{st er m{~ig bis frisch
+OL,16, mit starken bis steifen B|en.
+OL,22,KJ
+OL,23,A]G401 <-     Wetter \sterreich -> 404
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,40302
 SC,0001
 PS,8240
 CT,8,T
@@ -25,7 +47,7 @@ OL,21, im S}den dabei, abseits davon zeigt
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40302
+PN,40303
 SC,0002
 PS,8240
 CT,8,T
@@ -39,10 +61,10 @@ OL,8, se etwas Sonne. Im S}dosten regnet es
 OL,9, anfangs noch gebietsweise, sp{ter
 OL,10, bleibt es dann generell meist trocken.
 OL,11, Die H|chstwerte reichen von 7 Grad im
-OL,12, Bayerischen Wald bis 14 Grad im Rhein-
-OL,13, land. Der Wind weht am Samstag meist
-OL,14, nur schwach aus s}dlichen Richtungen,
-OL,15, im Nordwesten bl{st er m{~ig bis frisch
+OL,12, Bayerischen Wald bis 14 Grad im Westen.
+OL,13, Der Wind weht am Samstag meist nur
+OL,14, schwach aus s}dlichen Richtungen, im
+OL,15, Nordwesten bl{st er m{~ig bis frisch
 OL,16, mit starken bis steifen B|en.
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
