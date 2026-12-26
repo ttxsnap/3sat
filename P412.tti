@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 23:00h
+OL,3,                           Stand: 05:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GKals (TIR 1363m) ..............   8,6`C
-OL,7,GD|llach (KAE 1011m) ...........   8,6`C
-OL,8,GMicheldorf Ober|st. (OOE 458m).   8,3`C
-OL,9,GRanshofen (OOE 390m) ..........   7,9`C
-OL,10,GAspach (OOE 431m) .............   7,9`C
-OL,11,GReichersberg (OOE 353m) .......   7,8`C
-OL,12,GSt. Wolfgang (OOE 542m) .......   7,8`C
+OL,6,GMicheldorf Ober|st. (OOE 458m).   8,4`C
+OL,7,GSch{rding (OOE 314m) ..........   8,1`C
+OL,8,GWels (OOE 314m) ...............   8,1`C
+OL,9,GAspach (OOE 431m) .............   7,9`C
+OL,10,GReichersberg (OOE 353m) .......   7,9`C
+OL,11,GKremsm}nster (OOE 389m) .......   7,9`C
+OL,12,GRanshofen (OOE 390m) ..........   7,8`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GGraz Flughafen (STM 340m) .....  -1,5`C
-OL,16,GDeutschlandsberg (STM 356m) ...  -1,0`C
-OL,17,GV|lkermarkt (KAE 466m) ........  -0,8`C
-OL,18,GK|flach (STM 462m) ............  -0,4`C
-OL,19,GWagna-Leibnitz (STM 267m) .....  -0,4`C
-OL,20,GGleisdorf (STM 379m) ..........  -0,1`C
-OL,21,GGraz/Strassgang (STM 355m) ....   0,0`C
+OL,15,GDeutschlandsberg (STM 356m) ...  -3,2`C
+OL,16,GFeldbach (STM 322m) ...........  -2,7`C
+OL,17,GGraz Flughafen (STM 340m) .....  -2,5`C
+OL,18,GBad Gleichenberg (STM 282m) ...  -2,3`C
+OL,19,GK|flach (STM 462m) ............  -2,2`C
+OL,20,GFeistritz Bleiburg (KAE 530m) .  -2,1`C
+OL,21,GF}rstenfeld (STM 270m) ........  -2,0`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

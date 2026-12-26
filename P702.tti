@@ -3,20 +3,20 @@ PN,70201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 1/11
+OL,1,Q5]G               ]AService    D 1/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FFreitag, 25. Dezember
-OL,6, 52. Kalenderwoche / 359.Tag des Jahres
-OL,7, Noch 6 Tage bis zum Jahresende
+OL,4,FSamstag, 26. Dezember
+OL,6, 52. Kalenderwoche / 360.Tag des Jahres
+OL,7, Noch 5 Tage bis zum Jahresende
 OL,9,FSternzeichen:   GSteinbock
-OL,11,FNamenstag:      GPetrus, Anastasia
-OL,12,                 F1.Weihnachtstag
+OL,11,FNamenstag:      GStefan, Senta,
+OL,12,                 F2.Weihnachtstag
 OL,13,                 FRaunacht
 OL,15,FSonnenaufgang:  G08:26 Uhr
 OL,16,FSonnenuntergang:G16:19 Uhr
-OL,18,FMondaufgang:    G17:59 Uhr
-OL,19,FMonduntergang:  GMorgen 10:28 Uhr
+OL,18,FMondaufgang:    G19:32 Uhr
+OL,19,FMonduntergang:  GMorgen 10:48 Uhr
 OL,21,                  MEZ (Kassel)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
@@ -25,25 +25,26 @@ PN,70202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 2/11
+OL,1,Q5]G               ]AService    D 2/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 25.Dezember
-OL,6,C1954FAnnie Lennox (Musikerin)
-OL,7,      Die Schottin war eine H{lfte der
-OL,8,      "Eurythmics". Solo gewann sie 2004
-OL,9,      den Oscar f}r den Titelsong des
-OL,10,      dritten "Herr-der-Ringe"-Films
-OL,11,C1943FHanna Schygulla (Schauspielerin)
-OL,12,      Mit Fassbinders "Katzelmacher" und
-OL,13,      "Liebe ist k{lter als der Tod" war
-OL,14,      sie lange festgelegt; sp{ter auch
-OL,15,      als Chansons{ngerin unterwegs
-OL,16,C1913FHenri Nannen (Verleger)
-OL,17,      ]ber 30 Jahre war er Chefredakteur
-OL,18,      des "Stern". In seiner Heimatstadt
-OL,19,      Emden ist seine Kunstsammlung zu
-OL,20,      sehen (+13.10.1996)
+OL,4,FGeburtstage: 26.Dezember
+OL,6,C1982FAksel Lund Svindal (Skirennfahrer)
+OL,7,      F}nfmal wurde er Weltmeister,
+OL,8,      zweimal Olympiasieger. 2019 been-
+OL,9,      dete der Norweger seine Karriere
+OL,10,C1962FVolker Kutscher (Schriftsteller)
+OL,11,      Den Job als Redakteur k}ndigte er
+OL,12,      2004, verlegte sich aufs Schrei-
+OL,13,      ben. Sein Kommissar Gereon Rath
+OL,14,      erlebt die Wirrungen der Weimarer
+OL,15,      Zeit und den Aufstieg der Nazis
+OL,16,C1961FJ|rg Sch}ttauf (Schauspieler)
+OL,17,      Bekannt als "Fahnder" und "Tat-
+OL,18,      ort"-Kommissar, doch eine seiner
+OL,19,      sch|nsten Filmrollen war die des
+OL,20,      in die Fremde entlassenen DDR-
+OL,21,      H{ftlings: "Berlin is in Germany"
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -51,26 +52,25 @@ PN,70203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 3/11
+OL,1,Q5]G               ]AService    D 3/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 25.Dezember
-OL,6,C1906FErnst Ruska (Ingenieur)
-OL,7,      Schon als Student entdeckte er das
-OL,8,      Prinzip der Elektronenmikroskope.
-OL,9,      Den Physik-Nobelpreis gab's erst
-OL,10,      1986 (+27.5.1988)
-OL,11,C1899FHumphrey Bogart (Schauspieler)
-OL,12,      Man denkt an "Casablanca" mit dem
-OL,13,      Cafe Americain, "As Time Goes By"
-OL,14,      und Ingrid Bergman. 1999 wurde er
-OL,15,      zum "gr|~ten m{nnlichen Filmstar
-OL,16,      aller Zeiten" gew{hlt (+14.1.1957)
-OL,17,C1872FHelena Rubinstein (Unternehmerin)
-OL,18,      Sie wanderte als 20-J{hrige nach
-OL,19,      Australien aus. Aus dem Krakauer
-OL,20,      Hautcreme-Rezept schuf sie ein
-OL,21,      Kosmetik-Imperium (+1.4.1965)
+OL,4,FGeburtstage: 26.Dezember
+OL,6,C1941FKlaus Bonsack (Rennrodler)
+OL,7,      In den 1960er-Jahren geh|rte er zu
+OL,8,      den erfolgreichsten Rennrodlern
+OL,9,      der Welt (+5.3.2023)
+OL,10,C1939FPhil Spector (Musikproduzent)
+OL,11,      Er erfand den "Wall of Sound", ar-
+OL,12,      beitete u.a. mit den Beatles und
+OL,13,      sa~ wegen Totschlags viele Jahre
+OL,14,      im Gef{ngnis (+16.1.2021)
+OL,15,C1914FRichard Widmark (Schauspieler)
+OL,16,      Er war der wenig gesetzestreue
+OL,17,      Westernheld in den 50ern und zier-
+OL,18,      te zusammen mit Marilyn Monroe das
+OL,19,      erste "Bravo"-Titelblatt
+OL,20,      (+24.3.2008)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -78,25 +78,25 @@ PN,70204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 4/11
+OL,1,Q5]G               ]AService    D 4/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 25.Dezember
-OL,6,C1867FAlfred Kerr (Kritiker)
-OL,7,      Seine scharfen Verrisse von Thea-
-OL,8,      terauff}hrungen waren gef}rchtet.
-OL,9,      1933 ging er ins Exil, seine B}-
-OL,10,      cher wurden verbrannt(+12.10.1948)
-OL,11,C1837FCosima Wagner (Festspielleiterin)
-OL,12,      Die Tochter von Franz Liszt leite-
-OL,13,      te nach dem Tod ihres Mannes 23
-OL,14,      Jahre die Festspiele in Bayreuth
-OL,15,      (+1.4.1930)
-OL,16,C1821FClara Barton (P{dagogin)
-OL,17,      Die US-Amerikanerin pflegte Solda-
-OL,18,      ten im B}rgerkrieg und gr}ndete
-OL,19,      dann das Amerikanische Rote Kreuz
-OL,20,      (+12.4.1912)
+OL,4,FGeburtstage: 26.Dezember
+OL,6,C1893FMao Zedong (Politiker)
+OL,7,      Fast 30 Jahre lang lenkte er Chi-
+OL,8,      na. Auf dem "Langen Marsch" lie~
+OL,9,      er sich in einer S{nfte tragen
+OL,10,      (+9.9.1976)
+OL,11,C1891FHenry Miller (Schriftsteller)
+OL,12,      Handlung gibt es in seinen B}chern
+OL,13,      kaum, daf}r eine Menge offenherzi-
+OL,14,      ger Bekenntnisse (+7.6.1980)
+OL,15,C1774FFerdinand Oechsle (Techniker)
+OL,16,      Er erfand die Mostwaage, mit der
+OL,17,      man den Zuckergehalt von Most mes-
+OL,18,      sen kann. Das Mostgewicht wird
+OL,19,      heute in Oechsle angegeben
+OL,20,      (+17.3.1852)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -104,25 +104,26 @@ PN,70205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 5/11
+OL,1,Q5]G               ]AService    D 5/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 25.Dezember
-OL,6,C2025FPeter Sattmann (Schauspieler)
-OL,7,      Oft war er im Fernsehen der zuvor-
-OL,8,      kommende Mann von Welt, gern an
-OL,9,      der Seite von Suzanne von Borsody
-OL,10,      oder Simone Thomalla (*26.12.1947)
-OL,11,C2016FGeorge Michael (Musiker)
-OL,12,      Der Brite gr}ndete mit Schulfreund
-OL,13,      Andrew Ridgeley das Duo "Wham!"
-OL,14,      und schenkte uns den Ohrwurm "Last
-OL,15,      Christmas" (*25.6.1963)
-OL,16,C2008FEartha Kitt (S{ngerin)
-OL,17,      Das "Santa Baby" der "K|nigin der
-OL,18,      Nachtclubs" ist unvergessen. Ge-
-OL,19,      nauso ihr Fauchen und Schnurren
-OL,20,      als Catwoman (*17.1.1927)
+OL,4,FTodestage: 26.Dezember
+OL,6,C2023FWolfgang Sch{uble (Politiker)
+OL,7,      "Im Grunde sind alle Menschen be-
+OL,8,      hindert, der Vorzug von uns Behin-
+OL,9,      derten allerdings ist, dass wir es
+OL,10,      wissen", sagte der CDU-Grande 2006
+OL,11,      der "FAZ" (*18.9.1942)
+OL,12,C2021FDesmond Tutu (Geistlicher)
+OL,13,      Der Erzbischof aus S}dafrika mit
+OL,14,      dem verschmitzten L{cheln k{mpfte
+OL,15,      gewaltfrei gegen Apartheid, Ras-
+OL,16,      sismus und Homophobie (*7.10.1931)
+OL,17,C2011FJames Rizzi (US-K}nstler)
+OL,18,      Seine quietschbunte Kunst findet
+OL,19,      sich auf Telefonkarten oder Kaf-
+OL,20,      feebechern. In Essen gestaltete er
+OL,21,      ein Kirchenfenster (*5.10.1950)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -130,26 +131,25 @@ PN,70206
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 6/11
+OL,1,Q5]G               ]AService    D 6/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 25.Dezember
-OL,6,C2006FJames Brown (S{nger)
-OL,7,      Nicht nur Mick Jagger guckte sich
-OL,8,      viele seiner Bewegungen vom "God-
-OL,9,      father of Soul" ab. Mit "Living in
-OL,10,      America" schuf er eine inoffiziel-
-OL,11,      le Nationalhymne (*3.5.1933)
-OL,12,C1995FDean Martin (Schauspieler, S{nger)
-OL,13,      Im Duo mit Jerry Lewis gab er den
-OL,14,      eleganten Stoiker. Kein anderer im
-OL,15,      "Rat Pack" war auch betrunken noch
-OL,16,      so sehr Gentleman (*7.6.1917)
-OL,17,C1993FBlandine Ebinger (Schausp./S{ng.)
-OL,18,      Viele Lieder und Rollen bekam sie
-OL,19,      sp{ter von Ehe mann Friedrich
-OL,20,      Hollaender auf den Leib geschrie-
-OL,21,      ben (*4.11.1899)
+OL,4,FTodestage: 26.Dezember
+OL,6,C2009FYves Rocher (Unternehmer)
+OL,7,      Die ersten Salben r}hrte der Bre-
+OL,8,      tone schon als Teenager an und
+OL,9,      schuf einen Weltkonzern mit seiner
+OL,10,      "gr}nen" Kosmetik (*7.4.1930)
+OL,11,C2007FLes Humphries (Musiker)
+OL,12,      Mit "Mama Loo", "Mexico" und "Pro-
+OL,13,      mised Land" wurden er und seine
+OL,14,      "Singers" ber}hmt. Er war mit Dun-
+OL,15,      ja Rajter verheiratet (*10.8.1940)
+OL,16,C1994FKarl Schiller (Polit./Volkswirt)
+OL,17,      Er und Minister-Kollege Strau~
+OL,18,      gingen zusammen als "Plisch und
+OL,19,      Plum" in die Karikatur-Geschichte
+OL,20,      ein (*24.4.1911)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -157,53 +157,52 @@ PN,70207
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 7/11
+OL,1,Q5]G               ]AService    D 7/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 25.Dezember
-OL,6,C1983FJoan Miro (Maler)
-OL,7,      Der Freund von Max Ernst malte
-OL,8,      seine verspielten Bilder in star-
-OL,9,      ken Farben und Formen (*20.4.1893)
-OL,10,C1977FSir Charlie Chaplin (Schauspieler)
-OL,11,      Melone und Zweifingerschnurrbart,
-OL,12,      die Kleidung eines Obdachlosen und
-OL,13,      die W}rde eines Gentleman: Mit der
-OL,14,      Rolle als "Tramp" wurde der Brite
-OL,15,      ein Star. Mit "The great dictator"
-OL,16,      ging's in den Tonfilm (*16.4.1889)
-OL,17,C1957FK{the Dorsch (Schauspielerin)
-OL,18,      Zum 100.Geburtstag ehrte die Bun-
-OL,19,      despost die Burgtheater-Frau mit
-OL,20,      einer Briefmarke (*29.12.1890)
+OL,4,FTodestage: 26.Dezember
+OL,6,C1985FDian Fossey (Primatenforscherin)
+OL,7,      Ihre Liebe galt den Berggorillas,
+OL,8,      ihr Hass den Wilderern. Letztere
+OL,9,      t|teten sie wohl (*16.1.1932)
+OL,10,C1972FHarry S.Truman (Politiker)
+OL,11,      Als US-Pr{sident befahl er die
+OL,12,      Atombombenabw}rfe }ber Japan. Sei-
+OL,13,      ne "Truman-Doktrin" besagte, L{n-
+OL,14,      dern gegen den Kommunismus Bei-
+OL,15,      stand zu gew{hren (*8.5.1884)
+OL,16,C1890FHeinrich Schliemann (Arch{ologe)
+OL,17,      Nur er glaubte daran, dass Homers
+OL,18,      Erz{hlung von Troja wahr sein
+OL,19,      k|nnte. Er suchte und fand den
+OL,20,      "Schatz des Priamos" (*6.1.1822)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@nDGNqw
 PN,70208
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 8/11
+OL,1,Q5]G               ]AService    D 8/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 25.Dezember
-OL,6,C2021GWeltraumteleskop James Webb er-
-OL,7,      folgreich ins All gestartet / soll
-OL,8,      Vorg{nger Hubble abl|sen
-OL,9,C2013GWhistleblower Edward Snowden warnt
-OL,10,      in einer TV-Weihnachtsansprache
-OL,11,      vor totaler ]berwachung
-OL,12,C2006GChina verurteilt den Dissidenten
-OL,13,      Liu Xiaobo wegen Agitation zu elf
-OL,14,      Jahren Haft
-OL,15,C1991GMichail Gorbatschow tritt als
-OL,16,      letzter amtierender Pr{sident der
-OL,17,      aufgel|sten Sowjetunion zur}ck
-OL,18,C1989GRum{niens Diktator Ceausescu und
-OL,19,      seine Frau werden von einem Tribu-
-OL,20,      nal zum Tode verurteilt und stand-
-OL,21,      rechtlich erschossen
+OL,4,FHistorische Daten: 26.Dezember
+OL,6,C2014GNeue Milit{rdoktrin:Russland stuft
+OL,7,      den Ukraine-Konflikt und die Nato-
+OL,8,      Osterweiterung als Gefahr f}r die
+OL,9,      eigene Sicherheit ein
+OL,10,C2011GAm Kap Arkona auf R}gen st}rzen
+OL,11,      mehrere tausend Kubikmeter Kreide
+OL,12,      und Mergel in die Tiefe und t|ten
+OL,13,      ein zehnj{hriges M{dchen
+OL,14,C2006GTodesurteil gegen Iraks Ex-Dikta-
+OL,15,      tor Saddam Hussein wird best{tigt
+OL,16,C2004GEin Erdbeben unter dem Meer vor
+OL,17,      Sumatra (St{rke 9,1) l|st eine gi-
+OL,18,      gantische Flutwelle aus. Die Tsu-
+OL,19,      namis kosten an den K}sten des In-
+OL,20,      dischen Ozeans rund 180.000 Men-
+OL,21,      schen das Leben
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -211,25 +210,26 @@ PN,70209
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 9/11
+OL,1,Q5]G               ]AService    D 9/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 25.Dezember
-OL,6,C1978GVietnamesische Truppen marschieren
-OL,7,      in das von Pol Pot beherrschte
-OL,8,      Kambodscha ein
-OL,9,C1974GAustralien: Die Stadt Port Darwin
-OL,10,      wird durch einen Wirbelsturm zer-
-OL,11,      st|rt. Fast 50 Menschen sterben
-OL,12,C1952GDer Nordwestdeutsche Rundfunk
-OL,13,      (NWDR) nimmt seinen Sendebetrieb
-OL,14,      auf: Sendezeit t{glich 2 Stunden
-OL,15,C1944GZweiter Weltkrieg: Die Schlacht um
-OL,16,      Budapest beginnt. Sie dauert bis
-OL,17,      M{rz
-OL,18,C1932GEin Erdbeben im nordwestlichen
-OL,19,      China kostet in der Provinz Gansu
-OL,20,      rund 70.000 Menschen das Leben
+OL,4,FHistorische Daten: 26.Dezember
+OL,6,C1999GDer Orkan "Lothar" t|tet in Europa
+OL,7,      rund 100 Menschen
+OL,8,C1991GAlgerien: Die Islamische Heils-
+OL,9,      front FIS gewinnt erste freie
+OL,10,      Wahlen seit der Unabh{ngigkeit
+OL,11,C1978GIn Paris wird die erste Rallye
+OL,12,      Paris-Dakar gestartet
+OL,13,C1974GHamburg: Der }ber 3000 m lange
+OL,14,      Elbtunnel wird er|ffnet
+OL,15,C1952G1."Tagesschau"-Ausgabe gesendet
+OL,16,C1943GDas deutsche Schlachtschiff
+OL,17,      "Scharnhorst" wird vor Norwegen
+OL,18,      versenkt. 1900 Soldaten sterben
+OL,19,C1924GWalter Gropius k}ndigt die Verle-
+OL,20,      gung des Bauhauses von Weimar nach
+OL,21,      Dessau an
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -237,26 +237,26 @@ PN,70210
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D10/11
+OL,1,Q5]G               ]AService    D10/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 25.Dezember
-OL,6,C1926GThronfolger Hirohito wird nach dem
-OL,7,      Tod von Vater Yoshihito zum japa-
-OL,8,      nischen Kaiser gekr|nt
-OL,9,C1925GIrans Parlament bestimmt Reza
-OL,10,      Pahlevi zum neuen Schah
-OL,11,C1758GDer Halleysche Komet erscheint,
-OL,12,      wie vom Namensgeber 1705 vorherge-
-OL,13,      sagt
-OL,14,C1734GLeipzig: Die erste Kantate von
-OL,15,      Bachs "Weihnachtsoratorium" wird
-OL,16,      uraufgef}hrt
-OL,17,C1492GDas Flaggschiff von Christoph Ko-
-OL,18,      lumbus, "Santa Maria", erleidet
-OL,19,      vor Hispaniola Schiffbruch
-OL,20,C1066GLondon: William der Eroberer wird
-OL,21,      zum K|nig von England gekr|nt
+OL,4,FHistorische Daten: 26.Dezember
+OL,6,C1898GDas Element Radium wird von Marie
+OL,7,      und Pierre Curie und Gustave
+OL,8,      Bemont entdeckt
+OL,9,C1862GMantago: 38 Dakota-Indianer werden
+OL,10,      nach einem Sioux-Aufstand zum Tode
+OL,11,      verurteilt und hingerichtet
+OL,12,C1734GLeipzig: Die zweite Kantate von
+OL,13,      Bachs "Weihnachtsoratorium" wird
+OL,14,      uraufgef}hrt
+OL,15,C1662GMailand: Molieres "Die Schule der
+OL,16,      Frauen" wird erstmals aufgef}hrt
+OL,17,C1620GPilgerv{ter gr}nden in den USA ei-
+OL,18,      ne Siedlung, die heute Plymouth
+OL,19,      hei~t
+OL,20,C1602GUrauff}hrung der Trag|die "K|nig
+OL,21,      Lear" von William Shakespeare
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -264,24 +264,49 @@ PN,70211
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D11/11
+OL,1,Q5]G               ]AService    D11/12
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGedenk- und Feiertage: 25.Dezember
-OL,6,FErster Weihnachtsfeiertag
-OL,8, Im Mittelpunkt steht die Geburt Jesu,
-OL,9, nach christlichem Glauben die Mensch-
-OL,10, werdung Gottes. Es ist neben Ostern und
-OL,11, Pfingsten eines der drei Hauptfeste des
-OL,12, Kirchenjahres.
-OL,14, Der Papst legte im 4.Jahrhundert das
-OL,15, Datum der Geburt Jesu auf den 25.Dezem-
-OL,16, ber. Wie es dazu kam, ist unklar. Doch
-OL,17, vereinnahmte die Kirche damit auch
-OL,18, heidnische Br{uche, die sich um das
-OL,19, Datum rankten. Schon Germanen, R|mer
-OL,20, und [gypter feierten die Wiederkehr des
-OL,21, Lichts nach der Wintersonnenwende.
+OL,4,FGedenk- und Feiertage: 26.Dezember
+OL,6,FZweiter Weihnachtsfeiertag / Boxing Day
+OL,8, In vielen europ{ischen L{ndern ist es
+OL,9, ein gesetzlicher Feiertag. Heute steht
+OL,10, der erste christliche M{rtyrer, der
+OL,11, heilige Stephanus, im Mittelpunkt. Als
+OL,12, Diakon der Ur-Christengemeinde in Jeru-
+OL,13, salem bekannte er sich |ffentlich zu
+OL,14, seinem Glauben und wurde daf}r im Jahr
+OL,15, 40 vor den Stadttoren gesteinigt.
+OL,17, In Gro~britannien wird der Boxing Day
+OL,18, gefeiert. Fr}her erhielten die Hausan-
+OL,19, gestellten von den Herrschaften an die-
+OL,20, sem Tag ihr Geschenkpaket (box), weil
+OL,21, sie am Vortag arbeiten mussten.
+OL,22,KJ
+OL,23,A]G700 <-              Horoskop -> 703
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,70212
+SC,0012
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D12/12
+OL,2,Q5]G                 Kalendarium
+OL,3,KJ
+OL,4,FGedenk- und Feiertage: 26.Dezember
+OL,6,FIslam: Himmelfahrt Mohammeds (2027)
+OL,8, An Lailat al Miraj wird in den Moscheen
+OL,9, die Geschichte vom Propheten Mohammed
+OL,10, erz{hlt, der im Schlaf von zwei Erzen-
+OL,11, geln besucht wurde. Sie fl|~ten ihm
+OL,12, Wissen und Glauben ein.
+OL,14, Mohammed reiste noch in derselben Nacht
+OL,15, von Mekka nach Jerusalem. Vom Tempel-
+OL,16, berg aus stieg er in den Himmel auf und
+OL,17, traf nach islamischer Lehre die anderen
+OL,18, Propheten Abraham, Moses und Jesus. Im
+OL,19, 7.Himmel offenbarte ihm Gott, dass die
+OL,20, Moslems f}nfmal am Tag beten sollen -
+OL,21, eine der f}nf "S{ulen" des Islam.
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
