@@ -121,10 +121,10 @@ OL,1,Q5]G               ]AKultur     D 7/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FBurgtheater:Vestib}l, Tel:01/51444-4140
-OL,5,FSa 26.12. bis Sa 02.01.
-OL,7,FSa:   GKeine Vorstellung
+OL,5,FSo 27.12. bis So 03.01.
+OL,7,FSo:   GKeine Vorstellung
 OL,11,FMo:   GGeschichten vom Franz    F17.00h
-OL,15,FDi-Sa:GKeine Vorstellung
+OL,15,FDi-So:GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53008
@@ -135,15 +135,15 @@ OL,1,Q5]G               ]AKultur     D 8/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FTheater in der Josefstadt, Tel:01/4270
-OL,5,FSa 26.12. bis Sa 02.01.
-OL,7,FSa:   GKeine Vorstellung
-OL,9,FSo:   GRomeo und Julia          F15.00h
-OL,11,FMo:   GDas M{dl aus der VorstadtF19.30h
-OL,13,FDi-Mi:GKom|die der Verf}hrung   F19.30h
-OL,15,FDo:   GDas M{dl aus der VorstadtF15.30h
-OL,16,       GDas M{dl aus der VorstadtF20.00h
-OL,18,FFr:   GKeine Vorstellung
-OL,20,FSa:   GDas M{dl aus der VorstadtF19.30h
+OL,5,FSo 27.12. bis So 03.01.
+OL,7,FSo:   GRomeo und Julia          F15.00h
+OL,9,FMo:   GDas M{dl aus der VorstadtF19.30h
+OL,11,FDi-Mi:GKom|die der Verf}hrung   F19.30h
+OL,13,FDo:   GDas M{dl aus der VorstadtF15.30h
+OL,14,       GDas M{dl aus der VorstadtF20.00h
+OL,16,FFr:   GKeine Vorstellung
+OL,18,FSa:   GDas M{dl aus der VorstadtF19.30h
+OL,20,FSo:   GInter alia               F19.30h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53009
@@ -154,16 +154,16 @@ OL,1,Q5]G               ]AKultur     D 9/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FKammerspiele, Tel: 01/42700
-OL,5,FSa 26.12. bis Sa 02.01.
-OL,7,FSa:GKeine Vorstellung
-OL,9,FSo:GDer tollste Tag             F15.00h
-OL,11,FMo:GLetzte Runde                F19.30h
-OL,13,FDi:GDer tollste Tag             F19.30h
-OL,15,FMi:GLetzte Runde                F19.30h
-OL,17,FDo:GLetzte Runde                F15.30h
-OL,18,    GLetzte Runde                F20.00h
-OL,20,FFr:GKeine Vorstellung
-OL,22,FSa:GGuten Abend, Herr Morgan!   F15.00h
+OL,5,FSo 27.12. bis So 03.01.
+OL,7,FSo:GDer tollste Tag             F15.00h
+OL,9,FMo:GLetzte Runde                F19.30h
+OL,11,FDi:GDer tollste Tag             F19.30h
+OL,13,FMi:GLetzte Runde                F19.30h
+OL,15,FDo:GLetzte Runde                F15.30h
+OL,16,    GLetzte Runde                F20.00h
+OL,18,FFr:GKeine Vorstellung
+OL,20,FSa:GGuten Abend, Herr Morgan!   F15.00h
+OL,22,FSo:GGuten Abend, Herr Morgan!   F19.30h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53010
@@ -174,15 +174,15 @@ OL,1,Q5]G               ]AKultur     D10/12
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FVolkstheater, Tel: 01/52111
-OL,5,FSa 26.12. bis Sa 02.01.
-OL,7,FSa:GKom|die mit Bank}berfall    F18.00h
-OL,9,FSo:GMacbeth                     F18.00h
-OL,11,FMo:GKeine Vorstellung
-OL,13,FDi:GKeine Vorstellung
-OL,15,FMi:GUkrainomania                F19.30h
-OL,17,FDo:GNa gut, dann Action!        F19.00h
-OL,19,FFr:GMir san net nur mir         F18.00h
-OL,21,FSa:GWoyzeck                     F19.30h
+OL,5,FSo 27.12. bis So 03.01.
+OL,7,FSo:GMacbeth                     F18.00h
+OL,9,FMo:GKeine Vorstellung
+OL,11,FDi:GKeine Vorstellung
+OL,13,FMi:GUkrainomania                F19.30h
+OL,15,FDo:GNa gut, dann Action!        F19.00h
+OL,17,FFr:GMir san net nur mir         F18.00h
+OL,19,FSa:GWoyzeck                     F19.30h
+OL,21,FSo:GDer Untergang der Titanic   F18.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53011

@@ -51,8 +51,8 @@ OL,4,CTOTO-Runde 52  vom 26.12. - 27.12.
 OL,12,CErgebnisseFFixspiele / Torwette
 OL,14,F 1 Aston Villa  - Leeds UnitedG 2:0 F 1
 OL,15,F 2 Manch. Utd.  - Nottingham  G     CSo
-OL,16,F 3 Tottenham    - Bournemouth G     CSa
-OL,17,F 4 FC Fulham    - Brighton    G     CSa
+OL,16,F 3 Tottenham    - Bournemouth G 1:0 F 1
+OL,17,F 4 FC Fulham    - Brighton    G 0:+ F 2
 OL,18,F 5 Sheffield U. - Middlesbr.  G 1:0 F 1
 OL,21,GWahlspiele >725.4
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
@@ -65,15 +65,15 @@ OL,2,Q5]G                 \sterreich
 OL,3,KJ
 OL,4,CTOTO-Runde 52  vom 26.12. - 27.12.
 OL,6,CErgebnisseGWahlspiele
-OL,8,G 6 Blackburn    - Birmingham        CSa
-OL,9,G 7 West Ham     - Norwich City      CSa
-OL,10,G 8 Preston N.E. - Derby County      CSa
-OL,11,G 9 Lincoln City - West Brom         CSa
-OL,12,G10 Charlton A.  - Southampton       CSa
-OL,13,G11 Cardiff City - FC Millwall       CSa
-OL,14,G12 Johnstone    - FC Aberdeen       CSa
-OL,15,G13 FC Falkirk   - Dundee Utd.       CSa
-OL,16,G14 FC Dundee    - St.Mirren         CSa
+OL,8,G 6 Blackburn    - Birmingham        G 2
+OL,9,G 7 West Ham     - Norwich City      G X
+OL,10,G 8 Preston N.E. - Derby County      G X
+OL,11,G 9 Lincoln City - West Brom         G X
+OL,12,G10 Charlton A.  - Southampton       G 1
+OL,13,G11 Cardiff City - FC Millwall       G 2
+OL,14,G12 Johnstone    - FC Aberdeen       G 2
+OL,15,G13 FC Falkirk   - Dundee Utd.       G 2
+OL,16,G14 FC Dundee    - St.Mirren         G 1
 OL,17,G15 FC Modena    - Palermo FC        CSo
 OL,18,G16 FC S}dtirol  - Carrarese         CSo
 OL,19,G17 US Cremonese - Ascoli FC         CSo

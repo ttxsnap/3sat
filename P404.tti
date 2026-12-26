@@ -53,6 +53,32 @@ PN,40403
 SC,0003
 PS,8240
 CT,8,T
+OL,1,Q5]G               ]AWetter     D 2/4
+OL,2,Q5]G                 Lage Schweiz
+OL,3,G            5-Tage-Prognose
+OL,4,G                 F18.00 (neu ca. 06.00)
+OL,5,CPrognosen bis SonntagabendG
+OL,6,CBodensee bis Genfersee, Jura, BaselG
+OL,7,GIn der Nacht ziehen Wolken auf. In der
+OL,8,GFr}h fallen in der Nordwestschweiz
+OL,9,Gerste Regentropfen. Tiefstwerte bei 1
+OL,10,Gbis 4 Grad.
+OL,11,Glich. Eher wenig Wind, auf manchen
+OL,12,GAm Sonntag zieht aus Nordwesten ein
+OL,13,GRegenband vor}ber. Dahinter folgt eine
+OL,14,Gl{ngere trockene und teils sonnige
+OL,15,GPhase, bevor es da und dort neue
+OL,16,GSchauer gibt. Schnee ab rund 1000 m.
+OL,17,GMit auffrischendem S}dwestwind steigen
+OL,18,Gdie Temperaturen am Nachmittag auf rund
+OL,19,G7 Grad.
+OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,40404
+SC,0003
+PS,8240
+CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
