@@ -1,39 +1,31 @@
 DE,3sat HD
-PN,31601
-SC,0001
+PN,31600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 1/2
-OL,2,Q5]GFreitag, 25. Dezember
-OL,3,                       EX1D107X251226Xss
-OL,4,  11:03 - 12:03 Uhr          EEVPSE1100G
-OL,5,FFSo sch|n klingt Weihnachten!CUT
-OL,7, Der Advent und das Weihnachtsfest sind
-OL,8, f}r viele Menschen untrennbar mit dem
-OL,9, Besuch von Konzerten, musikalischer
-OL,10, Einstimmung oder eigenem Musizieren
-OL,11, verbunden.
-OL,13,FEine musikalisch vielseitige Reise
-OL,14,Fdurch Deutschland, unter anderen mit
-OL,15,Fder Sopranistin Hanna-Elisabeth M}ller,
-OL,16,Fdem Entertainer Tom Gaebel, dem Pops{n-
-OL,17,Fger Sasha, dem Windsbacher Knabenchor
-OL,18,Fsowie den Opernstars Ludovic Tezier und
-OL,19,FCassandre Berthon.
+OL,1,Q5]GProgramm       ]AHeute
+OL,2,Q5]GSamstag, 26. Dezember
+OL,3,                       EX1D107X261226Xss
+OL,4,  12:02 - 12:47 Uhr          EEVPSE1200G
+OL,5,FFNorwegen erlebenCUT
+OL,6,
+OL,7, Traumhafte Inseln, beeindruckende Fjor-
+OL,8, de und schroffe Bergwipfel - Norwegens
+OL,9, Vielfalt an Naturformen ist einzigar-
+OL,10, tig.
+OL,11,
+OL,12,FOb mit dem Boot auf dem Geirangerfjord,
+OL,13,Fbei der Wanderung zum Trolltunga, einem
+OL,14,Fhorizontalen Felsvorsprung in rund 700
+OL,15,FMetern H|he, oder bei einer Klettertour
+OL,16,Fauf den Lofoten - Nina Heins und Jonas
+OL,17,FWeinhold sind immer auf der Suche nach
+OL,18,Funvergesslichen Outdoorabenteuern.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zdO_rr
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 2/2
-OL,2,Q5]GFreitag, 25. Dezember
-OL,3,                       EX1D107X251226Xss
-OL,4,  11:03 - 12:03 Uhr          EEVPSE1100G
-OL,5,FFSo sch|n klingt Weihnachten!CUT
-OL,7,FRegie: Elisabeth Malzer
-OL,8,FMusik: MDR-Kinderchor & Orchester, Berg
-OL,9,FHoboisten Aue
-OL,23,Q]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

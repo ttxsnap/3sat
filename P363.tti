@@ -1,31 +1,44 @@
 DE,3sat HD
-PN,36300
-SC,0000
+PN,36301
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GSamstag, 26. Dezember
-OL,3,                       EX1D107X261226Xss
-OL,4,  12:02 - 12:47 Uhr          EEVPSE1200G
-OL,5,FFNorwegen erlebenCUT
-OL,6,
-OL,7, Traumhafte Inseln, beeindruckende Fjor-
-OL,8, de und schroffe Bergwipfel - Norwegens
-OL,9, Vielfalt an Naturformen ist einzigar-
-OL,10, tig.
-OL,11,
-OL,12,FOb mit dem Boot auf dem Geirangerfjord,
-OL,13,Fbei der Wanderung zum Trolltunga, einem
-OL,14,Fhorizontalen Felsvorsprung in rund 700
-OL,15,FMetern H|he, oder bei einer Klettertour
-OL,16,Fauf den Lofoten - Nina Heins und Jonas
-OL,17,FWeinhold sind immer auf der Suche nach
-OL,18,Funvergesslichen Outdoorabenteuern.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  17:15 - 18:45 Uhr          EXVPSX1715G
+OL,5,FF...und dann kam WandaCUT AD 5.1
+OL,7, Bauunternehmer Karlheinz schimpft auf
+OL,8, Schwarzarbeiter, die ihm die Auftr{ge
+OL,9, wegschnappen. Die Pleite droht. Au~er-
+OL,10, dem muss sich der verwitwete Familien-
+OL,11, vater um seine Tochter k}mmern.
+OL,13,FEr engagiert ein Kinderm{dchen - ausge-
+OL,14,Frechnet eine junge Frau mit polnischen
+OL,15,FWurzeln. Die quirlige Wanda bringt
+OL,16,Fnicht nur frischen Wind ins Familienle-
+OL,17,Fben, sie rettet auch seine Firma. Doch
+OL,18,Fdummerweise wird Wanda als Schwarzar-
+OL,19,Fbeiterin von der Zollfahndung gesucht.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  17:15 - 18:45 Uhr          EXVPSX1715G
+OL,5,FF...und dann kam WandaCUT AD 5.1
+OL,7, Karlheinz Kluss ... Hannes Jaenicke
+OL,8, Wanda ............. Karolina Lodyga
+OL,9, Vincent ........... M. Schmidt-Schaller
+OL,10, Vivi .............. Bella Bading
+OL,11, Biekmann .......... W. Hochholdinger
+OL,12, Ronny ............. Andreas Guenther
+OL,14,FRegie: Holger Haase
+OL,15,FBuch/Autor: Florian Schumacher, Holger
+OL,16,FHaase
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

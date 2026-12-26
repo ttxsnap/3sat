@@ -6,22 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 1/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FErste Explosionen nach Waffenruhe
-OL,5, GRund eine Stunde nach dem Ende einer
-OL,6, Gzweit{gigen Weihnachts-Waffenruhe
-OL,7, Ggibt es aus der Ukraine erste Meldun-
-OL,8, Ggen }ber Angriffe mit ballistischen
-OL,9, GRaketen. "Explosionen in Kiew. Die
-OL,10, GHauptstadt wird mit ballistischen
-OL,11, GRaketen angegriffen. Bleiben Sie in
-OL,12, GSchutzr{umen!", schrieb der B}rger-
-OL,13, Gmeister der Hauptstadt, Vitali
-OL,14, GKlitschko.H
-OL,16, GDie Weihnachts-Waffenruhe ist am
-OL,17, Gsp{ten Abend zu Ende gegangen. Im
-OL,18, GHinterland hat sie relative Ruhe
-OL,19, Ggebracht, entlang der Fronten gab es
-OL,20, Gdennoch einige Verst|~e.F
+OL,4, FRussische Angriffe nach Waffenruhe
+OL,5, GKurz nach Ende der zweit{gigen
+OL,6, GWeihnachts-Waffenruhe hat es schwere
+OL,7, Grussische Luftangriffe auf die
+OL,8, GUkraine gegeben. Offiziellen Angaben
+OL,9, Gzufolge wurde dabei dem Energiesystem
+OL,10, Gdes Landes schwerer Schaden zugef}gt.
+OL,12, GBei Raketenangriffen auf Kiew wurden
+OL,13, Glaut den Beh|rden ein Mensch get|tet
+OL,14, Gund 13 verletzt. Laut B}rgermeister
+OL,15, GKlitschko wurde Infrastruktur getrof-
+OL,16, Gfen, die Wasserversorgung war unter-
+OL,17, Gbrochen. Weitere Angriffe wurden
+OL,18, Gaus der zentralukrainischen Stadt
+OL,19, GWinnyzja sowie aus Saporischschja
+OL,20, Gund Cherson im S}den gemeldet.F
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15002
@@ -90,17 +90,19 @@ PN,15004
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/10
+OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
 OL,4,FZivildiener arbeiten }ber Weihnachten
+OL,5,
 OL,6, Mehr als 6.500 Zivildiener sind w{hrend
-OL,7, der Weihnachtsfeiertage im Einsatz. Das
-OL,8, entspricht mehr als der H{lfte der
+OL,7, der Weihnachtsfeiertage im Einsatz.
+OL,8, Das entspricht mehr als der H{lfte der
 OL,9, derzeit 11.400 Zivildienstleistenden.
 OL,10, Darauf hat die zust{ndige Ministerin
 OL,11, Bauer (\VP) am Christtag aufmerksam
 OL,12, gemacht. Sie sprach allen Dank aus.
+OL,13,
 OL,14, An jedem der Feiertage vom Heiligen
 OL,15, Abend bis zum Stefanitag sind mehr als
 OL,16, 3.000 Zivildiener im Einsatz, die
@@ -111,7 +113,10 @@ OL,20, stalten. Mehr als 6.500 leisten zu-
 OL,21, mindest einen Dienst an den Weihnachts-
 OL,22, feiertagen.
 OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15005
 SC,0005
 PS,8240
@@ -119,20 +124,20 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 5/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FLawinengefahr: Orte abgeschnitten
-OL,6, GIntensive Schneef{lle in den letzten
-OL,7, GTagen haben in Tirol zu Stra~en-
-OL,8, Gsperren gef}hrt. Pr{graten in
-OL,9, GOsttirol ist nicht erreichbar, die
-OL,10, GStra~e nach Obergurgl, Zwieselstein
-OL,11, Gund Vent war stundenlang wegen gro~er
-OL,12, GLawinengefahr gesperrt.
-OL,14, GDie Lawinengefahr ist in weiten
-OL,15, GTeilen der Alpen stark gestiegen.
-OL,16, GAuf der f}nfstufigen Gefahrenskala
-OL,17, Gherrscht Lawinenwarnstufe 4. Spontane
-OL,18, GLawinenabg{nge sind damit jederzeit
-OL,19, Gm|glich.
+OL,4, FLawinengefahr: Stra~en gesperrt
+OL,6, GDie aufgrund von Lawinengefahr
+OL,7, Gbestehenden Stra~ensperren bleiben
+OL,8, Gauch heute teilweise aufrecht, vor
+OL,9, Gallem in Tirol. Pr{graten in Ost-
+OL,10, Gtirol ist weiterhin nicht auf dem
+OL,11, GStra~enweg erreichbar. Stra~en im
+OL,12, GPitztal (Bezirk Imst), in Reutte
+OL,13, Gund im Stubaital (Bezirk Innsbruck-
+OL,14, GLand) sind ebenfalls gesperrt.F
+OL,16, GFerien, Wochenende und Sonnenschein
+OL,17, Gk|nnten viele Wintersportler ins
+OL,18, GGel{nde locken. Der Lawinenwarndienst
+OL,19, Gr{t zu gro~er Zur}ckhaltung.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15006
@@ -142,29 +147,29 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FSt: Auto in die M}rz gest}rzt
+OL,4,FTirol: H{user von Hangrutsch bedroht
 OL,5,
-OL,6, Gro~es Gl}ck hatte ein Autolenker, der
-OL,7, mit seinem Pkw von der Fahrbahn abkam
-OL,8, und in die eiskalte M}rz st}rzte.
-OL,9,
-OL,10, Der Lenker war mit seinem Auto auf der
-OL,11, B23 Richtung Neuberg unterwegs, als er
-OL,12, von der Fahrbahn abkam und gegen das
-OL,13, Br}ckengel{nder prallte. Das Gel{nder
-OL,14, gab nach und das Auto st}rzte mitsamt
-OL,15, dem Fahrer in den Fluss.
-OL,16,
-OL,17, Der Lenker konnte sich selbst befreien,
-OL,18, er wurde vom Roten Kreuz versorgt und
-OL,19, ins Spital gebracht. Das Auto musste
-OL,20, mithilfe einer Taucherstaffel und eines
-OL,21, Ladekrans geborgen werden.
-OL,22,
+OL,6, Ein geologischer Lokalaugenschein soll
+OL,7, heute entscheiden, wie es mit einer von
+OL,8, Hangrutschungen bedrohten Siedlung in
+OL,9, Pill (Bez. Schwaz) in Tirol weitergeht.
+OL,10, Schon gestern Abend ging wegen eines
+OL,11, verstopften R}ckhaltebeckens eine Mure
+OL,12, direkt hinter einem Wohnhaus ab.
+OL,13,
+OL,14, Der Hang - durchn{sst durch die Regen-
+OL,15, f{lle der vergangenen Tage - war bisher
+OL,16, zu instabil, um einen Zufahrtsweg zum
+OL,17, Becken zu errichten. Unterhalb des
+OL,18, Beckens liegt die "Heiligkreuzsiedlung"
+OL,19, mit etwa 10 H{usern. 4 H{user wurden
+OL,20, bereits evakuiert. Deren Bewohnerinnen
+OL,21, und Bewohner sind bei Verwandten und
+OL,22, Bekannten untergebracht.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
+OL,26,@zdISOUgOU
 FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15007
 SC,0007
@@ -173,20 +178,21 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 7/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FPfandsystem nahe 90%-Sammelziel
-OL,6, GWeniger Dosen und Flaschen im M}ll,
-OL,7, Gdas war das Ziel des Plastik-
-OL,8, GPfandsystems, das es in \sterreich
-OL,9, Gseit bald zwei Jahren gibt.
-OL,11, G2025 ist die Sammelquote von 70 auf
-OL,12, Grund 80 Prozent gestiegen. Auch heuer
-OL,13, Gzeichnet sich eine Steigerung ab.
-OL,14, G"Wir gehen mit Riesenschritten auf
-OL,15, Gdie 90 Prozent zu", formuliert es die
-OL,16, GGesch{ftsf}hrerin der Recycling Pfand
-OL,17, G\sterreich in der ZIB1. Bis 2029
-OL,18, Gm}ssen alle EU-L{nder diese Sammel-
-OL,19, Gquote erf}llen.
+OL,4, FMikrospenden gewinnen an Bedeutung
+OL,5, GKleinvieh macht auch Mist - das zeigt
+OL,6, Gder aktuelle Spendenbericht: Immer
+OL,7, Gmehr Menschen spenden kleine Betr{ge,
+OL,8, Gdie in Summe viel bewirken. Eine
+OL,9, Gwichtige Rolle spielt dabei auch das
+OL,10, GPfandsystem. Seit seiner Einf}hrung
+OL,11, G2025 spenden immer mehr ihr Flaschen-
+OL,12, Gpfand, statt es sich auszahlen zu
+OL,13, Glassen. Bei Spar kamen im ersten Jahr
+OL,14, G673.000 Euro zusammen, heuer waren
+OL,15, Ges bis Ende Juli schon 700.000 Euro.
+OL,17, GIn Zeiten knapper Budgets seien die-
+OL,18, Gse Betr{ge f}r Hilfsorganisationen
+OL,19, Gwichtig, so der Fundraising Verband.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15008
@@ -196,25 +202,25 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FMehr Lkw, weniger Pkw unterwegs
+OL,4,FPfandsystem nahe 90-%-Sammelziel
 OL,5,
-OL,6, Heuer waren etwas weniger PKW, daf}r
-OL,7, deutlich mehr LKW auf \sterreichs
-OL,8, Stra~en unterwegs. Das geht aus der
-OL,9, Bilanz des Autobahn- und Schnellstra-
-OL,10, ~enbetreibers Asfinag zum Jahresende
-OL,11, hervor. W{hrend der LKW-Verkehr um fast
-OL,12, 4 % etwa durch Baustellenumwege zuge-
-OL,13, nommen hat, ist der Autoverkehr demnach
-OL,14, um knapp 1 % zur}ckgegangen.
-OL,15,
-OL,16, Die Mautbilanz der Asfinag f{llt
-OL,17, zufriedenstellend aus. Rund 1,9 Mrd
-OL,18, Euro hat die Asfinag heuer investiert,
-OL,19, etwa in den Erhalt und die Erneuerung
-OL,20, von Stra~en und Br}cken. Dem stehen
-OL,21, erwartete Mauteinnahmen von 2,9 Mrd
-OL,22, Euro entgegen.
+OL,6, Weniger Dosen und Flaschen im M}ll,
+OL,7, das war das Ziel des Plastik-
+OL,8, Pfandsystems, das es in \sterreich
+OL,9, seit bald zwei Jahren gibt.
+OL,10,
+OL,11, 2025 ist die Sammelquote von 70 auf
+OL,12, rund 80 Prozent gestiegen. Auch heuer
+OL,13, zeichnet sich eine Steigerung ab.
+OL,14,
+OL,15, "Wir gehen mit Riesenschritten auf
+OL,16, die 90 Prozent zu", formuliert es die
+OL,17, Gesch{ftsf}hrerin der Recycling Pfand
+OL,18, \sterreich in der ZIB1. Bis 2029
+OL,19, m}ssen alle EU-L{nder diese Sammel-
+OL,20, quote erf}llen.
+OL,21,
+OL,22,
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -227,25 +233,25 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FBayer: Kl{ger berufen gegen Vergleich
+OL,4,FMehr Lkw, weniger Pkw unterwegs
 OL,5,
-OL,6, Bayer droht im Streit um den Unkraut-
-OL,7, vernichter Roundup neuer Gegenwind vor
-OL,8, Gericht.
-OL,9,
-OL,10, Dutzende Kl{ger legten Berufung gegen
-OL,11, die gerichtliche Genehmigung des 7,25
-OL,12, Milliarden Dollar schweren Vergleichs
-OL,13, ein, mit dem der Leverkusener Pharma-
-OL,14, und Agrarkonzern fast alle aktuellen
-OL,15, und k}nftigen Klagen wegen angeblicher
-OL,16, Krebsrisiken des glyphosathaltigen
-OL,17, Herbizids beilegen will. Bayer
-OL,18, verlautbarte, man sei zuversichtlich,
-OL,19, dass die gerichtliche Genehmigung gut
-OL,20, begr}ndet sei.
-OL,21,
-OL,22,
+OL,6, Heuer waren etwas weniger Pkw, daf}r
+OL,7, deutlich mehr Lkw auf \sterreichs
+OL,8, Stra~en unterwegs. Das geht aus der
+OL,9, Bilanz des Autobahn- und Schnellstra-
+OL,10, ~enbetreibers Asfinag zum Jahresende
+OL,11, hervor. W{hrend der Lkw-Verkehr um fast
+OL,12, 4 % etwa durch Baustellenumwege zuge-
+OL,13, nommen hat, ist der Autoverkehr demnach
+OL,14, um knapp 1 % zur}ckgegangen.
+OL,15,
+OL,16, Die Mautbilanz der Asfinag f{llt
+OL,17, zufriedenstellend aus. Rund 1,9 Mrd
+OL,18, Euro hat die Asfinag heuer investiert,
+OL,19, etwa in den Erhalt und die Erneuerung
+OL,20, von Stra~en und Br}cken. Dem stehen
+OL,21, erwartete Mauteinnahmen von rund 2,9
+OL,22, Milliarden Euro entgegen.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -258,21 +264,21 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD10/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FRegisseur Stefan Ruzowitzky ist 65
-OL,5, G2008 gewann er mit "Die F{lscher" den
-OL,6, GAuslands-Oscar. Stefan Ruzowitzky
-OL,7, Gwurde damit zum Aush{ngeschild des
-OL,8, G|sterreichischen Filmschaffens mit
-OL,9, GBreitenwirkung. Gestern ist der
-OL,10, GWiener Filmemacher 65 Jahre alt
-OL,11, Ggeworden.
-OL,13, GMit "Tempo" gab Ruzowitzky sein Re-
-OL,14, Ggie- und Drehbuchdeb}t, das den Max-
-OL,15, GOph}ls-Preis gewann. Den Durchbruch
-OL,16, Gerlebte er mit "Die Siebtelbauern"
-OL,17, G(1998), k}rzlich drehte er den histo-
-OL,18, Grischen Thriller "Der Wachtmeister"
-OL,19, Gmit Clive Owen.
+OL,4, FGewaltiges antikes Mosaik freigelegt
+OL,5, GArch{ologen haben im antiken Mieza
+OL,6, Gim Norden Griechenlands ein au~erge-
+OL,7, Gw|hnliches, 150 Quadratmeter gro~es
+OL,8, GKieselmosaik aus der Mitte des
+OL,9, G4.Jahrhunderts vor Christus entdeckt.
+OL,11, GDas Kunstwerk zeigt einen }ppigen
+OL,12, GBlumengarten sowie 4 mythologische
+OL,13, GFrauenfiguren. Das Bodenmosaik sei
+OL,14, Gmit Abstand das gr|~te und vielleicht
+OL,15, Gdas sch|nste der seltenen Kunstwerke
+OL,16, Gdieser Art aus der klassischen
+OL,17, GEpoche, der Zeit Alexanders des
+OL,18, GGro~en, teilte die griechische
+OL,19, GKulturministerin Lina Mendoni mit.
 OL,20,KJ
 OL,21,KJ
 OL,22,KJ

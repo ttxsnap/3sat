@@ -1,31 +1,44 @@
 DE,3sat HD
-PN,37000
-SC,0000
+PN,37001
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GSamstag, 26. Dezember
-OL,3,                       EX1D107X261226Xss
-OL,4,  19:15 - 20:00 Uhr          EXVPSX1915G
-OL,5,FFTr{ume aus Schokolade - Die Kunst des
-OL,6,FFPralinenmachensCUT
-OL,7,
-OL,8, Hinter jeder Praline steckt ein St}ck
-OL,9, Geschichte und Esskultur. Anita Lacken-
-OL,10, berger begibt sich auf Schatzsuche nach
-OL,11, besonderen Pralinen und Schokoladen in
-OL,12, \sterreich und S}dtirol.
-OL,13,
-OL,14,FOb nach traditionellen Rezepten oder
-OL,15,Finnovativen Ideen hergestellt - die s}-
-OL,16,F~en Gaumenfreuden gibt es in unz{hligen
-OL,17,FGeschmacksrichtungen. Regionalit{t
-OL,18,Fliegt im Trend, und erfinderische Pra-
-OL,19,Flinenmacher*innen geh|ren inzwischen
-OL,20,Fzum Stadtbild von Kleinst{dten.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X281226Xss
+OL,4,  03:50 - 05:25 Uhr          EXVPSX0350G
+OL,5,FFDie StandesbeamtinCUT
+OL,6,FFSpielfilm CH/2008
+OL,8, Rahel ist l{ngst verheiratet und Mut-
+OL,9, ter. Sie hat sich mit ihrem wenig spek-
+OL,10, takul{ren Alltag als Gemeindemitarbei-
+OL,11, terin und durchschnittliche Standesbe-
+OL,12, amtin abgefunden.
+OL,14,FIn ihrer Ehe vermisst sie die Leiden-
+OL,15,Fschaft und gemeinsame Interessen, die
+OL,16,Fsie mit ihrem Mann Thomas verbinden
+OL,17,Fw}rden. Ben ist mit seiner Verlobten,
+OL,18,Fder Schauspielerin Tinka Panzer, zu Be-
+OL,19,Fsuch bei seinem Vater, als er zuf{llig
+OL,20,Fauf seine Jugendliebe Rahel trifft.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@wdO_Oh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,37002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X281226Xss
+OL,4,  03:50 - 05:25 Uhr          EXVPSX0350G
+OL,5,FFDie StandesbeamtinCUT
+OL,6,FFSpielfilm CH/2008
+OL,8, Rahel ............. Marie Leuenberger
+OL,9, Ben ............... Dominique Jann
+OL,10, Tinka ............. Oriana Schrage
+OL,11, Thomas ............ Beat Marti
+OL,12, Judith ............ Jennifer Schmid
+OL,13, G. Morger
+OL,15,FRegie: Micha Lewinsky
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

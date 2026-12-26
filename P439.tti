@@ -7,22 +7,22 @@ OL,1,Q5]G               ]AWintersportD 1/6
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
 OL,4,CGraub}nden
-OL,5,GArosa           G 73/85 Gkm G0  G`C
-OL,6,FArosa Lenzer-   F141/159Fkm F-2 F`C
+OL,5,GArosa           G 71/85 Gkm G4  G`C
+OL,6,FArosa Lenzer-   F149/159Fkm F4  F`C
 OL,7,Fheide
-OL,8,GBergbahnen      G 42/42 Gkm G4  G`C
+OL,8,GBergbahnen      G 42/42 Gkm G7  G`C
 OL,9,GSpluegen
-OL,10,FBerguen Filisur F 22/22 Fkm F-1 F`C
-OL,11,GBever/Engadin   G293/379Gkm G5  G`C
-OL,12,FBivio           F 12/27 Fkm F3  F`C
-OL,13,GBrigels Berg-   G  0/67 Gkm G2  G`C
+OL,10,FBerguen Filisur F 22/22 Fkm F5  F`C
+OL,11,GBever/Engadin   G233/300Gkm G4  G`C
+OL,12,FBivio           F 12/27 Fkm F5  F`C
+OL,13,GBrigels Berg-   G  0/67 Gkm G8  G`C
 OL,14,Gbahnen
-OL,15,FCelerina Enga-  F293/379Fkm F-3 F`C
+OL,15,FCelerina Enga-  F233/300Fkm F4  F`C
 OL,16,Fdin
-OL,17,GChur Bram-      G 10/10 Gkm G2  G`C
+OL,17,GChur Bram-      G 10/10 Gkm G8  G`C
 OL,18,Gbruesch
-OL,19,FDavos           F 20/73 Fkm F-1 F`C
-OL,22,KJ                        25.12.26 19:33
+OL,19,FDavos           F 31/73 Fkm F4  F`C
+OL,22,KJ                        26.12.26 11:03
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43902
@@ -32,24 +32,24 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 2/6
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
-OL,4,GDavos Jakobs-   G  0/9  Gkm G0  G`C
+OL,4,GDavos Jakobs-   G  0/9  Gkm G5  G`C
 OL,5,Ghorn
-OL,6,FDavos Pischa    F  0/19 Fkm F1  F`C
-OL,7,GDavos Rinerhorn G  0/6  Gkm G0  G`C
-OL,8,FDavos Schatzalp F  0/11 Fkm F-1 F`C
-OL,9,GDavos/Klosters/ G  0/3  Gkm G-1 G`C
+OL,6,FDavos Pischa    F 10/19 Fkm F7  F`C
+OL,7,GDavos Rinerhorn G  0/6  Gkm G5  G`C
+OL,8,FDavos Schatzalp F  0/11 Fkm F5  F`C
+OL,9,GDavos/Klosters/ G  0/3  Gkm G4  G`C
 OL,10,GParsenn
-OL,11,FDisentis        F 41/41 Fkm F-1 F`C
-OL,12,GEngadin Scuol   G128/157Gkm G1  G`C
+OL,11,FDisentis        F 41/41 Fkm F5  F`C
+OL,12,GEngadin Scuol   G128/157Gkm G6  G`C
 OL,13,GZernez
-OL,14,FEngadin St.     F249/349Fkm F-3 F`C
+OL,14,FEngadin St.     F251/349Fkm F4  F`C
 OL,15,FMoritz
-OL,16,GFlims Laax-     G 68/78 Gkm G-3 G`C
+OL,16,GFlims Laax-     G 73/78 Gkm G4  G`C
 OL,17,GFalera
-OL,18,FGruesch-Danusa  F  6/6  Fkm F2  F`C
-OL,19,GHeuberge        G  0/2  Gkm G0  G`C
-OL,20,FKlosters        F 55/60 Fkm F-1 F`C
-OL,22,KJ                        25.12.26 19:33
+OL,18,FGruesch-Danusa  F  6/6  Fkm F8  F`C
+OL,19,GHeuberge        G  2/2  Gkm G6  G`C
+OL,20,FKlosters        F 55/60 Fkm F4  F`C
+OL,22,KJ                        26.12.26 11:03
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43903
@@ -59,23 +59,23 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 3/6
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
-OL,4,GKlosters        G  7/7  Gkm G-2 G`C
+OL,4,GKlosters        G  7/7  Gkm G4  G`C
 OL,5,GMadrisa
-OL,6,FLa Punt Engadin F293/379Fkm F4  F`C
-OL,7,GMadulain Enga-  G293/379Gkm G4  G`C
+OL,6,FLa Punt Engadin F233/300Fkm F5  F`C
+OL,7,GMadulain Enga-  G233/300Gkm G8  G`C
 OL,8,Gdin
-OL,9,FMaloja Engadin  F293/379Fkm F5  F`C
-OL,10,GObersaxen       G127/127Gkm G1  G`C
+OL,9,FMaloja Engadin  F233/300Fkm F6  F`C
+OL,10,GObersaxen       G127/127Gkm G7  G`C
 OL,11,G-Mundaun
-OL,12,FPontresina/     F293/379Fkm F-3 F`C
+OL,12,FPontresina/     F233/300Fkm F2  F`C
 OL,13,FEngadin
-OL,14,GS-chanf/Engadin G293/379Gkm G4  G`C
-OL,15,FSamedan Engadin F293/379Fkm F5  F`C
-OL,16,GSamnaun Ischgl  G  0/3  Gkm G0  G`C
-OL,17,FSan Bernardino  F 20/20 Fkm F7  F`C
-OL,18,GSavognin        G 84/84 Gkm G-1 G`C
-OL,19,FSils/Engadin    F293/379Fkm F-5 F`C
-OL,22,KJ                        25.12.26 19:33
+OL,14,GS-chanf/Engadin G233/300Gkm G4  G`C
+OL,15,FSamedan Engadin F233/300Fkm F4  F`C
+OL,16,GSamnaun Ischgl  G  0/3  Gkm G7  G`C
+OL,17,FSan Bernardino  F 20/20 Fkm F10 F`C
+OL,18,GSavognin        G 84/84 Gkm G4  G`C
+OL,19,FSils/Engadin    F233/300Fkm F1  F`C
+OL,22,KJ                        26.12.26 11:03
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43904
@@ -85,22 +85,22 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 4/6
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
-OL,4,GSilvaplana/Cor- G293/379Gkm G-5 G`C
+OL,4,GSilvaplana/Cor- G233/300Gkm G1  G`C
 OL,5,Gvatsch
-OL,6,FSt.Moritz       F293/379Fkm F-3 F`C
-OL,7,GTschappina-     G  0/29 Gkm G2  G`C
+OL,6,FSt.Moritz       F233/300Fkm F4  F`C
+OL,7,GTschappina-     G  0/29 Gkm G8  G`C
 OL,8,GHeinzenberg
-OL,9,FTschiertschen   F  0/15 Fkm F0  F`C
-OL,10,GVal Muestair    G 10/50 Gkm G1  G`C
-OL,11,FVals            F 29/33 Fkm F2  F`C
-OL,12,GZuoz/Engadin    G293/379Gkm G3  G`C
+OL,9,FTschiertschen   F  0/15 Fkm F6  F`C
+OL,10,GVal Muestair    G 10/50 Gkm G3  G`C
+OL,11,FVals            F 33/33 Fkm F4  F`C
+OL,12,GZuoz/Engadin    G233/319Gkm G4  G`C
 OL,14,COstschweiz / Liechtenstein
-OL,15,GAlt St.Johann   G  5/19 Gkm G1  G`C
+OL,15,GAlt St.Johann   G  5/19 Gkm G8  G`C
 OL,16,G-Toggenburg
-OL,17,FAmden           F  0/25 Fkm F6  F`C
+OL,17,FAmden           F  0/25 Fkm F9  F`C
 OL,18,GAtzmaennig        Gk.A.     G9  G`C
-OL,19,FBraunwald       F 15/15 Fkm F4  F`C
-OL,22,KJ                        25.12.26 19:33
+OL,19,FBraunwald       F 15/15 Fkm F5  F`C
+OL,22,KJ                        26.12.26 11:03
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43905
@@ -110,22 +110,22 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 5/6
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
-OL,4,GChaeserrug Tog- G  5/19 Gkm G1  G`C
+OL,4,GChaeserrug Tog- G  5/19 Gkm G8  G`C
 OL,5,Ggenburg
-OL,6,FEbenalp         F  1/1  Fkm F2  F`C
-OL,7,GElm             G 25/25 Gkm G4  G`C
-OL,8,FFlumserberg     F  8/8  Fkm F0  F`C
-OL,9,GKronberg        G  0/38 Gkm G8  G`C
-OL,10,FMalbun-Steg FL  F  3/27 Fkm F0  F`C
-OL,11,GOberdorf-Oel-   G 18/20 Gkm G2  G`C
+OL,6,FEbenalp         F  1/1  Fkm F8  F`C
+OL,7,GElm             G 25/25 Gkm G9  G`C
+OL,8,FFlumserberg     F  8/8  Fkm F5  F`C
+OL,9,GKronberg        G  0/38 Gkm G9  G`C
+OL,10,FMalbun-Steg FL  F  3/27 Fkm F7  F`C
+OL,11,GOberdorf-Oel-   G 18/20 Gkm G8  G`C
 OL,12,Gberg-Gamperfin
-OL,13,FPizol - Bad     F 10/10 Fkm F1  F`C
+OL,13,FPizol - Bad     F 10/10 Fkm F7  F`C
 OL,14,FRagaz - Wangs
-OL,15,GToggenburg      G 28/62 Gkm G2  G`C
+OL,15,GToggenburg      G 28/62 Gkm G8  G`C
 OL,16,FWeissenberge-   F  2/2  Fkm F5  F`C
 OL,17,FMatt
-OL,18,GWolzenalp       G  6/6  Gkm G7  G`C
-OL,22,KJ                        25.12.26 19:33
+OL,18,GWolzenalp       G  6/6  Gkm G10 G`C
+OL,22,KJ                        26.12.26 11:03
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,43906
@@ -136,8 +136,8 @@ OL,1,Q5]G               ]AWintersportD 6/6
 OL,2,Q5]G                 Wanderwege CH
 OL,3,                Coffen/total CWetter
 OL,4,CTessin
-OL,5,GAirolo          G  3/11 Gkm G1  G`C
-OL,6,FNara/Leontica   F  7/7  Fkm F4  F`C
-OL,22,KJ                        25.12.26 19:33
+OL,5,GAirolo          G  3/11 Gkm G6  G`C
+OL,6,FNara/Leontica   F  7/7  Fkm F8  F`C
+OL,22,KJ                        26.12.26 11:03
 OL,23,A]G420 <-                       -> 440
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

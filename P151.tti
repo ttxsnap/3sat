@@ -3,7 +3,32 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/5
+OL,1,Q5]G               ]ANachrichtenD 1/6
+OL,2,Q5]G                 Schweiz
+OL,3,CSchliessung wegen fremder Pistenraupe
+OL,4,FAus Sicherheitsgr}nden hat die Bergbahn
+OL,5,Fin Bosco Gurin/TI das gesamte Skigebiet
+OL,6,Fgeschlossen. Grund daf}r sei ein frem-
+OL,7,Fdes Pistenfahrzeug, das ohne Bewilli-
+OL,8,Fgung im Gebiet herumgefahren sein soll.
+OL,10,GDie Bergbahn fordert nun von den loka-
+OL,11,Glen Beh|rden und der B}rgergemeinde,
+OL,12,Gsie sollen eingreifen. Konkret sollen
+OL,13,Gsie dem Betreiber des fremden Pisten-
+OL,14,Gfahrzeugs verbieten, im Skigebiet her-
+OL,15,Gumzufahren, so dass die Sicherheit der
+OL,16,GSkifahrerinnen und Skifahrer wieder ge-
+OL,17,Gw{hrleistet sei.
+OL,19,FAus der Mitteilung der Bergbahn geht
+OL,20,Fhervor, dass das fremde Pistenfahrzeug
+OL,21,Foffenbar im Zusammenhang steht mit ei-
+OL,22,Fnem Bergsport- und Wanderverein, der in
+OL,23,Fdem Skigebiet eine H}tte betreibt.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/6
 OL,2,Q5]G                 Schweiz
 OL,3,CMehrere Einbr}che an Heiligabend
 OL,4,FAn Heiligabend und am fr}hen Weih-
@@ -11,8 +36,8 @@ OL,5,Fnachtsmorgen ist es im Kanton St. Gal-
 OL,6,Flen zu zahlreichen Einbr}chen gekommen.
 OL,8,GDie Kantonspolizei listet in einer Mit-
 OL,9,Gteilung mehrere Einbr}che in Wohnungen,
-OL,10,GEinfamilienh{usern und Gesch{ften in
-OL,11,Gverschiedenen St. Galler Gemeinden auf.
+OL,10,GEinfamilienh{user und Gesch{fte in ver-
+OL,11,Gschiedenen St. Galler Gemeinden auf.
 OL,12,GNach einem Wohnungseinbruch in Uzwil
 OL,13,Gwurden zwei verd{chtige Frauen aus Ser-
 OL,14,Gbien festgenommen.
@@ -22,11 +47,11 @@ OL,18,Fstahlen mehrere Sport- und Luftgewehre
 OL,19,Fsowie Sportpistolen im Wert von mehre-
 OL,20,Fren zehntausend Franken. Den T{tern ge-
 OL,21,Flang die Flucht mit einem Auto.
-PN,15102
-SC,0002
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/5
+OL,1,Q5]G               ]ANachrichtenD 3/6
 OL,2,Q5]G                 Schweiz
 OL,3,CGR: Personen in Eis eingebrochen
 OL,4,FMehrere Menschen sind am Freitagnach-
@@ -47,11 +72,11 @@ OL,19,Gvor Ort erstversorgen.
 OL,21,FEinige Personen wurden schliesslich mit
 OL,22,Fleichten Verletzungen ins Spital nach
 OL,23,FSamedan gebracht.
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/5
+OL,1,Q5]G               ]ANachrichtenD 4/6
 OL,2,Q5]G                 Schweiz
 OL,3,CRegierung gegen Bundesplatz-Beschattung
 OL,4,FDie Berner Stadtregierung spricht sich
@@ -71,11 +96,11 @@ OL,19,Fsei es f}r gewisse Personen im Sommer
 OL,20,Fnur eingeschr{nkt m|glich, an Kundge-
 OL,21,Fbungen teilzunehmen, argumentierten die
 OL,22,FBef}rworterinnen und Bef}rworter.
-PN,15104
-SC,0004
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/5
+OL,1,Q5]G               ]ANachrichtenD 5/6
 OL,2,Q5]G                 Schweiz
 OL,3,CTI: Mann st}rzt mit Auto in Schlucht
 OL,4,FEin Mann ist in Tenero-Contra/TI am
@@ -95,11 +120,11 @@ OL,19,Fkonnte noch nicht ermittelt werden. Im
 OL,20,FEinsatz standen neben Polizei und Ret-
 OL,21,Ftungsdienst auch die Rega, die Alpine
 OL,22,FRettung Schweiz und die Feuerwehr.
-PN,15105
-SC,0005
+PN,15106
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/5
+OL,1,Q5]G               ]ANachrichtenD 6/6
 OL,2,Q5]G                 Schweiz
 OL,3,CAuto erfasst Frau & Kind auf Spielplatz
 OL,4,FEine Frau und ein Kleinkind sind bei

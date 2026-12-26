@@ -1,31 +1,43 @@
 DE,3sat HD
-PN,36200
-SC,0000
+PN,36201
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GSamstag, 26. Dezember
-OL,3,                       EX1D107X261226Xss
-OL,4,  11:32 - 12:02 Uhr          EEVPSE1130G
-OL,5,FFHeilig und lecker - Wie Religion unser
-OL,6,FFFestessen pr{gtCUT
-OL,7,
-OL,8, Wie viel Religion steckt im Weihnacht-
-OL,9, sessen? Viele Festtagsklassiker im De-
-OL,10, zember haben eine }berraschend spiritu-
-OL,11, elle Geschichte - von der Gans }ber den
-OL,12, Karpfen bis zum Stollen.
-OL,13,
-OL,14,FIm Mittelalter wurde die Gans kurzer-
-OL,15,Fhand zum "Fisch" erkl{rt, der Karpfen
-OL,16,Fhat christliche und abergl{ubische Be-
-OL,17,Fdeutungen, und der Stollen symbolisiert
-OL,18,Fdas Jesuskind. Auch beim j}dischen
-OL,19,FLichterfest Chanukka isst man aus einem
-OL,20,Fganz bestimmten Grund Frittiertes.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  15:50 - 17:15 Uhr          EXVPSX1550G
+OL,5,FFLiebe verj{hrt nichtCUT AD 5.1
+OL,7, Das einst gefeierte B|rsengenie Piet
+OL,8, tut sich als Hartz-IV-Empf{nger schwer.
+OL,9, Auf Druck seines Fallmanagers Runknagel
+OL,10, nimmt Piet widerwillig einen Fahrerjob
+OL,11, bei der Hamburger Tafel an.
+OL,13,FGleich am ersten Tag trifft er seine
+OL,14,FEx-Freundin Veronika bei der Essensaus-
+OL,15,Fgabe f}r Bed}rftige. Um sich vor der
+OL,16,FLiebe seines Lebens keine Bl|~e zu ge-
+OL,17,Fben, schaltet Piet wieder auf Erfolgs-
+OL,18,Ftyp. Und obwohl Veronika dahinterkommt,
+OL,19,Fl{sst sie sich auf das Spiel ein.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@mDJTOhsdHQOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  15:50 - 17:15 Uhr          EXVPSX1550G
+OL,5,FFLiebe verj{hrt nichtCUT AD 5.1
+OL,7, Piet N. Schneller . Heino Ferch
+OL,8, Veronika Trost .... Tanja Wedhorn
+OL,9, Herbert Runknagel . Philipp Hochmair
+OL,10, E. v. Puttkammer .. Michaela Rosen
+OL,11, Kubi .............. Hans-J}rgen Alf
+OL,12, Tanja Riebel ...... Kim Riedle
+OL,14,FRegie: Sebastian Hilger
+OL,15,FBuch/Autor: Wolfgang Limmer
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

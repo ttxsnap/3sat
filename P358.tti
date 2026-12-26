@@ -1,31 +1,44 @@
 DE,3sat HD
-PN,35800
-SC,0000
+PN,35801
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GSamstag, 26. Dezember
-OL,3,                       EX1D107X261226Xss
-OL,4,  09:00 - 09:09 Uhr          EXVPSX0900G
-OL,5,FFZIBCUT
-OL,6,
-OL,7, Die Kurzausgaben der |sterreichischen
-OL,8, Nachrichtensendung "Zeit im Bild" (ZIB)
-OL,9, liefern neben klassischen Nachrichten
-OL,10, Informationen }ber Entwicklungen auf
-OL,11, den Finanzm{rkten und Expertenanalysen.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  09:50 - 11:20 Uhr          EXVPSX0950G
+OL,5,FFLiebe vergisst man nichtCUT 5.1
+OL,7, Der erfolgreiche Architekt Robert Kant,
+OL,8, atemloser Manager f}r Gro~projekte in
+OL,9, Fernost, will mit seiner Partnerin und
+OL,10, zuk}nftigen Frau Lotta zu einem Ge-
+OL,11, sch{ftstermin nach Shanghai jetten.
+OL,13,FBeim Einchecken bemerkt er jedoch das
+OL,14,FFehlen wichtiger Papiere und muss noch
+OL,15,Feinmal zur}ck ins B}ro. Mangels Taxi
+OL,16,Fergattert er kurzerhand einen herrenlo-
+OL,17,Fsen Leihwagen und gibt Gas. Dabei kommt
+OL,18,Fes zu einem schweren Unfall mit der
+OL,19,FT|pferin Teresa.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  09:50 - 11:20 Uhr          EXVPSX0950G
+OL,5,FFLiebe vergisst man nichtCUT 5.1
+OL,7, Robert ............ Fritz Karl
+OL,8, Teresa ............ Anna Loos
+OL,9, Lotta ............. Claudia H}bschmann
+OL,10, Heinrich .......... Wolfgang Hinze
+OL,11, Polizistin ........ Annette Paulmann
+OL,12, Polizist .......... Stefan Merki
+OL,14,FRegie: Matthias Tiefenbacher
+OL,15,FBuch/Autor: Marcus Hertneck, Edda
+OL,16,FLeesch
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

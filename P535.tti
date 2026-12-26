@@ -6,20 +6,6 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 1/3
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
-OL,4,FFreitag, 25.12.
-OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
-OL,7, Kollegium Kalksburg             F20.30h
-OL,9,FJazzcafe ZWEG(2., Flo~g.4)
-OL,10, Dusha Connection                F20.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/3
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
 OL,4,FSamstag, 26.12.
 OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
 OL,7, Die Gew}rztraminer & Da Gmischte Satz
@@ -30,11 +16,11 @@ OL,12,FJazzcafe ZWEG(2., Flo~g.4)
 OL,13, Katarina Kochetova Quartet      F20.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53503
-SC,0003
+PN,53502
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/3
+OL,1,Q5]G               ]AKultur     D 2/3
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FSamstag, 26.12.
@@ -48,5 +34,27 @@ OL,12, Ballett:
 OL,13, Anastasia Markina & Sascha Tkachenko
 OL,14, Dirigent, Violine: Rainer Sulzgruber
 OL,15,                                 F19.15h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53503
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 3/3
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FSonntag, 27.12.
+OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
+OL,7, Kenji Herbert & Golnar Shahyar  F16.00h
+OL,8, Zur Eisernen Zeit feat. Wolfram Berger
+OL,9,                                 F20.30h
+OL,10,FJazzlandG(1., Franz-Josefs-Kai 29)
+OL,11, Herbert Swoboda Quintett        F21.00h
+OL,13,FJazzcafe ZWEG(2., Flo~g.4)
+OL,14, Patrizia Ferrara & Julian Eggenhofer
+OL,15,                                 F20.00h
+OL,16,FEhrbar SaalG(4., M}hlg.30)
+OL,17,CBach, Beethoven, Chopin, Liszt
+OL,18, Klavier: Henrietta Lukacs       F19.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

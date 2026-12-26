@@ -1,31 +1,43 @@
 DE,3sat HD
-PN,35900
-SC,0000
+PN,35901
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GSamstag, 26. Dezember
-OL,3,                       EX1D107X261226Xss
-OL,4,  09:09 - 09:54 Uhr          EEVPSE0910G
-OL,5,FFDer Gugelhupf - K|nig der KuchenCUT
-OL,6,
-OL,7, Der "Gugelhupf" ist nicht nur ein St}ck
-OL,8, |sterreichischen Kulturguts - es gibt
-OL,9, diesen Kuchen in verschiedenen Ausf}h-
-OL,10, rungen weit }ber die Grenzen des Landes
-OL,11, hinaus.
-OL,12,
-OL,13,FFilmemacherin Anita Lackenberger ver-
-OL,14,Ff}hrt zum Naschen von unterschiedlichen
-OL,15,FGugelhupf-Variationen - der Mehlspeise,
-OL,16,Fdie traditionell als Kr|nung jeder Kaf-
-OL,17,Ffeejause gilt - und bietet vielf{ltige
-OL,18,Fkulturgeschichtliche Hintergrundinfor-
-OL,19,Fmationen.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  11:20 - 12:50 Uhr          EXVPSX1120G
+OL,5,FFLiebe und andere Unf{lle
+OL,6,FFSpielfilm CH/2012
+OL,8, B{uerin Marie ist mit den Kreditzahlun-
+OL,9, gen an ihre Bank im Verzug. Das k}mmert
+OL,10, sie zun{chst wenig - bis der attraktive
+OL,11, Banker Philipp die Wirtschaftlichkeit
+OL,12, des Hofs pr}fen soll.
+OL,14,FEr hat das Land bereits einem zahlungs-
+OL,15,Fkr{ftigen Kunden versprochen. Doch wie
+OL,16,Fes sich f}r eine waschechte romantische
+OL,17,FKom|die geh|rt, kommt schlie~lich alles
+OL,18,Fganz anders als gedacht.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSonntag, 27. Dezember
+OL,3,                       EX1D107X271226Xss
+OL,4,  11:20 - 12:50 Uhr          EXVPSX1120G
+OL,5,FFLiebe und andere Unf{lle
+OL,6,FFSpielfilm CH/2012
+OL,8, Marie Meier ....... Lea Hadorn
+OL,9, P. Sturzenegger ... Beat Marti
+OL,10, Andre Egger ....... Aaron Hitz
+OL,11, Ursula Meier ...... Heidi M. Gl|ssner
+OL,12, Jonas Meier ....... Nino de Perrot
+OL,13, Anna Hofstetter ... Susanne Kunz
+OL,15,FRegie: Thomas Gerber
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@rdBErr

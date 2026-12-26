@@ -1,31 +1,41 @@
 DE,3sat HD
-PN,32400
-SC,0000
+PN,32401
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GFreitag, 25. Dezember
-OL,3,                       EX1D107X251226Xss
-OL,4,  19:10 - 19:55 Uhr          EXVPSX1910G
-OL,5,FFStrietzel, Strudel, Schober -
-OL,6,FFGermteig-Traditionen
-OL,7,
-OL,8, Germ oder Hefe ist ein Pilz, der schon
-OL,9, lange in der K}che eingesetzt wird.
-OL,10, Germ- bzw. Hefegeb{ck gibt es in den
-OL,11, verschiedensten Backtraditionen quer
-OL,12, durch Europa.
-OL,13,
-OL,14,FOb Germstrudel, Schober oder Fantasie-
-OL,15,Fgebilde wie Seelenzelten zu Allerheili-
-OL,16,Fgen - den Backfantasien sind keine
-OL,17,FGrenzen gesetzt. Alles muss handwarm
-OL,18,Fsein, damit ein guter Germteig gelingt.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GSamstag, 26. Dezember
+OL,3,                       EX1D107X261226Xss
+OL,4,  21:44 - 00:01 Uhr          EEVPSE2145G
+OL,5,FFJames Bond 007 - Im Geheimdienst Ihrer
+OL,6,FFMajest{tCUT AD 5.1 2K
+OL,7,FFAgententhriller GB/1969
+OL,9, W{hrend James Bond seinen Erzfeind
+OL,10, Ernst Stavro Blofeld, den Anf}hrer von
+OL,11, Spectre, verfolgt, rettet er die junge
+OL,12, Tracy vor dem Ertrinken.
+OL,14,FZwischen beiden entwickelt sich eine
+OL,15,Fenge Beziehung, die Tracy neuen Lebens-
+OL,16,Fmut gibt.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@xdBEOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GSamstag, 26. Dezember
+OL,3,                       EX1D107X261226Xss
+OL,4,  21:44 - 00:01 Uhr          EEVPSE2145G
+OL,5,FFJames Bond 007 - Im Geheimdienst Ihrer
+OL,6,FFMajest{tCUT AD 5.1 2K
+OL,7,FFAgententhriller GB/1969
+OL,9, James Bond ........ George Lazenby
+OL,10, Tracy ............. Diana Rigg
+OL,11, Ernst S. Blofeld .. Telly Savalas
+OL,12, Miss Moneypenny ... Lois Maxwell
+OL,13, Englisches M{dchen  Joanna Lumley
+OL,14, M ................. Bernard Lee
+OL,16,FRegie: Peter Hunt
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
