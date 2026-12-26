@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GBludenz (VBG 571m) ............   9,3`C
-OL,7,GLinz/Stadt (OOE 265m) .........   8,9`C
-OL,8,GLaterns/Gapfohlal. (VBG 1550m).   8,9`C
-OL,9,GFraxern (VBG 809m) ............   8,9`C
-OL,10,GPuchberg (NOE 582m) ...........   8,8`C
-OL,11,GMallnitz (KAE 1198m) ..........   8,7`C
-OL,12,GEnns (OOE 297m) ...............   8,7`C
+OL,6,GFraxern (VBG 809m) ............  10,9`C
+OL,7,GFeldkirch (VBG 451m) ..........  10,7`C
+OL,8,GLaterns/Gapfohlal. (VBG 1550m).   9,5`C
+OL,9,GAmstetten (NOE 270m) ..........   9,4`C
+OL,10,GWieselburg (NOE 261m) .........   9,3`C
+OL,11,GLinz/Stadt (OOE 265m) .........   9,2`C
+OL,12,GOberndorf/Melk (NOE 297m) .....   9,0`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GGraz Flughafen (STM 340m) .....  -1,9`C
-OL,16,GHolzgau (TIR 1110m) ...........  -1,4`C
-OL,17,GWagna-Leibnitz (STM 267m) .....  -1,2`C
-OL,18,GTannheim (TIR 1101m) ..........  -1,1`C
-OL,19,GDeutschlandsberg (STM 356m) ...  -0,8`C
-OL,20,GBad Radkersburg (STM 207m) ....  -0,7`C
-OL,21,GBad Bleiberg (KAE 922m) .......  -0,6`C
+OL,15,GHolzgau (TIR 1110m) ...........  -1,1`C
+OL,16,GSillian (TIR 1081m) ...........  -1,0`C
+OL,17,GBad Bleiberg (KAE 922m) .......  -0,4`C
+OL,18,GLienz (TIR 659m) ..............  -0,2`C
+OL,19,GSeefeld (TIR 1182m) ...........   0,0`C
+OL,20,GK|tschach-Mauthen (KAE 706m) ..   0,2`C
+OL,21,GTannheim (TIR 1101m) ..........   0,2`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

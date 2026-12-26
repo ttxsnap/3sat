@@ -9,7 +9,7 @@ OL,3,KJ
 OL,4,FEisenstadt - Landesgalerie
 OL,5, (F.Schubert-Pl.6, Tel: 2682 719-5000)
 OL,6, Di-Fr 09-17h, Sa/So/FtgG10-17h
-OL,7,F24.12.-29.01. geschlossen
+OL,7,FBis29.01. geschlossen
 OL,8,CLebkuchenland                  F-23.12.
 OL,10,FEisenstadt - Schloss Esterhazy
 OL,11, (Tel: 02682/63004-7600)
@@ -17,7 +17,7 @@ OL,12,GSa/So/Ftg 10-16h
 OL,14,FRaiding - Liszt-Museum
 OL,15, (Lisztstr.46, Tel: 02619/510 47 16)
 OL,16, Di-Fr 09-17h, Sa/So/Ftg 10-17h
-OL,17,F24.12.-06.01. geschlossen
+OL,17,FBis 06.01. eschlossen
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52002
@@ -30,19 +30,17 @@ OL,3,KJ
 OL,4,FSt.P|lten - Landesmuseum
 OL,5, (Kulturbezirk 5,GTel: 02742/90 80 90)
 OL,6, t{glich au~er Mo 09-17h
-OL,7,F24.12.:G09-13h,F28.12., 04.01.:G09-17h
-OL,8,F25.12., 26.12., 31.12., 01.01.
-OL,9,Fgeschlossen
-OL,10,CKinder des Krieges             F-17.01.
-OL,11,CTiere der Nacht                F-07.02.
-OL,13,FSt.P|lten - DOK Nieder|sterreich
-OL,14, (Prandtauerstr.2, Tel: 02742/35 33 36)
-OL,15, t{glich au~er Mo/Di 10-17h
-OL,16,F24.12.-26.12., 31.12., 01.01.
-OL,17,Fgeschlossen
-OL,18,CKulturpreise des Landes N\     F-10.01.
-OL,19,FStadtmuseumG(Tel: 02742/333-2643)
-OL,20,CJugendstil in St.P|lten  F      -31.12.
+OL,7,F28.12., 04.01.:G09-17h
+OL,8,F26.12., 31.12., 01.01.Fgeschlossen
+OL,9,CKinder des Krieges             F-17.01.
+OL,10,CTiere der Nacht                F-07.02.
+OL,12,FSt.P|lten - DOK Nieder|sterreich
+OL,13, (Prandtauerstr.2, Tel: 02742/35 33 36)
+OL,14, t{glich au~er Mo/Di 10-17h
+OL,15,F26.12., 31.12., 01.01. geschlossen
+OL,16,CKulturpreise des Landes N\     F-10.01.
+OL,17,FStadtmuseumG(Tel: 02742/333-2643)
+OL,18,CJugendstil in St.P|lten  F      -31.12.
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52003
@@ -55,16 +53,16 @@ OL,3,KJ
 OL,4,FBaden - Arnulf Rainer Museum
 OL,5, (Josefspl.5, Tel: 02252/20 91 96)
 OL,6, t{glich au~er Mo 10-17h (Ftg 10-17h)
-OL,7,F24.12.-01.01. geschlossen
+OL,7,FBis 01.01. geschlossen
 OL,8,CArnulf Rainer & Hermann Nitsch F-03.10.
 OL,10,FKlosterneuburg - Museum GuggingG
 OL,11,G(Am Campus 2, Tel: 02243/87087)
 OL,12, t{glich au~er Mo 10-17h (Ftg 10-17h)
-OL,13,F24.12.-26.12., 31.12., 01.01.
+OL,13,F31.12., 01.01. geschlossen
 OL,14,C20 jahre kUNSt                 F-17.01.
 OL,15,FGalerie Gugging             G
 OL,16, Di-Fr 10-17h
-OL,17,F24.12.-10.01. geschlossen
+OL,17,FBis 10.01. geschlossen
 OL,18,CMasterpieces brut              F-19.02.
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -77,7 +75,7 @@ OL,2,Q5]G                Ausstellungen A
 OL,3,KJ
 OL,4,FKrems - KarikaturmuseumG(Steiner
 OL,5, Landstr.3a, Tel: 02732/90 80 10)
-OL,6, t{glich 10-17hF24.12., 25.12.,
+OL,6, t{glich 10-17h
 OL,7,F31.12., 01.01.Fgeschlossen
 OL,8,COliver Schopf                  F-31.01.
 OL,9,CDieser Haderer / Das NEINhorn
@@ -85,7 +83,7 @@ OL,10,C/ Astrid Langer & Judith Lava  F-30.06.
 OL,12,FKrems - Kunsthalle
 OL,13, (Museumspl.5,GTel: 02732/90 80 10)
 OL,14, t{glich au~er Mo 10-17h
-OL,15,FBeide H{user: 24.12., 25.12.,
+OL,15,FBeide H{user:
 OL,16,F31.12., 01.01. geschlossen
 OL,17,CPhyllida Barlow                F-29.03.
 OL,18,FForum FrohnerG(Minoritenpl.4)
@@ -103,8 +101,7 @@ OL,3,KJ
 OL,4,FKrems - Landesgalerie Nieder|sterreich
 OL,5, (Museumspl.1, Tel: 02732/90 80 10)
 OL,6, t{glich au~er Mo 10-17h
-OL,7,F24.12., 25.12., 31.12., 01.01.
-OL,8,Fgeschlossen
+OL,7,F31.12., 01.01.Fgeschlossen
 OL,9,CWiener Moderne. Weiblich. Widerst{ndig
 OL,10,C/ Inge Dick / Wachau Routes
 OL,11,C/ Unterwegs / Parastou ForouharF-10.01.
@@ -120,18 +117,16 @@ OL,3,KJ
 OL,4,FLinz - Francisco Carolinum
 OL,5, (Museumstr.14,GTel: 0732/7720-52500)
 OL,6, t{glich au~er Mo 10-18h (Ftg 10-18)
-OL,7,F24.12., 25.12., 31.12. geschlossen
-OL,8,F01.01.:G12-18h
-OL,9,CClaudia Larcher / 3 BlockchainsG
-OL,10,C/ Ana Maria Caballero          F-07.02.
-OL,11,FSchlossmuseumG(Schlossberg 1)
-OL,12,F24.12.:G10-14h (Krippenausstellung)
-OL,13,CBauernkrieg 1626               F-07.01.
-OL,14,CGletscher.Klima.Forschung      F-07.03.
-OL,16,FLinz - Hofkabinett
-OL,17, (Hofgasse 12,GTel:G0664/38 25 345)
-OL,18,F24.12.-21.01.:Gnach Vereinbarung
-OL,19,CJosef Fischnaller              Fst{ndig
+OL,7,F31.12. geschlossen,F01.01.:G12-18h
+OL,8,CClaudia Larcher / 3 BlockchainsG
+OL,9,C/ Ana Maria Caballero          F-07.02.
+OL,10,FSchlossmuseumG(Schlossberg 1)
+OL,11,CBauernkrieg 1626               F-07.01.
+OL,12,CGletscher.Klima.Forschung      F-07.03.
+OL,14,FLinz - Hofkabinett
+OL,15, (Hofgasse 12,GTel:G0664/38 25 345)
+OL,16,FBis 21.01.:Gnach Vereinbarung
+OL,17,CJosef Fischnaller              Fst{ndig
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52007
@@ -145,17 +140,15 @@ OL,4,FLinz - Kunstmuseum LentosG
 OL,5, (Koref-Promenade 1,
 OL,6, Tel: 0732/7070-3600)
 OL,7, t{glich au~er Mo 10-18h (Do 10-20h)
-OL,8,F24.12., 25.12., 01.01. geschlossen
-OL,9,F31.12.:G10-16h
-OL,10,CKatrin Plavcak                 F-10.01.
-OL,11,CErika Roessing                 F-24.01.
-OL,13,FLinz - Nordico StadtmuseumG
-OL,14,G(Simon-Wiesenthal-Pl.1,
-OL,15,GTel:G0732/7070-1901)G
-OL,16, t{glich au~er Mo 10-18h (Do 10-20h)
-OL,17,F24.12., 25.12., 31.12., 01.01.
-OL,18,FgeschlossenG
-OL,19,CDeath Positive           F      -04.04.
+OL,8,F31.12.:G10-16h,F01.01. geschlossen
+OL,9,CKatrin Plavcak                 F-10.01.
+OL,10,CErika Roessing                 F-24.01.
+OL,12,FLinz - Nordico StadtmuseumG
+OL,13,G(Simon-Wiesenthal-Pl.1,
+OL,14,GTel:G0732/7070-1901)G
+OL,15, t{glich au~er Mo 10-18h (Do 10-20h)
+OL,16,F31.12., 01.01.FgeschlossenG
+OL,17,CDeath Positive           F      -04.04.
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52008
@@ -168,13 +161,13 @@ OL,3,KJ
 OL,4,FGmunden - Galerie 422G(An der
 OL,5, Traunbr}cke 9-11,GTel: 07612/62668-0)G
 OL,6, Mi/Do/Fr 12-18h, Sa 10-16h
-OL,7,F24.12., 31.12. geschlossen
-OL,8,F28.12., 29.12.:G12-18h
+OL,7,F28.12., 29.12.:G12-18h
+OL,8,F31.12. geschlossen
 OL,9,C24 Positionen zum Fest         F-02.01.
 OL,11,FWels - Galerie der Stadt
 OL,12, (Minoritenpl.4, 0660/915 80 79)
 OL,13, Di-Fr 10-17h, Sa 14-17h, So/Ftg 10-16h
-OL,14,F23.12.-26.12. geschlossen
+OL,14,F26.12. geschlossen
 OL,15,CSebastian Gollub               F-10.01.
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -189,15 +182,14 @@ OL,4,FGraz - Universalmuseum Joanneum
 OL,5, (Tel: 0316/8017)
 OL,6, t{glich au~er Mo 10-18hG
 OL,8,FJoanneumsviertelG(Zugang Kalchbergg.)
-OL,9,F24.12., 25.12., 01.01. geschlossen
+OL,9,F01.01. geschlossen
 OL,10,CAnja Korherr                   F-31.01.
 OL,11,COtto Beckmann                  F-07.02.
 OL,12,CTrauma K|rper                  F-11.04.
 OL,14,FKunsthausG(Lendkai 1)
-OL,15,F24.12., 25.12. geschlossen,
-OL,16,F01.01.:G13-18h
-OL,17,CEva Schlegel             F      -29.03.
-OL,18,CSpace Race                     F-30.05.
+OL,15,F01.01.:G13-18h
+OL,16,CEva Schlegel             F      -29.03.
+OL,17,CSpace Race                     F-30.05.
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52010
@@ -211,11 +203,11 @@ OL,4,FGraz - Universalmuseum Joanneum
 OL,5, (Tel: 0316/8017)
 OL,6, t{glich au~er Mo 10-18hG
 OL,8,FMuseum f}r GeschichteG(Sackstr.16)
-OL,9,F24.12., 25.12., 01.01. geschlossen
+OL,9,F01.01. geschlossen
 OL,10,CNach dem Krieg                 F-06.01.
 OL,11,CWalter Langhammer: Graz-Indien F-06.01.
 OL,13,FVolkskundemuseumG(Paulustorg.11-13a)
-OL,14,F24.12., 25.12., 01.01. geschlossen
+OL,14,F01.01. geschlossen
 OL,15,CDurch die Blume:
 OL,16,CGeschichten vom Schenken       F-06.01.
 OL,23,A]G500 <-                       -> 521
@@ -230,20 +222,18 @@ OL,3,KJ
 OL,4,FGraz - GrazMuseum
 OL,5, (Sackstr.18,GTel: 0316/872-7600)
 OL,6, t{glich 10-18hG
-OL,7,F24.12., 25.12., 31.12., 01.01.
-OL,8,Fgeschlossen
-OL,9,CLager Liebenau                 F-10.01.
-OL,10,CKunstverein Roter Keil         F-25.01.
-OL,11,CFrauen forschen in Graz        F-08.03.
-OL,12,CIm Graz der 70er               F-18.04.
-OL,13,FMuseum Schlossberg
-OL,14, t{glich 10-18hG
-OL,15,F24.12., 25.12., 31.12., 01.01.
-OL,16,Fgeschlossen
-OL,18,FGraz - Halle f}r Kunst
-OL,19, (Burgring 2, Tel: 0316/74 00 84)
-OL,20,Gt{glich au~er Mo 10-18h
-OL,21,F23.12.-01.01. geschlossen
-OL,22,CKatherine Bernhardt            F-10.01.
+OL,7,F31.12., 01.01. geschlossen
+OL,8,CLager Liebenau                 F-10.01.
+OL,9,CKunstverein Roter Keil         F-25.01.
+OL,10,CFrauen forschen in Graz        F-08.03.
+OL,11,CIm Graz der 70er               F-18.04.
+OL,12,FMuseum Schlossberg
+OL,13, t{glich 10-18hG
+OL,14,F31.12., 01.01. geschlossen
+OL,16,FGraz - Halle f}r Kunst
+OL,17, (Burgring 2, Tel: 0316/74 00 84)
+OL,18,Gt{glich au~er Mo 10-18h
+OL,19,FBis 01.01. geschlossen
+OL,20,CKatherine Bernhardt            F-10.01.
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

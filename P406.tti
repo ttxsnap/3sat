@@ -5,21 +5,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
+OL,4,G                 F12.00 (neu ca. 18.00)
 OL,5,CGrosswetterlageG
-OL,6,CZwischenhochG
-OL,7,GHeute bestimmt ein Zwischenhoch unser
-OL,8,GWetter. Am Sonntagvormittag zieht eine
-OL,9,GFront vor}ber, dahinter folgt aus
-OL,10,GWesten wieder trockenere Luft. Am
-OL,11,GMontag n{hert sich im Norden die
-OL,12,Gn{chste St|rung, in den Alpen und im
-OL,13,GS}den bleibt die Luft trockener.
-OL,17,CTops und Flops heuteG
-OL,18,GAm sonnigsten: Alpen
-OL,19,GZ{hes Nebelgrau: Mittelland
-OL,20,GNullgradgrenze: steigt gegen 3600 m
-OL,22,FSimon Eschle, SRF MeteoG
+OL,6,CKaltfront am SonntagG
+OL,7,GHeute dominiert ein Zwischenhoch. Unten
+OL,8,Gliegt ein Kaltluftsee, in der H|he ist
+OL,9,Gdie Luft aussergew|hnlich mild. Am
+OL,10,GSonntag }berquert uns eine Kaltfront.
+OL,11,GDahinter folgt vor}bergehend trockenere
+OL,12,GLuft, am Montag bringt eine Warmfront
+OL,13,Gerneut einen Schub Feuchtigkeit. Am
+OL,14,GDienstag trocknet die Luft von oben her
+OL,15,Gallm{hlich ab. Im S}den ist es mit
+OL,16,GNordf|hn meist freundlicher.
+OL,17,CTops und Flops morgenG
+OL,18,GAm meisten Sonne: Tessin
+OL,19,GSt{rkster Wind: Alpens}dhang, m{ssiger
+OL,20,GNordf|hn
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40602
@@ -28,18 +31,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis StephanstagG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis SonntagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GHeute hat es verbreitet Nebel und
-OL,8,GHochnebel mit einer Obergrenze bei 700
-OL,9,Gbis 900 m. In der Nordwestschweiz wird
-OL,10,Ges tags}ber sonnig, sonst bleibt das
-OL,11,GNebelgrau vielerorts z{h. In der H|he
-OL,12,Gscheint ganztags die Sonne.
-OL,13,GUnter dem Nebel um 6 Grad, an der Sonne
-OL,14,G8 bis 12 Grad.
-OL,22,FSimon Eschle, SRF MeteoG
+OL,7,GDer Nebel bleibt vielerorts z{h. Rund
+OL,8,Gum Basel, sowie oberhalb von 800 m
+OL,9,Gscheint die Sonne. Unter dem Nebel um
+OL,10,G6, an der Sonne 8 bis 12 Grad.
+OL,11,GIn der Nacht ziehen Wolken auf.
+OL,12,GTiefstwerte bei 1 bis 4 Grad.
+OL,13,GAm Sonntag zieht aus Nordwesten ein
+OL,14,GRegenband vor}ber. Dahinter folgt eine
+OL,15,Gl{ngere trockene und teils sonnige
+OL,16,GPhase, bevor es da und dort neue
+OL,17,GSchauer gibt. Schnee ab rund 1000 m.
+OL,18,GMit auffrischendem S}dwestwind steigen
+OL,19,Gdie Temperaturen auf rund 7 Grad.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40603
@@ -48,17 +56,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis StephanstagG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis SonntagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GHeute scheint ausserhalb des Nebels die
-OL,8,GSonne. In den Voralpen bleibt es
-OL,9,Gunterhalb von etwa 800 m oft grau bei
-OL,10,Gmaximal 6 Grad. Sonst ist es mild mit 8
-OL,11,Gbis 12 Grad, auf 2000 m H|he gibt es um
-OL,12,G11 Grad. Gute Fernsicht.
-OL,13,GNordwind auf den Bergen flaut ab.
-OL,22,FSimon Eschle, SRF MeteoG
+OL,7,GIn den Voralpen liegt unterhalb von 800
+OL,8,Gm verbreitet Nebel. Er l|st sich zum
+OL,9,GTeil auf. Abgesehen davon scheint die
+OL,10,GSonne. Bei z{hem Nebel um 6 Grad. Sonst
+OL,11,Gaussergew|hnlich mild mit rund 10 Grad,
+OL,12,Gauf 2000 m 11 Grad. Gute Fernsicht.
+OL,13,GIn der Nacht ist es wechselnd bew|lkt.
+OL,14,GTiefstwerte -2 bis +3 Grad.
+OL,15,GAm Sonntagvormittag zieht aus
+OL,16,GNordwesten Niederschlag auf. Um die
+OL,17,GMittagszeit gibt es verbreitet ein
+OL,18,Gtrockenes, sonniges Fenster. Danach
+OL,19,Gteils neue Schauer. Schnee ab 1000 m,
+OL,20,Gbei intensiven Niederschl{gen lokal
+OL,21,Gtiefer. Um 6 Grad.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40604
@@ -67,21 +83,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CAussichten bis Montag, 28. DezemberG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CAussichten bis Dienstag, 29. DezemberG
 OL,6,CAlpennordseite und WallisG
-OL,7,GMorgen ist es wechselnd bew|lkt mit
-OL,8,Gsonnigen Abschnitten. Zeitweise regnet
-OL,9,Goder schneit es. Die Schneefallgrenze
-OL,10,Gsinkt auf 1000 bis 600 m.
-OL,12,GAm Montag ist es wechselnd bew|lkt mit
-OL,13,Gstellenweise sonnigen Abschnitten.
-OL,14,GLokal ist etwas Regen m|glich. Im
-OL,15,GWallis ist es oft sonnig.
-OL,17,GAn beiden Tagen H|chstwerte von 4 bis 8
-OL,18,GGrad, auf 2000 m um -1 Grad. Dazu
-OL,19,Gzeitweise m{ssiger, auf den Bergen
-OL,20,Gstarker Nordwestwind.
-OL,22,FSimon Eschle, SRF MeteoG
+OL,7,GAm Montag ist es zun{chst stark, am
+OL,8,GNachmittag wechselnd bew|lkt.
+OL,9,GStellenweise ist etwas Regen m|glich.
+OL,10,GInneralpin wahrscheinlich meist trocken
+OL,11,Gund zeitweise sonnig. Milde 6 bis 10
+OL,12,GGrad, schwacher bis m{ssiger
+OL,13,GS}dwestwind, auf exponierten Gipfeln
+OL,14,Gteils st}rmisch.
+OL,15,GAm Dienstag gibt es im Flachland, Jura
+OL,16,Gund in den Voralpen ein Gemisch aus
+OL,17,GHochnebel und Sonne. In den Alpen
+OL,18,Gscheint oft die Sonne, in den T{lern
+OL,19,Gm|glicherweise ebenfalls zeitweise
+OL,20,GHochnebel. Je nach Sonne 4 bis 9 Grad.
+OL,21,GSchwacher bis m{ssiger S}dwestwind.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

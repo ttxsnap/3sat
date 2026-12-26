@@ -7,7 +7,7 @@ OL,1,Q5]GGewinnzahlen   ]ANKL        D 1/6
 OL,2,Q5]G
 OL,3,K
 OL,4,F156.Lotterie / 1.Klasse
-OL,6,FJackpot-Ziehung vom 2.12.2026
+OL,6,FJackpot-Ziehung vom 25.12.2026
 OL,8, Der Jackpot der 3. Klasse betrug 14
 OL,9, Millionen Euro. In der Vorziehung wurde
 OL,10, die Ziffer 6 gezogen.
@@ -98,11 +98,19 @@ OL,1,Q5]GGewinnzahlen   ]ANKL        D 5/6
 OL,2,Q5]G
 OL,3,K
 OL,4,F157.Lotterie / 3.Runde
-OL,5,FExtra-Joker, Samstag, 26.12.2026
-OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
-OL,8, 4.042.950
-OL,10,FBetrag in H|he von 20 Euro:
-OL,11, -.---.905
+OL,5,FExtra-Joker, Samstag, 25.12.2026
+OL,7,FRente monatl. 5.000 Euro f}r 10 Jahre:
+OL,8, 0.322.261  1.191.515  4.772.819
+OL,9,FRente monatl. 2.500 Euro f}r 10 Jahre:
+OL,10, 0.302,581  0.692.292
+OL,11,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,12, 1.943.345
+OL,14,FBetrag in H|he von 250.000 Euro:
+OL,15, 2.933.365
+OL,16,FBetrag in H|he von 50.000 Euro:
+OL,17, 1.297.578
+OL,18,FBetrag in H|he von 20 Euro:
+OL,19, -.---.027
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292

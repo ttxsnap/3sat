@@ -5,21 +5,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Wetterwerte D
-OL,4,FBeobachtungen      CSa 26.12.26 10 Uhr
-OL,5,FA - D                   GNeu um 11 Uhr
-OL,7,GAachen         bedeckt         F  7,7`C
-OL,8,GAngerm}nde     st}rmisch       F  7,4`C
-OL,9,GAugsburg       stark bew|lkt   F  6,8`C
-OL,10,GBerlin         Dunst           F  9,4`C
-OL,12,GBoltenhagen    Dunst           F  8,8`C
-OL,13,GBraunschweig   Nieselregen     F 10,1`C
-OL,14,GBremen         stark bew|lkt   F 10,2`C
-OL,15,GBremerhaven    Regen           F 10,0`C
-OL,16,GBrocken        st}rmisch       F  3,1`C
-OL,18,GChemnitz       Regen           F  8,2`C
-OL,19,GCottbus        Nieselregen     F  8,4`C
-OL,20,GDresden        st}rmisch       F  7,6`C
-OL,21,GD}sseldorf     stark bew|lkt   F  9,4`C
+OL,4,FBeobachtungen      CSa 26.12.26 16 Uhr
+OL,5,FA - D                   GNeu um 17 Uhr
+OL,7,GAachen         stark bew|lkt   F  8,9`C
+OL,8,GAngerm}nde     wolkig          F  9,2`C
+OL,9,GAugsburg       stark bew|lkt   F  7,6`C
+OL,10,GBerlin         leicht bew|lkt  F  9,9`C
+OL,12,GBoltenhagen    bedeckt         F  9,9`C
+OL,13,GBraunschweig   stark bew|lkt   F 10,3`C
+OL,14,GBremen         bedeckt         F  9,9`C
+OL,15,GBremerhaven    stark bew|lkt   F  8,7`C
+OL,16,GBrocken        wolkig          F  6,9`C
+OL,18,GChemnitz       stark bew|lkt   F  6,9`C
+OL,19,GCottbus        bedeckt         F  9,7`C
+OL,20,GDresden        wolkig          F  8,2`C
+OL,21,GD}sseldorf     stark bew|lkt   F  9,8`C
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte CH/AUT -> 409
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -29,21 +29,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Wetterwerte D
-OL,4,FBeobachtungen      CSa 26.12.26 10 Uhr
-OL,5,FE - K                   GNeu um 11 Uhr
-OL,7,GEmden          stark bew|lkt   F 10,3`C
-OL,8,GErfurt         bedeckt         F  8,7`C
-OL,9,GEssen          bedeckt         F  8,9`C
+OL,4,FBeobachtungen      CSa 26.12.26 16 Uhr
+OL,5,FE - K                   GNeu um 17 Uhr
+OL,7,GEmden          Regen           F  9,5`C
+OL,8,GErfurt         stark bew|lkt   F  8,3`C
+OL,9,GEssen          bedeckt         F  9,6`C
 OL,10,GFrankfurt      bedeckt         F  8,7`C
-OL,12,GF}rstenzell    st}rmisch       F  7,4`C
-OL,13,GGera           bedeckt         F  8,5`C
-OL,14,GGie~en         bedeckt         F  8,2`C
-OL,15,GG|rlitz        Nieselregen     F  6,8`C
-OL,16,GGreifswald     wolkig          F  9,6`C
-OL,18,GHamburg        Dunst           F 10,0`C
-OL,19,GHannover       Regen           F 10,4`C
-OL,20,GHof            bedeckt         F  6,7`C
-OL,21,GKap Arkona     Regen           F  8,9`C
+OL,12,GF}rstenzell    leicht bew|lkt  F  7,8`C
+OL,13,GGera           wolkig          F  7,3`C
+OL,14,GGie~en         bedeckt         F  7,2`C
+OL,15,GG|rlitz        leicht bew|lkt  F  7,7`C
+OL,16,GGreifswald     Regen           F  9,5`C
+OL,18,GHamburg        bedeckt         F  9,8`C
+OL,19,GHannover       bedeckt         F 10,7`C
+OL,20,GHof            bedeckt         F  5,2`C
+OL,21,GKap Arkona     bedeckt         F  8,7`C
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte CH/AUT -> 409
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -53,20 +53,20 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Wetterwerte D
-OL,4,FBeobachtungen      CSa 26.12.26 10 Uhr
-OL,5,FK - N                   GNeu um 11 Uhr
-OL,7,GKarlsruhe      wolkenlos       F  8,2`C
-OL,8,GKassel         stark bew|lkt   F  8,2`C
-OL,9,GKempten        Dunst           F  3,9`C
-OL,10,GKiel                           F  9,8`C
-OL,12,GK|ln/Bonn      bedeckt         F  9,0`C
-OL,13,GKonstanz       bedeckt         F  7,2`C
-OL,14,GLeipzig        bedeckt         F  9,8`C
-OL,15,GMagdeburg      bedeckt         F 10,2`C
-OL,16,GM}nchen        bedeckt         F  6,1`C
-OL,18,GM}nster        bedeckt         F 10,3`C
-OL,19,GNeubrandenburg wolkenlos       F  8,8`C
-OL,20,GNeuruppin      Regen           F  9,0`C
+OL,4,FBeobachtungen      CSa 26.12.26 16 Uhr
+OL,5,FK - N                   GNeu um 17 Uhr
+OL,7,GKarlsruhe      wolkig          F  8,9`C
+OL,8,GKassel         bedeckt         F  6,6`C
+OL,9,GKempten        leicht bew|lkt  F  8,5`C
+OL,10,GKiel           Regen           F  9,5`C
+OL,12,GK|ln/Bonn      wolkenlos       F  9,7`C
+OL,13,GKonstanz       bedeckt         F  6,6`C
+OL,14,GLeipzig        bedeckt         F  9,5`C
+OL,15,GMagdeburg      leicht bew|lkt  F  9,9`C
+OL,16,GM}nchen        bedeckt         F  7,4`C
+OL,18,GM}nster        bedeckt         F  9,6`C
+OL,19,GNeubrandenburg wolkenlos       F  9,6`C
+OL,20,GNeuruppin      Dunst           F  9,0`C
 OL,21,GN}rnberg       bedeckt         F  7,6`C
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte CH/AUT -> 409
@@ -77,21 +77,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Wetterwerte D
-OL,4,FBeobachtungen      CSa 26.12.26 10 Uhr
-OL,5,FO - Z                   GNeu um 11 Uhr
-OL,7,GOberstdorf     st}rmisch       F -0,5`C
-OL,8,GOffenburg      bedeckt         F  8,6`C
-OL,9,GOsnabr}ck      bedeckt         F  9,9`C
-OL,10,GRostock        leicht bew|lkt  F  9,8`C
-OL,12,GSaarbr}cken    Nebel           F  5,8`C
-OL,13,GSchwerin       stark bew|lkt   F  9,4`C
+OL,4,FBeobachtungen      CSa 26.12.26 16 Uhr
+OL,5,FO - Z                   GNeu um 17 Uhr
+OL,7,GOberstdorf     Dunst           F  3,8`C
+OL,8,GOffenburg      wolkig          F  8,8`C
+OL,9,GOsnabr}ck      bedeckt         F  9,4`C
+OL,10,GRostock        wolkig          F 10,3`C
+OL,12,GSaarbr}cken    st}rmisch       F  5,6`C
+OL,13,GSchwerin       bedeckt         F  9,8`C
 OL,14,GSt. Peter O.   Regen           F  8,6`C
-OL,15,GStraubing      bedeckt         F  8,3`C
-OL,16,GStuttgart      bedeckt         F  6,9`C
+OL,15,GStraubing      bedeckt         F  8,1`C
+OL,16,GStuttgart      leicht bew|lkt  F  8,9`C
 OL,18,GTrier          bedeckt         F  6,2`C
-OL,19,GWeiden         Regen           F  7,8`C
-OL,20,GW}rzburg       bedeckt         F  7,5`C
-OL,21,GZugspitze      Schnee          F -6,6`C
+OL,19,GWeiden         Nieselregen     F  6,7`C
+OL,20,GW}rzburg       bedeckt         F  7,9`C
+OL,21,GZugspitze      Schnee          F -1,2`C
 OL,22,KJ
 OL,23,A]G401 <-    Wetterwerte CH/AUT -> 409
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

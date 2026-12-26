@@ -9,10 +9,21 @@ OL,3,KJ
 OL,4,FAkademie der bildenden K}nste
 OL,5, (1, Schillerpl.3, Tel: 01/58816-2201
 OL,6,Gt{glich au~er Mo 10-18h
-OL,7,F24.12., 25.12., 01.01. geschlossen
+OL,7,F01.01. geschlossen
 OL,8,CBlut und Kaffee                F-14.02.
 OL,9,CDer gro~e Michelangelo ist tot!
 OL,10,CAvantgarde & Akademismus       F-22.08.
+OL,12,FAlbertina                        G
+OL,13, (1, Albertinapl.1, Tel:G01/53483-0)
+OL,14,Gt{glich 10-18h (Mi/Fr 10-21h)
+OL,15,COtto meets Albertina           F-10.01.
+OL,16,CPicasso - Bacon                F-31.01.
+OL,17,CHer StoryF-14.02. CSarah HughesF-28.02.
+OL,18,CArnulf Rainer                  F-25.04.
+OL,19,FAlbertina ModernG(1, Karlspl.5)
+OL,20, t{glich 10-18h
+OL,21,CVasarely & Adrian              F-10.01.
+OL,22,CFranz West                     F-29.03.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51802
@@ -22,20 +33,17 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 2/10
 OL,2,Q5]G               Ausstellungen Wien
 OL,3,KJ
-OL,4,FAlbertina                        G
-OL,5, (1, Albertinapl.1, Tel:G01/53483-0)
-OL,6,Gt{glich 10-18h (Mi/Fr 10-21h)
-OL,7,F24.12.:G10-14h F
-OL,8,COtto meets Albertina           F-10.01.
-OL,9,CPicasso - Bacon                F-31.01.
-OL,10,CHer Story                F      -14.02.
-OL,11,CSarah Hughes                   F-28.02.
-OL,12,CArnulf Rainer                  F-25.04.
-OL,14,FAlbertina ModernG(1, Karlspl.5)
-OL,15, t{glich 10-18h
-OL,16,F24.12.:G10-14h F
-OL,17,CVasarely & Adrian              F-10.01.
-OL,18,CFranz West                     F-29.03.
+OL,4,FArchitektur im Ringturm
+OL,5, (1, Schottenring 30,
+OL,6, Tel: 050/390-22222)
+OL,7, Mo-Fr 09-18h (Ftg geschlossen)
+OL,8,F31.12. geschlossen
+OL,9,CGlobal Cities: Wien - Budapest F-05.04.
+OL,11,FArsenal: Foto Arsenal Wien
+OL,12, (3., Objekt 19a, Tel: 01/52 18 90)
+OL,13, t{glich au~er Mo 11-19h
+OL,14,F31.12., 01.01. geschlossen
+OL,15,CZanele Muholi / Eric Asamoah   F-10.01.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51803
@@ -45,18 +53,21 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 3/10
 OL,2,Q5]G               Ausstellungen Wien
 OL,3,KJ
-OL,4,FArchitektur im Ringturm
-OL,5, (1, Schottenring 30,
-OL,6, Tel: 050/390-22222)
-OL,7, Mo-Fr 09-18h (Ftg geschlossen)
-OL,8,F24.12,F31.12. geschlossen
-OL,9,CGlobal Cities: Wien - Budapest F-05.04.
-OL,11,FArsenal: Foto Arsenal Wien
-OL,12, (3., Objekt 19a, Tel: 01/52 18 90)
-OL,13, t{glich au~er Mo 11-19h
-OL,14,F24.12., 25.12., 31.12., 01.01.
-OL,15,Fgeschlossen
-OL,16,CZanele Muholi / Eric Asamoah   F-10.01.
+OL,4,FBelvedere Museum WienG(Tel: 01/79557)
+OL,6,FOberes Belvedere
+OL,7, (3, Prinz Eugen Str.27)
+OL,8, t{glich 09-18h
+OL,9,CAsta Gr|ting                   F-29.03.
+OL,11,FUnteres BelvedereG(3, Rennweg 6)G
+OL,12,Gt{glich 10-18h
+OL,13,CErna Rosenstein                F-10.01.
+OL,14,CErika Giovanna Klien           F-31.01.
+OL,16,FBelvedere 21G(3, Arsenalstr.1)G
+OL,17, t{glich au~er Mo 11-18h (Do 11-21h)
+OL,18,F31.12.:G11-18h
+OL,19,CContemporary Immersive Virtual Art
+OL,20,                                F-07.03.
+OL,21,CFeminist Futures Forever       F-08.03.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51804
@@ -66,21 +77,23 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 4/10
 OL,2,Q5]G               Ausstellungen Wien
 OL,3,KJ
-OL,4,FBelvedere Museum WienG(Tel: 01/79557)
-OL,6,FOberes Belvedere
-OL,7, (3, Prinz Eugen Str.27)
-OL,8, t{glich 09-18h,F24.12.:G09-14h
-OL,9,CAsta Gr|ting                   F-29.03.
-OL,11,FUnteres BelvedereG(3, Rennweg 6)G
-OL,12,Gt{glich 10-18h,F24.12.:G10-14h
-OL,13,CErna Rosenstein                F-10.01.
-OL,14,CErika Giovanna Klien           F-31.01.
-OL,16,FBelvedere 21G(3, Arsenalstr.1)G
-OL,17, t{glich au~er Mo 11-18h (Do 11-21h)
-OL,18,F24.12. geschlossen,F31.12.:G11-18h
-OL,19,CContemporary Immersive Virtual Art
-OL,20,                                F-07.03.
-OL,21,CFeminist Futures Forever       F-08.03.
+OL,4,FDommuseum
+OL,5, (1, Stephanspl.6, Tel: 01/51552-5300)
+OL,6, t{glich 10-18h (Do 10-20h), Ftg geschl.
+OL,7,F31.12.:G10-14h
+OL,8,CTierisch menschlich            F-22.08.
+OL,10,FViktor Frankl Museum
+OL,11, (9, Marianneng.1,GTel: 01/997 1661)
+OL,12, Mo/Fr/Sa 13-18hG
+OL,13,F01.01. geschlossen
+OL,15,FSigmund Freud Museum
+OL,16, (9, Bergg.19,GTel:G01/319 15 96)
+OL,17, t{glich au~er Di 10-18h
+OL,18,FBis 09.01.:Gt{glich 10-18h
+OL,19,F01.01.:G12-18h
+OL,20,CDer Fall Freud.
+OL,21,CDokumente des Unrechts         F-05.04.
+OL,22,CSenon Williams                 F-03.10.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51805
@@ -90,23 +103,18 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 5/10
 OL,2,Q5]G               Ausstellungen Wien
 OL,3,KJ
-OL,4,FDommuseum
-OL,5, (1, Stephanspl.6, Tel: 01/51552-5300)
-OL,6, t{glich 10-18h (Do 10-20h), Ftg geschl.
-OL,7,F24.12., 31.12.:G10-14h
-OL,8,CTierisch menschlich            F-22.08.
-OL,10,FViktor Frankl Museum
-OL,11, (9, Marianneng.1,GTel: 01/997 1661)
-OL,12, Mo/Fr/Sa 13-18hG
-OL,13,F25.12., 01.01. geschlossen
-OL,15,FSigmund Freud Museum
-OL,16, (9, Bergg.19,GTel:G01/319 15 96)
-OL,17, t{glich au~er Di 10-18h
-OL,18,FBis 09.01.:Gt{glich 10-18h
-OL,19,F24.12.:G10-14h,F01.01.:G12-18h
-OL,20,CDer Fall Freud.
-OL,21,CDokumente des Unrechts         F-05.04.
-OL,22,CSenon Williams                 F-03.10.
+OL,4,FHaus der Geschichte
+OL,5, (1, Heldenplatz, Tel: 01/53410-805)
+OL,6, t{glich au~er Mo 10-18h (Do 10-21h)
+OL,7,F28.12.:G10-18h,F31.12.:G10-18h F
+OL,8,CAlles Arbeit. Frauen zwischen
+OL,9,CErwerbs-Cund Sorget{tigkeit    F-10.01.
+OL,11,FHaus des Meeres
+OL,12, (6, F.Gr}nbaum-Pl.1,GTel: 01/587 14 17)
+OL,13, t{glich 09-20h
+OL,15,FHaus der Musik
+OL,16, (1, Seilerst{tte 30,GTel: 01/513 48 50)
+OL,17, t{glich 10-22h
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51806
@@ -116,21 +124,21 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 6/10
 OL,2,Q5]G               Ausstellungen Wien
 OL,3,KJ
-OL,4,FHaus der Geschichte
-OL,5, (1, Heldenplatz, Tel: 01/53410-805)
-OL,6, t{glich au~er Mo 10-18h (Do 10-21h)
-OL,7,F24.12.:G10-15h,F28.12.:G10-18h,
-OL,8,F31.12.:G10-18h,F
-OL,9,CAlles Arbeit. Frauen zwischen
-OL,10,CErwerbs-Cund Sorget{tigkeit    F-10.01.
-OL,12,FHaus des Meeres
-OL,13, (6, F.Gr}nbaum-Pl.1,GTel: 01/587 14 17)
-OL,14, t{glich 09-20h
-OL,15,F24.12.:G10-18hG
-OL,17,FHaus der Musik
-OL,18, (1, Seilerst{tte 30,GTel: 01/513 48 50)
-OL,19, t{glich 10-22h
-OL,20,F24.12.:G10-18G
+OL,4,FHeidi Horten Collection
+OL,5, (1, Hanuschg.3, Tel: 01/512 50 20)
+OL,6, t{glich au~er Di 11-19h (Do 11-21h)
+OL,7,F31.12.:G11-17h
+OL,8,CElisabeth von Samsonow         F-28.02.
+OL,10,FHeeresgeschichtliches MuseumG
+OL,11,G(3,GArsenal 1,GTel: 05/02 01G10-60301)
+OL,12,Gt{glich au~er Mo 09-17h
+OL,13,F31.12., 01.01. geschlossen
+OL,15,FHofmobiliendepot / M|belmuseum Wien
+OL,16, (7, Andreasg.7,GTel: 01/524 33 57)
+OL,17, t{glich au~er Mo 10-17h
+OL,18,F28.12.,F01.01.:G10-17h
+OL,19,CMade In Austria: M|beldesign 1948-1960
+OL,20,                          F      -08.12.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51807
@@ -140,22 +148,21 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 7/10
 OL,2,Q5]G               Ausstellungen Wien
 OL,3,KJ
-OL,4,FHeidi Horten Collection
-OL,5, (1, Hanuschg.3, Tel: 01/512 50 20)
-OL,6, t{glich au~er Di 11-19h (Do 11-21h)
-OL,7,F24.12.:G11-14h,F31.12.:G11-17h
-OL,8,CElisabeth von Samsonow         F-28.02.
-OL,10,FHeeresgeschichtliches MuseumG
-OL,11,G(3,GArsenal 1,GTel: 05/02 01G10-60301)
-OL,12,Gt{glich au~er Mo 09-17h
-OL,13,F24.12..G10-14h F
-OL,14,F25.12., 31.12., 01.01. geschlossen
-OL,16,FHofmobiliendepot / M|belmuseum Wien
-OL,17, (7, Andreasg.7,GTel: 01/524 33 57)
-OL,18, t{glich au~er Mo 10-17h
-OL,19,F28.12.,F01.01.:G10-17h
-OL,20,CMade In Austria: M|beldesign 1948-1960
-OL,21,                          F      -08.12.
+OL,4,FJ}disches Museum
+OL,5, (1, Dorotheerg.11,GTel: 01/535 04 31)
+OL,6, t{glich au~er Sa 10-18h
+OL,7,F26.12.:G10-18h,F28.12. geschlossen
+OL,8,CSteffy Goldner                 F-22.03.
+OL,9,CDie Morgenl{nder               F-09.05.
+OL,10,FMuseum Judenplatz
+OL,11, So-Do 10-18h, Fr 10-17h
+OL,12,F26.12.:G10-18h,F27.12.:G10-14h,
+OL,13,F28.12. geschlossen
+OL,14,CHeimatlos: Wiener Juden im ExilF-04.04.
+OL,16,FKunstHausWien - Museum Hundertwasser
+OL,17, (3, Untere Wei~gerberstr.13,
+OL,18, Tel: 01/712 04 91) t{glich 10-18hG
+OL,19,CSeeds                          F-14.02.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51808
@@ -165,23 +172,22 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 8/10
 OL,2,Q5]G               Ausstellungen Wien
 OL,3,KJ
-OL,4,FJ}disches Museum
-OL,5, (1, Dorotheerg.11,GTel: 01/535 04 31)
-OL,6, t{glich au~er Sa 10-18h
-OL,7,F24.12.:G10-16h,F26.12.:G10-18h,
-OL,8,F28.12. geschlossen
-OL,9,CSteffy Goldner                 F-22.03.
-OL,10,CDie Morgenl{nder               F-09.05.
-OL,11,FMuseum Judenplatz
-OL,12, So-Do 10-18h, Fr 10-17h
-OL,13,F24.12.:G10-16h,F26.12.:G10-18h,
-OL,14,F27.12.:G10-14h,F28.12. geschlossen
-OL,15,CHeimatlos: Wiener Juden im ExilF-04.04.
-OL,17,FKunstHausWien - Museum Hundertwasser
-OL,18, (3, Untere Wei~gerberstr.13,
-OL,19, Tel: 01/712 04 91) t{glich 10-18hG
-OL,20,F24.12.:G10-15h
-OL,21,CSeeds                          F-14.02.
+OL,4,FKunsthistorisches Museum
+OL,5, (1, M.Theresien-Platz, Tel: 01/52524-0)
+OL,6, t{glich au~er Mo 10-18h (Do 10-21h)
+OL,7,F28.12.:G10-18h
+OL,8,CMeisterwerke japanischer Keramik
+OL,9,C/ Bernini. Malerei und Marmor  F-04.04.
+OL,11,FAu~enstellen:
+OL,13,FEphesos Museum, Hofjagd- & R}stkammer,
+OL,14,FSammlung alter Musikinstrumente
+OL,15, (1, Heldenplatz)G
+OL,16, t{glich au~er Mo 10-18h (Di 10-21h)
+OL,17,F28.12.:G10-18h
+OL,18,CTatort Ephesos: Kleopatra & RomF-29.03.
+OL,20,FSchatzkammerG(1, Hofburg, Schweizerhof)
+OL,21, t{glich au~er Di 09-17.30hG
+OL,22,F29.12.:G09-17.30h,F05.01.:G09-17.30h
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51809
@@ -191,23 +197,23 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D 9/10
 OL,2,Q5]G               Ausstellungen Wien
 OL,3,KJ
-OL,4,FKunsthistorisches Museum
-OL,5, (1, M.Theresien-Platz, Tel: 01/52524-0)
-OL,6, t{glich au~er Mo 10-18h (Do 10-21h)
-OL,7,F24.12.:G10-15h,F28.12.:G10-18h
-OL,8,CMeisterwerke japanischer Keramik
-OL,9,C/ Bernini. Malerei und Marmor  F-04.04.
-OL,10,FAu~enstellen:
-OL,12,FEphesos Museum, Hofjagd- & R}stkammer,
-OL,13,FSammlung alter Musikinstrumente
-OL,14, (1, Heldenplatz)G
-OL,15, t{glich au~er Mo 10-18h (Di 10-21h)
-OL,16,F24.12.:G10-15h,F28.12.:G10-18h
-OL,17,CTatort Ephesos: Kleopatra & RomF-29.03.
-OL,19,FSchatzkammerG(1, Hofburg, Schweizerhof)
-OL,20, t{glich au~er Di 09-17.30hG
-OL,21,F22.12.:G09-17.30h,F24.12.:G09-15h,
-OL,22,F29.12.:G09-17.30h,F05.01.:G09-17.30h,
+OL,4,FK}nstlerhaus
+OL,5, (1, Karlspl.5,GTel: 01/587G96 63)
+OL,6, t{glich 10-18h
+OL,7,CLinda Christanell              F-07.02.
+OL,9,FKarl Marx Hof, Waschsalon Nr.2
+OL,10, (19, Halteraug.7, Tel: 0664/885 40 888)
+OL,11, Do 13-18h, So 12-16h
+OL,12,FBis 02.01. geschlossen
+OL,13,C100 Jahre Amalienbad und
+OL,14,CdasCB{derwesenCim Roten Wien   F-05.09.
+OL,16,FMETAStadt
+OL,17, (Neurath-G.3, Tel: 0900/949 60 96)
+OL,18, Mi/Do/So/Ftg 10-18h, Fr/Sa 10-19h
+OL,19,CHouse Of Banksy          F      -28.02.
+OL,20,F28.12., 29.12.:G10-18h,F31.12.:G10-16h,
+OL,21,F01.01. geschlossen
+OL,22,F04.01., 06.01.:G10-18h
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51810
@@ -217,22 +223,19 @@ CT,8,T
 OL,1,Q5]G               ]AKultur     D10/10
 OL,2,Q5]G               Ausstellungen Wien
 OL,3,KJ
-OL,4,FK}nstlerhaus
-OL,5, (1, Karlspl.5,GTel: 01/587G96 63)
-OL,6, t{glich 10-18h,F24.12.:G10-14h
-OL,7,CLinda Christanell              F-07.02.
-OL,9,FKarl Marx Hof, Waschsalon Nr.2
-OL,10, (19, Halteraug.7, Tel: 0664/885 40 888)
-OL,11, Do 13-18h, So 12-16h
-OL,12,F21.12.-02.01. geschlossen
-OL,13,C100 Jahre Amalienbad und
-OL,14,CdasCB{derwesenCim Roten Wien   F-05.09.
-OL,16,FMETAStadt
-OL,17, (Neurath-G.3, Tel: 0900/949 60 96)
-OL,18, Mi/Do/So/Ftg 10-18h, Fr/Sa 10-19h
-OL,19,CHouse Of Banksy          F      -28.02.
-OL,20,F24.12., 25.12., 01.01. geschlossen
-OL,21,F28.12., 29.12.:G10-18h,F31.12.:G10-16h,
-OL,22,F04.01., 06.01.:G10-18h
+OL,4,FMozarthaus
+OL,5, (1, Domg.5,GTel: 01/512 17 91)
+OL,6, t{glich 10-19hG
+OL,7,F31.12.:G10-18h
+OL,9,FMAK - Museum f}r Angewandte Kunst
+OL,10, (1, Stubenring 5, Tel: 01/71136-0)
+OL,11, t{glich au~er Mo 10-18h (Di 10-21h)
+OL,12,F28.12.:G10.18h,F31.12.:G10-15h
+OL,13,CVally Wieselthier        F      -10.01.
+OL,14,CThomas Demand                  F-24.01.
+OL,15,CArchitekturbauk{sten           F-14.03.
+OL,16,C100 beste Plakate 25           F-04.04.
+OL,17,CDie Wiener Wohnkultur
+OL,18,CderCZwischenkriegszeit         F-02.05.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -28,16 +28,18 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport AUT  D 2/3
 OL,2,Q5]G                        Eishockey
-OL,4,CSamstag
-OL,5, Capitals   - Budapest   17.30h
-OL,6, Pustertal  - VSV        18.00h
-OL,7, Ljubljana  - Salzburg   18.00h
-OL,8, Vorarlberg - Milano     18.00h
-OL,9, Linz       - Fehervar   18.00h
-OL,10, Bozen      - Innsbruck  19.45h
-OL,12,CSonntag
-OL,13, Graz       - KAC        15.30h
-OL,14, F(live in ORF1)
+OL,4,CSamstag, 17.30h
+OL,5,FCapitals   - Budapest   -:-G-:- -:- -:-
+OL,6,C18.00h
+OL,7,FPustertal  - VSV        -:-G-:- -:- -:-
+OL,8,FLjubljana  - Salzburg   -:-G-:- -:- -:-
+OL,9,FVorarlberg - Milano     -:-G-:- -:- -:-
+OL,10,FLinz       - Fehervar   -:-G-:- -:- -:-
+OL,11,C19.45h
+OL,12,FBozen      - Innsbruck  -:-G-:- -:- -:-
+OL,13,CSonntag
+OL,14, Graz       - KAC        15.30h
+OL,15, F(live in ORF1)
 OL,16,CMontag, 28.Dezember
 OL,17, Graz       - Ljubljana  18.30h
 OL,18, VSV        - Capitals   19.15h

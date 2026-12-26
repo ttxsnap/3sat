@@ -8,17 +8,15 @@ OL,2,Q5]G                Ausstellungen A
 OL,3,KJ
 OL,4,FSalzburg - Festungsmuseum
 OL,5, (Hohensalzburg, Tel: 0662/62 08 08-400)
-OL,6, t{glich 09.30-17.00h,F24.12.:G09-14g
+OL,6, t{glich 09.30-17.00h
 OL,8,FSalzburg - Haus der Natur
 OL,9, (Museumspl.5,GTel: 0662/84 26 53)
 OL,10, t{glich 09-17hG
-OL,11,F24.12.:G09-16h,F25.12. geschlossen
-OL,13,FSalzburg - Kunstverein/K}nstlerhausG
-OL,14, (Hellbrunner Str.3, Tel: 0662/84 22 94)
-OL,15, t{glich au~er Mo 12-19h
-OL,16,F24.12.-26.12, 31.12., 01.01.
-OL,17,Fgeschlossen
-OL,18,CAline Bouvy                    F-28.02.
+OL,12,FSalzburg - Kunstverein/K}nstlerhausG
+OL,13, (Hellbrunner Str.3, Tel: 0662/84 22 94)
+OL,14, t{glich au~er Mo 12-19h
+OL,15,F31.12., 01.01. geschlossen
+OL,16,CAline Bouvy                    F-28.02.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52102
@@ -31,15 +29,14 @@ OL,3,KJ
 OL,4,FSalzburg - Museum der Moderne
 OL,5, (Tel: 0662/84 22 20)G
 OL,6, t{glich au~er Mo 10-18h
-OL,7,F24.12., 25.12. geschlossen
-OL,8,F28.12.:G10.18h,F31.12.:G10-14h
-OL,9,F01.01.:G12-18h,F04.01.:G10-18h
-OL,11,FM|nchsbergG(M|nchsberg 32)G
-OL,12,CStano Filko                    F-07.02.
-OL,13,CNeugier im Fluss               F-04.04.
-OL,15,FRupertinumG(Wiener-Philharmoniker-G.9)
-OL,16,CIrma Rafaela Toledo / Hermann Vaske
-OL,17,C/ Kokoschkas Hintergr}ndeF      -03.05.
+OL,7,F28.12.:G10.18h,F31.12.:G10-14h
+OL,8,F01.01.:G12-18h,F04.01.:G10-18h
+OL,10,FM|nchsbergG(M|nchsberg 32)G
+OL,11,CStano Filko                    F-07.02.
+OL,12,CNeugier im Fluss               F-04.04.
+OL,14,FRupertinumG(Wiener-Philharmoniker-G.9)
+OL,15,CIrma Rafaela Toledo / Hermann Vaske
+OL,16,C/ Kokoschkas Hintergr}ndeF      -03.05.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52103
@@ -52,15 +49,13 @@ OL,3,KJ
 OL,4,FKlagenfurt - K{rnten.Museum
 OL,5, (Museumg.2, Tel: 050/536-30599)
 OL,6, Di bis Sa 10-18h (Do 10-20h), So 11-16h
-OL,7,F24.12.-26.12., 31.12., 01.01.
-OL,8,Fgeschlossen
-OL,9,C[gypten in Klagenfurt          F-28.02.
-OL,11,FKlagenfurt - Museum moderner Kunst
-OL,12, (Burgg.8, Tel: 050/536-34112)
-OL,13, t{glich au~er Mo 10-18h (Do 10-20h)G
-OL,14,F24.12., 25.12., 01.01. geschlossen
-OL,15,F31.12.:G10-14h
-OL,16,CUwe Bressnik / Meisterwerke   F -10.01.
+OL,7,F31.12., 01.01.
+OL,8,C[gypten in Klagenfurt          F-28.02.
+OL,10,FKlagenfurt - Museum moderner Kunst
+OL,11, (Burgg.8, Tel: 050/536-34112)
+OL,12, t{glich au~er Mo 10-18h (Do 10-20h)G
+OL,13,F31.12.:G10-14h,F01.01. geschlossen
+OL,14,CUwe Bressnik / Meisterwerke   F -10.01.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52104
@@ -73,7 +68,7 @@ OL,3,KJ
 OL,4,FKlagenfurt - Stadtgalerie
 OL,5, (Theaterg.4,GTel: 0463/537-5545)
 OL,6, t{glich au~er Mo 10-18hG
-OL,7,F24.12.-27.12. geschlossen
+OL,7,FBis 27.12. geschlossen
 OL,8,CKarlheinz Simonitsch
 OL,9,C/ Franz Grabmayr               F-31.01.
 OL,10,FAlpen-Adria-GalerieG(Theaterpl.3)
@@ -93,8 +88,8 @@ OL,6,FHaupthaus geschlossen bis 2029
 OL,8,FAu~enstellen:
 OL,10,FDas Tirol PanoramaG(Bergisel)
 OL,11,Gt{glich au~er Di 09-17h
-OL,12,F24.12., 31.12.:G09-14h,
-OL,13,F25.12. 01.01.-03.01. geschlossenG
+OL,12,F31.12.:G09-14h,
+OL,13,F01.01.-03.01. geschlossen
 OL,14,CWas Blasmusik sein kann        F-31.12.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -110,17 +105,15 @@ OL,5, (Museumstr.15, Tel: 0512/59489-0)
 OL,7,FAu~enstellen:
 OL,9,FVolkskunstmuseumG(Universit{tsstr.2)
 OL,10, t{glich 09-17h
-OL,11,F24.12.:G09-16h,F25.12. geschlossen
-OL,12,F31.12.:G09-14h,F01.01. geschlossenG
-OL,13,CAufgesp}rt. Objekte,
-OL,14,CGeschichten,CGeheimnisse       F-04.04.
-OL,15,FHofkircheG(Universit{tsstr.2)
-OL,16, Mo-Sa 09-17h, So/Ftg 12.30-17h
-OL,17,F24.12.:G09-16h,F31.12.:G09-14h
-OL,19,FZeughausG(Zeughausg.1)
-OL,20, t{glich au~er MoG09-17h
-OL,21,F25.12. geschlossen,F31.12.:G09-14h
-OL,22,F01.01. geschlossen
+OL,11,F31.12.:G09-14h,F01.01. geschlossenG
+OL,12,CAufgesp}rt. Objekte,
+OL,13,CGeschichten,CGeheimnisse       F-04.04.
+OL,14,FHofkircheG(Universit{tsstr.2)
+OL,15, Mo-Sa 09-17h, So/Ftg 12.30-17h
+OL,16,F31.12.:G09-14h
+OL,18,FZeughausG(Zeughausg.1)
+OL,19, t{glich au~er MoG09-17h
+OL,20,F31.12.:G09-14h,F01.01. geschlossen
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52107
@@ -135,13 +128,13 @@ OL,5, (Rennweg 1, Tel: 0512/58 71 86-19)
 OL,6,Gt{glich 09-17h
 OL,7,CSisi als Medienstar            F-11.01.
 OL,9,FInnsbruck - Schloss Ambras
-OL,10, (Tel: 01/52524-4802) t{glich 10-17h
-OL,12,FInnsbruck - Kunsthalle Taxispalais
-OL,13, (Maria-Theresien-Str.45,
-OL,14, Tel: 0512/594 89 401)
-OL,15, t{glich au~er Mo 11-18h (Do 11-20h)
-OL,16,F24.12., 25.12., 31.12., 01.01.
-OL,17,Fgeschlossen
+OL,10, (Tel: 01/52524-4802)
+OL,11, t{glich 10-17hG
+OL,13,FInnsbruck - Kunsthalle Taxispalais
+OL,14, (Maria-Theresien-Str.45,
+OL,15, Tel: 0512/594 89 401)
+OL,16, t{glich au~er Mo 11-18h (Do 11-20h)
+OL,17,F31.12., 01.01.Fgeschlossen
 OL,18,Cdie acht freundinnen     F      -21.02.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -155,20 +148,18 @@ OL,3,KJ
 OL,4,FBregenz - vorarlberg museum
 OL,5, (Kornmarktpl.1, Tel: 05574/46050)
 OL,6, t{glich au~er Mo 10-18h (Do 10-20h)
-OL,7,F24.12., 25.12., 31.12. geschlossen
-OL,8,F01.01.:G14-18h
-OL,9,CBaustelle Erinnerung           F-29.08.
-OL,11,FBregenz - KunsthausG
-OL,12,G(Karl-Tizian-Platz,GTel: 05574/48594)
-OL,13,Gt{glich au~er Mo 10-18h (Do 10-20h)
-OL,14,F24.12., 25.12., 31.12. geschlossen
-OL,15,F01.01.:G14-18hCTorkwase Tyson  F-24.01.
-OL,17,FDornbirn  - Flatz Museum
-OL,18, (Marktstr.33, Tel: 05572/306 48 39)
-OL,19, Do 17-20h, Fr 15-17h, Sa 11-17h
-OL,20,F23.12., 30.12.:G13-19h
-OL,21,F24.12.-29.12. geschlossen
-OL,22,CWalter Niedermayr              F-31.01.
+OL,7,F31.12. geschlossen,F01.01.:G14-18h
+OL,8,CBaustelle Erinnerung           F-29.08.
+OL,10,FBregenz - KunsthausG
+OL,11,G(Karl-Tizian-Platz,GTel: 05574/48594)
+OL,12,Gt{glich au~er Mo 10-18h (Do 10-20h)
+OL,13,F31.12. geschlossen,F01.01.:G14-18h
+OL,14,CTorkwase Tyson                 F-24.01.
+OL,16,FDornbirn  - Flatz Museum
+OL,17, (Marktstr.33, Tel: 05572/306 48 39)
+OL,18, Do 17-20h, Fr 15-17h, Sa 11-17h
+OL,19,FBis 29.12. geschlossen, 30.12.:G13-19h
+OL,20,CWalter Niedermayr              F-31.01.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52109
@@ -181,15 +172,13 @@ OL,3,KJ
 OL,4,FDornbirn - Stadtmuseum
 OL,5, (Marktpl.11,GTel: 05572/306-4911)
 OL,6, t{glich au~er Mo 10-17hG
-OL,7,F24.12., 25.12., 31.12., 01.01.
-OL,8,Fgeschlossen
-OL,9,CErbst}ck trifft Sammlung       F-07.02.
-OL,11,FHohenems - J}disches MuseumG
-OL,12,G(Schweizer Str.5,GTel: 05576/73989)
-OL,13, t{glich au~er Mo 10-17hG
-OL,14,F24.12.-25.12., 31.12., 01.01.
-OL,15,Fgeschlossen
-OL,16,CAlles vergessen                F-03.10.
+OL,7,F31.12., 01.01. geschlossen
+OL,8,CErbst}ck trifft Sammlung       F-07.02.
+OL,10,FHohenems - J}disches MuseumG
+OL,11,G(Schweizer Str.5,GTel: 05576/73989)
+OL,12, t{glich au~er Mo 10-17hG
+OL,13,F31.12., 01.01. geschlossen
+OL,14,CAlles vergessen                F-03.10.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52110
@@ -203,12 +192,12 @@ OL,4,FNachbarl{nder:F
 OL,6,FM}nchen - Kunsthalle
 OL,7, (Theatinerstr.8, Tel: 0049/89/22 44 12)
 OL,8, t{glich 10-20h
-OL,9,F24.12. geschlossen,F31.12.:G10-17h
+OL,9,F31.12.:G10-17h
 OL,10,CBarcelona Moderna        F      -21.02.
 OL,12,FPassau - Museum moderner Kunst W|rlen
 OL,13, (Br{ug.17, Tel: 0049/851/38 38 79)
 OL,14, t{glich au~er Mo 10-18h
-OL,15,F24.12., 31.12. geschlossen
+OL,15,F31.12. geschlossen
 OL,16,C40 Jahre ZF Kulturstiftung: Best Of
 OL,17,                                F-24.01.
 OL,18,CLuisa Buddrus / Mathilda Wenzl F-14.03.

@@ -5,21 +5,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis StephanstagG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis SonntagabendG
 OL,6,CTessin und EngadinG
-OL,7,GIn der Nacht verziehen sich die Wolken
-OL,8,Gauch im Engadin. Bei meist klarem
-OL,9,GHimmel liegen die Tiefstwerte im Tessin
-OL,10,Gzwischen 1 und 6 Grad, im Engadin bei -
-OL,11,G6 bis -1 Grad. Der Nordf|hn wird
-OL,12,Gallm{hlich schw{cher.
-OL,14,GAm Stephanstag scheint meist die Sonne.
-OL,15,GVor allem in den Morgenstunden hat es
-OL,16,Geinige ausgedehnte hohe Wolkenfelder.
-OL,17,GIm Tessin etwa 11 Grad, im Engadin 4
-OL,18,Gbis 6 Grad.
-OL,22,FSimon Eschle, SRF MeteoG
+OL,7,GEs bleibt sonnig. Die Temperaturen
+OL,8,Gsteigen mit nachlassendem Nordf|hn
+OL,9,Gs}dseitig des Alpenhauptkamms auf 10
+OL,10,Gbis 15 Grad. Im Engadin 3 bis 6 Grad.
+OL,11,GIn der Nacht ziehen hohe Wolken
+OL,12,Gvor}ber. Tiefstwerte im Tessin -1 bis
+OL,13,G3 Grad. Im Engadin rund -2 Grad, lokal
+OL,14,Gbis -11 Grad.
+OL,15,GAm Sonntag scheint im Tessin, Misox,
+OL,16,GBergell und Puschlav trotz teils
+OL,17,Gdichterer Wolkenfelder h{ufig die
+OL,18,GSonne. Sonst ist es wechselnd bew|lkt
+OL,19,Gund ab und zu fl|ckelt es. Im Tessin
+OL,20,Gerneut Nordf|hn, H|chstwerte 11 bis 15
+OL,21,GGrad, im Engadin um 1 Grad.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -28,20 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CAussichten bis Montag, 28. DezemberG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CAussichten bis Dienstag, 29. DezemberG
 OL,6,CAlpens}dseite und EngadinG
-OL,7,GMorgen Vormittag ziehen Wolken auf. Vor
-OL,8,Gallem in S}db}nden f{llt tags}ber
-OL,9,Gzeitweise Regen und ab 1100 m Schnee.
-OL,10,GIm Tessin und im Misox wird es mit
-OL,11,GNordf|hn sonniger. Im Tessin 10 bis 14
-OL,12,GGrad, im Engadin um 1 Grad.
-OL,14,GAm Montag scheint oft die Sonne. Vor
-OL,15,Gallem am Vormittag ziehen einige
-OL,16,GWolkenfelder vor}ber. Um 10 Grad im
-OL,17,GTessin, etwa 1 Grad im Engadin.
-OL,22,FSimon Eschle, SRF MeteoG
+OL,7,GIm Tessin, Misox, Bergell und Puschlav
+OL,8,Gscheint am Montag und am Dienstag die
+OL,9,GSonne. Zeitweise macht sich der
+OL,10,GNordf|hn bemerkbar, im Tessin
+OL,11,GH|chstwerte um 10 Grad.
+OL,13,GIm Engadin und M}nstertal ist es am
+OL,14,GMontag wechselnd bew|lkt mit sonnigen
+OL,15,GPhasen. Vor allem im Unterengadin ist
+OL,16,Gwenig Schnee m|glich. Am Dienstag
+OL,17,Gscheint nach Wolken- und
+OL,18,GHochnebelresten oft die Sonne.
+OL,19,GH|chstwerte um 2 Grad.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703
@@ -50,24 +56,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F21.30 (neu ca. 12.00)
-OL,5,CTrend bis Neujahr, 1. Januar 2027G
-OL,6,CZum Jahreswechsel Schneefall m|glichG
-OL,7,GAm Dienstag ist es im Jura und im
-OL,8,GMittelland ver{nderlich bew|lkt, lokal
-OL,9,Gwird es kurz nass. Sonst dominiert die
-OL,10,GSonne. Am Mittwoch ist es in den Alpen
-OL,11,Gund im Osten f|hnig und noch lange
-OL,12,Gtrocken. Sonst breitet sich tags}ber
-OL,13,GRegen aus, die Schneefallgrenze liegt
-OL,14,Gzwischen 900 und 1300 m. H|chstwerte an
-OL,15,Gbeiden Tagen zwischen 6 und 10 Grad.
-OL,16,GAn Silvester und Neujahr ist es im
-OL,17,GNorden wechselhaft und h{ufig nass, die
-OL,18,GSchneefallgrenze kann vor}bergehend auf
-OL,19,G600 bis 400 m sinken. Etwas k}hler mit
-OL,20,G3 bis 7 Grad. Im S}den bleibt es wohl
-OL,21,Geine Spur freundlicher und milder.
-OL,22,FJ}rg Zogg, SRF MeteoG
+OL,4,G                 F12.00 (neu ca. 21.45)
+OL,5,CTrend bis Samstag, 2. JanuarG
+OL,6,CEher selten sonnigG
+OL,7,GDie Prognosen ab Mittwoch sind alles
+OL,8,Gandere als in Stein gemeisselt.
+OL,9,GVoraussichtlich ziehen am Mittwoch in
+OL,10,Gder ganzen Schweiz Wolken auf. Im
+OL,11,GNorden ist es f|hnig, im S}den gibt es
+OL,12,Gerste Niederschl{ge. 6 bis lokal 11
+OL,13,GGrad. Auf Silvester erreicht uns eine
+OL,14,GKaltfront und bringt ver{nderliches
+OL,15,GWetter bei rund 5 Grad. An Neujahr
+OL,16,Gzieht aus Westen wahrscheinlich erneut
+OL,17,GNiederschlag auf und auch am Samstag
+OL,18,Gbleibt es unbest{ndig. Die
+OL,19,GSchneefallgrenze ist noch sehr
+OL,20,Gunsicher. H|chstwerte im neuen Jahr 2
+OL,21,Gbis 6 Grad.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -6,22 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachmittagGvon Salzburg ost-
-OL,6,Gw{rts viele Wolken, aber zunehmend
-OL,7,Gtrocken. Sonst teils sonnig, teils
-OL,8,Gnebelig. Meist 3 bis 11 Grad, in
-OL,9,G2000m H|he um 0, im Westen bis
-OL,10,G8 Grad. Teils gro~e Lawinengefahr!
-OL,11,FMorgenGmeist nebelig oder bew|lkt,
-OL,12,Gam ehesten zu Beginn im Bergland noch
-OL,13,Getwas Sonne. Von Vorarlberg bis Ober-
-OL,14,G|sterreich schon ab dem Vormittag
-OL,15,Gfeucht, sp{ter auch in anderen
+OL,5,FHeute AbendGim Mostviertel und in der
+OL,6,Gn|rdlichen Obersteiermark einzelne
+OL,7,GSchauer m|glich, bald auch hier tro-
+OL,8,Gcken. In den Niederungen vermehrt Ne-
+OL,9,Gbel oder Hochnebel und von W her
+OL,10,GWolken. Abk}hlung meist auf +5 bis
+OL,11,G-2, in klaren T{lern bis auf -7 Grad.
+OL,13,FMorgenGmeist tr}b und von Vorarlberg
+OL,14,Gbis Ober|sterreich schon ab dem Vor-
+OL,15,Gmittag feucht, sp{ter auch in anderen
 OL,16,GLandesteilen Schauer mit Schnee auf
 OL,17,G800 bis 1200m H|he. Teils auflebender
 OL,18,GW- bis NW-Wind und maximal 1 bis 9
 OL,19,GGrad, in 2000m Abk}hlung auf -4 Grad.
-OL,22,F                             ORF 10:00h
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -31,24 +30,23 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FMo:GIn den meisten Landesteilen unbe-
-OL,6,Gst{ndig mit vielen Wolken, einigen
-OL,7,GSchauern und lebhaftem bis kr{ftigem
-OL,8,GW- bis NW-Wind, in h|heren Lagen zum
-OL,9,GTeil sogar st}rmisch. Schneefall-
-OL,10,Ggrenze von etwa 800m auf rund 1300m
-OL,11,GH|he steigend. Im S}den eher wenig
-OL,12,GWind und einiges an Sonne, in manchen
-OL,13,GBecken aber z{her Nebel. H|chstwerte
-OL,14,G2 bis 10, in 2000m H|he um -2 Grad.
-OL,15,FDi:GIm Westen und S}den }berwiegend
-OL,16,Gsonnig, nur stellenweise l{nger
-OL,17,Gbew|lkt oder nebelig. Von Salzburg
-OL,18,Gostw{rts wechselnd bew|lkt und bis
-OL,19,GMittag noch einige Schauer. Teils
-OL,20,Glebhafter W-Wind und meist 4 bis 12,
-OL,21,Gin manchen Alpent{lern um 0 Grad.
-OL,22,F                             ORF 10:00h
+OL,5,FMo:GVielerorts unbest{ndig mit
+OL,6,Geinigen Schauern und lebhaftem bis
+OL,7,Gkr{ftigem W- bis NW-Wind. In h|heren
+OL,8,GLagen zum Teil st}rmisch. Schneefall-
+OL,9,Ggrenze von etwa 800 auf rund 1300m
+OL,10,Gsteigend. Im S}den eher wenig Wind
+OL,11,Gund einiges an Sonne, in manchen
+OL,12,GBecken aber z{her Nebel. H|chstwerte
+OL,13,G2 bis 10, in 2000m H|he um -2 Grad.
+OL,14,FDi:GIm Westen und S}den }berwiegend
+OL,15,Gsonnig, nur stellenweise l{nger
+OL,16,Gbew|lkt oder nebelig. Von Salzburg
+OL,17,Gostw{rts wechselnd bew|lkt und bis
+OL,18,GMittag noch einige Schauer. Teils
+OL,19,Glebhafter W-Wind und meist 4 bis 12,
+OL,20,Gin manchen Alpent{lern um 0 Grad.
+OL,21,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -72,6 +70,6 @@ OL,16,Gbew|lkt und von Westen und S}den her
 OL,17,Gvermehrt Regen und Schneefall.
 OL,18,GTeils lebhafter Wind und 1 bis 9,
 OL,19,Gim S}dosten bis 12 Grad.
-OL,22,F                             ORF 10:00h
+OL,21,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
