@@ -1,44 +1,31 @@
 DE,3sat HD
-PN,37001
-SC,0001
+PN,37000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 1/2
-OL,2,Q5]GSonntag, 27. Dezember
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GMontag, 28. Dezember
 OL,3,                       EX1D107X281226Xss
-OL,4,  03:53 - 05:24 Uhr          EEVPSE0350G
-OL,5,FFDie StandesbeamtinCUT
-OL,6,FFSpielfilm CH/2008
-OL,8, Rahel ist l{ngst verheiratet und Mut-
-OL,9, ter. Sie hat sich mit ihrem wenig spek-
-OL,10, takul{ren Alltag als Gemeindemitarbei-
-OL,11, terin und durchschnittliche Standesbe-
-OL,12, amtin abgefunden.
-OL,14,FIn ihrer Ehe vermisst sie die Leiden-
-OL,15,Fschaft und gemeinsame Interessen, die
-OL,16,Fsie mit ihrem Mann Thomas verbinden
-OL,17,Fw}rden. Ben ist mit seiner Verlobten,
-OL,18,Fder Schauspielerin Tinka Panzer, zu Be-
-OL,19,Fsuch bei seinem Vater, als er zuf{llig
-OL,20,Fauf seine Jugendliebe Rahel trifft.
+OL,4,  17:20 - 18:00 Uhr          EXVPSX1720G
+OL,5,FFWildes Neuseeland (2/3)CUT AD
+OL,6,FFIm Reich der Extreme
+OL,7,
+OL,8, Gr|~er kann der Gegensatz kaum sein:
+OL,9, Ist der Norden Neuseelands sonnig und
+OL,10, warm und aus dem Feuer der Vulkane ge-
+OL,11, boren, so ist der S}den seine kalte,
+OL,12, wankelm}tige Schwester.
+OL,13,
+OL,14,FAn manchen Tagen laufen alle vier Jah-
+OL,15,Freszeiten auf einmal binnen 24 Stunden
+OL,16,Fab. Die K}sten sind gepr{gt von orkan-
+OL,17,Fartigen Winden, Gletscher reichen bis
+OL,18,Fans Meer, und in den schroffen Bergen
+OL,19,Fder S}dalpen m}ssen Tiere tagt{glich
+OL,20,Fmit Eis und Schnee ringen.
+OL,21,
+OL,22,
 OL,23,A]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,37002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 2/2
-OL,2,Q5]GSonntag, 27. Dezember
-OL,3,                       EX1D107X281226Xss
-OL,4,  03:53 - 05:24 Uhr          EEVPSE0350G
-OL,5,FFDie StandesbeamtinCUT
-OL,6,FFSpielfilm CH/2008
-OL,8, Rahel ............. Marie Leuenberger
-OL,9, Ben ............... Dominique Jann
-OL,10, Tinka ............. Oriana Schrage
-OL,11, Thomas ............ Beat Marti
-OL,12, Judith ............ Jennifer Schmid
-OL,13, G. Morger
-OL,15,FRegie: Micha Lewinsky
-OL,23,A]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

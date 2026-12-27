@@ -9,20 +9,20 @@ OL,3,KJ                     Stand: 27.12.2026
 OL,4,COber|sterreich           Schnee/Loipen
 OL,5,GFeuerkogel - Ebensee ..  65-100/  0 km
 OL,6,CSalzburg                 Schnee/Loipen
-OL,7,FKitzsteinhorn - Maiskog 100-185/  0 km
+OL,7,FKitzsteinhorn - Maiskog  40-195/  5 km
 OL,8,GSchischaukel Bad Gastei  20- 82/  0 km
 OL,9,CK{rnten                  Schnee/Loipen
 OL,10,FDreil{ndereck .........  20- 30/  0 km
 OL,11,GKoralpe (K) ...........  15- 20/  0 km
-OL,12,FM|lltaler Gletscher ...   3-105/  0 km
+OL,12,FM|lltaler Gletscher ...   5-105/  8 km
 OL,13,CTirol                    Schnee/Loipen
 OL,14,GAchenkirch am Achensee   15- 40/  2 km
 OL,15,FErpfendorf/L{rchenhof .  40- 45/  9 km
-OL,16,GFieberbrunn  -  Skicirc  80- 80/  0 km
+OL,16,GFieberbrunn  -  Skicirc  80- 80/ 32 km
 OL,17,FHochzillertal-Kaltenbac   0-150/  0 km
-OL,18,GHopfgarten - Ski  Welt   40-110/ 14 km
+OL,18,GHopfgarten - Ski  Welt   40-100/ 14 km
 OL,19,FKaltenbach ............   0-150/  0 km
-OL,20,GKaunertaler Gletscher . 170-220/  0 km
+OL,20,GKaunertaler Gletscher . 170-220/ 15 km
 OL,21,FKirchdorf .............  35- 40/  9 km
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442
@@ -36,16 +36,16 @@ OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 27.12.2026
 OL,4,CTirol (Forts.)           Schnee/Loipen
 OL,5,FPertisau ..............  15- 40/ 17 km
-OL,6,GPitztaler Gletscher ...  30-200/  0 km
+OL,6,GPitztaler Gletscher ...  30-280/  0 km
 OL,7,FPitztaler Gletscher - R   0- 65/  0 km
-OL,8,GScheffau/Wilder Kaiser   40-110/ 14 km
-OL,9,FSkiwelt Brixen im Thale  40-110/ 14 km
-OL,10,GSkiwelt Ellmau ........  40-110/ 14 km
-OL,11,FSkiwelt Going .........  40-110/ 14 km
-OL,12,GSkiwelt S|ll ..........  40-110/ 14 km
-OL,13,FSkiwelt Westendorf ....  40-110/ 14 km
-OL,14,GSt.Anton-St.Christoph-S  55-210/10000 k
-OL,15,FSt.Johann in Tirol - Ob  45- 75/  9 km
+OL,8,GScheffau/Wilder Kaiser   40-100/ 14 km
+OL,9,FSkiwelt Brixen im Thale  40-100/ 14 km
+OL,10,GSkiwelt Ellmau ........  40-100/ 14 km
+OL,11,FSkiwelt Going .........  40-100/ 14 km
+OL,12,GSkiwelt S|ll ..........  40-100/ 14 km
+OL,13,FSkiwelt Westendorf ....  40-100/ 14 km
+OL,14,GSt.Anton-St.Christoph-S  50-185/10000 k
+OL,15,FSt.Johann in Tirol - Ob  50- 85/  9 km
 OL,16,GSteinberg/Achensee ....  15- 40/  0 km
 OL,17,FWiesing ...............   0-  0/  0 km
 OL,18,CVorarlberg               Schnee/Loipen
@@ -63,7 +63,7 @@ OL,1,Q5]G               ]AWintersportD 3/3
 OL,2,Q5]G                 Schneeh|hen
 OL,3,KJ                     Stand: 27.12.2026
 OL,4,CSteiermark               Schnee/Loipen
-OL,5,FDachstein Gletscher ...   0-275/  0 km
+OL,5,FDachstein Gletscher ...   0-280/ 80 km
 OL,6,GPr{bichl/Polster ......  40- 60/  0 km
 OL,22,KJ Zusammenstellung: ARB\-Info-Dienst
 OL,23,A]G420 <-           Lawinen AUT -> 442

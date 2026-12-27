@@ -1,44 +1,31 @@
 DE,3sat HD
-PN,35601
-SC,0001
+PN,35600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 1/2
-OL,2,Q5]GSonntag, 27. Dezember
-OL,3,                       EX1D107X271226Xss
-OL,4,  06:53 - 08:23 Uhr          EEVPSE0650G
-OL,5,FFVollweib sucht HalbtagsmannCUT
-OL,7, Mit der Rolle der alleinerziehenden
-OL,8, Mutter hat Anna Schr|der sich l{ngst
-OL,9, abgefunden. Schon vor der Geburt ihres
-OL,10, nunmehr achtj{hrigen Sohns Tobi hat ihr
-OL,11, fr}herer Mann Peter sie sitzen lassen.
-OL,13,FW{hrend er in Amerika Karriere machte,
-OL,14,Fhat Anna einen kleinen, verschuldeten
-OL,15,FPartyservice }bernommen und k{mpft nun
-OL,16,Fum das gesch{ftliche ]berleben. Dank
-OL,17,Fihrer T}chtigkeit kann sie sich }ber
-OL,18,Fmangelnde Auftr{ge nicht beklagen. Aber
-OL,19,Fsie f}hlt sich ausgelaugt.
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GMontag, 28. Dezember
+OL,3,                       EX1D107X281226Xss
+OL,4,  07:00 - 07:45 Uhr          EXVPSX0700G
+OL,5,FFAustraliens wilde W{lder
+OL,6,
+OL,7, Abgeschieden vom Rest der Welt beher-
+OL,8, bergt Australien eine beeindruckende
+OL,9, Vielfalt an au~ergew|hnlichen und wun-
+OL,10, dersamen Lebewesen, die nirgendwo sonst
+OL,11, auf der Erde zu finden sind.
+OL,12,
+OL,13,FVon }ppigen, tropischen Regenw{ldern
+OL,14,Fbis hin zu trockenen gigantischen Euka-
+OL,15,Flyptusw{ldern beheimaten die diversen
+OL,16,F\kosysteme des Landes unz{hlige Arten,
+OL,17,Fdie alle ihre eigenen Besonderheiten
+OL,18,Fhaben.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,A]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 2/2
-OL,2,Q5]GSonntag, 27. Dezember
-OL,3,                       EX1D107X271226Xss
-OL,4,  06:53 - 08:23 Uhr          EEVPSE0650G
-OL,5,FFVollweib sucht HalbtagsmannCUT
-OL,7, Anna .............. Christine Neubauer
-OL,8, Thomas ............ Markus Kn}fken
-OL,9, Tobi .............. Paul Metzger
-OL,10, Onkel Jakob ....... Ralf Wolter
-OL,11, Peter ............. Florian Fitz
-OL,12, Barbara ........... Amalie Bizer
-OL,14,FRegie: Helmut Metzger
-OL,15,FBuch/Autor: Kerstin Oesterlin, Jessica
-OL,16,FSchellack
-OL,23,A]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

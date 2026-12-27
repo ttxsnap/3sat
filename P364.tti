@@ -1,40 +1,31 @@
 DE,3sat HD
-PN,36401
-SC,0001
+PN,36400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 1/2
-OL,2,Q5]GSonntag, 27. Dezember
-OL,3,                       EX1D107X271226Xss
-OL,4,  18:46 - 20:15 Uhr          EEVPSE1845G
-OL,5,FFHeute heiratet mein MannCUT AD
-OL,7, Caroline und Robert Petersen sind
-OL,8, gl}cklich voneinander geschieden. Doch
-OL,9, dass Robert, ein erfolgreicher Archi-
-OL,10, tekt, wieder heiraten will, wirft die
-OL,11, chaotische Buchh{ndlerin aus der Bahn.
-OL,13,FAls Robert sie auch noch zu seiner Ver-
-OL,14,Flobungsfeier mit der j}ngeren, attrak-
-OL,15,Ftiven Bankerin Yvonne L}nemann einl{dt,
-OL,16,Ffasst Caroline einen Plan: Sie taucht
-OL,17,Fmit ihrem angeblich neuen Liebhaber,
-OL,18,Fdem Antiquit{tenh{ndler Janosch, auf
-OL,19,Fdem Fest auf.
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GMontag, 28. Dezember
+OL,3,                       EX1D107X281226Xss
+OL,4,  12:50 - 13:35 Uhr          EXVPSX1250G
+OL,5,FFMythos AustralienCUT
+OL,6,
+OL,7, Sydney gilt als eine der sch|nsten
+OL,8, St{dte weltweit. Ihr Opernhaus am Hafen
+OL,9, ist ein ebenso unverkennbares Marken-
+OL,10, zeichen wie der Eiffelturm in Paris
+OL,11, oder die Freiheitsstatue in New York.
+OL,12,
+OL,13,FSydney ist zwar nicht die Hauptstadt
+OL,14,FAustraliens, sondern "nur" die des Bun-
+OL,15,Fdesstaates New South Wales, aber mit
+OL,16,Ffast f}nf Millionen Einwohnern ist es
+OL,17,Fdie gr|~te Stadt des Kontinents und ein
+OL,18,FAnziehungspunkt f}r Besucher aus der
+OL,19,Fganzen Welt.
+OL,20,
+OL,21,
+OL,22,
 OL,23,A]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 2/2
-OL,2,Q5]GSonntag, 27. Dezember
-OL,3,                       EX1D107X271226Xss
-OL,4,  18:46 - 20:15 Uhr          EEVPSE1845G
-OL,5,FFHeute heiratet mein MannCUT AD
-OL,7, Caroline Petersen . Aglaia Szyszkowitz
-OL,8, Robert Petersen ... Walter Sittler
-OL,10,FRegie: Michael Kreihsl
-OL,11,FBuch/Autor: Markus Mayer, Eva Spreitz-
-OL,12,Fhofer
-OL,23,A]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

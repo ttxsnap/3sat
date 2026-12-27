@@ -5,21 +5,18 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis SonntagabendG
 OL,6,CTessin und EngadinG
-OL,7,GIn der Nacht ziehen hohe Wolken
-OL,8,Gvor}ber. Tiefstwerte im Tessin -1 bis
-OL,9,G3 Grad. Im Engadin rund -2 Grad, lokal
-OL,10,Gbis -11 Grad.
-OL,12,GAm Sonntag scheint im Tessin, Misox,
-OL,13,GBergell und Puschlav trotz teils
-OL,14,Gdichterer Wolkenfelder h{ufig die
-OL,15,GSonne. Sonst ist es wechselnd bew|lkt
-OL,16,Gund ab und zu fl|ckelt es. Im Tessin
-OL,17,Gkommt Nordf|hn auf, H|chstwerte 11 bis
-OL,18,G15 Grad, im Engadin um 1 Grad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute scheint im Tessin, Misox, Bergell
+OL,8,Gund Puschlav trotz teils dichterer
+OL,9,GWolkenfelder h{ufig die Sonne. Sonst
+OL,10,Gist es wechselnd bew|lkt mit kurzen
+OL,11,Gsonnigen Phasen. Am Mittag und
+OL,12,GNachmittag schneit es leicht.
+OL,13,GAufkommender Nordf|hn. H|chstwerte 10
+OL,14,Gbis 14 Grad, im Engadin um 1 Grad.
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -28,11 +25,11 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Dienstag, 29. DezemberG
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GIm Tessin, Misox, Bergell und Puschlav
-OL,8,Gscheint am Montag und am Dienstag die
+OL,8,Gscheint morgen und am Dienstag die
 OL,9,GSonne. Zeitweise macht sich der
 OL,10,GNordf|hn bemerkbar, im Tessin
 OL,11,GH|chstwerte um 10 Grad.
@@ -43,7 +40,7 @@ OL,16,Gwenig Schnee m|glich. Am Dienstag
 OL,17,Gscheint nach Wolken- und
 OL,18,GHochnebelresten oft die Sonne.
 OL,19,GH|chstwerte um 2 Grad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703

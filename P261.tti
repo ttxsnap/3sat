@@ -6,24 +6,26 @@ CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G              Fu~ball:FBundesliga
 OL,3,KJ
-OL,4,F1.FSV Mainz 05 - 1.FC K|ln .. 2:2 (2:1)
-OL,6, Im Duell der Karnevalshochburgen jubel-
-OL,7, te Mainz 05 zuerst. Mwene stocherte im
-OL,8, Liegen den Ball zu Tietz, der Torj{ger
-OL,9, schoss diesen durch die Beine von Simp-
-OL,10, son-Pusey ins Tor. Die Rheinhessen ver-
-OL,11, werteten auch ihre zweite Gelegenheit:
-OL,12, Posch reagierte schneller als die FC-
-OL,13, Abwehr und traf ins linke Eck. Immer-
-OL,14, hin, auch der FC nutzte seine erste
-OL,15, Chance. Said El Malas Schuss war noch
-OL,16, abgef{lscht.
-OL,18, Nach der Pause dr}ckte der FSV, aber
-OL,19, Sebulonson tanzte sich durch den Straf-
-OL,20, raum und glich aus. Said El Mala hatte
-OL,21, noch zwei Chancen,lie~ sie aber liegen.
+OL,4,C          FSV Mainz - 1.FC K|ln
+OL,5, Tore         F    2G-F2
+OL,6, Torsch}sse   F   18G-F8
+OL,7, Exp. Goals   F1,960G-F0,625
+OL,8, P{sse        F  441G-F479
+OL,9, Ecken        F   11G-F4
+OL,10, Fouls        F   11G-F7
+OL,11, Laufstrecke  F119,4G-F113,0
+OL,12, in Kilometern
+OL,14, Meiste Sch}sse
+OL,15,F            Tietz 4G-F2 El Mala
+OL,16, Meiste P{sse
+OL,17,F           Amiri 69G-F75 Okon-Engstler
+OL,18, Schnellster Spieler (km/h)
+OL,19,F       Gruber 33,63G-F35,74 El Mala
+OL,20, Am weitesten gelaufen (km)
+OL,21,F       Martel 12,40G-F13,01 Johannesson
 OL,22,KJ
 OL,23,A]G200 <-                       -> 262
+OL,26,@}DO^rw
 FL,5FF,5FF,5FF,5FF,5FF,5FF
 PN,26102
 SC,0001
@@ -51,31 +53,6 @@ OL,21, noch zwei Chancen,lie~ sie aber liegen.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 262
 PN,26103
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,FSV Elversberg - Hamburger SV  1:1 (0:0)
-OL,6,FTore:G0:1 Gr|nbaek (49.), 1:1 Onyeka
-OL,7, (52.)
-OL,8, Liegen den Ball zu Tietz, der Torj{ger
-OL,9,FElversberg:GKristof - Sirch, Pinckert,
-OL,10,CRohr,GLa.G}nther (74.Adam) - Keidel,
-OL,11, Poreba, Petkov (88.Darvich), Onyeka
-OL,12, (88.Schnellbacher), Zimmerschied (64.
-OL,13, Krattenmacher) - Futkeu (64.Mokwa)
-OL,15,FHamburg:GTangvik - Bornauw,CMuskovic
-OL,16, (88.Poulsen), Torunarigha -CEl Ouahdi,
-OL,17, Capaldo,CM|ller Wolfe,GAdelineC(65.
-OL,18,CStange),GGr|nbaek (74.Sambi Lokonga) -
-OL,19, Daka (64.Moffi),CR|ssing-Lelesiit
-OL,20, (65.Fabio Vieira)
-OL,21,FS:GSchlager  FZ:G9.307 (ausverkauft)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 263
-PN,26104
 SC,0002
 PS,8240
 CT,8,T

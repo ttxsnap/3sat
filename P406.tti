@@ -5,22 +5,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CGrosswetterlageG
-OL,6,CKaltfront am SonntagG
-OL,7,GAm Sonntag }berquert uns eine
-OL,8,GKaltfront. Dahinter folgt vor}bergehend
-OL,9,Getwas trockenere Luft, am Montag bringt
-OL,10,Geine Warmfront erneut einen Schub
-OL,11,GFeuchtigkeit. Am Dienstag trocknet die
-OL,12,GLuft von oben her allm{hlich ab. Im
-OL,13,GS}den ist es mit Nordf|hn meist
-OL,14,Gfreundlicher.
-OL,17,CTops und Flops morgenG
+OL,6,CFrontG
+OL,7,GHeute }berquert uns eine Kaltfront.
+OL,8,GDahinter folgt vor}bergehend etwas
+OL,9,Gtrockenere Luft. Am Montag bringt eine
+OL,10,GWarmfront erneut einen Schub
+OL,11,GFeuchtigkeit zu uns. Am Dienstag
+OL,12,Gtrocknet die Luft von oben her
+OL,13,Gallm{hlich ab. Im S}den ist es mit
+OL,14,GNordf|hn meist freundlicher.
+OL,17,CTops und Flops heuteG
 OL,18,GAm meisten Sonne: Tessin
-OL,19,GSt{rkster Wind: Alpens}dhang, m{ssiger
-OL,20,GNordf|hn
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,19,GSt{rkster Wind: Alpens}dhang und
+OL,20,GAlpengipfel, m{ssiger Nordf|hn
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40602
@@ -29,22 +29,17 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis SonntagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GIn der Nacht ziehen Wolken auf. In der
-OL,8,GFr}h fallen in der Nordwestschweiz
-OL,9,Gerste Regentropfen. Tiefstwerte bei 1
-OL,10,Gbis 4 Grad.
-OL,12,GAm Sonntag zieht aus Nordwesten ein
-OL,13,GRegenband vor}ber. Dahinter folgt eine
-OL,14,Gl{ngere trockene und teils sonnige
-OL,15,GPhase, bevor es da und dort neue
-OL,16,GSchauer gibt. Schnee ab rund 1000 m.
-OL,17,GMit auffrischendem S}dwestwind steigen
-OL,18,Gdie Temperaturen am Nachmittag auf rund
-OL,19,G7 Grad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute zieht aus Nordwesten am Morgen
+OL,8,Gein Regenband vor}ber. Dahinter folgt
+OL,9,Geine l{ngere trockene und teils sonnige
+OL,10,GPhase, bevor es da und dort neue
+OL,11,GSchauer gibt. Schnee ab rund 1000 m.
+OL,12,GMit auffrischendem S}dwestwind rund 7
+OL,13,GGrad.
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40603
@@ -53,20 +48,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis SonntagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GIn der Nacht ist es zun{chst klar, dann
-OL,8,Gzunehmend wechselnd bew|lkt.
-OL,9,GTiefstwerte -2 bis +3 Grad.
-OL,11,GAm Sonntagvormittag zieht aus
-OL,12,GNordwesten Niederschlag auf. Um die
-OL,13,GMittagszeit gibt es verbreitet ein
-OL,14,Gtrockenes, sonniges Fenster. Danach
-OL,15,Gteils neue Schauer. Schnee ab 1000 m,
-OL,16,Gbei intensiven Niederschl{gen lokal
-OL,17,Gtiefer. Um 6 Grad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute ist es wechselnd bew|lkt. Kurze
+OL,8,Gsonnige Abschnitte sind m|glich. Aus
+OL,9,GNordwesten zieht Niederschlag auf. Am
+OL,10,GNachmittag und Abend ist es neben
+OL,11,GSchauern teilweise l{ngere Zeit
+OL,12,Gtrocken. Schneefallgrenze auf 1000 bis
+OL,13,G800 m sinkend.
+OL,14,GH|chstwerte um 6 Grad. Auf den Bergen
+OL,15,Gkr{ftiger Wind aus Nordwesten.
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40604
@@ -75,14 +69,14 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Dienstag, 29. DezemberG
 OL,6,CAlpennordseite und WallisG
-OL,7,GAm Montag ist es zun{chst stark, am
-OL,8,GNachmittag wechselnd bew|lkt.
-OL,9,GStellenweise ist etwas Regen m|glich.
-OL,10,GInneralpin wahrscheinlich meist trocken
-OL,11,Gund zeitweise sonnig. Milde 6 bis 10
+OL,7,GAm Montag ist es wechselnd bis stark
+OL,8,Gbew|lkt. Stellenweise f{llt etwas
+OL,9,GRegen. Kurze sonnige Abschnitte sind
+OL,10,Gm|glich, besonders im Wallis ist es
+OL,11,Gl{ngere Zeit sonnig. Milde 6 bis 10
 OL,12,GGrad, schwacher bis m{ssiger
 OL,13,GS}dwestwind, auf exponierten Gipfeln
 OL,14,Gteils st}rmisch.
@@ -90,9 +84,9 @@ OL,15,GAm Dienstag gibt es im Flachland, Jura
 OL,16,Gund in den Voralpen ein Gemisch aus
 OL,17,GHochnebel und Sonne. In den Alpen
 OL,18,Gscheint oft die Sonne, in den T{lern
-OL,19,Gm|glicherweise ebenfalls zeitweise
-OL,20,GHochnebel. Je nach Sonne 4 bis 9 Grad.
+OL,19,Gzun{chst Hochnebel. Je nach Sonne 4 bis
+OL,20,G9 Grad.
 OL,21,GSchwacher bis m{ssiger S}dwestwind.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,22,FSimon Eschle, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

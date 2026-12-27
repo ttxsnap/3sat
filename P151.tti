@@ -3,10 +3,35 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/4
+OL,1,Q5]G               ]ANachrichtenD 1/5
+OL,2,Q5]G                 Schweiz
+OL,3,C"Tante Ju"-Verfahren eingestellt
+OL,4,F]ber acht Jahre nach dem Absturz einer
+OL,5,Fhistorischen Ju-52 in den B}ndner Ber-
+OL,6,Fgen hat die Bundesanwaltschaft das Ver-
+OL,7,Ffahren eingestellt. Eine Beschwerde
+OL,8,Fdagegen ist aber noch h{ngig.
+OL,10,GDie Bundesanwaltschaft hatte jahrelang
+OL,11,Gwegen fahrl{ssiger T|tung und fahrl{s-
+OL,12,Gsiger St|rung des |ffentlichen Verkehrs
+OL,13,Germittelt. Im vergangenen Mai hat sie
+OL,14,Gdas Verfahren aber eingestellt. Sie hat
+OL,15,Geinen entsprechenden Bericht des "Sonn-
+OL,16,Gtagsblick" best{tigt. Allerdings habe
+OL,17,Geine Verfahrenspartei Beschwerde dage-
+OL,18,Ggen eingereicht, weshalb die Verf}gung
+OL,19,Gbislang nicht rechtskr{ftig sei.
+OL,21,FIm Sommer 2018 st}rzte am Piz Segnas
+OL,22,Fbei Flims/GR eine Ju-52 ab. Alle 20
+OL,23,FMenschen an Bord kamen ums Leben.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/5
 OL,2,Q5]G                 Schweiz
 OL,3,CNach fast 60 Jahren ist Schluss
-OL,4,FDer "SonntagsBlick" ist nach fast sechs
+OL,4,FDer "Sonntagsblick" ist nach fast sechs
 OL,5,FJahrzehnten zum letzten Mal erschienen.
 OL,7,G96 Seiten umfasst die letzte Ausgabe
 OL,8,Grund um Politik, Gesellschaft, Boule-
@@ -16,19 +41,19 @@ OL,11,GTitelgeschichte. "Adieu, Gr}ezi", steht
 OL,12,Gin Grossbuchstaben. Die {lteste Sonn-
 OL,13,Gtagszeitung der Schweiz gab immer wie-
 OL,14,Gder mit Enth}llungen, Skandalen und
-OL,15,GProvokationen zu reden - und pr{gte da-
-OL,16,Gmit die Schweizer Medienlandschaft seit
-OL,17,Gder Gr}ndung 1969.
+OL,15,GProvokationen zu reden und pr{gte damit
+OL,16,Gdie Schweizer Medienlandschaft seit der
+OL,17,GGr}ndung 1969.
 OL,19,FDas Gesch{ft mit der gedruckten Zei-
 OL,20,Ftung, mit der Konkurrenz, mit den Inse-
 OL,21,Fraten ist schwieriger geworden, und so
 OL,22,Fsetzt der Verlag Ringier k}nftig auf
 OL,23,Feine neue Wochenendausgabe am Samstag.
-PN,15102
-SC,0002
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/4
+OL,1,Q5]G               ]ANachrichtenD 3/5
 OL,2,Q5]G                 Schweiz
 OL,3,CT|dlicher Lawinenniedergang im Wallis
 OL,4,FAm Freitag ist im Kanton Wallis, ober-
@@ -49,11 +74,11 @@ OL,20,FDer verletzte Skitoureng{nger, ein 18-
 OL,21,Fj{hriger Schweizer, sei ins Spital ge-
 OL,22,Fflogen worden, so die Kantonspolizei.
 OL,23,FEr befinde sich nicht in Lebensgefahr.
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/4
+OL,1,Q5]G               ]ANachrichtenD 4/5
 OL,2,Q5]G                 Schweiz
 OL,3,CSchliessung wegen fremder Pistenraupe
 OL,4,FAus Sicherheitsgr}nden hat die Bergbahn
@@ -74,19 +99,29 @@ OL,20,Feine H}tte betreibt. Laut Medien sagte
 OL,21,Fdie Frau, sie habe nur Lebensmittel zur
 OL,22,FH}tte gebracht und die Piste nicht be-
 OL,23,Fsch{digt.
-PN,15104
-SC,0004
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/4
+OL,1,Q5]G               ]ANachrichtenD 5/5
 OL,2,Q5]G                 Schweiz
-OL,3,CBrand verursacht grossen Sachschaden
-OL,4,FBeim Brand einer Wohnung in einem Mehr-
-OL,5,Ffamilienhaus ist am Samstag in Binz/ZH
-OL,6,Fein Sachschaden von mehreren Hundert-
-OL,7,Ftausend Franken entstanden. Verletzt
-OL,8,Fwurde niemand. Die rund 20 Bewohner der
-OL,9,FLiegenschaft konnten das Geb{ude recht-
-OL,10,Fzeitig verlassen, wie die Kantonspoli-
-OL,11,Fzei Z}rich mitteilte. Die genaue Brand-
-OL,12,Fursache sei noch nicht gekl{rt.
+OL,3,CWasserrohrbr}che und Sch{den in Zug
+OL,4,FAm Samstagnachmittag sind in der Stadt
+OL,5,FZug fast gleichzeitig zwei Wasserrohre
+OL,6,Fgeborsten. Der Vorfall l|ste einen
+OL,7,FGrosseinsatz der Feuerwehr aus. Mindes-
+OL,8,Ftens drei Liegenschaften und mehrere
+OL,9,FAutos seien besch{digt worden, schreibt
+OL,10,Fdie Zuger Polizei. Die Feuerwehr ver-
+OL,11,Fhinderte, dass das verschmutzte Wasser
+OL,12,Fin den Zugersee lief.
+OL,14,CBrand verursacht grossen Sachschaden
+OL,15,GBeim Brand einer Wohnung in einem Mehr-
+OL,16,Gfamilienhaus ist am Samstag in Binz/ZH
+OL,17,Gein Sachschaden von mehreren Hundert-
+OL,18,Gtausend Franken entstanden. Verletzt
+OL,19,Gwurde niemand. Die rund 20 Bewohner der
+OL,20,GLiegenschaft konnten das Geb{ude recht-
+OL,21,Gzeitig verlassen, wie die Kantonspoli-
+OL,22,Gzei Z}rich mitteilte. Die genaue Brand-
+OL,23,Gursache sei noch nicht gekl{rt.

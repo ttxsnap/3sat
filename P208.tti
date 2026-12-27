@@ -4,24 +4,23 @@ SC,0000
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
+OL,2,Q5]G                 Sport:FEishockey
 OL,3,KJ
-OL,4,FSieg f}r Hartenstein und Oklahoma
-OL,6, Der deutsche Basketball-Profi Isaiah
-OL,7, Hartenstein hat sein "Christmas Game"
-OL,8, mit Oklahoma City Thunder in der NBA
-OL,9, gewonnen. Der Meister von 2025 siegte
-OL,10, bei den Minnesota Timberwolves mit
-OL,11, 114:107. Hartenstein steuerte als
-OL,12, Starter in 32 Minuten acht Punkte und
-OL,13, neun Rebounds zum Erfolg bei. Shai
-OL,14, Gilgeous-Alexander war mit 38 Punkten
-OL,15, Topscorer.
-OL,17, Das Duell zwischen Nikola Jokic und
-OL,18, Stephen Curry entschied der Serbe f}r
-OL,19, sich. Er feierte mit Denver einen
-OL,20, 116:108-Sieg bei Currys Golden State
-OL,21,               Warriors.@       573
+OL,4,FNHL: Boston beendet Niederlagen-Serie
+OL,6, Marco Sturm und die Boston Bruins haben
+OL,7, in der Eishockey-Profiliga NHL ihre
+OL,8, Serie von vier Niederlagen gestoppt.
+OL,9, Gegen die New York Islanders gelang der
+OL,10, Mannschaft des deutschen Cheftrainers
+OL,11, ein 5:2. Der Tscheche Pavel Zacha traf
+OL,12, dabei doppelt, Nationalspieler John-
+OL,13, Jason Peterka blieb ohne Scorerpunkt.
+OL,15, Niederlagen kassierten die deutschen
+OL,16, Nationalspieler Moritz Seider und Nico
+OL,17, Sturm. Seider unterlag mit den Detroit
+OL,18, Red Wings 1:3 bei den Nashville Preda-
+OL,19, tors, Sturm verlor mit Minnesota Wild
+OL,20, 2:3 gegen die New York Jets.F>> 571
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
 PN,20802
@@ -29,128 +28,28 @@ SC,0000
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
+OL,2,Q5]G                 Sport:FEishockey
 OL,3,KJ
-OL,4,FSieg f}r Hartenstein und Oklahoma
-OL,6, Der deutsche Basketball-Profi Isaiah
-OL,7, Hartenstein hat sein "Christmas Game"
-OL,8, mit Oklahoma City Thunder in der NBA
-OL,9, gewonnen. Der Meister von 2025 siegte
-OL,10, bei den Minnesota Timberwolves mit
-OL,11, 114:107. Hartenstein steuerte als
-OL,12, Starter in 32 Minuten acht Punkte und
-OL,13, neun Rebounds zum Erfolg bei. Shai
-OL,14, Gilgeous-Alexander war mit 38 Punkten
-OL,15, Topscorer.
-OL,17, Das Duell zwischen Nikola Jokic und
-OL,18, Stephen Curry entschied der Serbe f}r
-OL,19, sich. Er feierte mit Denver einen
-OL,20, 116:108-Sieg bei Currys Golden State
-OL,21,                    Warriors.@       573
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20803
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
-OL,3,KJ
-OL,4,FSieg f}r Hartenstein und Oklahoma
+OL,4,FNHL: Boston beendet Niederlagen-Serie
 OL,5,
-OL,6, Der deutsche Basketball-Profi Isaiah
-OL,7, Hartenstein hat sein "Christmas Game"
-OL,8, mit Oklahoma City Thunder in der NBA
-OL,9, gewonnen. Der Meister von 2025 siegte
-OL,10, bei den Minnesota Timberwolves mit
-OL,11, 114:107. Hartenstein steuerte als
-OL,12, Starter in 32 Minuten acht Punkte und
-OL,13, neun Rebounds zum Erfolg bei. Shai
-OL,14, Gilgeous-Alexander war mit 38 Punkten
-OL,15, Topscorer.
-OL,16,
-OL,17, Das Duell zwischen Nikola Jokic und
-OL,18, Stephen Curry entschied der Serbe f}r
-OL,19, sich. Er feierte mit Denver einen
-OL,20, 116:108-Sieg bei Currys Golden State
-OL,21,                     Warriors.@       57
+OL,6, Marco Sturm und die Boston Bruins haben
+OL,7, in der Eishockey-Profiliga NHL ihre
+OL,8, Serie von vier Niederlagen gestoppt.
+OL,9, Gegen die New York Islanders gelang der
+OL,10, Mannschaft des deutschen Cheftrainers
+OL,11, ein 5:2. Der Tscheche Pavel Zacha traf
+OL,12, dabei doppelt, Nationalspieler John-
+OL,13, Jason Peterka blieb ohne Scorerpunkt.
+OL,14,
+OL,15, Niederlagen kassierten die deutschen
+OL,16, Nationalspieler Moritz Seider und Nico
+OL,17, Sturm. Seider unterlag mit den Detroit
+OL,18, Red Wings 1:3 bei den Nashville Preda-
+OL,19, tors, Sturm verlor mit Minnesota Wild
+OL,20,  2:3 gegen die New York Jets.@       57
+OL,21,
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,20804
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
-OL,3,KJ
-OL,4,FSieg f}r Hartenstein und Oklahoma
-OL,6, Der deutsche Basketball-Profi Isaiah
-OL,7, Hartenstein hat sein "Christmas Game"
-OL,8, mit Oklahoma City Thunder in der NBA
-OL,9, gewonnen. Der Meister von 2025 siegte
-OL,10, bei den Minnesota Timberwolves mit
-OL,11, 114:107. Hartenstein steuerte als
-OL,12, Starter in 32 Minuten acht Punkte und
-OL,13, neun Rebounds zum Erfolg bei. Shai
-OL,14, Gilgeous-Alexander war mit 38 Punkten
-OL,15, Topscorer.
-OL,17, Das Duell zwischen Nikola Jokic und
-OL,18, Stephen Curry entschied der Serbe f}r
-OL,19, sich. Er feierte mit Denver einen
-OL,20, 116:108-Sieg bei Currys Golden State
-OL,21,   Warriors.@       573
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20805
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
-OL,3,KJ
-OL,4,FSieg f}r Hartenstein und Oklahoma
-OL,6, Der deutsche Basketball-Profi Isaiah
-OL,7, Hartenstein hat sein "Christmas Game"
-OL,8, mit Oklahoma City Thunder in der NBA
-OL,9, gewonnen. Der Meister von 2025 siegte
-OL,10, bei den Minnesota Timberwolves mit
-OL,11, 114:107. Hartenstein steuerte als
-OL,12, Starter in 32 Minuten acht Punkte und
-OL,13, neun Rebounds zum Erfolg bei. Shai
-OL,14, Gilgeous-Alexander war mit 38 Punkten
-OL,15, Topscorer.
-OL,17, Das Duell zwischen Nikola Jokic und
-OL,18, Stephen Curry entschied der Serbe f}r
-OL,19, sich. Er feierte mit Denver einen
-OL,20, 116:108-Sieg bei Currys Golden State
-OL,21,       Warriors.@       573
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20806
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
-OL,3,KJ
-OL,4,FSieg f}r Hartenstein und Oklahoma
-OL,6, Der deutsche Basketball-Profi Isaiah
-OL,7, Hartenstein hat sein "Christmas Game"
-OL,8, mit Oklahoma City Thunder in der NBA
-OL,9, gewonnen. Der Meister von 2025 siegte
-OL,10, bei den Minnesota Timberwolves mit
-OL,11, 114:107. Hartenstein steuerte als
-OL,12, Starter in 32 Minuten acht Punkte und
-OL,13, neun Rebounds zum Erfolg bei. Shai
-OL,14, Gilgeous-Alexander war mit 38 Punkten
-OL,15, Topscorer.
-OL,17, Das Duell zwischen Nikola Jokic und
-OL,18, Stephen Curry entschied der Serbe f}r
-OL,19, sich. Er feierte mit Denver einen
-OL,20, 116:108-Sieg bei Currys Golden State
-OL,21,         Warriors.@       573
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
