@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 23:00h
+OL,3,                           Stand: 05:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GLoferer Alm (SBG 1626m) .......   8,8`C
-OL,7,GKolomannsberg (OOE 1114m) .....   8,8`C
-OL,8,GLinz/Stadt (OOE 265m) .........   8,2`C
-OL,9,GHahnenkamm/Ehrenb. (TIR 1760m).   8,1`C
-OL,10,GLaterns/Gapfohlal. (VBG 1550m).   8,0`C
-OL,11,GAmstetten (NOE 270m) ..........   8,0`C
-OL,12,GWels (OOE 314m) ...............   7,8`C
+OL,6,GKolomannsberg (OOE 1114m) .....   9,1`C
+OL,7,GFraxern (VBG 809m) ............   9,0`C
+OL,8,GLinz/Stadt (OOE 265m) .........   7,8`C
+OL,9,GBregenz (VBG 440m) ............   7,5`C
+OL,10,GTannheim (TIR 1101m) ..........   7,5`C
+OL,11,GLoferer Alm (SBG 1626m) .......   7,1`C
+OL,12,GMelk (NOE 265m) ...............   6,9`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GTannheim (TIR 1101m) ..........  -3,1`C
-OL,16,GSeefeld (TIR 1182m) ...........  -3,1`C
-OL,17,GSillian (TIR 1081m) ...........  -3,0`C
-OL,18,GK|tschach-Mauthen (KAE 706m) ..  -2,7`C
-OL,19,GHolzgau (TIR 1110m) ...........  -2,6`C
-OL,20,GBad Bleiberg (KAE 922m) .......  -2,4`C
-OL,21,GSchoppernau (VBG 850m) ........  -2,3`C
+OL,15,GSchwarzau im Freiw. (NOE 788m).  -4,6`C
+OL,16,GSillian (TIR 1081m) ...........  -4,1`C
+OL,17,GSeefeld (TIR 1182m) ...........  -3,9`C
+OL,18,GK|tschach-Mauthen (KAE 706m) ..  -3,4`C
+OL,19,GGrossarltal (SBG 900m) ........  -3,3`C
+OL,20,GRauris (SBG 935m) .............  -3,1`C
+OL,21,GEhrwald (TIR 994m) ............  -3,0`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

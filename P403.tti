@@ -1,5 +1,36 @@
 DE,3sat HD
 PN,40301
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter
+OL,2,Q5]G                 D Aussichten
+OL,3,KJ
+OL,4,FDeutschland morgen
+OL,5,
+OL,6, S}dosten anfangs noch bedeckt und vor
+OL,7, allem von der Donau bis zu den Alpen
+OL,8, regnet es noch. Ansonsten wechseln sich
+OL,9, viele und immer wieder dichte Wolken
+OL,10, mit Auflockerungen ab. In den meisten
+OL,11, Regionen Deutschlands wird man am Sonn-
+OL,12, tag die Sonne zumindest kurz zu sehen
+OL,13, bekommen. Dazu gibt es ein paar Schau-
+OL,14, er, die im h|heren Bergland ab 500 bis
+OL,15, 800 Metern H|he als Schnee niedergehen.
+OL,16, Im Norddeutschen Tiefland ist es mei-
+OL,17, stens trocken, dort sind nur wenige
+OL,18, Schauer unterwegs. Die H|chstwerte lie-
+OL,19, gen zwischen 4 Grad in einigen Gebirgen
+OL,20, und 10 Grad im Breisgau. In der Nacht
+OL,21, im Nordwesten verbreitet starke, |rt-
+OL,22,KJ
+OL,23,A]G401 <-     Wetter \sterreich -> 404
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,40302
 SC,0001
 PS,8240
 CT,8,T
@@ -25,7 +56,7 @@ OL,21, AmFSonntagGist der Himmel im Osten und
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40302
+PN,40303
 SC,0002
 PS,8240
 CT,8,T

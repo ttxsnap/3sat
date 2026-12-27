@@ -3,7 +3,7 @@ PN,27901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 1/5
+OL,1,Q5]G               ]ASport AUT  D 1/3
 OL,2,Q5]G                        Eishockey
 OL,4,FGruppe A
 OL,5,FLangnau     - Mannheim     4:2
@@ -26,31 +26,7 @@ PN,27902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 2/5
-OL,2,Q5]G                        Eishockey
-OL,4,CSamstag
-OL,5,FBozen      - Innsbruck  2:1G0:0 1:1 1:0
-OL,6, 2.700; Karlsson 32., Schneider 43./PP;
-OL,7, Kernberger 27.
-OL,8, Strafminuten: 4 bzw. 4
-OL,10,FLjubljana  - Salzburg   5:4 n.P.
-OL,11, 3.700; Meyer 20.,  G1:0 1:2 2:2/0:0 1:0
-OL,12, Lawrence 27., Bohinc 43., Urbas 43.,
-OL,13, Brennan entscheidender Penalty;
-OL,14, Raffl 38./PP, Huber 40.,48., B|hm 48.
-OL,15, Strafminuten: 10 bzw. 12
-OL,17,FPustertal  - VSV        5:3G2:0 0:3 3:0
-OL,18, 3.100; Lobis 11., Bardreau 13.,
-OL,19, Ierullo 45., Fitzgerald 50./PP,
-OL,20, Bowlby 60.; Rauchenwald 25.,
-OL,21, Hancock 25./PP, Teasdale 35.;
-OL,22, Strafminuten: 4 bzw. 4
-OL,23,A]G200 <-          Gewinnzahlen -> 280
-PN,27903
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 3/5
+OL,1,Q5]G               ]ASport AUT  D 2/3
 OL,2,Q5]G                        Eishockey
 OL,4,CSamstag
 OL,5,FLinz       - Fehervar   4:3 n.V.
@@ -69,25 +45,11 @@ OL,19, Allison 44./PP; Strafminuten: 9 bzw. 38
 OL,21,CSonntag
 OL,22, Graz       - KAC        15.30hF*
 OL,23,A]G200 <-          Gewinnzahlen -> 280
-PN,27904
-SC,0004
+PN,27903
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 4/5
-OL,2,Q5]G                        Eishockey
-OL,4,CMontag
-OL,5, Graz      - Ljubljana   18.30h
-OL,6, VSV       - Capitals    19.15h
-OL,7, Innsbruck - Vorarlberg  19.15h
-OL,8, Fehervar  - Budapest    19.15h
-OL,9, Bozen     - Salzburg    19.45h
-OL,10, Mailand   - Pustertal   19.45h
-OL,23,A]G200 <-          Gewinnzahlen -> 280
-PN,27905
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 5/5
+OL,1,Q5]G               ]ASport AUT  D 3/3
 OL,2,Q5]G                       GEishockey
 OL,4,FGrunddurchgang
 OL,5,  1.Bozen S}dtirol Alp.  33 20 3 4 6  70

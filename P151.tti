@@ -3,7 +3,32 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/3
+OL,1,Q5]G               ]ANachrichtenD 1/4
+OL,2,Q5]G                 Schweiz
+OL,3,CNach fast 60 Jahren ist Schluss
+OL,4,FDer "SonntagsBlick" ist nach fast sechs
+OL,5,FJahrzehnten zum letzten Mal erschienen.
+OL,7,G96 Seiten umfasst die letzte Ausgabe
+OL,8,Grund um Politik, Gesellschaft, Boule-
+OL,9,Gvard und Sport. Dieses Mal macht er
+OL,10,Gsich und sein Ende gleich selbst zur
+OL,11,GTitelgeschichte. "Adieu, Gr}ezi", steht
+OL,12,Gin Grossbuchstaben. Die {lteste Sonn-
+OL,13,Gtagszeitung der Schweiz gab immer wie-
+OL,14,Gder mit Enth}llungen, Skandalen und
+OL,15,GProvokationen zu reden - und pr{gte da-
+OL,16,Gmit die Schweizer Medienlandschaft seit
+OL,17,Gder Gr}ndung 1969.
+OL,19,FDas Gesch{ft mit der gedruckten Zei-
+OL,20,Ftung, mit der Konkurrenz, mit den Inse-
+OL,21,Fraten ist schwieriger geworden, und so
+OL,22,Fsetzt der Verlag Ringier k}nftig auf
+OL,23,Feine neue Wochenendausgabe am Samstag.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/4
 OL,2,Q5]G                 Schweiz
 OL,3,CT|dlicher Lawinenniedergang im Wallis
 OL,4,FAm Freitag ist im Kanton Wallis, ober-
@@ -24,11 +49,11 @@ OL,20,FDer verletzte Skitoureng{nger, ein 18-
 OL,21,Fj{hriger Schweizer, sei ins Spital ge-
 OL,22,Fflogen worden, so die Kantonspolizei.
 OL,23,FEr befinde sich nicht in Lebensgefahr.
-PN,15102
-SC,0002
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/3
+OL,1,Q5]G               ]ANachrichtenD 3/4
 OL,2,Q5]G                 Schweiz
 OL,3,CSchliessung wegen fremder Pistenraupe
 OL,4,FAus Sicherheitsgr}nden hat die Bergbahn
@@ -49,11 +74,11 @@ OL,20,Feine H}tte betreibt. Laut Medien sagte
 OL,21,Fdie Frau, sie habe nur Lebensmittel zur
 OL,22,FH}tte gebracht und die Piste nicht be-
 OL,23,Fsch{digt.
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/3
+OL,1,Q5]G               ]ANachrichtenD 4/4
 OL,2,Q5]G                 Schweiz
 OL,3,CBrand verursacht grossen Sachschaden
 OL,4,FBeim Brand einer Wohnung in einem Mehr-

@@ -6,21 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute AbendGim Mostviertel und in der
-OL,6,Gn|rdlichen Obersteiermark einzelne
-OL,7,GSchauer m|glich, bald auch hier tro-
-OL,8,Gcken. In den Niederungen vermehrt Ne-
-OL,9,Gbel oder Hochnebel und von W her
-OL,10,GWolken. Abk}hlung meist auf +5 bis
-OL,11,G-2, in klaren T{lern bis auf -7 Grad.
-OL,13,FMorgenGmeist tr}b und von Vorarlberg
-OL,14,Gbis Ober|sterreich schon ab dem Vor-
-OL,15,Gmittag feucht, sp{ter auch in anderen
-OL,16,GLandesteilen Schauer mit Schnee auf
-OL,17,G800 bis 1200m H|he. Teils auflebender
-OL,18,GW- bis NW-Wind und maximal 1 bis 9
-OL,19,GGrad, in 2000m Abk}hlung auf -4 Grad.
-OL,22,F                             ORF 16:00h
+OL,5,FHeuteGmeist tr}b und von Vorarlberg
+OL,6,Gbis Ober|sterreich schon ab dem Vor-
+OL,7,Gmittag feucht, sp{ter auch in anderen
+OL,8,GLandesteilen Schauer mit Schnee auf
+OL,9,G800 bis 1200m H|he. Teils auflebender
+OL,10,GW- bis NW-Wind und maximal 1 bis 9,
+OL,11,Gin 2000m Abk}hlung auf -4 Grad.
+OL,12,FMorgenGunbest{ndig mit einigen
+OL,13,GSchauern und lebhaftem bis kr{ftigem
+OL,14,GW- bis NW-Wind. In h|heren Lagen zum
+OL,15,GTeil st}rmisch. Schneefallgrenze von
+OL,16,Getwa 800 auf rund 1300m steigend. Im
+OL,17,GS}den einiges an Sonne, in manchen
+OL,18,GBecken aber z{her Nebel. H|chstwerte
+OL,19,G2 bis 10, in 2000m H|he um -2 Grad.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -30,72 +31,37 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FMo:GVielerorts unbest{ndig mit
-OL,6,Geinigen Schauern und lebhaftem bis
-OL,7,Gkr{ftigem W- bis NW-Wind. In h|heren
-OL,8,GLagen zum Teil st}rmisch. Schneefall-
-OL,9,Ggrenze von etwa 800 auf rund 1300m
-OL,10,Gsteigend. Im S}den eher wenig Wind
-OL,11,Gund einiges an Sonne, in manchen
-OL,12,GBecken aber z{her Nebel. H|chstwerte
-OL,13,G2 bis 10, in 2000m H|he um -2 Grad.
-OL,14,FDi:GIm Westen und S}den }berwiegend
-OL,15,Gsonnig, nur stellenweise l{nger
-OL,16,Gbew|lkt oder nebelig. Von Salzburg
-OL,17,Gostw{rts wechselnd bew|lkt und bis
-OL,18,GMittag noch einige Schauer. Teils
-OL,19,Glebhafter W-Wind und meist 4 bis 12,
-OL,20,Gin manchen Alpent{lern um 0 Grad.
-OL,21,F                             ORF 16:00h
+OL,5,FDi:GIm Westen und S}den }berwiegend
+OL,6,Gsonnig, nur stellenweise l{nger
+OL,7,Gbew|lkt oder nebelig. Von Salzburg
+OL,8,Gostw{rts wechselnd bew|lkt und bis
+OL,9,GMittag noch einige Schauer. Teils
+OL,10,Glebhafter W-Wind und meist 4 bis 12,
+OL,11,Gin manchen Alpent{lern um 0 Grad.
+OL,13,FMi:GSonne und hohe Wolkenfelder, in
+OL,14,Gmanchen T{lern und rund um die Alpen
+OL,15,Gstellenweise auch z{her Nebel oder
+OL,16,GHochnebel. In den Karnischen Alpen
+OL,17,Gund den Karawanken allm{hlich dich-
+OL,18,Gtere Wolken und etwas Schneefall m|g-
+OL,19,Glich. Eher wenig Wind, auf manchen
+OL,20,GBergen auflebender S- bis W-Wind.
+OL,21,GH|chstwerte meist 2 bis 10 Grad.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AWetter     D 2/4
-OL,2,Q5]G                 Lage Schweiz
-OL,3,G            5-Tage-Prognose
-OL,4,G                 F18.00 (neu ca. 06.00)
-OL,5,CPrognosen bis SonntagabendG
-OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GIn der Nacht ziehen Wolken auf. In der
-OL,8,GFr}h fallen in der Nordwestschweiz
-OL,9,Gerste Regentropfen. Tiefstwerte bei 1
-OL,10,Gbis 4 Grad.
-OL,11,Glich. Eher wenig Wind, auf manchen
-OL,12,GAm Sonntag zieht aus Nordwesten ein
-OL,13,GRegenband vor}ber. Dahinter folgt eine
-OL,14,Gl{ngere trockene und teils sonnige
-OL,15,GPhase, bevor es da und dort neue
-OL,16,GSchauer gibt. Schnee ab rund 1000 m.
-OL,17,GMit auffrischendem S}dwestwind steigen
-OL,18,Gdie Temperaturen am Nachmittag auf rund
-OL,19,G7 Grad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
-OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40404
-SC,0003
-PS,8240
-CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FMi:GSonne und hohe Wolkenfelder, in
-OL,6,Gmanchen T{lern und rund um die Alpen
-OL,7,Gstellenweise auch z{her Nebel oder
-OL,8,GHochnebel. In den Karnischen Alpen
-OL,9,Gund den Karawanken allm{hlich dich-
-OL,10,Gtere Wolken und etwas Schneefall m|g-
-OL,11,Glich. Eher wenig Wind, auf manchen
-OL,12,GBergen auflebender S- bis W-Wind.
-OL,13,GH|chstwerte meist 2 bis 10 Grad.
-OL,15,FDo (Silvester):GMeist nebelig oder
-OL,16,Gbew|lkt und von Westen und S}den her
-OL,17,Gvermehrt Regen und Schneefall.
-OL,18,GTeils lebhafter Wind und 1 bis 9,
-OL,19,Gim S}dosten bis 12 Grad.
-OL,21,F                             ORF 16:00h
+OL,5,FDo (Silvester):GMeist nebelig oder
+OL,6,Gbew|lkt und von Westen und S}den her
+OL,7,Gvermehrt Regen und Schneefall.
+OL,8,GTeils lebhafter Wind und 1 bis 9,
+OL,9,Gim S}dosten bis 12 Grad.
+OL,21,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
