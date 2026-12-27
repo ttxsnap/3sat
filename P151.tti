@@ -3,7 +3,7 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/5
+OL,1,Q5]G               ]ANachrichtenD 1/4
 OL,2,Q5]G                 Schweiz
 OL,3,C"Tante Ju"-Verfahren eingestellt
 OL,4,F]ber acht Jahre nach dem Absturz einer
@@ -28,7 +28,7 @@ PN,15102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/5
+OL,1,Q5]G               ]ANachrichtenD 2/4
 OL,2,Q5]G                 Schweiz
 OL,3,CNach fast 60 Jahren ist Schluss
 OL,4,FDer "Sonntagsblick" ist nach fast sechs
@@ -53,7 +53,7 @@ PN,15103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/5
+OL,1,Q5]G               ]ANachrichtenD 3/4
 OL,2,Q5]G                 Schweiz
 OL,3,CT|dlicher Lawinenniedergang im Wallis
 OL,4,FAm Freitag ist im Kanton Wallis, ober-
@@ -78,32 +78,7 @@ PN,15104
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/5
-OL,2,Q5]G                 Schweiz
-OL,3,CSchliessung wegen fremder Pistenraupe
-OL,4,FAus Sicherheitsgr}nden hat die Bergbahn
-OL,5,Fin Bosco Gurin/TI das gesamte Skigebiet
-OL,6,Fgeschlossen. Grund daf}r sei ein frem-
-OL,7,Fdes Pistenfahrzeug, das ohne Bewilli-
-OL,8,Fgung im Gebiet herumgefahren sein soll.
-OL,10,GDie Bergbahn fordert von den Beh|rden
-OL,11,Gund der B}rgergemeinde, sie sollen dem
-OL,12,GBetreiber des fremden Pistenfahrzeugs
-OL,13,Gverbieten, im Skigebiet herumzufahren,
-OL,14,Gdamit die Sicherheit der Skifahrerinnen
-OL,15,Gund Skifahrer wieder gew{hrleistet sei.
-OL,17,FIn der Mitteilung der Bergbahn wird
-OL,18,Fauch die Pr{sidentin eines Bergsport-
-OL,19,Fvereins erw{hnt, der in dem Skigebiet
-OL,20,Feine H}tte betreibt. Laut Medien sagte
-OL,21,Fdie Frau, sie habe nur Lebensmittel zur
-OL,22,FH}tte gebracht und die Piste nicht be-
-OL,23,Fsch{digt.
-PN,15105
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/5
+OL,1,Q5]G               ]ANachrichtenD 4/4
 OL,2,Q5]G                 Schweiz
 OL,3,CWasserrohrbr}che und Sch{den in Zug
 OL,4,FAm Samstagnachmittag sind in der Stadt

@@ -7,19 +7,19 @@ OL,1,Q5]G               ]ANachrichtenD 1/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
 OL,4, FSerben w{hlen neuen Pr{sidenten
-OL,6, GIn Serbien hat heute die Wahl eines
-OL,7, Gneuen Staatschefs begonnen. Zwei
-OL,8, GMonate nach ihrem Erdrutschsieg bei
-OL,9, Gder Parlamentswahl steht die Studen-
-OL,10, Gtenliste vor einem weiteren Erfolg.
-OL,12, GIhr Kandidat, der 65-j{hrige Chemie-
-OL,13, Gprofessor Radomir Saicic, d}rfte
-OL,14, Gschon im 1.Wahlgang mit gro~er Mehr-
-OL,15, Gheit gew{hlt werden. Die gr|~te
-OL,16, GOppositionspartei SNS von Ex-Pr{si-
-OL,17, Gdent Vucic schickte keinen eigenen
-OL,18, GBewerber ins Rennen, die beiden ande-
-OL,19, Gren Kandidaten gelten als chancenlos.
+OL,6, GIn Serbien l{uft die Wahl eines neuen
+OL,7, GStaatschefs. Zwei Monate nach ihrem
+OL,8, GErdrutschsieg bei der Parlamentswahl
+OL,9, Gsteht die Studentenliste vor einem
+OL,10, Gweiteren Erfolg. Ihr Kandidat, der
+OL,11, G65-j{hrige Chemieprofessor Radomir
+OL,12, GSaicic, d}rfte schon im 1.Wahlgang
+OL,13, Gmit gro~er Mehrheit gew{hlt werden.
+OL,15, GDie Wahlbeteiligung ist bisher eher
+OL,16, Ggering, um 10 Uhr lag sie laut der
+OL,17, Gstaatlichen Wahlkommission bei 5,7
+OL,18, GProzent - wesentlich niedriger als
+OL,19, Gbei der Parlamentswahl im Oktober.
 OL,20, GDie Wahllokale schlie~en um 20 Uhr.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -32,23 +32,23 @@ OL,2,Q5]G                 \sterreich
 OL,3,JK
 OL,4,FStocker: "Nicht Insel der Seligen"
 OL,5,
-OL,6, \sterreich muss sich nach den Worten
-OL,7, von Bundeskanzler Stocker (\VP) f}r
-OL,8, einen m|glichen Krieg zwischen Russland
-OL,9, und der EU wappnen. "Ich glaube, wir
-OL,10, m}ssen uns bewusst sein, dass wir nie
-OL,11, eine Insel der Seligen waren und auch
-OL,12, nicht sind", betont Stocker im APA-
-OL,13, Interview.
-OL,14,
-OL,15, Als neutrales Land und Verkehrsknoten
-OL,16, in der Mitte Europas m}sse \sterreich
-OL,17, seine Verteidigungsf{higkeit erh|hen
-OL,18, und d}rfe "kein blinder Fleck" in der
-OL,19, Verteidigungslandschaft sein, sagt
-OL,20, Stocker. Konkret nennt er etwa die
-OL,21, Beteiligung an Sky Shield.
-OL,22,
+OL,6, \sterreich muss sich laut Bundeskanzler
+OL,7, Stocker (\VP) f}r einen m|glichen Krieg
+OL,8, zwischen Russland und der EU wappnen.
+OL,9, "Ich glaube, wir m}ssen uns bewusst
+OL,10, sein, dass wir nie eine Insel der
+OL,11, Seligen waren und auch nicht sind",
+OL,12, betont Stocker im APA-Interview.
+OL,13,
+OL,14, Als Verkehrsknoten in der Mitte Europas
+OL,15, m}sse \sterreich seine Wehrf{higkeit
+OL,16, erh|hen und d}rfe "kein blinder Fleck"
+OL,17, in der Verteidigungslandschaft sein,
+OL,18, sagt Stocker. Konkret nennt er etwa die
+OL,19, Beteiligung an Sky Shield. Der General-
+OL,20, sekret{r der FP\, Hafenecker, sieht
+OL,21, darin einen "beispiellosen Verrat an
+OL,22, der Neutralit{t".
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -56,6 +56,37 @@ OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15003
 SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichten
+OL,2,Q5]G                 \sterreich
+OL,3,JK
+OL,4,FFP\ von Hackerangriff betroffen
+OL,5,
+OL,6, Die FP\ ist von einem Hackerangriff
+OL,7, betroffen, konkret der Newsletter der
+OL,8, Freiheitlichen. In einer Aussendung
+OL,9, hie~ es, dass man als Kunde eines
+OL,10, Cloud-Anbieters }ber eine Hackerattacke
+OL,11, informiert worden sei.
+OL,12,
+OL,13, Die FP\ speichert in der Cloud des
+OL,14, international t{tigen Anbieters Daten
+OL,15, wie die E-Mail-Adressen von Newsletter-
+OL,16, Empf{ngern. Diese k|nnten entwendet
+OL,17, worden sein, die Betroffenen seien
+OL,18, kontaktiert worden, so die FP\.
+OL,19,
+OL,20, Die Sicherheitsl}cke wurde nach Angaben
+OL,21, des Dienstleisters bereits wieder
+OL,22, geschlossen.
+OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,15004
+SC,0004
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichten
@@ -85,37 +116,6 @@ OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15004
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4,FID Austria steht vor Neuerungen
-OL,5,
-OL,6, Im neuen Jahr 2027 soll auch die ID
-OL,7, Austria erweitert und neu werden - und
-OL,8, zwar europ{isch. Die App soll schritt-
-OL,9, weise an die Pl{ne der EU angepasst
-OL,10, werden, berichtet \3.
-OL,11,
-OL,12, EUDI-Wallet hei~t die europ{ische
-OL,13, L|sung, daran soll die ID Austria
-OL,14, mittels Update angepasst werden, wie
-OL,15, Staatssekret{r Pr|ll (\VP) im Vorfeld
-OL,16, angek}ndigt hat. Vergangenen Juni hat
-OL,17, die ID Austria-App zuletzt neue Funk-
-OL,18, tionen bekommen. Seither ist die mobile
-OL,19, Nutzung von Vollmachten einfacher
-OL,20, m|glich, dazu m}ssen allerdings beide
-OL,21, Personen bei der ID Austria registriert
-OL,22, sein.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15005
 SC,0005
 PS,8240
@@ -123,20 +123,20 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 5/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FViele Skilehrer aus dem Ausland
-OL,6, GSkilehrer in \sterreich kommen immer
-OL,7, G|fter aus dem Ausland. Mittlerweile
-OL,8, Gsind es in einigen Skigebieten gut
-OL,9, G30 Prozent. Ohne sie w{re der Bedarf
-OL,10, G- gerade in den Ferien - nicht mehr
-OL,11, Gzu stemmen. Neben Deutschen sind auch
-OL,12, Gviele Holl{nder dabei, die eine Ski-
-OL,13, Glehrer-Ausbildung absolviert haben.
-OL,15, GAuch f}r vielen die internationalen
-OL,16, GG{ste seien die Sprachkenntnisse der
-OL,17, Gausl{ndischen Lehrer ein Vorteil, so
-OL,18, GWilli Kraml vom steirischen Ski-
-OL,19, Glehrerverband.
+OL,4, FAuftakt zur Sternsinger-Aktion
+OL,6, GAb heute sind die Sternsinger/innen
+OL,7, Gwieder in ganz \sterreich unterwegs.
+OL,8, GBis zum 6.J{nner bringen rund 85.000
+OL,9, GKinder die weihnachtliche Friedens-
+OL,10, Gbotschaft und den Segen f}r das neue
+OL,11, GJahr in die H{user. Mit den gesammel-
+OL,12, Gten Spenden werden j{hrlich rund 500
+OL,13, GProjekte weltweit unterst}tzt.
+OL,15, GHeuer steht Kolumbien im Mittelpunkt,
+OL,16, Gdas unter Armut und den Folgen der
+OL,17, GKlimakrise leidet. Seit Beginn des
+OL,18, GSternsingens im Jahr 1954 wurden
+OL,19, G580 Mio Euro an Spenden gesammelt.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15006
@@ -146,25 +146,25 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FTirol: Mann von Pkw erfasst - tot
+OL,4,FAlpinunfall am Pf{nder bei Bregenz
 OL,5,
-OL,6, Ein 32-J{hriger ist am sp{ten Abend
-OL,7, bei einem tragischen Unfall auf der
-OL,8, Tiroler Inntalautobahn (A12) bei Telfs
-OL,9, ums Leben gekommen.
-OL,10,
-OL,11, Der T}rke war als Beifahrer im Auto
-OL,12, einer 23-J{hrigen gesessen. Diese hatte
-OL,13, vermutlich wegen des Nebels die rechte
-OL,14, Leitschiene touchiert - daraufhin hielt
-OL,15, sie auf der Autobahn an, der 32-J{hrige
-OL,16, stieg aus. Schlie~lich fuhr ein Pkw aus
-OL,17, Polen auf den Unfallwagen auf, dabei
-OL,18, erfasste er den Mann und verletzte ihn
-OL,19, t|dlich, wie die Polizei heute berich-
-OL,20, tete. Die A12 wurde im Bereich der
-OL,21, Unfallstelle in Fahrtrichtung Westen
-OL,22, rund drei Stunden lang gesperrt.
+OL,6, Zwei Br}der sind beim Abstieg vom
+OL,7, Pf{nder in Vorarlberg verungl}ckt. Ein
+OL,8, 23-J{hriger st}rzte }ber einen Fels-
+OL,9, vorsprung und wurde schwer verletzt.
+OL,10, Sein 34-j{hriger Bruder kam glimpflich
+OL,11, davon und blieb unverletzt.
+OL,12,
+OL,13, Die beiden waren gestern mit der Pf{n-
+OL,14, derbahn auf den Hausberg von Bregenz
+OL,15, gefahren, um zu Fu~ abzusteigen. Trotz
+OL,16, Warnungen wechselten sie von der ehe-
+OL,17, maligen Talabfahrt auf den Dachsweg.
+OL,18, Der 23-J{hrige rutschte auf nassem
+OL,19, Untergrund aus und st}rzte 50 Meter den
+OL,20, Hang hinab. Er wurde per Seilwinde vom
+OL,21, Hubschrauber aus geborgen. Sein Bruder
+OL,22, stieg mit den Bergrettern ins Tal ab.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -189,12 +189,43 @@ OL,14, GAls versp{tet gilt ein Zug laut \BB-
 OL,15, GDefinition ab einer Verz|gerung von
 OL,16, Gf}nf Minuten und 30 Sekunden. Auch
 OL,17, Gk}rzere Versp{tungen k|nnen aller-
-OL,18, Gdings bereits dazu f}hren, dass An-
-OL,19, Gschlussz}ge nicht erreicht werden.
+OL,18, Gdings dazu f}hren, dass Anschlussz}ge
+OL,19, Gnicht erreicht werden.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15008
 SC,0008
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichten
+OL,2,Q5]G                 \sterreich
+OL,3,JK
+OL,4,FWien: Christkindlmarkt zieht Bilanz
+OL,5,
+OL,6, Rund 2,7 Mio Besucherinnen und Besucher
+OL,7, waren in den vergangenen 6 Wochen beim
+OL,8, Wiener Christkindlmarkt zu Gast. Damit
+OL,9, ist er auch heuer einer der bestbesuch-
+OL,10, ten Weihnachtsm{rkte Europas und "eine
+OL,11, wunderbare Visitenkarte f}r Wien", wie
+OL,12, B}rgermeister Ludwig zum Abschluss der
+OL,13, Saison sagte.
+OL,14,
+OL,15, W{hrend der Christkindlmarkt abgebaut
+OL,16, wird, bereitet sich der Rathausplatz
+OL,17, bereits auf den n{chsten H|hepunkt vor:
+OL,18, Am 31.Dezember steht hier die gr|~te
+OL,19, B}hne des 35.Wiener Silvesterpfads.
+OL,20,
+OL,21, Der Eistraum am Rathausplatz bleibt
+OL,22, noch bis 6.J{nner ge|ffnet.
+OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,15009
+SC,0009
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichten
@@ -224,37 +255,6 @@ OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15009
-SC,0009
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4,FDeutsche Schuldentilgung: Kaum Spenden
-OL,5,
-OL,6, Der deutsche Staat hat in diesem Jahr
-OL,7, weniger Geld zur Schuldentilgung von
-OL,8, B}rgern geschenkt bekommen als im Vor-
-OL,9, jahr. Auf dem Schuldentilgungskonto des
-OL,10, Bundes, auf das B}rger freiwillig Geld
-OL,11, einzahlen k|nnen, landeten demnach bis
-OL,12, 21. Dezember lediglich rund 59.000
-OL,13, Euro. Das Finanzministerium best{tigte
-OL,14, einen entsprechenden Bericht des
-OL,15, "Handelsblatts". Im Vorjahr waren es
-OL,16, gut 123.000 Euro.
-OL,17,
-OL,18, Das 2006 eingerichtete Konto bei der
-OL,19, Bundesbank ist kaum bekannt. Das
-OL,20, Finanzministerium macht daf}r keine
-OL,21, Werbung und Informationen dazu sind
-OL,22, kaum zu finden.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15010
 SC,0010
 PS,8240
@@ -265,7 +265,7 @@ OL,3,JK
 OL,4, F"Tatort"-Kultduo vor Abschied
 OL,6, GHeute Abend nimmt das langj{hrige
 OL,7, GWiener "Tatort"-Ermittlerteam Ab-
-OL,8, Gschied. Oberstleutant Moritz Eisner
+OL,8, Gschied. Oberstleutnant Moritz Eisner
 OL,9, Galias Harald Krassnitzer und Major
 OL,10, GBibi Fellner alias Adele Neuhauser
 OL,11, Gquittieren nach der Folge "Dann sind

@@ -1,7 +1,33 @@
 DE,3sat HD
-PN,21000
+PN,21001
 SC,0000
 PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                Sport:FBasketball
+OL,3,KJ
+OL,4,FNBA: Hornets weiter im Aufw{rtstrend
+OL,6, Dennis Schr|der hat mit den Charlotte
+OL,7, Hornets gegen seinen Ex-Klub gewonnen.
+OL,8, Das 111:107 bei den Atlanta Hawks war
+OL,9, f}r die Hornets der 3.Sieg in Folge in
+OL,10, der NBA und der achte aus den vergange-
+OL,11, nen neun Begegnungen. Der Nationalmann-
+OL,12, schafts-Kapit{n zeigte mit 20 Punkten
+OL,13, und f}nf Vorlagen eine starke Leistung.
+OL,15, Auch ohne den verletzten Franz Wagner
+OL,16, setzten sich die Orlando Magic daheim
+OL,17, mit 94:84 gegen die Toronto Raptors
+OL,18, durch. Tristan da Silva machte 17 Punk-
+OL,19, te. Moritz Wagner feierte mit den
+OL,20, Brooklyn Nets einen 113:110-Heimerfolg
+OL,21, }ber die New Orleans Pelicans. >>F573
+OL,22,KJ
+OL,23,A]G200 <-                       -> 211
+PN,21002
+SC,0000
+PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G                Sport:FBasketball
 OL,3,KJ
@@ -22,7 +48,7 @@ OL,17, mit 94:84 gegen die Toronto Raptors
 OL,18, durch. Tristan da Silva machte 17 Punk-
 OL,19, te. Moritz Wagner feierte mit den
 OL,20, Brooklyn Nets einen 113:110-Heimerfolg
-OL,21, }ber die New Orleans Pelicans.
+OL,21,  }ber die New Orleans Pelicans.       @
 OL,22,KJ
 OL,23,A]G200 <-                       -> 211
 OL,24,

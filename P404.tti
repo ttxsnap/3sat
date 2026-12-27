@@ -6,21 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachmittagGbew|lkt oder nebelig
-OL,6,Gund von Westen vermehrt Schauer mit
-OL,7,Geiner Schneefallgrenze um 1000m H|he.
-OL,8,GTeilweise windig und meist 1 bis 9,
-OL,9,Gin 2000m Abk}hlung auf etwa -4 Grad.
-OL,11,FMorgenGmeist unbest{ndig mit vielen
-OL,12,GWolken, Schauern und lebhaftem bis
-OL,13,Gkr{ftigem W- bis NW-Wind, in h|heren
-OL,14,GLagen zum Teil st}rmisch. Schneefall-
-OL,15,Ggrenze von etwa 800 auf rund 1300m
-OL,16,GH|he steigend. Im windschwachen S}den
-OL,17,Geiniges an Sonne, mitunter aber
-OL,18,Gbest{ndiger Nebel. H|chstwerte 2 bis
+OL,5,FHeute AbendGvielerorts etwas Regen
+OL,6,Goder Schneefall m|glich, }ber Nacht
+OL,7,Gnur an der Alpennordseite ein paar
+OL,8,GSchauer. L{nger klar am ehesten im
+OL,9,GS}den. Teilweise windig und Tiefst-
+OL,10,Gwerte von meist -3 bis +6 Grad.
+OL,11,FMorgenGan der Alpennordseite viele
+OL,12,GWolken samt Schauern und lebhafter
+OL,13,Gbis kr{ftiger W- bis NW-Wind, in
+OL,14,Gh|heren Lagen zum Teil st}rmisch.
+OL,15,GSchneefallgrenze von etwa 800 auf
+OL,16,Grund 1300m H|he steigend. Im S}den
+OL,17,Geiniges an Sonne, mitunter aber be-
+OL,18,Gst{ndiger Nebel. H|chstwerte 2 bis
 OL,19,G10 Grad, in 2000m H|he -4 bis 0 Grad.
-OL,22,F                             ORF 10:00h
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -35,7 +36,7 @@ OL,6,Gsonnig, nur stellenweise l{nger
 OL,7,Gbew|lkt oder nebelig. Von Salzburg
 OL,8,Gostw{rts Wolken, etwas Sonne und vor
 OL,9,Gallem bis Mittag auch noch einige
-OL,10,GSchauer, dazu hier lebhafter bis
+OL,10,GSchauer. Dazu hier lebhafter bis
 OL,11,Gkr{ftiger W-Wind. Am Nachmittag meist
 OL,12,G4 bis 12 Grad.
 OL,14,FMi:GSonne und Wolkenfelder, in
@@ -44,7 +45,7 @@ OL,16,Gstellenweise auch z{her Nebel oder
 OL,17,GHochnebel. Eher wenig Wind, auf
 OL,18,Gmanchen Bergen auflebender S- bis
 OL,19,GW-Wind. H|chstwerte 2 bis 10 Grad.
-OL,22,F                             ORF 10:00h
+OL,21,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -67,7 +68,7 @@ OL,15,FFr (Neujahr):GWolken und etwas Sonne,
 OL,16,Gim Bergland und im S}den ein paar
 OL,17,GSchauer mit Schnee bis in die meisten
 OL,18,GT{ler. ]berwiegend m{~iger Wind,
-OL,19,GH|chstwerte meist 0 bis 8 Grad.
-OL,22,F                             ORF 10:00h
+OL,19,GH|chstwerte von meist 0 bis 8 Grad.
+OL,21,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -19,8 +19,8 @@ OL,14, aber einige Meter neben seinem Tor. Der
 OL,15, englische Erstligist verlor 0:2 beim
 OL,16, Champions-League-Teilnehmer Aston Villa
 OL,18, Florian Wirtz spielte mit Liverpool
-OL,19, gegen Hull City. Das Match ging 1:1-
-OL,20,    Remis aus. @       522
+OL,19, gegen Hull City. Das Match ging 1:1
+OL,20,     remis aus. @       522
 OL,22,KJ
 OL,23,A]G200 <-                       -> 206
 PN,20502
@@ -43,8 +43,8 @@ OL,14, aber einige Meter neben seinem Tor. Der
 OL,15, englische Erstligist verlor 0:2 beim
 OL,16, Champions-League-Teilnehmer Aston Villa
 OL,18, Florian Wirtz spielte mit Liverpool
-OL,19, gegen Hull City. Das Match ging 1:1-
-OL,20,       Remis aus. @       522
+OL,19, gegen Hull City. Das Match ging 1:1
+OL,20,      remis aus. @       522
 OL,22,KJ
 OL,23,A]G200 <-                       -> 206
 PN,20503
@@ -67,8 +67,8 @@ OL,14, aber einige Meter neben seinem Tor. Der
 OL,15, englische Erstligist verlor 0:2 beim
 OL,16, Champions-League-Teilnehmer Aston Villa
 OL,18, Florian Wirtz spielte mit Liverpool
-OL,19, gegen Hull City. Das Match ging 1:1-
-OL,20,          Remis aus. @       522
+OL,19, gegen Hull City. Das Match ging 1:1
+OL,20,           remis aus. @       522
 OL,22,KJ
 OL,23,A]G200 <-                       -> 206
 PN,20504
@@ -91,11 +91,59 @@ OL,14, aber einige Meter neben seinem Tor. Der
 OL,15, englische Erstligist verlor 0:2 beim
 OL,16, Champions-League-Teilnehmer Aston Villa
 OL,18, Florian Wirtz spielte mit Liverpool
-OL,19, gegen Hull City. Das Match ging 1:1-
-OL,20,               Remis aus. @       522
+OL,19, gegen Hull City. Das Match ging 1:1
+OL,20,            remis aus. @       522
 OL,22,KJ
 OL,23,A]G200 <-                       -> 206
 PN,20505
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
+OL,3,KJ
+OL,4,FNiederlage f}r Farke mit Leeds
+OL,6, Der deutsche Teammanager Daniel Farke
+OL,7, hat am Boxing Day auch wegen eines
+OL,8, Slapstick-Eigentores des Ex-Bremers
+OL,9, Ilia Gruev einen D{mpfer mit Leeds
+OL,10, United kassiert. Gruev hatte beim Stand
+OL,11, von 1:0 f}r Aston Villa unter Druck aus
+OL,12, rund 25 Metern einen R}ckpass zu Tor-
+OL,13, wart James Trafford gespielt. Der stand
+OL,14, aber einige Meter neben seinem Tor. Der
+OL,15, englische Erstligist verlor 0:2 beim
+OL,16, Champions-League-Teilnehmer Aston Villa
+OL,18, Florian Wirtz spielte mit Liverpool
+OL,19, gegen Hull City. Das Match ging 1:1
+OL,20,              remis aus. @       522
+OL,22,KJ
+OL,23,A]G200 <-                       -> 206
+PN,20506
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
+OL,3,KJ
+OL,4,FNiederlage f}r Farke mit Leeds
+OL,6, Der deutsche Teammanager Daniel Farke
+OL,7, hat am Boxing Day auch wegen eines
+OL,8, Slapstick-Eigentores des Ex-Bremers
+OL,9, Ilia Gruev einen D{mpfer mit Leeds
+OL,10, United kassiert. Gruev hatte beim Stand
+OL,11, von 1:0 f}r Aston Villa unter Druck aus
+OL,12, rund 25 Metern einen R}ckpass zu Tor-
+OL,13, wart James Trafford gespielt. Der stand
+OL,14, aber einige Meter neben seinem Tor. Der
+OL,15, englische Erstligist verlor 0:2 beim
+OL,16, Champions-League-Teilnehmer Aston Villa
+OL,18, Florian Wirtz spielte mit Liverpool
+OL,19, gegen Hull City. Das Match ging 1:1
+OL,20,                 remis aus. @       522
+OL,22,KJ
+OL,23,A]G200 <-                       -> 206
+PN,20507
 SC,0000
 PS,8240
 CT,8,T
@@ -117,15 +165,15 @@ OL,15, englische Erstligist verlor 0:2 beim
 OL,16, Champions-League-Teilnehmer Aston Villa
 OL,17,
 OL,18, Florian Wirtz spielte mit Liverpool
-OL,19, gegen Hull City. Das Match ging 1:1-
-OL,20,                   Remis aus. @       52
+OL,19, gegen Hull City. Das Match ging 1:1
+OL,20,                   remis aus. @       52
 OL,21,
 OL,22,KJ
 OL,23,A]G200 <-                       -> 206
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,20506
+PN,20508
 SC,0000
 PS,8240
 CT,8,T
@@ -145,7 +193,31 @@ OL,14, aber einige Meter neben seinem Tor. Der
 OL,15, englische Erstligist verlor 0:2 beim
 OL,16, Champions-League-Teilnehmer Aston Villa
 OL,18, Florian Wirtz spielte mit Liverpool
-OL,19, gegen Hull City. Das Match ging 1:1-
-OL,20, Remis aus. F>> 522
+OL,19, gegen Hull City. Das Match ging 1:1
+OL,20,  remis aus. @       522
+OL,22,KJ
+OL,23,A]G200 <-                       -> 206
+PN,20509
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
+OL,3,KJ
+OL,4,FNiederlage f}r Farke mit Leeds
+OL,6, Der deutsche Teammanager Daniel Farke
+OL,7, hat am Boxing Day auch wegen eines
+OL,8, Slapstick-Eigentores des Ex-Bremers
+OL,9, Ilia Gruev einen D{mpfer mit Leeds
+OL,10, United kassiert. Gruev hatte beim Stand
+OL,11, von 1:0 f}r Aston Villa unter Druck aus
+OL,12, rund 25 Metern einen R}ckpass zu Tor-
+OL,13, wart James Trafford gespielt. Der stand
+OL,14, aber einige Meter neben seinem Tor. Der
+OL,15, englische Erstligist verlor 0:2 beim
+OL,16, Champions-League-Teilnehmer Aston Villa
+OL,18, Florian Wirtz spielte mit Liverpool
+OL,19, gegen Hull City. Das Match ging 1:1
+OL,20,   remis aus. @       522
 OL,22,KJ
 OL,23,A]G200 <-                       -> 206

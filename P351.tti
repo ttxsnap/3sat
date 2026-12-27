@@ -5,24 +5,24 @@ PS,8240
 OL,1,Q5]GProgramm       ]AMorgen in 3sat
 OL,2,Q5]GMontag, 28. Dezember
 OL,3,
-OL,4, 12:10  Legend{re Zugabenteuer:
-OL,5,        Australiens "Outback
-OL,6,        Railway" ...................G363
-OL,7,F12:50  Mythos AustralienCUTF.......F364
-OL,8, 13:35  Traumorte - Von Sydney nach
-OL,9,        MelbourneCUTG...............G365
-OL,10,F14:20  Traumorte - QueenslandCUTF..F366
-OL,11, 15:05  Faszination Erde: Brennendes
-OL,12,        AustralienCUTG..............G367
-OL,13,F15:50  Unsere Kontinente: Australien
-OL,14,       Fund OzeanienCUT 5.1F........F368
-OL,15, 16:35  Wildes Neuseeland (1/3) ....G369
-OL,16,        Inseln am Ende der WeltCUT AD
-OL,17,F17:20  Wildes Neuseeland (2/3) ....F370
-OL,18,       FIm Reich der ExtremeCUT AD
-OL,19, 18:00  Wildes Neuseeland (3/3) ....G371
-OL,20,        Kampf ums ParadiesCUT AD
-OL,21,
+OL,4, 11:25  unterwegs - Australien .....G362
+OL,5,F12:10  Legend{re Zugabenteuer:
+OL,6,       FAustraliens "Outback
+OL,7,       FRailway" ...................F363
+OL,8, 12:50  Mythos AustralienCUTG.......G364
+OL,9,F13:35  Traumorte - Von Sydney nach
+OL,10,       FMelbourneCUTF...............F365
+OL,11, 14:20  Traumorte - QueenslandCUTG..G366
+OL,12,F15:05  Faszination Erde: Brennendes
+OL,13,       FAustralienCUTF..............F367
+OL,14, 15:50  Unsere Kontinente: Australien
+OL,15,        und OzeanienCUT 5.1G........G368
+OL,16,F16:35  Wildes Neuseeland (1/3) ....F369
+OL,17,       FInseln am Ende der WeltCUT AD
+OL,18, 17:20  Wildes Neuseeland (2/3) ....G370
+OL,19,        Im Reich der ExtremeCUT AD
+OL,20,F18:00  Wildes Neuseeland (3/3) ....F371
+OL,21,       FKampf ums ParadiesCUT AD
 OL,22,
 OL,23,A]G300 <-          ab 18:45 Uhr -> 352
 OL,24,

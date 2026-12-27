@@ -74,9 +74,9 @@ OL,13,G11 Cardiff City - FC Millwall       G 2
 OL,14,G12 Johnstone    - FC Aberdeen       G 2
 OL,15,G13 FC Falkirk   - Dundee Utd.       G 2
 OL,16,G14 FC Dundee    - St.Mirren         G 1
-OL,17,G15 FC Modena    - Palermo FC        CSo
-OL,18,G16 FC S}dtirol  - Carrarese         CSo
-OL,19,G17 US Cremonese - Ascoli FC         CSo
+OL,17,G15 FC Modena    - Palermo FC        G X
+OL,18,G16 FC S}dtirol  - Carrarese         G 2
+OL,19,G17 US Cremonese - Ascoli FC         G X
 OL,20,G18 AC Cesena    - SC Pisa           CSo
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
 PN,28505

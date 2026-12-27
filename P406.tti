@@ -5,22 +5,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
+OL,4,G                 F12.00 (neu ca. 18.00)
 OL,5,CGrosswetterlageG
-OL,6,CFrontG
+OL,6,CNordwestlageG
 OL,7,GHeute }berquert uns eine Kaltfront.
-OL,8,GDahinter folgt vor}bergehend etwas
-OL,9,Gtrockenere Luft. Am Montag bringt eine
-OL,10,GWarmfront erneut einen Schub
-OL,11,GFeuchtigkeit zu uns. Am Dienstag
-OL,12,Gtrocknet die Luft von oben her
-OL,13,Gallm{hlich ab. Im S}den ist es mit
-OL,14,GNordf|hn meist freundlicher.
-OL,17,CTops und Flops heuteG
-OL,18,GAm meisten Sonne: Tessin
-OL,19,GSt{rkster Wind: Alpens}dhang und
-OL,20,GAlpengipfel, m{ssiger Nordf|hn
-OL,22,FSimon Eschle, SRF MeteoG
+OL,8,GDahinter folgt vor}bergehend trockenere
+OL,9,GLuft. Am Montag bringt eine Warmfront
+OL,10,Gerneut einen Schub Feuchtigkeit zu uns.
+OL,11,GAm Dienstag trocknet die Luft von oben
+OL,12,Gher allm{hlich ab. Im S}den ist die
+OL,13,GLuft mit Nordf|hn bis am Dienstag
+OL,14,Gtrocken. Am Mittwoch gelangen wir
+OL,15,Gallm{hlich auf die Vorderseite eines
+OL,16,GTiefs bei Grossbritannien.
+OL,17,CTops und Flops morgenG
+OL,18,GStarker Wind auf exponierten
+OL,19,GAlpengipfeln: B|en 70 bis 100 km/h.
+OL,20,GGanztags sonnig: Mittel- und S}dtessin
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40602
@@ -29,17 +31,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis SonntagabendG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis MontagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GHeute zieht aus Nordwesten am Morgen
-OL,8,Gein Regenband vor}ber. Dahinter folgt
-OL,9,Geine l{ngere trockene und teils sonnige
-OL,10,GPhase, bevor es da und dort neue
-OL,11,GSchauer gibt. Schnee ab rund 1000 m.
-OL,12,GMit auffrischendem S}dwestwind rund 7
-OL,13,GGrad.
-OL,22,FSimon Eschle, SRF MeteoG
+OL,7,GAm Nachmittag ist es wechselnd bew|lkt
+OL,8,Gmit kurzen sonnigen Phasen. Vereinzelt
+OL,9,Gsind kurze Regeng}sse m|glich. Schnee
+OL,10,Gab rund 1000 m. Mit m{ssigem
+OL,11,GS}dwestwind rund 7 Grad. Auf den
+OL,12,GJurah|hen teils starker Nordwestwind.
+OL,14,GIn der Nacht ist es bew|lkt und lokal
+OL,15,Gnass. Tiefstwerte 2 bis 5 Grad.
+OL,17,GMorgen dominieren Wolken, es gibt
+OL,18,Gh|chstens Aufhellungen. Da und dort
+OL,19,Gkann es kurz tr|pfeln. Erneut m{ssiger
+OL,20,GS}dwestwind. Etwas milder: um 9 Grad.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40603
@@ -48,19 +55,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis SonntagabendG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis MontagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GHeute ist es wechselnd bew|lkt. Kurze
-OL,8,Gsonnige Abschnitte sind m|glich. Aus
-OL,9,GNordwesten zieht Niederschlag auf. Am
-OL,10,GNachmittag und Abend ist es neben
-OL,11,GSchauern teilweise l{ngere Zeit
-OL,12,Gtrocken. Schneefallgrenze auf 1000 bis
-OL,13,G800 m sinkend.
-OL,14,GH|chstwerte um 6 Grad. Auf den Bergen
-OL,15,Gkr{ftiger Wind aus Nordwesten.
-OL,22,FSimon Eschle, SRF MeteoG
+OL,7,GAm Nachmittag ist es wechselnd bew|lkt,
+OL,8,Gkurze sonnige Abschnitte sind m|glich.
+OL,9,GAm h{ufigsten zeigt sich die Sonne im
+OL,10,GWallis. Zun{chst f{llt verbreitet
+OL,11,GNiederschlag, im Verlaufe des
+OL,12,GNachmittags immer weniger. Schnee ab
+OL,13,Grund 1000 m, teils gegen 800 m sinkend.
+OL,14,GUm 6 Grad. Auf den Bergen zeitweise
+OL,15,Gkr{ftiger Wind aus Nordwesten. In der
+OL,16,GNacht wechselnd bew|lkt, Abk}hlung auf
+OL,17,G+3 bis -1 Grad. Morgen ist es wechselnd
+OL,18,Gbis stark bew|lkt, vereinzelt nass,
+OL,19,GSchnee ab 1400 m. Sonne vor allem im
+OL,20,GWallis. 5 bis 9 Grad, auf den Bergen
+OL,21,Gerneut kr{ftiger Nordwestwind.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40604
@@ -69,24 +82,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CAussichten bis Dienstag, 29. DezemberG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CAussichten bis Mittwoch, 30. DezemberG
 OL,6,CAlpennordseite und WallisG
-OL,7,GAm Montag ist es wechselnd bis stark
-OL,8,Gbew|lkt. Stellenweise f{llt etwas
-OL,9,GRegen. Kurze sonnige Abschnitte sind
-OL,10,Gm|glich, besonders im Wallis ist es
-OL,11,Gl{ngere Zeit sonnig. Milde 6 bis 10
-OL,12,GGrad, schwacher bis m{ssiger
-OL,13,GS}dwestwind, auf exponierten Gipfeln
-OL,14,Gteils st}rmisch.
-OL,15,GAm Dienstag gibt es im Flachland, Jura
-OL,16,Gund in den Voralpen ein Gemisch aus
-OL,17,GHochnebel und Sonne. In den Alpen
-OL,18,Gscheint oft die Sonne, in den T{lern
-OL,19,Gzun{chst Hochnebel. Je nach Sonne 4 bis
-OL,20,G9 Grad.
-OL,21,GSchwacher bis m{ssiger S}dwestwind.
-OL,22,FSimon Eschle, SRF MeteoG
+OL,7,GAm Dienstag gibt es im Flachland und
+OL,8,GJura ein Gemisch aus Hochnebel und
+OL,9,GSonne. Am Nordrand zeigt sich die Sonne
+OL,10,Gam seltensten. Sonst scheint h{ufig die
+OL,11,GSonne. Am meisten Sonne gibt es in der
+OL,12,GH|he, in den T{lern liegt zum Teil
+OL,13,Gzun{chst Hochnebel. Je nach Sonne 4 bis
+OL,14,G9 Grad. Schwacher bis m{ssiger
+OL,15,GS}dwestwind.
+OL,17,GAm Mittwoch liegt im Mittelland
+OL,18,Ggebietsweise Nebel, dar}ber hat es
+OL,19,GWolkenfelder, die tags}ber zunehmend
+OL,20,Gdichter werden. 6 bis 9 Grad. In den
+OL,21,GAlpen allm{hlich f|hnig.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

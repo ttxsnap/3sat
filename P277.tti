@@ -15,12 +15,12 @@ OL,10,FKloten  -Freiburg    FSA 19.45 Uhr
 OL,11,GLakers  -Lugano      GSA 19.45 Uhr
 OL,12,FZSC L.  -Zug         FSA 19.45 Uhr
 OL,15,CSL (27.12.)
-OL,16,FSierre  -Visp        FSO 16.00 Uhr
-OL,17,GThurgau -Basel       GSO 16.00 Uhr
-OL,18,FArosa   -Bellinz.    FSO 17.00 Uhr
-OL,19,GChx-Fds -GCK L.      GSO 17.00 Uhr
+OL,16,FSierre  -Visp    AI*FI1:3 (1:1 -:- -:-)
+OL,17,GThurgau -Basel   AI*GI2:2 (1:2 1:0 -:-)
+OL,18,FArosa   -Bellinz.AH*FI2:1 (-:- -:- -:-)
+OL,19,GChx-Fds -GCK L.  AI*GI0:0 (-:- -:- -:-)
 OL,20,FOlten   -Chur        FSO 17.30 Uhr
-OL,22,CStand: 25.12.26 14:40
+OL,22,CStand: 27.12.26 17:22
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27702
 SC,0002

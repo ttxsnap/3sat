@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GReichenau/Rax (NOE 485m) ......  10,9`C
-OL,7,GPuchberg (NOE 582m) ...........  10,0`C
-OL,8,GWien/Innere Stadt (WIE 178m) ..   8,2`C
-OL,9,GBerndorf (NOE 339m) ...........   8,2`C
-OL,10,GGumpoldskirchen (NOE 223m) ....   8,1`C
-OL,11,GMariabrunn (WIE 227m) .........   8,0`C
-OL,12,GM|nichkirchen (NOE 1001m) .....   8,0`C
+OL,6,GObervellach (KAE 688m) ........   8,6`C
+OL,7,GWien/Innere Stadt (WIE 178m) ..   8,5`C
+OL,8,GEisenstadt/Nordost (BGL 192m) .   8,5`C
+OL,9,GLutzmannsburg (BGL 210m) ......   8,5`C
+OL,10,GGross Enzersdorf (NOE 153m) ...   8,4`C
+OL,11,GKrems (NOE 204m) ..............   8,3`C
+OL,12,GDonaufeld (WIE 161m) ..........   8,2`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GK|tschach-Mauthen (KAE 706m) ..  -2,6`C
-OL,16,GLienz (TIR 659m) ..............  -2,0`C
-OL,17,GSt. Michael/Lungau (SBG 1094m).  -2,0`C
-OL,18,GArriach (KAE 870m) ............  -1,6`C
-OL,19,GMariapfarr (SBG 1153m) ........  -1,6`C
-OL,20,GKrimml (SBG 1009m) ............  -1,6`C
-OL,21,GWei~ensee (KAE 954m) ..........  -1,5`C
+OL,15,GKolomannsberg (OOE 1114m) .....  -1,2`C
+OL,16,GK|tschach-Mauthen (KAE 706m) ..  -0,8`C
+OL,17,GEhrwald (TIR 994m) ............  -0,5`C
+OL,18,GSeefeld (TIR 1182m) ...........  -0,3`C
+OL,19,GRamsau am Dachste. (STM 1209m).  -0,1`C
+OL,20,GKrimml (SBG 1009m) ............   0,1`C
+OL,21,GSteinach/Tirol (TIR 1025m) ....   0,2`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

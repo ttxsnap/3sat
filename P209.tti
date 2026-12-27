@@ -1,56 +1,27 @@
 DE,3sat HD
-PN,20901
+PN,20900
 SC,0000
 PS,8240
-CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
+OL,2,Q5]G             sportschau.deGTicker
 OL,3,KJ
-OL,4,FBBL: Spitzenteams scheitern
-OL,5,
-OL,6, Die Basketballer des FC Bayern haben
-OL,7, nach einer Mini-Weihnachtspause in der
-OL,8, Bundesliga eine Pleite verbucht. Bei
-OL,9, Phoenix Hagen, derzeit im Tabellenkel-
-OL,10, ler, kam der Spitzenreiter nur zu einem
-OL,11, 91:93. Auch in der EuroLeague l{uft es
-OL,12, }berhaupt nicht rund. Dort mussten die
-OL,13, M}nchner zuletzt gegen Olympiakos
-OL,14, Pir{us (71:94) eine weitere Niederlage
-OL,15, hinnehmen.
-OL,16,
-OL,17, Ein {hnliches Schicksal ereilte Verfol-
-OL,18, ger Rostock: die Seawolves verloren da-
-OL,19, heim gegen den Tabellenvorletzte L|wen
-OL,20, Braunschweig 106:109. Der Tabellendrit-
-OL,21,  te Trier wurde von Ulm besiegt.@
+OL,4,FTowers - ALBA
+OL,5,                  F95:91
+OL,6,F17:15, 40. Minute
+OL,7, Fazit - Die Hamburg Towers besiegen AL-
+OL,8, BA Berlin in einem hochdramatischen und
+OL,9, hochklassigen Duell mit 95:91 und been-
+OL,10, den damit ihre kurze Niederlagenserie.
+OL,11, In diesem Eventspiel in der gro~en Bar-
+OL,12, clays-Arena vor rund 12.000 Fans zogen
+OL,13, die Hansest{dter im zweiten Viertel
+OL,14, leicht davon, ehe nach der Pause kurz-
+OL,15, zeitig auf zehn Punkte weggezogen wer-
+OL,16, den konnte. Berlin kam danach zwar zu-
+OL,17, r}ck ins Spiel, schaffte es aber gegen
+OL,18, die leidenschaftlich agierenden Towers
+OL,19, nicht, die Partie v|llig zu drehen.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 210
-OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,20902
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
-OL,3,KJ
-OL,4,FBBL: Spitzenteams scheitern
-OL,6, Die Basketballer des FC Bayern haben
-OL,7, nach einer Mini-Weihnachtspause in der
-OL,8, Bundesliga eine Pleite verbucht. Bei
-OL,9, Phoenix Hagen, derzeit im Tabellenkel-
-OL,10, ler, kam der Spitzenreiter nur zu einem
-OL,11, 91:93. Auch in der EuroLeague l{uft es
-OL,12, }berhaupt nicht rund. Dort mussten die
-OL,13, M}nchner zuletzt gegen Olympiakos
-OL,14, Pir{us (71:94) eine weitere Niederlage
-OL,15, hinnehmen.
-OL,17, Ein {hnliches Schicksal ereilte Verfol-
-OL,18, ger Rostock: die Seawolves verloren da-
-OL,19, heim gegen den Tabellenvorletzte L|wen
-OL,20, Braunschweig 106:109. Der Tabellendrit-
-OL,21, te Trier wurde von Ulm besiegt.F>> 654
-OL,22,KJ
-OL,23,A]G200 <-                       -> 210
