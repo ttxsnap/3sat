@@ -1,149 +1,94 @@
 DE,3sat HD
 PN,22001
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas hat sich ge{ndert?
-OL,6, Durch die Premiere der Frauen-Tournee
-OL,7, ist das Programm besonders umfangreich.
-OL,8, Die Springerinnen absolvieren Qualifi-
-OL,9, kation und Wettkampf jeweils am Tag der
-OL,10, M{nner-Qualifikation.
-OL,12, F}r die M{nner hei~t es dann teils un-
-OL,13, gewohnt fr}h aufstehen. Denn an den
-OL,14, Qualifikationstagen steht bereits am
-OL,15, fr}hen Morgen das Training auf dem Pro-
-OL,16, gramm, ehe zun{chst die Frauen springen
-OL,17, und dann am Abend die M{nner-Qualifika-
-OL,18, tion folgt. "Es wird definitiv ein
-OL,19, l{ngerer Tag. Da muss man sich geistig
-OL,20, drauf einstellen", sagte Pius Paschke.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 221
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,22002
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 1/2
+OL,1,Q5]G               ]ASport      D 1/4
 OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FWas hat sich ge{ndert?
-OL,6, Durch die Premiere der Frauen-Tournee
-OL,7, ist das Programm besonders umfangreich.
-OL,8, Die Springerinnen absolvieren Qualifi-
-OL,9, kation und Wettkampf jeweils am Tag der
-OL,10, M{nner-Qualifikation.
-OL,12, F}r die M{nner hei~t es dann teils un-
-OL,13, gewohnt fr}h aufstehen. Denn an den
-OL,14, Qualifikationstagen steht bereits am
-OL,15, fr}hen Morgen das Training auf dem Pro-
-OL,16, gramm, ehe zun{chst die Frauen springen
-OL,17, und dann am Abend die M{nner-Qualifika-
-OL,18, tion folgt. "Es wird definitiv ein
-OL,19, l{ngerer Tag. Da muss man sich geistig
-OL,20, drauf einstellen", sagte Pius Paschke.
+OL,4,FWer sind die Favoriten?
+OL,6, Der |sterreichische Gesamtweltcupf}h-
+OL,7, rende Stephan Embacher z{hlt zu den
+OL,8, Topfavoriten. Auch seine Landsm{nner
+OL,9, Maximilian Ortner und Raffael Zimmer-
+OL,10, mann }berzeugten zuletzt. Der Norweger
+OL,11, Marius Lindvik reist mit zwei Siegen
+OL,12, bei der Generalprobe in Engelberg an.
+OL,14, Japans dreimaliger Gesamtsieger Ryoyu
+OL,15, Kobayashi scheint rechtzeitig zu alter
+OL,16, St{rke zu finden, w{hrend Titelvertei-
+OL,17, diger Domen Prevc aus Slowenien bislang
+OL,18, deutliche hinter den Erwartungen
+OL,19, zur}ckbleibt.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 221
+PN,22002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FWas ist mit den deutschen Springern?
+OL,6, F}r die deutschen Skispringer verlief
+OL,7, der bisherige Winter entt{uschend: Pius
+OL,8, Paschke erzielte mit Rang f}nf in Ruka
+OL,9, Ende November das bislang beste Einzel-
+OL,10, resultat. Im Gesamtweltcup ist Philipp
+OL,11, Raimund als 21. bester Deutscher.
+OL,13, Zum f}nfk|pfigen Aufgebot geh|ren neben
+OL,14, den beiden auch Andreas Wellinger sowie
+OL,15, Luca Roth und Karl Geiger. Ein deut-
+OL,16, scher H|henflug bei der Tournee w{re
+OL,17, derzeit eine riesige ]berraschung.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 221
 PN,22003
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas hat sich ge{ndert?
-OL,6, Durch die Premiere der Frauen-Tournee
-OL,7, ist das Programm besonders umfangreich.
-OL,8, Die Springerinnen absolvieren Qualifi-
-OL,9, kation und Wettkampf jeweils am Tag der
-OL,10, M{nner-Qualifikation.
-OL,12, F}r die M{nner hei~t es dann teils un-
-OL,13, gewohnt fr}h aufstehen. Denn an den
-OL,14, Qualifikationstagen steht bereits am
-OL,15, fr}hen Morgen das Training auf dem Pro-
-OL,16, gramm, ehe zun{chst die Frauen springen
-OL,17, und dann am Abend die M{nner-Qualifika-
-OL,18, tion folgt. "Es wird definitiv ein
-OL,19, l{ngerer Tag. Da muss man sich geistig
-OL,20, drauf einstellen", sagte Pius Paschke.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 221
-PN,22004
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas bleibt gleich?
-OL,6, Bei der Tournee kommt das bekannte K.-
-OL,7, o.-System zum Einsatz. Bei den M{nnern
-OL,8, treten die 50 qualifizierten Springer
-OL,9, im ersten Durchgang in 25 Duellen ge-
-OL,10, geneinander an. Die jeweiligen Sieger
-OL,11, sowie die f}nf punktbesten Verlierer
-OL,12, (Lucky Loser) erreichen das Finale. Die
-OL,13, Punkte aller acht Wettkampf-Durchg{nge
-OL,14, werden f}r den Gesamtsieg addiert.
-OL,16, Bei den Frauen schaffen 30 von 40 Ath-
-OL,17, letinnen die Qualifikation. Dann gibt
-OL,18, es im Wettkampf 15 Duelle im K.o.-
-OL,19, Modus, ehe im Finaldurchgang die besten
-OL,20, 20 Springerinnen antreten. Auch daf}r
-OL,21, sind f}nf Lucky Loser qualifiziert.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 221
-PN,22005
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas bleibt gleich?
-OL,6, Bei der Tournee kommt das bekannte K.-
-OL,7, o.-System zum Einsatz. Bei den M{nnern
-OL,8, treten die 50 qualifizierten Springer
-OL,9, im ersten Durchgang in 25 Duellen ge-
-OL,10, geneinander an. Die jeweiligen Sieger
-OL,11, sowie die f}nf punktbesten Verlierer
-OL,12, (Lucky Loser) erreichen das Finale. Die
-OL,13, Punkte aller acht Wettkampf-Durchg{nge
-OL,14, werden f}r den Gesamtsieg addiert.
-OL,16, Bei den Frauen schaffen 30 von 40 Ath-
-OL,17, letinnen die Qualifikation. Dann gibt
-OL,18, es im Wettkampf 15 Duelle im K.o.-
-OL,19, Modus, ehe im Finaldurchgang die besten
-OL,20, 20 Springerinnen antreten. Auch daf}r
-OL,21, sind f}nf Lucky Loser qualifiziert.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 221
-PN,22006
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 3/3
+OL,1,Q5]G               ]ASport      D 3/4
 OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FWas gibt es zu gewinnen?
-OL,6, Neben dem Goldenen Adler f}r die beste
-OL,7, Springerin und den besten Springer gibt
-OL,8, es insgesamt fast 700.000 Euro zu ge-
-OL,9, winnen - ein Rekordpreisgeld, aller-
-OL,10, dings sehr ungleich verteilt. Bei den
-OL,11, M{nnern erh{lt der Sieger rund 100.000
-OL,12, Euro, f}r die erste Tourneesiegerin
-OL,13, liegt eine Siegpr{mie von 30.000 Euro
-OL,14, bereit.
-OL,16, F}r einen Tagessieg gibt es - wie auch
-OL,17, f}r andere Weltcup-Erfolge - bei den
-OL,18, Frauen 5.000 und bei den M{nnern 15.000
-OL,19, Euro. Der Sieg in der Qualifikation ist
-OL,20, mit jeweils 3.175 Euro dotiert.
+OL,4,FWer sind die Favoritinnen?
+OL,6, Bei den Frauen f}hrt Nika Prevc den
+OL,7, Gesamtweltcup an. Die Slowenin gewann
+OL,8, alle drei bisherigen Ausgaben der Two-
+OL,9, Nights-Tour, dem verk}rzten Vorg{nger-
+OL,10, format der Tournee.
+OL,12, Daneben }berzeugten in diesem Winter
+OL,13, aber auch die Norwegerinnen mit einer
+OL,14, extrem starken Leistungsbreite: Eirin
+OL,15, Maria Kvandal, Anna Odine Str|m und
+OL,16, Ingvild Synn|ve Midtskogen gewannen
+OL,17, bereits Weltcupspringen. Auf dem Zettel
+OL,18, haben sollte man auch die Japanerinnen
+OL,19, Yuki Ito und Nozomi Maruyama.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 221
+OL,26,@xdFMo|
+PN,22004
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 4/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FWas ist mit den DSV-Springerinnen?
+OL,6, Wie bei den M{nnern reist Deutschland
+OL,7, mit f}nf Springerinnen an. Agnes Reisch
+OL,8, zeigte sich beim letzten Formtest in
+OL,9, der Schweiz mit einem 2.Platz stark und
+OL,10, ist als Siebte im Gesamtweltcup beste
+OL,11, Deutsche. "Ich w}rde da gerne auf das
+OL,12, Podest springen", gibt sie als Ziel f}r
+OL,13, die Tournee aus.
+OL,15, Selina Freitag wurde durch einen Trai-
+OL,16, ningssturz in Engelberg }bel ausge-
+OL,17, bremst. Auch mit dabei sind Luisa G|r-
+OL,18, lich und Anna-Fay Scharfenberg. In
+OL,19, Oberstdorf und Garmisch-Partenkirchen
+OL,20, springt au~erdem Alvine Holz, die dann
+OL,21, von Juliane Seyfarth abgel|st wird.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 221

@@ -5,24 +5,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis MontagabendG
 OL,6,CTessin und EngadinG
-OL,7,GAm Nachmittag scheint im Tessin und
-OL,8,GMisox trotz teils dichterer
-OL,9,GWolkenfelder zeitweise die Sonne. Sonst
-OL,10,Gist es wechselnd bew|lkt und
-OL,11,Ggebietsweise schneit es vor}bergehend.
-OL,12,GMit Nordf|hn im Tessin 9 bis 14 Grad,
-OL,13,Gim Engadin um 1 Grad. In der Nacht im
-OL,14,GTessin -1 bis +3 Grad, im Engadin -8
-OL,15,Gbis -2 Grad. Morgen ist es im Mittel-
-OL,16,Gund S}dtessin meist sonnig. Im
-OL,17,GNordtessin, Misox, Bergell und Puschlav
-OL,18,Gist es teils sonnig, teils bew|lkt.
-OL,19,GSonst ist es wechselnd bew|lkt und es
-OL,20,Gkann teils schneien. Im Tessin 12, im
-OL,21,GEngadin 3 Grad.
+OL,7,GIn der Nacht wechselnd bew|lkt, vor
+OL,8,Gallem im Unterengadin wenig
+OL,9,GNiederschlag m|glich. Tiefstwerte im
+OL,10,GTessin -1 bis +3 Grad, im Engadin -8
+OL,11,Gbis -2 Grad.
+OL,13,GAm Montag ist es im Mittel- und
+OL,14,GS}dtessin  meist sonnig. Im Nordtessin,
+OL,15,GMisox, Bergell und Puschlav ist es
+OL,16,Gteils sonnig, teils bew|lkt. Sonst ist
+OL,17,Ges wechselnd bew|lkt und ab und zu
+OL,18,Gschneit es. Im Tessin 12, im Engadin 3
+OL,19,GGrad.
 OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -32,7 +29,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Mittwoch, 30. DezemberG
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAm Dienstag scheint meist die Sonne. Im
@@ -42,10 +39,11 @@ OL,10,GNordf|hn l{sst nach, im Tessin
 OL,11,GH|chstwerte um 10 Grad, im Engadin 3
 OL,12,GGrad.
 OL,14,GAm Mittwoch scheint die Sonne nur noch
-OL,15,Gselten. Von S}den her werden die Wolken
-OL,16,Gimmer dichter. Gegen Abend f{llt im
-OL,17,GTessin erster Regen. Im Tessin 6, im
-OL,18,GEngadin 2 Grad.
+OL,15,Gselten, am l{ngsten im Unterengadin.
+OL,16,GVon S}den her werden die Wolken immer
+OL,17,Gdichter. Gegen Abend f{llt im Tessin
+OL,18,Gerster Regen. Im Tessin 6, im Engadin 2
+OL,19,GGrad.
 OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -55,7 +53,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 21.45)
+OL,4,G                 F21.30 (neu ca. 12.00)
 OL,5,CTrend bis Sonntag, 3. JanuarG
 OL,6,CKaltfront auf SilvesterG
 OL,7,GAuf Donnerstag erreicht uns eine

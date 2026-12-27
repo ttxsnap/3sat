@@ -15,12 +15,12 @@ OL,10,FKloten  -Freiburg    FSA 19.45 Uhr
 OL,11,GLakers  -Lugano      GSA 19.45 Uhr
 OL,12,FZSC L.  -Zug         FSA 19.45 Uhr
 OL,15,CSL (27.12.)
-OL,16,FSierre  -Visp    AI*FI1:3 (1:1 -:- -:-)
-OL,17,GThurgau -Basel   AI*GI2:2 (1:2 1:0 -:-)
-OL,18,FArosa   -Bellinz.AH*FI2:1 (-:- -:- -:-)
-OL,19,GChx-Fds -GCK L.  AI*GI0:0 (-:- -:- -:-)
-OL,20,FOlten   -Chur        FSO 17.30 Uhr
-OL,22,CStand: 27.12.26 17:22
+OL,16,FSierre  -Visp       FI2:3 (1:1 0:2 1:0)
+OL,17,GThurgau -Basel      GI3:2 (1:2 1:0 1:0)
+OL,18,FArosa   -Bellinz.   FI3:5 (2:1 1:1 0:3)
+OL,19,GChx-Fds -GCK L.     GI5:4 (0:0 2:2 3:2)
+OL,20,FOlten   -Chur       FI3:1 (0:0 2:1 1:0)
+OL,22,CStand: 27.12.26 19:48
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27702
 SC,0002
@@ -55,18 +55,18 @@ CT,8,T
 OL,1,Q5]G               ]ASport      D 3/5
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: SL Klassement Qualifikation
-OL,6,G 1.Sierre    28 18  5  0  5 124: 64  64
-OL,7,G 2.Visp      27 18  2  4  3  93: 48  62
-OL,8,G 3.Basel     28 15  1  3  9  90: 77  50
-OL,9,G 4.Chx-Fds   28 15  2  1 10 105: 87  50
-OL,10,G 5.Thurgau   27 12  4  2  9  93: 80  46
-OL,11,G 6.Olten     28 12  1  2 13 105:104  40
-OL,12,G 7.Chur      27 12  0  1 14  86: 88  37
-OL,13,G 8.Bellinz.  28  8  2  3 15  71:101  31
+OL,6,G 1.Visp      28 19  2  4  3  96: 50  65
+OL,7,G 2.Sierre    29 18  5  0  6 126: 67  64
+OL,8,G 3.Chx-Fds   29 16  2  1 10 110: 91  53
+OL,9,G 4.Basel     29 15  1  3 10  92: 80  50
+OL,10,G 5.Thurgau   28 13  4  2  9  96: 82  49
+OL,11,G 6.Olten     29 13  1  2 13 108:105  43
+OL,12,G 7.Chur      28 12  0  1 15  87: 91  37
+OL,13,G 8.Bellinz.  29  9  2  3 15  76:104  34
 OL,14,C---------------------------------------
-OL,15,G 9.GCK L.    29  5  2  4 18  71:105  23
-OL,16,G10.Arosa     26  3  1  0 22  45:129  11
-OL,22,CStand: 27.12.26 04:15
+OL,15,G 9.GCK L.    30  5  2  4 19  75:110  23
+OL,16,G10.Arosa     27  3  1  0 23  48:134  11
+OL,22,CStand: 27.12.26 19:48
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27704
 SC,0004
@@ -74,10 +74,16 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport      D 4/5
 OL,2,Q5]G                 Eishockey CH
-OL,4,COlten   -Chur        SO 17.30 Uhr
-OL,6,FKleinholz
-OL,7,FSR:GWidmer, Wiedmer; Allenspach, De Par
-OL,22,CStand: 27.12.26 10:01
+OL,4,COlten   -Chur       CI3:1 (0:0 2:1 1:0)
+OL,5,G24'Berri (Cantin, Melnalksnis) 0:1,
+OL,6,G25'Riatsch (Weder, Hawryluk) 1:1,
+OL,7,G26'Horansky (Sterchi, G.Asselin) 2:1,
+OL,8,G60'G.Asselin (Janett) 3:1.
+OL,10,FKleinholz:G2834 Zuschauer
+OL,11,FSR:GWidmer, Wiedmer; Allenspach, De Par
+OL,12,FStr. (O):G3x2'
+OL,13,FStr. (C):G2x2'
+OL,22,CStand: 27.12.26 21:57
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27705
 SC,0005

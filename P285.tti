@@ -50,7 +50,7 @@ OL,3,KJ
 OL,4,CTOTO-Runde 52  vom 26.12. - 27.12.
 OL,12,CErgebnisseFFixspiele / Torwette
 OL,14,F 1 Aston Villa  - Leeds UnitedG 2:0 F 1
-OL,15,F 2 Manch. Utd.  - Nottingham  G     CSo
+OL,15,F 2 Manch. Utd.  - Nottingham  G 2:0 F 1
 OL,16,F 3 Tottenham    - Bournemouth G 1:0 F 1
 OL,17,F 4 FC Fulham    - Brighton    G 0:+ F 2
 OL,18,F 5 Sheffield U. - Middlesbr.  G 1:0 F 1
@@ -77,7 +77,7 @@ OL,16,G14 FC Dundee    - St.Mirren         G 1
 OL,17,G15 FC Modena    - Palermo FC        G X
 OL,18,G16 FC S}dtirol  - Carrarese         G 2
 OL,19,G17 US Cremonese - Ascoli FC         G X
-OL,20,G18 AC Cesena    - SC Pisa           CSo
+OL,20,G18 AC Cesena    - SC Pisa           G 1
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286
 PN,28505
 SC,0005
@@ -86,18 +86,18 @@ CT,8,T
 OL,1,Q5]GGewinnzahlen   ]AToto       D 5/5
 OL,2,Q5]G                 \sterreich
 OL,3,KJ
-OL,4,CTOTO-Runde 51  vom 19.12. - 20.12.
+OL,4,CTOTO-Runde 52  vom 26.12. - 27.12.
 OL,6,CRichtige Tipps, Gewinne und Quoten
-OL,8,F 1 X 1 2 1G2 1 1 X 1 2 2 1 X 2 2 1 X
-OL,10,GJACKPOT   13 Richtige         36.227,30
-OL,11,G      5 x 12 Richtige          3.912,50
-OL,12,G    105 x 11 Richtige              9,40
-OL,13,G    581 x 10 Richtige              3,40
-OL,14,G    462 x 5er Bonus                1,70
+OL,8,F 1 1 1 2 1G2 X X X 1 2 2 2 1 X 2 X 1
+OL,10,GJACKPOT   13 Richtige        100.000,00
+OL,11,GJACKPOT   12 Richtige          6.329,50
+OL,12,G      8 x 11 Richtige            175,80
+OL,13,G     76 x 10 Richtige             37,00
+OL,14,G  2.049 x 5er Bonus                0,50
 OL,15,G          Fixspiele richtig
-OL,17,CTorwette:F 2:0  1:1  2:1  1:+  2:1
-OL,19,GJACKPOT   5 Richtige          64.998,40
-OL,20,G      5 x 4 Richtige             310,50
-OL,21,G    160 x 3 Richtige               6,30
-OL,22,GJACKPOT   Hattrick           198.608,40
+OL,17,CTorwette:F 2:0  2:0  1:0  0:+  1:0
+OL,19,GJACKPOT   5 Richtige          66.656,60
+OL,20,GJACKPOT   4 Richtige             663,20
+OL,21,G     33 x 3 Richtige              25,10
+OL,22,GJACKPOT   Hattrick           198.774,30
 OL,23,A]G280 <-     (ohne Gew{hr)     -> 286

@@ -1,54 +1,28 @@
 DE,3sat HD
-PN,21001
+PN,21000
 SC,0000
 PS,8240
-CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
+OL,2,Q5]G                 Sport:FEishockey
 OL,3,KJ
-OL,4,FNBA: Hornets weiter im Aufw{rtstrend
-OL,6, Dennis Schr|der hat mit den Charlotte
-OL,7, Hornets gegen seinen Ex-Klub gewonnen.
-OL,8, Das 111:107 bei den Atlanta Hawks war
-OL,9, f}r die Hornets der 3.Sieg in Folge in
-OL,10, der NBA und der achte aus den vergange-
-OL,11, nen neun Begegnungen. Der Nationalmann-
-OL,12, schafts-Kapit{n zeigte mit 20 Punkten
-OL,13, und f}nf Vorlagen eine starke Leistung.
-OL,15, Auch ohne den verletzten Franz Wagner
-OL,16, setzten sich die Orlando Magic daheim
-OL,17, mit 94:84 gegen die Toronto Raptors
-OL,18, durch. Tristan da Silva machte 17 Punk-
-OL,19, te. Moritz Wagner feierte mit den
-OL,20, Brooklyn Nets einen 113:110-Heimerfolg
-OL,21, }ber die New Orleans Pelicans. >>F573
-OL,22,KJ
-OL,23,A]G200 <-                       -> 211
-PN,21002
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
-OL,3,KJ
-OL,4,FNBA: Hornets weiter im Aufw{rtstrend
+OL,4,FNHL: Boston beendet Niederlagen-Serie
 OL,5,
-OL,6, Dennis Schr|der hat mit den Charlotte
-OL,7, Hornets gegen seinen Ex-Klub gewonnen.
-OL,8, Das 111:107 bei den Atlanta Hawks war
-OL,9, f}r die Hornets der 3.Sieg in Folge in
-OL,10, der NBA und der achte aus den vergange-
-OL,11, nen neun Begegnungen. Der Nationalmann-
-OL,12, schafts-Kapit{n zeigte mit 20 Punkten
-OL,13, und f}nf Vorlagen eine starke Leistung.
+OL,6, Marco Sturm und die Boston Bruins haben
+OL,7, in der Eishockey-Profiliga NHL ihre
+OL,8, Serie von vier Niederlagen gestoppt.
+OL,9, Gegen die New York Islanders gelang der
+OL,10, Mannschaft des deutschen Cheftrainers
+OL,11, ein 5:2. Der Tscheche Pavel Zacha traf
+OL,12, dabei doppelt, Nationalspieler John-
+OL,13, Jason Peterka blieb ohne Scorerpunkt.
 OL,14,
-OL,15, Auch ohne den verletzten Franz Wagner
-OL,16, setzten sich die Orlando Magic daheim
-OL,17, mit 94:84 gegen die Toronto Raptors
-OL,18, durch. Tristan da Silva machte 17 Punk-
-OL,19, te. Moritz Wagner feierte mit den
-OL,20, Brooklyn Nets einen 113:110-Heimerfolg
-OL,21,  }ber die New Orleans Pelicans.       @
+OL,15, Niederlagen kassierten die deutschen
+OL,16, Nationalspieler Moritz Seider und Nico
+OL,17, Sturm. Seider unterlag mit den Detroit
+OL,18, Red Wings 1:3 bei den Nashville Preda-
+OL,19, tors, Sturm verlor mit Minnesota Wild
+OL,20,  2:3 gegen die New York Jets.@       57
+OL,21,
 OL,22,KJ
 OL,23,A]G200 <-                       -> 211
 OL,24,

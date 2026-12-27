@@ -1,118 +1,49 @@
 DE,3sat HD
 PN,22401
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAgnes Reisch (27/WSV Isny)
-OL,7, 1.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GWM-Dritte Team (2025),
-OL,10, Junioren-Weltmeisterin Team (2017)
-OL,12,FBestes Weltcup-Resultat:G2. (Lake
-OL,13, Placid 2025 und Engelberg 2026)
-OL,15,FBestes Resultat 2026/27:G2. (Engelberg)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 225
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,22402
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAgnes Reisch (27/WSV Isny)
-OL,7, 1.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GWM-Dritte Team (2025),
-OL,10, Junioren-Weltmeisterin Team (2017)
-OL,12,FBestes Weltcup-Resultat:G2. (Lake
-OL,13, Placid 2025 und Engelberg 2026)
-OL,15,FBestes Resultat 2026/27:G2. (Engelberg)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 225
-PN,22403
 SC,0001
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport      D 1/4
 OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAgnes Reisch (27/WSV Isny)
-OL,7, 1.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GWM-Dritte Team (2025),
-OL,10, Junioren-Weltmeisterin Team (2017)
-OL,12,FBestes Weltcup-Resultat:G2. (Lake
-OL,13, Placid 2025 und Engelberg 2026)
-OL,15,FBestes Resultat 2026/27:G2. (Engelberg)
+OL,4,FDie deutschen Starter
+OL,6,CLuca Roth (26/SV Me~stetten)
+OL,7, 7.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GJunioren-WM-Zweiter
+OL,10, (2019), Junioren-Weltmeister Team
+OL,11, (2019), Junioren-WM-Dritter Mixed
+OL,12, (2019), Junioren-WM-Dritter Team (2020)
+OL,14,FBestes Weltcup-Resultat:G16. in Engel-
+OL,15, berg 2026
+OL,17,FBestes Resultat 2026/27:G16./Engelberg
+OL,19,FBeste Tournee-Platzierung:G46.
+OL,20, (2019/20)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 225
-PN,22404
+PN,22402
 SC,0002
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport      D 2/4
 OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAnna-Fay Scharfenberg (20/SC Motor
-OL,7,CZella-Mehlis)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-Weltmeisterin
-OL,11, Team (2025), Junioren-WM-Zweite Mixed-
-OL,12, Team (2026)
-OL,14,FBestes Weltcup-Resultat:G14. (Titisee-
-OL,15, Neustadt 2026)
-OL,17,FBestes Resultat 2026/27:G14. (Titisee-
-OL,18, Neustadt)
+OL,4,FDie deutschen Starter
+OL,6,CAndreas Wellinger (31/SC Ruhpolding)
+OL,7, 13.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GOlympiasieger Normal-
+OL,10, schanze (2018), Olympia-Zweiter Gro~-
+OL,11, schanze (2018), Olympiasieger Team
+OL,12, (2014), Olympia-Zweiter Team (2018),
+OL,13, Weltmeister Mixed Team (2017/'23)
+OL,15,FWeltcup:Gneun Weltcup-Siege. 1. in
+OL,16, Wisla 2014, zuletzt in Vikersund 2025
+OL,18,FBestes Resultat 2026/27:G19. in
+OL,19, Titisee-Neustadt
+OL,20,FBeste Tournee-Platzierung:G2. (2017/18
+OL,21, und 2023/24)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 225
-PN,22405
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAnna-Fay Scharfenberg (20/SC Motor
-OL,7,CZella-Mehlis)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-Weltmeisterin
-OL,11, Team (2025), Junioren-WM-Zweite Mixed-
-OL,12, Team (2026)
-OL,14,FBestes Weltcup-Resultat:G14. (Titisee-
-OL,15, Neustadt 2026)
-OL,17,FBestes Resultat 2026/27:G14. (Titisee-
-OL,18, Neustadt)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 225
-PN,22406
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAnna-Fay Scharfenberg (20/SC Motor
-OL,7,CZella-Mehlis)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-Weltmeisterin
-OL,11, Team (2025), Junioren-WM-Zweite Mixed-
-OL,12, Team (2026)
-OL,14,FBestes Weltcup-Resultat:G14. (Titisee-
-OL,15, Neustadt 2026)
-OL,17,FBestes Resultat 2026/27:G14. (Titisee-
-OL,18, Neustadt)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 225
-PN,22407
+PN,22403
 SC,0003
 PS,8240
 CT,8,T
@@ -120,41 +51,20 @@ OL,1,Q5]G               ]ASport      D 3/4
 OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
 OL,4,FDie deutschen Starterinnen
-OL,6,CAlvine Holz (22/WSV 1923 Bad
-OL,7,CFreienwalde)
+OL,6,CSelina Freitag (25/WSC Erzgebirge
+OL,7,COberwiesenthal)
 OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-WM-Dritte Team
-OL,11, (2024), Junioren-WM-Dritte Mixed-Team
-OL,12, (2024)
-OL,14,FBestes Weltcup-Resultat:G20. (Zao 2025)
-OL,16,FBestes Resultat 2026/27:G26. (Lille-
-OL,17, hammer)
-OL,19,CNur in Oberstdorf/Garmisch-
-OL,20,CPartenkirchen am Start
+OL,10,FGr|~te Erfolge:GWeltmeisterin Team
+OL,11, (2023), Weltmeisterin Mixed-Team
+OL,12, (2023), WM-Zweite Normalschanze (2025),
+OL,13, WM-Zweite Gro~schanze (2025)
+OL,15,FBestes Weltcup-Resultat:G2. (erstmals
+OL,16, Zao 2023, zuletzt Garmisch-P. 2025)
+OL,18,FBestes Resultat 2026/27:G8. (Lille-
+OL,19, hammer)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 225
-PN,22408
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAlvine Holz (22/WSV 1923 Bad
-OL,7,CFreienwalde)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-WM-Dritte Team
-OL,11, (2024), Junioren-WM-Dritte Mixed-Team
-OL,12, (2024)
-OL,14,FBestes Weltcup-Resultat:G20. (Zao 2025)
-OL,16,FBestes Resultat 2026/27:G26. (Lille-
-OL,17, hammer)
-OL,19,CNur in Oberstdorf/Garmisch-
-OL,20,CPartenkirchen am Start
-OL,22,KJ
-OL,23,A]G200 <-                       -> 225
-PN,22409
+PN,22404
 SC,0004
 PS,8240
 CT,8,T
@@ -162,17 +72,14 @@ OL,1,Q5]G               ]ASport      D 4/4
 OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
 OL,4,FDie deutschen Starterinnen
-OL,6,CJuliane Seyfarth (36/WSC 07 Ruhla)
+OL,6,CLuisa G|rlich (28/WSV 08 Lauscha)
 OL,7, 1.Tournee-Teilnahme
 OL,9,FGr|~te Erfolge:GWeltmeisterin Team
-OL,10, (2019), Weltmeisterin Mixed-Team
-OL,11, (2019), WM-Dritte Team (2025), Junio-
-OL,12, ren-Weltmeisterin (2006)
-OL,14,FWeltcup:GVier Siege, 1. erstmals in
-OL,15, Lillehammer 2018, zuletzt Tschaikowski
-OL,16, 2019
-OL,18,FBestes Resultat 2026/27:G22. (Lilleham-
-OL,19, mer)
-OL,21,CNur in Innsbruck/Bischofshofen am Start
+OL,10, (2023), Junioren-Weltmeisterin Team
+OL,11, (2017)
+OL,13,FBestes Weltcup-Resultat:G6. (zweimal
+OL,14, Hinzenbach 2026)
+OL,16,FBestes Resultat 2026/27:G6. (Hinzen-
+OL,17, bach)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 225

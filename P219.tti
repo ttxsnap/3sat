@@ -1,211 +1,30 @@
 DE,3sat HD
-PN,21901
+PN,21900
 SC,0000
 PS,8240
-CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FWas ist mit den deutschen Springern?
-OL,6, F}r die deutschen Skispringer verlief
-OL,7, der bisherige Winter entt{uschend: Pius
-OL,8, Paschke erzielte mit Rang f}nf in Ruka
-OL,9, Ende November das bislang beste Einzel-
-OL,10, resultat. Im Gesamtweltcup ist Philipp
-OL,11, Raimund als 21. bester Deutscher.
-OL,13, Zum f}nfk|pfigen Aufgebot geh|ren neben
-OL,14, den beiden auch Andreas Wellinger sowie
-OL,15, Luca Roth und Karl Geiger. Ein deut-
-OL,16, scher H|henflug bei der Tournee w{re
-OL,17, derzeit eine riesige ]berraschung.
+OL,4,FDie 75.Vierschanzentournee
+OL,5,
+OL,6, Zwei L{nder, vier Schanzen und in
+OL,7, diesem Jahr gleich zwei Goldene Adler:
+OL,8, Bei der 75.Auflage der Vierschanzen-
+OL,9, tournee k{mpfen in diesem Winter sowohl
+OL,10, die Skispringer als auch erstmals die
+OL,11, Skispringerinnen um den prestigetr{ch-
+OL,12, tigen Gesamtsieg. Los geht es traditio-
+OL,13, nell in Oberstdorf am 28./29.Dezember.
+OL,14,
+OL,15, Seit Jahren hatten sich die Frauen f}r
+OL,16, eine eigene Vierschanzentournee einge-
+OL,17, setzt, das scheiterte lange an der feh-
+OL,18, lenden Flutlichtanlage am Innsbrucker
+OL,19, Bergisel. Inzwischen verf}gen aber alle
+OL,20, vier Stationen }ber eine entsprechende
+OL,21, Beleuchtung.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 220
+OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,21902
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas ist mit den deutschen Springern?
-OL,6, F}r die deutschen Skispringer verlief
-OL,7, der bisherige Winter entt{uschend: Pius
-OL,8, Paschke erzielte mit Rang f}nf in Ruka
-OL,9, Ende November das bislang beste Einzel-
-OL,10, resultat. Im Gesamtweltcup ist Philipp
-OL,11, Raimund als 21. bester Deutscher.
-OL,13, Zum f}nfk|pfigen Aufgebot geh|ren neben
-OL,14, den beiden auch Andreas Wellinger sowie
-OL,15, Luca Roth und Karl Geiger. Ein deut-
-OL,16, scher H|henflug bei der Tournee w{re
-OL,17, derzeit eine riesige ]berraschung.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 220
-PN,21903
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWer sind die Favoriten?
-OL,6, Der |sterreichische Gesamtweltcupf}h-
-OL,7, rende Stephan Embacher z{hlt zu den
-OL,8, Topfavoriten. Auch seine Landsm{nner
-OL,9, Maximilian Ortner und Raffael Zimmer-
-OL,10, mann }berzeugten zuletzt. Der Norweger
-OL,11, Marius Lindvik reist mit zwei Siegen
-OL,12, bei der Generalprobe in Engelberg an.
-OL,14, Japans dreimaliger Gesamtsieger Ryoyu
-OL,15, Kobayashi scheint rechtzeitig zu alter
-OL,16, St{rke zu finden, w{hrend Titelvertei-
-OL,17, diger Domen Prevc aus Slowenien bislang
-OL,18, deutliche hinter den Erwartungen
-OL,19, zur}ckbleibt.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 220
-PN,21904
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas ist mit den deutschen Springern?
-OL,6, F}r die deutschen Skispringer verlief
-OL,7, der bisherige Winter entt{uschend: Pius
-OL,8, Paschke erzielte mit Rang f}nf in Ruka
-OL,9, Ende November das bislang beste Einzel-
-OL,10, resultat. Im Gesamtweltcup ist Philipp
-OL,11, Raimund als 21. bester Deutscher.
-OL,13, Zum f}nfk|pfigen Aufgebot geh|ren neben
-OL,14, den beiden auch Andreas Wellinger sowie
-OL,15, Luca Roth und Karl Geiger. Ein deut-
-OL,16, scher H|henflug bei der Tournee w{re
-OL,17, derzeit eine riesige ]berraschung.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 220
-PN,21905
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWer sind die Favoritinnen?
-OL,6, Bei den Frauen f}hrt Nika Prevc den
-OL,7, Gesamtweltcup an. Die Slowenin gewann
-OL,8, alle drei bisherigen Ausgaben der Two-
-OL,9, Nights-Tour, dem verk}rzten Vorg{nger-
-OL,10, format der Tournee.
-OL,12, Daneben }berzeugten in diesem Winter
-OL,13, aber auch die Norwegerinnen mit einer
-OL,14, extrem starken Leistungsbreite: Eirin
-OL,15, Maria Kvandal, Anna Odine Str|m und
-OL,16, Ingvild Synn|ve Midtskogen gewannen
-OL,17, bereits Weltcupspringen. Auf dem Zettel
-OL,18, haben sollte man auch die Japanerinnen
-OL,19, Yuki Ito und Nozomi Maruyama.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 220
-OL,26,@xdFMo|
-PN,21906
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWer sind die Favoritinnen?
-OL,6, Bei den Frauen f}hrt Nika Prevc den
-OL,7, Gesamtweltcup an. Die Slowenin gewann
-OL,8, alle drei bisherigen Ausgaben der Two-
-OL,9, Nights-Tour, dem verk}rzten Vorg{nger-
-OL,10, format der Tournee.
-OL,12, Daneben }berzeugten in diesem Winter
-OL,13, aber auch die Norwegerinnen mit einer
-OL,14, extrem starken Leistungsbreite: Eirin
-OL,15, Maria Kvandal, Anna Odine Str|m und
-OL,16, Ingvild Synn|ve Midtskogen gewannen
-OL,17, bereits Weltcupspringen. Auf dem Zettel
-OL,18, haben sollte man auch die Japanerinnen
-OL,19, Yuki Ito und Nozomi Maruyama.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 220
-OL,26,@xdFMo|
-PN,21907
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWer sind die Favoritinnen?
-OL,6, Bei den Frauen f}hrt Nika Prevc den
-OL,7, Gesamtweltcup an. Die Slowenin gewann
-OL,8, alle drei bisherigen Ausgaben der Two-
-OL,9, Nights-Tour, dem verk}rzten Vorg{nger-
-OL,10, format der Tournee.
-OL,12, Daneben }berzeugten in diesem Winter
-OL,13, aber auch die Norwegerinnen mit einer
-OL,14, extrem starken Leistungsbreite: Eirin
-OL,15, Maria Kvandal, Anna Odine Str|m und
-OL,16, Ingvild Synn|ve Midtskogen gewannen
-OL,17, bereits Weltcupspringen. Auf dem Zettel
-OL,18, haben sollte man auch die Japanerinnen
-OL,19, Yuki Ito und Nozomi Maruyama.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 220
-OL,26,@xdFMo|
-PN,21908
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas ist mit den DSV-Springerinnen?
-OL,6, Wie bei den M{nnern reist Deutschland
-OL,7, mit f}nf Springerinnen an. Agnes Reisch
-OL,8, zeigte sich beim letzten Formtest in
-OL,9, der Schweiz mit einem 2.Platz stark und
-OL,10, ist als Siebte im Gesamtweltcup beste
-OL,11, Deutsche. "Ich w}rde da gerne auf das
-OL,12, Podest springen", gibt sie als Ziel f}r
-OL,13, die Tournee aus.
-OL,15, Selina Freitag wurde durch einen Trai-
-OL,16, ningssturz in Engelberg }bel ausge-
-OL,17, bremst. Auch mit dabei sind Luisa G|r-
-OL,18, lich und Anna-Fay Scharfenberg. In
-OL,19, Oberstdorf und Garmisch-Partenkirchen
-OL,20, springt au~erdem Alvine Holz, die dann
-OL,21, von Juliane Seyfarth abgel|st wird.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 220
-PN,21909
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 4/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas ist mit den DSV-Springerinnen?
-OL,6, Wie bei den M{nnern reist Deutschland
-OL,7, mit f}nf Springerinnen an. Agnes Reisch
-OL,8, zeigte sich beim letzten Formtest in
-OL,9, der Schweiz mit einem 2.Platz stark und
-OL,10, ist als Siebte im Gesamtweltcup beste
-OL,11, Deutsche. "Ich w}rde da gerne auf das
-OL,12, Podest springen", gibt sie als Ziel f}r
-OL,13, die Tournee aus.
-OL,15, Selina Freitag wurde durch einen Trai-
-OL,16, ningssturz in Engelberg }bel ausge-
-OL,17, bremst. Auch mit dabei sind Luisa G|r-
-OL,18, lich und Anna-Fay Scharfenberg. In
-OL,19, Oberstdorf und Garmisch-Partenkirchen
-OL,20, springt au~erdem Alvine Holz, die dann
-OL,21, von Juliane Seyfarth abgel|st wird.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 220

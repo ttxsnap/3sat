@@ -1,32 +1,5 @@
 DE,3sat HD
 PN,26501
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G              Fu~ball:FBundesliga
-OL,3,KJ
-OL,4,FRB Leipzig - Bor.Dortmund ... 2:0 (1:0)
-OL,6, Gleich zu Beginn musste Kobel-Vertreter
-OL,7, Meyer gegen Nkunku retten, der frei
-OL,8, vorm Tor zum Abschluss kam (7.) - kurz
-OL,9, darauf war der Offensivspieler nach
-OL,10, einer Traumkombination von Nusa und
-OL,11, Baumgartner erfolgreicher. RB blieb im
-OL,12, Vorw{rtsgang, spielte die Angriffe je-
-OL,13, doch mehrfach nicht gut aus. Dortmund
-OL,14, kam kaum zum Zug.
-OL,16, Kurz vor einer BVB-Ecke erwischte Anton
-OL,17, Nkunku mit dem Ellenbogen im Gesicht.
-OL,18, Schr|der entschied auf glatt Rot. Auch
-OL,19, nach der Pause blieb RB zun{chst am
-OL,20, Dr}cker, nutzte die Chancen nicht. Dann
-OL,21, sah Ryerson kurz vor Ende noch Gelb-Rot
-OL,22,KJ
-OL,23,A]G200 <-                       -> 266
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,26502
 SC,0001
 PS,8240
 CT,8,T
@@ -51,7 +24,7 @@ OL,20, Dr}cker, nutzte die Chancen nicht. Dann
 OL,21, sah Ryerson kurz vor Ende noch Gelb-Rot
 OL,22,KJ
 OL,23,A]G200 <-                       -> 266
-PN,26503
+PN,26502
 SC,0002
 PS,8240
 CT,8,T

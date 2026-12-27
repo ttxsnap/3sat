@@ -1,30 +1,57 @@
 DE,3sat HD
-PN,20200
+PN,20201
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G                 ]bersicht III
 OL,3,KJ
-OL,4,FSki alpin / Weltcups
-OL,5, Bormio: Training mit T}cken........F216
-OL,6, Frauen: Premiere am Dachstein......F217
-OL,7,
+OL,4,FVierschanzentournee / Vorschau
+OL,5, Frauen-Premiere bei 75.Ausgabe.....F219
+OL,6, Favoriten und Favoritinnen.........F220
+OL,7, [nderungen, Modus und Pr{mien......F221
 OL,8,
-OL,9,FVierschanzentournee / Vorschau
-OL,10, Frauen-Premiere bei 75.Ausgabe.....F218
-OL,11, Favoriten und Favoritinnen.........F219
-OL,12, [nderungen, Modus und Pr{mien......F220
-OL,13, Die Schanzen und Zeitpl{ne.........F221
-OL,14, Kurzportr{ts der 10 DSV-StarterF222-225
+OL,9, Kurzportr{ts der 10 DSV-StarterF223-226
+OL,10,
+OL,11,
+OL,12,FKurznachrichten
+OL,13, Radsport-Pionier Colnago gestorben.F227
+OL,14, Eiskunstlauf: Trauer um Tarassowa..F228
 OL,15,
-OL,16,FKurznachrichten
-OL,17, Radsport-Pionier Colnago gestorben.F226
-OL,18, Eiskunstlauf: Trauer um Tarassowa..F227
+OL,16,
+OL,17,
+OL,18,
 OL,19,
-OL,20,FAbseits
-OL,21, Spr}che und Zitate.................F249
+OL,20,
+OL,21,
 OL,22,KJ
 OL,23,A]G201 <-                       -> 204
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,20202
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                     Sport:FDarts
+OL,3,KJ
+OL,4,FSchindler st}rmt ins WM-Achtelfinale
+OL,5, Frauen-Premiere bei 75.Ausgabe.....F219
+OL,6, Martin Schindler hat den Londoner "Ally
+OL,7, Pally" mit dem ersten deutschen Neun-
+OL,8, darter der WM-Geschichte in Ekstase
+OL,9, versetzt und das Achtelfinale bei der
+OL,10, Darts-WM erreicht. Der 30-J{hrige ge-
+OL,11, wann seine packende Drittrundenpartie
+OL,12, gegen Krzysztof Ratajski aus Polen mit
+OL,13, 4:2 und spielte dabei im f}nften Satz
+OL,14, ein perfektes 501er-Leg.
+OL,16, Schindler, der im November als erster
+OL,17, Deutscher ein Major-Turnier gewonnen
+OL,18, hatte, hat durch den Achtelfinaleinzug
+OL,19, bereits 60.000 Pfund Preisgeld sicher.
+OL,20, Er warf den 17.Neundarter der WM-Ge-
+OL,21, schichte.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 205
