@@ -3,7 +3,7 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/5
+OL,1,Q5]G               ]ANachrichtenD 1/3
 OL,2,Q5]G                 Schweiz
 OL,3,CIT der Stadt Lausanne gehackt
 OL,4,FDie Stadt Lausanne ist Opfer eines Cy-
@@ -27,7 +27,7 @@ PN,15102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/5
+OL,1,Q5]G               ]ANachrichtenD 2/3
 OL,2,Q5]G                 Schweiz
 OL,3,CBetriebe achten st{rker auf Brandschutz
 OL,4,FBei Brandschutzkontrollen im Kanton
@@ -52,7 +52,7 @@ PN,15103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/5
+OL,1,Q5]G               ]ANachrichtenD 3/3
 OL,2,Q5]G                 Schweiz
 OL,3,CAnstieg von Cyberattacken bef}rchtet
 OL,4,FDer Swisscom-Chef Christoph Aeschlimann
@@ -72,44 +72,3 @@ OL,19,FDenn Angreifer k|nnten anhand von ver-
 OL,20,F|ffentlichten Korrekturen erkennen, wie
 OL,21,Fsie {ltere Versionen der Software an-
 OL,22,Fgreifen k|nnen.
-PN,15104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/5
-OL,2,Q5]G                 Schweiz
-OL,3,C"Tante Ju"-Verfahren eingestellt
-OL,4,F]ber acht Jahre nach dem Absturz einer
-OL,5,Fhistorischen Ju-52 in den B}ndner Ber-
-OL,6,Fgen hat die Bundesanwaltschaft das Ver-
-OL,7,Ffahren eingestellt. Eine Beschwerde
-OL,8,Fdagegen ist aber noch h{ngig.
-OL,10,GDie Bundesanwaltschaft hatte jahrelang
-OL,11,Gwegen fahrl{ssiger T|tung und fahrl{s-
-OL,12,Gsiger St|rung des |ffentlichen Verkehrs
-OL,13,Germittelt. Im vergangenen Mai hat sie
-OL,14,Gdas Verfahren aber eingestellt. Sie hat
-OL,15,Geinen entsprechenden Bericht des "Sonn-
-OL,16,Gtagsblick" best{tigt. Allerdings habe
-OL,17,Geine Verfahrenspartei Beschwerde dage-
-OL,18,Ggen eingereicht, weshalb die Verf}gung
-OL,19,Gbislang nicht rechtskr{ftig sei.
-OL,21,FIm Sommer 2018 st}rzte am Piz Segnas
-OL,22,Fbei Flims/GR eine Ju-52 ab. Alle 20
-OL,23,FMenschen an Bord kamen ums Leben.
-PN,15105
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/5
-OL,2,Q5]G                 Schweiz
-OL,3,CWasserrohrbr}che und Sch{den in Zug
-OL,4,FAm Samstagnachmittag sind in der Stadt
-OL,5,FZug fast gleichzeitig zwei Wasserrohre
-OL,6,Fgeborsten. Der Vorfall l|ste einen
-OL,7,FGrosseinsatz der Feuerwehr aus. Mindes-
-OL,8,Ftens drei Liegenschaften und mehrere
-OL,9,FAutos seien besch{digt worden, schreibt
-OL,10,Fdie Zuger Polizei. Die Feuerwehr ver-
-OL,11,Fhinderte, dass das verschmutzte Wasser
-OL,12,Fin den Zugersee lief.

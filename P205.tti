@@ -1,8 +1,7 @@
 DE,3sat HD
-PN,20501
+PN,20500
 SC,0000
 PS,8240
-CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
@@ -29,92 +28,3 @@ OL,23,A]G200 <-                       -> 206
 OL,24,
 OL,26,@vDDHrr
 FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,20502
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FFrauen-Skisprung: Kampf um Anerkennung
-OL,6,F1911:GDie "fliegende Gr{fin" macht den
-OL,7, Anfang. Mit "langem Rock und in tadel-
-OL,8, loser Haltung" springt Paula von Lam-
-OL,9, berg in Kitzb}hel auf beachtliche 22 m.
-OL,11,F1931:GFrauen wird das Skispringen am
-OL,12, Holmenkollen in Oslo verboten. "Hier
-OL,13, soll kein Zirkus veranstaltet werden.
-OL,14, Wir wollen keine Leichen bergen", sagt
-OL,15, Norwegens Verbandschef Finn Qvale.
-OL,17,F1938:GDie Norwegerin Johanne Kolstad
-OL,18, springt in Berlin/New Hampshire 69,5 m
-OL,19, weit. Ihre Bestmarke bleibt 35 Jahre
-OL,20, bestehen.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 206
-PN,20503
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FFrauen-Skisprung: Kampf um Anerkennung
-OL,6,F1974:GAnita Wold darf als erste Frau
-OL,7, von der Holmenkollen-Schanze springen,
-OL,8, allerdings nur als Vorspringerin.
-OL,10,F1975/76:GWold ist als Vorspringerin bei
-OL,11, der Vierschanzentournee dabei. An den
-OL,12, Wettk{mpfen darf sie nicht teilnehmen.
-OL,14,F1998:GEine Gruppe von 17 Frauen }ber-
-OL,15, rumpelt uneingeladen die Veranstalter
-OL,16, der Junioren-WM in St.Moritz. Nach
-OL,17, einer Diskussionsnacht gibt die FIS
-OL,18, nach, die Finnin Heli Pomell gewinnt.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 206
-PN,20504
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FFrauen-Skisprung: Kampf um Anerkennung
-OL,6,F2003:GDie \sterreicherin Daniela
-OL,7, Iraschko erreicht die magische 200-m-
-OL,8, Marke. Weil Frauen nicht skifliegen
-OL,9, d}rfen, erfolgt ihr Sprung au~erhalb
-OL,10, eines regul{ren Wettkampfs.
-OL,12,F2004:GDie FIS f}hrt den Continental Cup
-OL,13, der Frauen ein.
-OL,15,F2009:GIn Liberec k{mpfen erstmals
-OL,16, Frauen um die WM-Medaillen. Lindsey Van
-OL,17, (USA) gewinnt Gold.
-OL,19,F2011:GNach jahrelangem Widerstand und
-OL,20, Streit beschlie~t das IOC, dass Frauen-
-OL,21, Skispringen Teil von olymp.Spielen wird
-OL,22,KJ
-OL,23,A]G200 <-                       -> 206
-PN,20505
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 4/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FFrauen-Skisprung: Kampf um Anerkennung
-OL,6,F2011/12:GDer erste Frauen-Weltcup star-
-OL,7, tet. Sarah Hendrickson (USA) siegt.
-OL,9,F2014:GOlympische Premiere in Sotschi:
-OL,10, Carina Vogt gewinnt das erste Gold.
-OL,12,F2023:GIn Vikersund d}rfen Frauen
-OL,13, erstmals offiziell Skifliegen. Ema
-OL,14, Klinec stellt mit 226 Metern einen
-OL,15, Frauen-Weltrekord auf.
-OL,17,F2026/27:GDie Frauen erhalten erstmals
-OL,18, eine vollst{ndige Vierschanzentournee
-OL,19, mit Oberstdorf, Garmisch-Partenkirchen,
-OL,20, Innsbruck und Bischofshofen.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 206

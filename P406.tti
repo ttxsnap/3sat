@@ -5,18 +5,18 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CGrosswetterlageG
-OL,6,CFeuchte Nordweststr|mungG
-OL,7,GMit einer kr{ftigen Nordweststr|mung
-OL,8,Ggelangt feuchte und milde Luft zur
-OL,9,GAlpennordseite. Am Dienstag sorgt ein
-OL,10,GZwischenhoch vor}bergehend f}r eine
-OL,11,GWetterberuhigung. Am Mittwoch dreht die
-OL,12,GStr|mung auf S}dwest, in den Alpen
-OL,13,Gkommt F|hn auf und im S}den staut sich
-OL,14,Gfeuchte Luft. An Silvester zieht eine
-OL,15,GKaltfront }ber die Schweiz.
+OL,6,CZwischenhochG
+OL,7,GAm Dienstag wirkt ein Zwischenhoch. Der
+OL,8,GNachschub an feuchter Luft l{sst nach,
+OL,9,Gin den tiefen Lagen bleibt es aber noch
+OL,10,Gfeucht. Am Mittwoch ger{t die Schweiz
+OL,11,Gauf die Vorderseite eines Tiefs. Die
+OL,12,GStr|mung dreht auf S}dwest, in den
+OL,13,GAlpen kommt F|hn auf und im S}den staut
+OL,14,Gsich feuchte Luft. An Silvester zieht
+OL,15,Geine Kaltfront }ber die Schweiz.
 OL,17,CTops und Flops morgenG
 OL,18,GMilde Nacht: Birsfelden/BL, 6 Grad
 OL,19,GSonnig: Wallis und Tessin
@@ -30,21 +30,17 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis DienstagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GAm Nachmittag bleibt es h{ufig bew|lkt.
-OL,8,GZwischendurch gibt es besonders im
-OL,9,Gwestlichen Mittelland einige sonnige
-OL,10,GPhasen. Da und dort ist noch etwas
-OL,11,GRegen m|glich. H|chstwerte um 10 Grad.
-OL,12,GM{ssiger S}dwestwind, an exponierten
-OL,13,GLagen teils stark.
-OL,15,GMorgen bleibt es besonders im Jura und
-OL,16,Gam Nordrand der Schweiz oft grau. Sonst
-OL,17,Gzeigt sich zwischen Hochnebel und
-OL,18,GWolkenfeldern zeitweise die Sonne.
-OL,19,GH|chstwerte um 9 Grad.
+OL,7,GIn der Nacht ist da und dort noch etwas
+OL,8,GRegen m|glich. Tiefstwerte 2 bis 6 Grad
+OL,10,GAm Dienstag bleibt es entlang des Juras
+OL,11,Gund am Nordrand der Schweiz oft grau.
+OL,12,GSonst zeigt sich zwischen Hochnebel und
+OL,13,GWolkenfeldern zeitweise die Sonne.
+OL,14,GH|chstwerte um 9 Grad, auf dem Jura auf
+OL,15,G1000 m etwa 4 Grad.
 OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -54,24 +50,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis DienstagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GAm Nachmittag ist es vielerorts recht
-OL,8,Gsonnig. Zeitweise ziehen besonders im
-OL,9,GOsten einige Wolkenfelder vor}ber und
-OL,10,Glokal ist etwas Niederschlag m|glich.
-OL,11,GH|chstwerte zwischen 6 und 9 Grad, auf
-OL,12,G2000 m um 0 Grad. Auf den Gipfeln
-OL,13,Gstarker Wind.
-OL,14,GMorgen ist es im Wallis und im Berner
-OL,15,GOberland h{ufig sonnig. An den Voralpen
-OL,16,Gund in den |stlichen Alpen hat es
-OL,17,Gzun{chst teils Hochnebel- und
-OL,18,GWolkenfelder. Am Nachmittag wird es
-OL,19,Gauch dort zunehmend sonnig. H|chstwerte
-OL,20,Gzwischen 4 und 8 Grad, auf 2000 m um 2
-OL,21,GGrad.
+OL,7,GIn der Nacht ist entlang der Voralpen
+OL,8,Getwas Niederschlag m|glich. Tiefstwerte
+OL,9,G0 bis 5 Grad.
+OL,11,GAm Dienstag ist es in den Berner und
+OL,12,GWalliser Alpen h{ufig sonnig. Entlang
+OL,13,Gder Voralpen liegt zun{chst
+OL,14,Ghochnebelartige Bew|lkung, die
+OL,15,Gbesonders Richtung Osten teils z{h
+OL,16,Gbleibt. Auch in den Alpent{lern, vor
+OL,17,Gallem in Graub}nden, hat es am
+OL,18,GVormittag einige Hochnebel- und
+OL,19,GWolkenfelder. Am Nachmittag wird es
+OL,20,Gzunehmend sonnig. H|chstwerte 4 bis 8
+OL,21,GGrad, auf 2000 m um 2 Grad.
 OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -81,24 +76,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Donnerstag, 31. Dezember
 OL,6,CAlpennordseite und WallisG
 OL,7,GAm Mittwoch liegt im Mittelland
 OL,8,Gzun{chst gebietsweise Nebel. Sonst
 OL,9,Gscheint trotz Wolkenfeldern zeitweise
-OL,10,Gdie Sonne. Am Nachmittag werden die
-OL,11,GWolken dichter und in den Alpen kommt
+OL,10,Gdie Sonne. Am Nachmittag verdichten
+OL,11,Gsich die Wolken und in den Alpen kommt
 OL,12,GF|hn auf.
 OL,13,GAn Silvester ist es wechselhaft und
-OL,14,Gwindig mit Regen und Schnee. Besonders
-OL,15,Gam Nachmittag gibt es dazwischen einige
+OL,14,Gwindig, mit Regen und Schnee. Besonders
+OL,15,Gam Nachmittag gibt es einige
 OL,16,GAufhellungen. Die Schneefallgrenze
-OL,17,Gsinkt im Tagesverlauf von }ber 1000 m
-OL,18,Gauf rund 500 m. Dazu weht teils
-OL,19,Gkr{ftiger Westwind.
-OL,20,GDie H|chstwerte liegen an beiden Tagen
-OL,21,Gzwischen 6 und 9 Grad.
+OL,17,Gsinkt tags}ber von 1000 auf rund 500 m.
+OL,18,GDazu weht teils kr{ftiger Westwind.
+OL,20,GH|chstwerte an beiden Tagen 6 bis 9
+OL,21,GGrad.
 OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

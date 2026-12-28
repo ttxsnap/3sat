@@ -1,41 +1,5 @@
 DE,3sat HD
 PN,21101
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAgnes Reisch (27/WSV Isny)
-OL,7, 1.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GWM-Dritte Team (2025),
-OL,10, Junioren-Weltmeisterin Team (2017)
-OL,12,FBestes Weltcup-Resultat:G2. (Lake
-OL,13, Placid 2025 und Engelberg 2026)
-OL,15,FBestes Resultat 2026/27:G2. (Engelberg)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 212
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,21102
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAgnes Reisch (27/WSV Isny)
-OL,7, 1.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GWM-Dritte Team (2025),
-OL,10, Junioren-Weltmeisterin Team (2017)
-OL,12,FBestes Weltcup-Resultat:G2. (Lake
-OL,13, Placid 2025 und Engelberg 2026)
-OL,15,FBestes Resultat 2026/27:G2. (Engelberg)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 212
-PN,21103
 SC,0001
 PS,8240
 CT,8,T
@@ -52,7 +16,7 @@ OL,13, Placid 2025 und Engelberg 2026)
 OL,15,FBestes Resultat 2026/27:G2. (Engelberg)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212
-PN,21104
+PN,21102
 SC,0002
 PS,8240
 CT,8,T
@@ -72,68 +36,7 @@ OL,17,FBestes Resultat 2026/27:G14. (Titisee-
 OL,18, Neustadt)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212
-PN,21105
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAnna-Fay Scharfenberg (20/SC Motor
-OL,7,CZella-Mehlis)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-Weltmeisterin
-OL,11, Team (2025), Junioren-WM-Zweite Mixed-
-OL,12, Team (2026)
-OL,14,FBestes Weltcup-Resultat:G14. (Titisee-
-OL,15, Neustadt 2026)
-OL,17,FBestes Resultat 2026/27:G14. (Titisee-
-OL,18, Neustadt)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 212
-PN,21106
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAnna-Fay Scharfenberg (20/SC Motor
-OL,7,CZella-Mehlis)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-Weltmeisterin
-OL,11, Team (2025), Junioren-WM-Zweite Mixed-
-OL,12, Team (2026)
-OL,14,FBestes Weltcup-Resultat:G14. (Titisee-
-OL,15, Neustadt 2026)
-OL,17,FBestes Resultat 2026/27:G14. (Titisee-
-OL,18, Neustadt)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 212
-PN,21107
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAlvine Holz (22/WSV 1923 Bad
-OL,7,CFreienwalde)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-WM-Dritte Team
-OL,11, (2024), Junioren-WM-Dritte Mixed-Team
-OL,12, (2024)
-OL,14,FBestes Weltcup-Resultat:G20. (Zao 2025)
-OL,16,FBestes Resultat 2026/27:G26. (Lille-
-OL,17, hammer)
-OL,19,CNur in Oberstdorf/Garmisch-
-OL,20,CPartenkirchen am Start
-OL,22,KJ
-OL,23,A]G200 <-                       -> 212
-PN,21108
+PN,21103
 SC,0003
 PS,8240
 CT,8,T
@@ -154,7 +57,7 @@ OL,19,CNur in Oberstdorf/Garmisch-
 OL,20,CPartenkirchen am Start
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212
-PN,21109
+PN,21104
 SC,0004
 PS,8240
 CT,8,T
