@@ -1,5 +1,49 @@
 DE,3sat HD
 PN,21001
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CLuca Roth (26/SV Me~stetten)
+OL,7, 7.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GJunioren-WM-Zweiter
+OL,10, (2019), Junioren-Weltmeister Team
+OL,11, (2019), Junioren-WM-Dritter Mixed
+OL,12, (2019), Junioren-WM-Dritter Team (2020)
+OL,14,FBestes Weltcup-Resultat:G16. in Engel-
+OL,15, berg 2026
+OL,17,FBestes Resultat 2026/27:G16./Engelberg
+OL,19,FBeste Tournee-Platzierung:G46.
+OL,20, (2019/20)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 211
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,21002
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/2
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CLuca Roth (26/SV Me~stetten)
+OL,7, 7.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GJunioren-WM-Zweiter
+OL,10, (2019), Junioren-Weltmeister Team
+OL,11, (2019), Junioren-WM-Dritter Mixed
+OL,12, (2019), Junioren-WM-Dritter Team (2020)
+OL,14,FBestes Weltcup-Resultat:G16. in Engel-
+OL,15, berg 2026
+OL,17,FBestes Resultat 2026/27:G16./Engelberg
+OL,19,FBeste Tournee-Platzierung:G46.
+OL,20, (2019/20)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 211
+PN,21003
 SC,0001
 PS,8240
 CT,8,T
@@ -20,7 +64,30 @@ OL,19,FBeste Tournee-Platzierung:G46.
 OL,20, (2019/20)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 211
-PN,21002
+PN,21004
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/3
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CAndreas Wellinger (31/SC Ruhpolding)
+OL,7, 13.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GOlympiasieger Normal-
+OL,10, schanze (2018), Olympia-Zweiter Gro~-
+OL,11, schanze (2018), Olympiasieger Team
+OL,12, (2014), Olympia-Zweiter Team (2018),
+OL,13, Weltmeister Mixed Team (2017/'23)
+OL,15,FWeltcup:Gneun Weltcup-Siege. 1. in
+OL,16, Wisla 2014, zuletzt in Vikersund 2025
+OL,18,FBestes Resultat 2026/27:G19. in
+OL,19, Titisee-Neustadt
+OL,20,FBeste Tournee-Platzierung:G2. (2017/18
+OL,21, und 2023/24)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 211
+PN,21005
 SC,0002
 PS,8240
 CT,8,T
@@ -43,7 +110,30 @@ OL,20,FBeste Tournee-Platzierung:G2. (2017/18
 OL,21, und 2023/24)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 211
-PN,21003
+PN,21006
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/2
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CAndreas Wellinger (31/SC Ruhpolding)
+OL,7, 13.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GOlympiasieger Normal-
+OL,10, schanze (2018), Olympia-Zweiter Gro~-
+OL,11, schanze (2018), Olympiasieger Team
+OL,12, (2014), Olympia-Zweiter Team (2018),
+OL,13, Weltmeister Mixed Team (2017/'23)
+OL,15,FWeltcup:Gneun Weltcup-Siege. 1. in
+OL,16, Wisla 2014, zuletzt in Vikersund 2025
+OL,18,FBestes Resultat 2026/27:G19. in
+OL,19, Titisee-Neustadt
+OL,20,FBeste Tournee-Platzierung:G2. (2017/18
+OL,21, und 2023/24)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 211
+PN,21007
 SC,0003
 PS,8240
 CT,8,T
@@ -64,7 +154,7 @@ OL,18,FBestes Resultat 2026/27:G8. (Lille-
 OL,19, hammer)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 211
-PN,21004
+PN,21008
 SC,0004
 PS,8240
 CT,8,T

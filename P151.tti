@@ -3,7 +3,56 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/4
+OL,1,Q5]G               ]ANachrichtenD 1/5
+OL,2,Q5]G                 Schweiz
+OL,3,CIT der Stadt Lausanne gehackt
+OL,4,FDie Stadt Lausanne ist Opfer eines Cy-
+OL,5,Fberangriffs geworden. Unbekannte haben
+OL,6,Fdie IT-Abteilung der Stadtbeh|rden ins
+OL,7,FVisier genommen, wie die Stadt mitteil-
+OL,8,Fte.
+OL,10,GDie Stadtverwaltung habe den Angriff am
+OL,11,GSonntag registriert und Notfallmassnah-
+OL,12,Gmen ergriffen, unter anderem sei ein
+OL,13,GKrisenstab einberufen worden. Nun liege
+OL,14,Gder Fokus darauf, gemeinsam mit Fach-
+OL,15,Gleuten des Kantons Waadt die Situation
+OL,16,Gzu analysieren.
+OL,18,FNoch sei unklar, welche Auswirkungen
+OL,19,Fder Cyberangriff auf die Dienstleistun-
+OL,20,Fgen der Beh|rden hat. Die Internetseite
+OL,21,Flausanne.ch war am Montag nicht er-
+OL,22,Freichbar.
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/5
+OL,2,Q5]G                 Schweiz
+OL,3,CBetriebe achten st{rker auf Brandschutz
+OL,4,FBei Brandschutzkontrollen im Kanton
+OL,5,FGraub}nden sind bei rund 37 Prozent der
+OL,6,FKontrollen M{ngel festgestellt worden.
+OL,7,FDie Geb{udeversicherung Graub}nden hat
+OL,8,F2026 rund 5'000 Kontrollen durchge-
+OL,9,Ff}hrt, wie Keystone-SDA berichtet.
+OL,11,GAm h{ufigsten beanstandeten die Fach-
+OL,12,Gleute verstellte oder blockierte
+OL,13,GFluchtwege. Generelle Benutzungsverbote
+OL,14,Gmussten jedoch keine ausgesprochen wer-
+OL,15,Gden.
+OL,17,FDie Zahl der festgestellten M{ngel lie-
+OL,18,Fge am unteren Rand des }blichen Rah-
+OL,19,Fmens, teilt die Geb{udeversicherung
+OL,20,Fmit. Ein Grund daf}r d}rfte die erh|hte
+OL,21,FSensibilisierung der Betriebe sein,
+OL,22,Fauch im Zusammenhang mit der Brandkata-
+OL,23,Fstrophe von Crans-Montana.
+PN,15103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 3/5
 OL,2,Q5]G                 Schweiz
 OL,3,CAnstieg von Cyberattacken bef}rchtet
 OL,4,FDer Swisscom-Chef Christoph Aeschlimann
@@ -23,11 +72,11 @@ OL,19,FDenn Angreifer k|nnten anhand von ver-
 OL,20,F|ffentlichten Korrekturen erkennen, wie
 OL,21,Fsie {ltere Versionen der Software an-
 OL,22,Fgreifen k|nnen.
-PN,15102
-SC,0002
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/4
+OL,1,Q5]G               ]ANachrichtenD 4/5
 OL,2,Q5]G                 Schweiz
 OL,3,C"Tante Ju"-Verfahren eingestellt
 OL,4,F]ber acht Jahre nach dem Absturz einer
@@ -48,36 +97,11 @@ OL,19,Gbislang nicht rechtskr{ftig sei.
 OL,21,FIm Sommer 2018 st}rzte am Piz Segnas
 OL,22,Fbei Flims/GR eine Ju-52 ab. Alle 20
 OL,23,FMenschen an Bord kamen ums Leben.
-PN,15103
-SC,0003
+PN,15105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/4
-OL,2,Q5]G                 Schweiz
-OL,3,CNach fast 60 Jahren ist Schluss
-OL,4,FDer "Sonntagsblick" ist nach fast sechs
-OL,5,FJahrzehnten zum letzten Mal erschienen.
-OL,7,G96 Seiten umfasst die letzte Ausgabe
-OL,8,Grund um Politik, Gesellschaft, Boule-
-OL,9,Gvard und Sport. Dieses Mal macht er
-OL,10,Gsich und sein Ende gleich selbst zur
-OL,11,GTitelgeschichte. "Adieu, Gr}ezi", steht
-OL,12,Gin Grossbuchstaben. Die {lteste Sonn-
-OL,13,Gtagszeitung der Schweiz gab immer wie-
-OL,14,Gder mit Enth}llungen, Skandalen und
-OL,15,GProvokationen zu reden und pr{gte damit
-OL,16,Gdie Schweizer Medienlandschaft seit der
-OL,17,GGr}ndung 1969.
-OL,19,FDas Gesch{ft mit der gedruckten Zei-
-OL,20,Ftung, mit der Konkurrenz, mit den Inse-
-OL,21,Fraten ist schwieriger geworden, und so
-OL,22,Fsetzt der Verlag Ringier k}nftig auf
-OL,23,Feine neue Wochenendausgabe am Samstag.
-PN,15104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/4
+OL,1,Q5]G               ]ANachrichtenD 5/5
 OL,2,Q5]G                 Schweiz
 OL,3,CWasserrohrbr}che und Sch{den in Zug
 OL,4,FAm Samstagnachmittag sind in der Stadt

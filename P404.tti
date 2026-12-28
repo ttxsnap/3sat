@@ -3,86 +3,74 @@ PN,40401
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AWetter     D 1/4
+OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachmittagGvon Vorarlberg }ber
-OL,6,GSalzburg bis ins Nord- und Mittel-
-OL,7,Gburgenland immer wieder Regen m|g-
-OL,8,Glich, ab 900 bis 1400m H|he Schnee-
-OL,9,Gfall. Hier auch starker, in h|heren
-OL,10,GLagen zum Teil st}rmischer W- bis
-OL,11,GNW-Wind. Im S}den meist wenig Wind
-OL,12,Gund hin und wieder sonnig.
-OL,13,GH|chstwerte: 3 bis 10 Grad.
-OL,14,FMorgenGzwischen Salzburg und St.
-OL,15,GP|lten ab und zu etwas Regen, ab etwa
-OL,16,G1000m H|he Schneefall m|glich. Sonst
-OL,17,Gzeitweise sonnig, nur stellenweise
-OL,18,Gl{nger neblig. Von Salzburg ostw{rts
-OL,19,Gwindig und 4 bis 12 Grad. In 2000m
-OL,22,F                             ORF 10:00h
+OL,5,FHeute NachtGan der Alpennordseite
+OL,6,Gnass, Schneefallgrenze zwischen 900
+OL,7,Gund 1400m. Sonst zunehmend trocken
+OL,8,Gund teilweise klar. Verbreitet leb-
+OL,9,Ghafter, auf den Bergen st}rmischer
+OL,10,GWind aus W bis NW. Abk}hlung auf +8
+OL,11,Gbis -4 Grad.
+OL,13,FMorgenGvon Salzburg ostw{rts ab und
+OL,14,Gzu noch etwas Regen, ab etwa 1000m
+OL,15,GH|he Schneefall, zudem lebhafter
+OL,16,GWestwind. Sonst zeitweise sonnig,
+OL,17,Gstellenweise l{nger nebelig. Am Nach-
+OL,18,Gmittag 4 bis 12 Grad. In 2000m H|he
+OL,19,Gvon O nach SW -4 bis +2 Grad.
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AWetter     D 2/4
+OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,GH|he von O nach SW -4 bis +2 Grad.
-OL,7,FMi:GImmer wieder Wolken, einzelne
-OL,8,GSchauer am ehesten in den Karnischen
-OL,9,GAlpen oder Karawanken. In manchen
-OL,10,GT{lern und rund um die Alpen stellen-
-OL,11,Gweise z{her Nebel, sonst hin und wie-
-OL,12,Gder sonnig. Auf den Bergen teilweise
-OL,13,Glebhafter S-F|hn. Dazu 2 bis 10, in
-OL,14,G2000m H|he -3 bis +5 Grad.
-OL,16,FDo (Silvester):GMeist tr}b und im
-OL,17,GLauf des Tages von Westen und S}den
-OL,18,Gher immer |fter Regen oder Schnee-
-OL,19,Gfall. Dabei sinkt die Schneefall-
-OL,20,Ggrenze langsam von Norden her auf
-OL,21,Gunter 1000m. Zeitweise windig und 1
-OL,22,F                             ORF 10:00h
+OL,5,FMi:GImmer wieder Wolken, einzelne
+OL,6,GSchauer am ehesten in den Karnischen
+OL,7,GAlpen oder Karawanken. In manchen
+OL,8,GT{lern sowie rund um die Alpen stel-
+OL,9,Glenweise z{her Nebel, sonst hin und
+OL,10,Gwieder Sonne. Auf den Bergen teils
+OL,11,Glebhafter S-F|hn. Dazu 2 bis 10 Grad.
+OL,13,FDo, Silvester:GMeist tr}b und im Lauf
+OL,14,Gdes Tages von Westen und S}den her
+OL,15,GRegen und Schneefall. In den Nord-
+OL,16,Galpen allm{hlich auf knapp unter
+OL,17,G1000m H|he Schneefall, s}dlich des
+OL,18,GAlpenhauptkamms dagegen teilweise
+OL,19,Gerst ab 1500m. Zeitweise windig und 1
+OL,20,Gbis 9, im SO bis zu 12 Grad.
+OL,21,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AWetter     D 3/4
+OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,Gbis 9, im SO bis zu 12 Grad.
-OL,7,FFr (Neujahr):GAnfangs noch oft
-OL,8,Gbew|lkt und }ber das Land verteilt
-OL,9,Gein paar Schnee-, unterhalb von 500m
-OL,10,GH|he teilweise Regenschauer. Tags}ber
-OL,11,Gvielerorts f}r ein paar Stunden
-OL,12,Gsonnig. Oft nur m{~iger bis lebhafter
-OL,13,GWind aus S bis W und 0 bis 8 Grad.
-OL,14,FSa:GUnbest{ndig und vor allem im
-OL,15,GWesten und S}den zeitweise Schnee-
-OL,16,Gfall, unterhalb von 800m auch Regen.
-OL,17,GSonst l{ngere trockene Phasen. Windig
-OL,18,Gund -2 bis +6, im O bis zu +9 Grad.
-OL,19,FSo:GWolken und etwas Sonne. Ein paar
-OL,20,GRegen- oder Schneeschauer am ehesten
-OL,21,Gan der Alpennordseite. Im Flachland
-OL,22,F                             ORF 10:00h
-OL,23,A]G401 <-        Wetter Schweiz -> 406
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40404
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AWetter     D 4/4
-OL,2,Q5]G                 \sterreich
-OL,3,G            5-Tage-Prognose
-OL,5,Glebhafter W-Wind und -3 bis +7 Grad.
-OL,22,F                             ORF 10:00h
+OL,5,FFr, Neujahr:GAnfangs noch oft bew|lkt
+OL,6,Gund }ber das Land verteilt ein paar
+OL,7,GSchnee-, unterhalb von 500m teilweise
+OL,8,GRegenschauer. Tags}ber vielerorts f}r
+OL,9,Gein paar Stunden sonnig. Meist
+OL,10,Gm{~iger bis lebhafter Wind aus S bis
+OL,11,GW und 0 bis 8 Grad.
+OL,12,FSa:GUnbest{ndig und vor allem im
+OL,13,GWesten und S}den zeitweise Schnee-
+OL,14,Gfall, unterhalb von 800m auch Regen.
+OL,15,GSonst l{ngere trockene Phasen. Windig
+OL,16,Gund -2 bis +6, im O bis zu +9 Grad.
+OL,17,FSo:GWolken und etwas Sonne. Ein paar
+OL,18,GRegen- oder Schneeschauer am ehesten
+OL,19,Gan der Alpennordseite. Im Flachland
+OL,20,Glebhafter W-Wind und -3 bis +7 Grad.
+OL,21,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

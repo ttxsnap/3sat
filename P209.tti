@@ -1,5 +1,51 @@
 DE,3sat HD
 PN,20901
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CKarl Geiger (33/SC Oberstdorf)
+OL,7, 15.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GSkiflug-Weltmeister
+OL,10, (2020), Weltmeister Team (2019, 2021),
+OL,11, Weltmeister Mixed-Team (2019/'21/'23),
+OL,12, WM-Zweiter Gro~schanze (2019), WM-
+OL,13, Zweiter Normalschanze (2021), Olympia-
+OL,14, Zweiter Team (2018), Olympia-Dritter
+OL,15, Gro~schanze und Team (2022)
+OL,17,FWeltcup:G15 Weltcup-Siege, zuletzt in
+OL,18, Klingenthal (Dezember 2023)
+OL,20,FBeste Tournee-Platzierung:G2. 2020/21
+OL,22,KJ
+OL,23,A]G200 <-                       -> 210
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,20902
+SC,0001
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/2
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CKarl Geiger (33/SC Oberstdorf)
+OL,7, 15.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GSkiflug-Weltmeister
+OL,10, (2020), Weltmeister Team (2019, 2021),
+OL,11, Weltmeister Mixed-Team (2019/'21/'23),
+OL,12, WM-Zweiter Gro~schanze (2019), WM-
+OL,13, Zweiter Normalschanze (2021), Olympia-
+OL,14, Zweiter Team (2018), Olympia-Dritter
+OL,15, Gro~schanze und Team (2022)
+OL,17,FWeltcup:G15 Weltcup-Siege, zuletzt in
+OL,18, Klingenthal (Dezember 2023)
+OL,20,FBeste Tournee-Platzierung:G2. 2020/21
+OL,22,KJ
+OL,23,A]G200 <-                       -> 210
+PN,20903
 SC,0001
 PS,8240
 CT,8,T
@@ -21,7 +67,45 @@ OL,18, Klingenthal (Dezember 2023)
 OL,20,FBeste Tournee-Platzierung:G2. 2020/21
 OL,22,KJ
 OL,23,A]G200 <-                       -> 210
-PN,20902
+PN,20904
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/2
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CPius Paschke (36/WSV Kiefersfelden)
+OL,7, 12.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GWeltmeister Team
+OL,10, (2021), Skiflug-WM-Zweiter Team (2020)
+OL,12,FWeltcup:Gsechs Weltcupsiege. Erster
+OL,13, erstmals in Engelberg 2023, zuletzt in
+OL,14, Titisee-Neustadt 2024
+OL,16,FBestes Resultat 2026/27:G5. in Kuusamo
+OL,18,FBeste Tournee-Platzierung:G6. (2024/25)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 210
+PN,20905
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/3
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CPius Paschke (36/WSV Kiefersfelden)
+OL,7, 12.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GWeltmeister Team
+OL,10, (2021), Skiflug-WM-Zweiter Team (2020)
+OL,12,FWeltcup:Gsechs Weltcupsiege. Erster
+OL,13, erstmals in Engelberg 2023, zuletzt in
+OL,14, Titisee-Neustadt 2024
+OL,16,FBestes Resultat 2026/27:G5. in Kuusamo
+OL,18,FBeste Tournee-Platzierung:G6. (2024/25)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 210
+PN,20906
 SC,0002
 PS,8240
 CT,8,T
@@ -40,7 +124,7 @@ OL,16,FBestes Resultat 2026/27:G5. in Kuusamo
 OL,18,FBeste Tournee-Platzierung:G6. (2024/25)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 210
-PN,20903
+PN,20907
 SC,0003
 PS,8240
 CT,8,T
@@ -59,7 +143,7 @@ OL,16, Neustadt
 OL,18,FBeste Tournee-Platzierung:G8. (2025/26)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 210
-PN,20904
+PN,20908
 SC,0004
 PS,8240
 CT,8,T

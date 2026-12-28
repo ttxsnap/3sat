@@ -1,5 +1,32 @@
 DE,3sat HD
 PN,25901
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G              Fu~ball:FBundesliga
+OL,3,KJ
+OL,4,FFC Augsburg - SC Paderborn .. 3:2 (0:1)
+OL,6, Paderborn reichte ein Ballgewinn von
+OL,7, Tigges in der gegnerischen H{lfte zur
+OL,8, F}hrung: Er passte auf Zeitler, der an
+OL,9, Torwart Dahmen scheiterte. Den Abpral-
+OL,10, ler verwandelte Tigges dann. Augsburgs
+OL,11, St}rmer Gregoritsch lie~ gleich zwei
+OL,12, Chancen freistehend aus - einmal wurde
+OL,13, sein Schuss geblockt (24.), dann ging
+OL,14, der Ball an die Latte (44.).
+OL,16, Nach Wiederanpfiff dr{ngte der FCA auf
+OL,17, den Ausgleich. Kade scheiterte noch an
+OL,18, Noll (49.). Dann aber war Gregoritsch
+OL,19, nach Flanke von Claude-Maurice per Kopf
+OL,20, zu Stelle: Das war der Auftakt zu Augs-
+OL,21, burgs Siegeszug.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 260
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,25902
 SC,0001
 PS,8240
 CT,8,T
@@ -24,7 +51,7 @@ OL,20, zu Stelle: Das war der Auftakt zu Augs-
 OL,21, burgs Siegeszug.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 260
-PN,25902
+PN,25903
 SC,0002
 PS,8240
 CT,8,T

@@ -1,30 +1,81 @@
 DE,3sat HD
-PN,21600
+PN,21601
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ASport
-OL,2,Q5]G                  Sport:FHandball
+OL,2,Q5]G                 Sport:FSki alpin
 OL,3,KJ
-OL,4,FGolla und Knorr angeschlagen
+OL,4,FOdermatt gewinnt Abfahrt in Bormio
 OL,5,
-OL,6, Die Personalsorgen der deutschen Hand-
-OL,7, ball-Nationalmannschaft vor der Heim-WM
-OL,8, nehmen zu. Nach Kapit{n Johannes Golla
-OL,9, ist auch Spielmacher Juri Knorr ange-
-OL,10, schlagen. Der 26-J{hrige war von seinem
-OL,11, d{nischen ClubAalborg Handbold bereits
-OL,12, vor Weihnachten als "leicht verletzt"
-OL,13, gemeldet worden und verpasste die ver-
-OL,14, gangenen Pflichtspiele.
-OL,15,
-OL,16, Die "Sport Bild" und d{nische Medien
-OL,17, berichteten zun{chst von Problemen am
-OL,18, Sprunggelenk. Inzwischen werden auch
-OL,19, muskul{re Beschwerden als Grund f}r
-OL,20, Knorrs Fehlen genannt. Wie schwerwie-
-OL,21, gend diese sind, ist unklar.
+OL,6, Marco Odermatt hat den Abfahrts-Klassi-
+OL,7, ker von Bormio gewonnen. Der Schweizer
+OL,8, setzte sich mit einer mutigen Fahrt auf
+OL,9, der Olympia-Strecke in Italien vor dem
+OL,10, Kanadier Cameron Alexander (+0,33 Se-
+OL,11, kunden) und seinem Teamkollege Alexis
+OL,12, Monney (+0,50) durch. Einen Achtungser-
+OL,13, folg feierte Simon Jocher. Der DSV-Ath-
+OL,14, let lag am Ende auf Platz 11 (+1,64),
+OL,15, Luis Vogt landete auf Rang 28 (+2,87).
+OL,16,
+OL,17, In der Weltcup-Gesamtwertung holte der
+OL,18, Schweizer Sieger damit 100 Punkte auf
+OL,19, den f}hrenden Lucas Pinheiro Braathen
+OL,20, auf - sein R}ckstand auf den Brasilia-
+OL,21,   ner betr{gt nun 172 Z{hler.@       67
 OL,22,KJ
 OL,23,A]G200 <-                       -> 217
 OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,21602
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                 Sport:FSki alpin
+OL,3,KJ
+OL,4,FOdermatt gewinnt Abfahrt in Bormio
+OL,6, Marco Odermatt hat den Abfahrts-Klassi-
+OL,7, ker von Bormio gewonnen. Der Schweizer
+OL,8, setzte sich mit einer mutigen Fahrt auf
+OL,9, der Olympia-Strecke in Italien vor dem
+OL,10, Kanadier Cameron Alexander (+0,33 Se-
+OL,11, kunden) und seinem Teamkollege Alexis
+OL,12, Monney (+0,50) durch. Einen Achtungser-
+OL,13, folg feierte Simon Jocher. Der DSV-Ath-
+OL,14, let lag am Ende auf Platz 11 (+1,64),
+OL,15, Luis Vogt landete auf Rang 28 (+2,87).
+OL,17, In der Weltcup-Gesamtwertung holte der
+OL,18, Schweizer Sieger damit 100 Punkte auf
+OL,19, den f}hrenden Lucas Pinheiro Braathen
+OL,20, auf - sein R}ckstand auf den Brasilia-
+OL,21, ner betr{gt nun 172 Z{hler.F>> 676/692
+OL,22,KJ
+OL,23,A]G200 <-                       -> 217
+PN,21603
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                 Sport:FSki alpin
+OL,3,KJ
+OL,4,FOdermatt gewinnt Abfahrt in Bormio
+OL,6, Marco Odermatt hat den Abfahrts-Klassi-
+OL,7, ker von Bormio gewonnen. Der Schweizer
+OL,8, setzte sich mit einer mutigen Fahrt auf
+OL,9, der Olympia-Strecke in Italien vor dem
+OL,10, Kanadier Cameron Alexander (+0,33 Se-
+OL,11, kunden) und seinem Teamkollege Alexis
+OL,12, Monney (+0,50) durch. Einen Achtungser-
+OL,13, folg feierte Simon Jocher. Der DSV-Ath-
+OL,14, let lag am Ende auf Platz 11 (+1,64),
+OL,15, Luis Vogt landete auf Rang 28 (+2,87).
+OL,17, In der Weltcup-Gesamtwertung holte der
+OL,18, Schweizer Sieger damit 100 Punkte auf
+OL,19, den f}hrenden Lucas Pinheiro Braathen
+OL,20, auf - sein R}ckstand auf den Brasilia-
+OL,21,  ner betr{gt nun 172 Z{hler.@       676
+OL,22,KJ
+OL,23,A]G200 <-                       -> 217

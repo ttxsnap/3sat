@@ -3,7 +3,7 @@ PN,27701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 1/5
+OL,1,Q5]G               ]ASport      D 1/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL/SL
 OL,5,CNL (02.01.)
@@ -14,19 +14,18 @@ OL,9,GBiel    -SCL T.      GSA 19.45 Uhr
 OL,10,FKloten  -Freiburg    FSA 19.45 Uhr
 OL,11,GLakers  -Lugano      GSA 19.45 Uhr
 OL,12,FZSC L.  -Zug         FSA 19.45 Uhr
-OL,15,CSL (27.12.)
-OL,16,FSierre  -Visp       FI2:3 (1:1 0:2 1:0)
-OL,17,GThurgau -Basel      GI3:2 (1:2 1:0 1:0)
-OL,18,FArosa   -Bellinz.   FI3:5 (2:1 1:1 0:3)
-OL,19,GChx-Fds -GCK L.     GI5:4 (0:0 2:2 3:2)
-OL,20,FOlten   -Chur       FI3:1 (0:0 2:1 1:0)
-OL,22,CStand: 27.12.26 19:48
+OL,15,CSL (29.-30.12.)
+OL,16,FArosa   -Chur        FDI 19.30 Uhr
+OL,17,GVisp    -Sierre      GDI 19.30 Uhr
+OL,18,FBasel   -Olten       FDI 19.45 Uhr
+OL,19,GChur    -Arosa       GMI 18.00 Uhr
+OL,22,CStand: 28.12.26 15:35
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 2/5
+OL,1,Q5]G               ]ASport      D 2/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL Klassement Qualifikation
 OL,5,G 1.ZSC L.    32 18  6  3  5 123: 82  69
@@ -52,7 +51,7 @@ PN,27703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 3/5
+OL,1,Q5]G               ]ASport      D 3/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: SL Klassement Qualifikation
 OL,6,G 1.Visp      28 19  2  4  3  96: 50  65
@@ -72,24 +71,7 @@ PN,27704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 4/5
-OL,2,Q5]G                 Eishockey CH
-OL,4,COlten   -Chur       CI3:1 (0:0 2:1 1:0)
-OL,5,G24'Berri (Cantin, Melnalksnis) 0:1,
-OL,6,G25'Riatsch (Weder, Hawryluk) 1:1,
-OL,7,G26'Horansky (Sterchi, G.Asselin) 2:1,
-OL,8,G60'G.Asselin (Janett) 3:1.
-OL,10,FKleinholz:G2834 Zuschauer
-OL,11,FSR:GWidmer, Wiedmer; Allenspach, De Par
-OL,12,FStr. (O):G3x2'
-OL,13,FStr. (C):G2x2'
-OL,22,CStand: 27.12.26 21:57
-OL,23,A]G200 <-           Eishockey D -> 278
-PN,27705
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 5/5
+OL,1,Q5]G               ]ASport      D 4/4
 OL,2,Q5]G                 Eishockey CH
 OL,4,CEISHOCKEY: NL/SL
 OL,5,CNL (03.-04.01.)
@@ -100,10 +82,11 @@ OL,9,GLugano  -Ajoie       GSO 15.45 Uhr
 OL,10,FSCL T.  -Ambri       FSO 15.45 Uhr
 OL,11,GZug     -Genf        GSO 15.45 Uhr
 OL,12,FLausanne-ZSC L.      FMO 19.45 Uhr
-OL,15,CSL (29.-30.12.)
-OL,16,FArosa   -Chur        FDI 19.30 Uhr
-OL,17,GVisp    -Sierre      GDI 19.30 Uhr
-OL,18,FBasel   -Olten       FDI 19.45 Uhr
-OL,19,GChur    -Arosa       GMI 18.00 Uhr
-OL,22,CStand: 25.12.26 14:39
+OL,15,CSL (02.-03.01.)
+OL,16,FThurgau -Chur        FSA 16.00 Uhr
+OL,17,GSierre  -Arosa       GSO 16.00 Uhr
+OL,18,FChx-Fds -Basel       FSO 17.00 Uhr
+OL,19,GVisp    -GCK L.      GSO 17.00 Uhr
+OL,20,FOlten   -Thurgau     FSO 17.30 Uhr
+OL,22,CStand: 28.12.26 15:36
 OL,23,A]G200 <-           Eishockey D -> 278

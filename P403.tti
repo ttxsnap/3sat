@@ -1,33 +1,5 @@
 DE,3sat HD
 PN,40301
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AWetter
-OL,2,Q5]G                 D Aussichten
-OL,3,KJ
-OL,4,FDeutschland morgen
-OL,6, In derFNachtGzum Dienstag ist es vor
-OL,7, allem in der Mitte und im S}den noch
-OL,8, stark bew|lkt und gelegentlich treten
-OL,9, Schauer auf, die an den Alpen auch in
-OL,10, Schnee }bergehen. Im Norden gibt es
-OL,11, h{ufiger Wolkenl}cken und nur noch sel-
-OL,12, ten ein paar Tropfen. Im Verlauf l{sst
-OL,13, die Schaueraktivit{t von etwas nach und
-OL,14, |rtlich lockern die Wolken etwas auf.
-OL,15, Im Norden verdichten sich in der zwei-
-OL,16, ten Nachth{lfte wieder die Wolken und
-OL,17, dann treten hier wieder h{ufiger Schau-
-OL,18, er auf. Die Temperaturen sinken auf 7
-OL,19, Grad am Rhein und an der Nordseek}ste
-OL,20, und bis auf 1 Grad im Erzgebirge.
-OL,21,
-OL,22,KJ
-OL,23,A]G401 <-     Wetter \sterreich -> 404
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40302
 SC,0001
 PS,8240
 CT,8,T
@@ -38,22 +10,22 @@ OL,4,FDeutschland morgen
 OL,6, In derFNachtGzum Dienstag ist es vor
 OL,7, allem in der Mitte und im S}den noch
 OL,8, stark bew|lkt und gelegentlich treten
-OL,9, Schauer auf, die an den Alpen auch in
-OL,10, Schnee }bergehen. Im Norden gibt es
-OL,11, h{ufiger Wolkenl}cken und nur noch sel-
-OL,12, ten ein paar Tropfen. Im Verlauf l{sst
-OL,13, die Schaueraktivit{t von etwas nach und
-OL,14, |rtlich lockern die Wolken etwas auf.
-OL,15, Im Norden verdichten sich in der zwei-
-OL,16, ten Nachth{lfte wieder die Wolken und
-OL,17, dann treten hier wieder h{ufiger Schau-
-OL,18, er auf. Die Temperaturen sinken auf 7
-OL,19, Grad am Rhein und an der Nordseek}ste
-OL,20, und bis auf 1 Grad im Erzgebirge.
+OL,9, Schauer auf, in den Hochlagen auch
+OL,10, Schneeschauer. Im Norden gibt es h{ufi-
+OL,11, ger Wolkenl}cken und zun{chst seltener
+OL,12, Tropfen. Im Verlauf l{sst die Schauer-
+OL,13, aktivit{t sonst etwas nach und |rtlich
+OL,14, lockern die Wolken mal auf. Im Norden
+OL,15, verdichten sich in der zweiten Nacht-
+OL,16, h{lfte wieder die Wolken und dann reg-
+OL,17, net es dort wieder h{ufiger. Die Tempe-
+OL,18, raturen sinken auf 7 Grad am Rhein und
+OL,19, an der Nordseek}ste und bis auf 1 Grad
+OL,20, im Vogtland.
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40303
+PN,40302
 SC,0002
 PS,8240
 CT,8,T
@@ -61,22 +33,22 @@ OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 D Aussichten
 OL,3,KJ
 OL,4,FDeutschland morgen
-OL,6, AmFDienstagGsind viele dichte Wolken am
+OL,6, AmFDienstagGsind meist viele Wolken am
 OL,7, Himmel und vor allem im Norden und
-OL,8, Nordosten f{llt gebietsweise etwas Re-
-OL,9, gen. Sonst sind gelegentlich Schauer
-OL,10, unterwegs, die im S}den am Nachmittag
-OL,11, zahlreicher werden. In den Hochlagen
-OL,12, mischen sich ein paar Flocken unter.
-OL,13, Bevorzugt im Westen und auch am Alpen-
-OL,14, rand kann sich immer mal wieder die
-OL,15, Sonne zwischen den dichten Wolken zei-
-OL,16, gen. Sonst gibt es nur selten mal ein
-OL,17, paar Lichtblicke. Die Temperaturen
-OL,18, steigen auf 4 Grad im Erzgebirge und
-OL,19, bis auf 11 Grad am Oberrhein. Der Wind
-OL,20, weht am Dienstag m{~ig und zeitweise
-OL,21, auch frisch aus S}dwesten, dabei gibt
+OL,8, Nordosten f{llt gebietsweise Regen.
+OL,9, Sonst sind nur gelegentlich Schauer un-
+OL,10, terwegs. In den Hochlagen mischen sich
+OL,11, ein paar Flocken unter. Bevorzugt im
+OL,12, Westen und auch am Alpenrand kann sich
+OL,13, immer mal wieder die Sonne zwischen den
+OL,14, dichten Wolken zeigen. Sonst gibt es
+OL,15, nur selten Lichtblicke. Die Temperatu-
+OL,16, ren steigen auf 4 Grad im Vogtland und
+OL,17, bis auf 11 Grad am Oberrhein. Der Wind
+OL,18, weht am Dienstag m{~ig, teilweise auch
+OL,19, frisch aus S}dwest, dabei gibt es ver-
+OL,20, breitet starke B|en, Im Norden und
+OL,21, Nordosten steife B|en, an den K}sten
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
