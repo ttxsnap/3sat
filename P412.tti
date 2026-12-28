@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 23:00h
+OL,3,                           Stand: 05:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GRechnitz (BGL 309m) ...........   7,1`C
-OL,7,GEisenstadt/Nordost (BGL 192m) .   6,9`C
-OL,8,GHartberg (STM 337m) ...........   6,9`C
-OL,9,GLutzmannsburg (BGL 210m) ......   6,9`C
-OL,10,GNeusiedl/See (BGL 119m) .......   6,8`C
-OL,11,GPodersdorf (BGL 116m) .........   6,8`C
-OL,12,GAndau (BGL 122m) ..............   6,6`C
+OL,6,GWiener Neustadt/Fl. (NOE 288m).   6,6`C
+OL,7,GPodersdorf (BGL 116m) .........   6,5`C
+OL,8,GWien/Innere Stadt (WIE 178m) ..   6,3`C
+OL,9,GGumpoldskirchen (NOE 223m) ....   6,0`C
+OL,10,GRohrspitz (VBG 398m) ..........   6,0`C
+OL,11,GReichenau/Rax (NOE 485m) ......   6,0`C
+OL,12,GGross Enzersdorf (NOE 153m) ...   5,9`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GSeefeld (TIR 1182m) ...........  -3,8`C
-OL,16,GSaalbach (SBG 974m) ...........  -1,9`C
-OL,17,GKrimml (SBG 1009m) ............  -1,7`C
-OL,18,GAlpbach (TIR 930m) ............  -1,5`C
-OL,19,GRamsau am Dachste. (STM 1209m).  -1,2`C
-OL,20,GTannheim (TIR 1101m) ..........  -1,1`C
-OL,21,GUmhausen (TIR 1029m) ..........  -1,1`C
+OL,15,GSeefeld (TIR 1182m) ...........  -1,8`C
+OL,16,GNeumarkt Steiermark (STM 870m).  -1,5`C
+OL,17,GRamsau am Dachste. (STM 1209m).  -1,4`C
+OL,18,GVirgen (TIR 1198m) ............  -1,4`C
+OL,19,GSaalbach (SBG 974m) ...........  -1,3`C
+OL,20,GKrimml (SBG 1009m) ............  -1,2`C
+OL,21,GSillian (TIR 1081m) ...........  -1,2`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

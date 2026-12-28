@@ -11,9 +11,9 @@ OL,6,F02:26  Die Herbstzeitlosen ........F321
 OL,7,       FSpielfilm CH/2006
 OL,8, 03:53  Die Standesbeamtin .........G322
 OL,9,        Spielfilm CH/2008CUT
-OL,10,F05:24  Unterwegs am Polarkreis - Auf
-OL,11,       Fdem Kystriksveien in
-OL,12,       FNorwegen ...................F323
+OL,10,C05:24  Unterwegs am Polarkreis - Auf
+OL,11,       Cdem Kystriksveien in
+OL,12,       CNorwegen ...................C323
 OL,13,
 OL,14,
 OL,15,
@@ -24,7 +24,7 @@ OL,19,
 OL,20,
 OL,21,
 OL,22,
-OL,23,A]G300 <-          ab 06:10 Uhr -> 350
+OL,23,A]G300 <-          ab 06:07 Uhr -> 350
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

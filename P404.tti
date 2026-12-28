@@ -6,22 +6,22 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute AbendGvielerorts etwas Regen
-OL,6,Goder Schneefall m|glich, }ber Nacht
-OL,7,Gnur an der Alpennordseite ein paar
-OL,8,GSchauer. L{nger klar am ehesten im
-OL,9,GS}den. Teilweise windig und Tiefst-
-OL,10,Gwerte von meist -3 bis +6 Grad.
-OL,11,FMorgenGan der Alpennordseite viele
-OL,12,GWolken samt Schauern und lebhafter
-OL,13,Gbis kr{ftiger W- bis NW-Wind, in
-OL,14,Gh|heren Lagen zum Teil st}rmisch.
-OL,15,GSchneefallgrenze von etwa 800 auf
-OL,16,Grund 1300m H|he steigend. Im S}den
-OL,17,Geiniges an Sonne, mitunter aber be-
-OL,18,Gst{ndiger Nebel. H|chstwerte 2 bis
-OL,19,G10 Grad, in 2000m H|he -4 bis 0 Grad.
-OL,22,F                             ORF 16:00h
+OL,5,FHeuteGan der Alpennordseite und im
+OL,6,GOsten viele Wolken samt Schauern und
+OL,7,Glebhafter bis kr{ftiger W- bis
+OL,8,GNW-Wind, in h|heren Lagen zum Teil
+OL,9,Gst}rmisch. Schneefallgrenze von etwa
+OL,10,G800 auf rund 1300m H|he steigend. Im
+OL,11,GS}den dagegen trocken und etwas
+OL,12,GSonne. H|chstwerte 3 bis 10, in 2000m
+OL,13,GH|he -4 bis 0 Grad.
+OL,14,FMorgenGim Westen und S}den }berwie-
+OL,15,Ggend sonnig, nur stellenweise l{nger
+OL,16,Gtr}b. Von Salzburg ostw{rts Wolken,
+OL,17,Getwas Sonne und vor allem bis Mittag
+OL,18,Gauch noch einige Schauer. Hier auch
+OL,19,Gwindig. Meist 4 bis 12 Grad.
+OL,22,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -31,21 +31,22 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FDi:GIm Westen und S}den }berwiegend
-OL,6,Gsonnig, nur stellenweise l{nger
-OL,7,Gbew|lkt oder nebelig. Von Salzburg
-OL,8,Gostw{rts Wolken, etwas Sonne und vor
-OL,9,Gallem bis Mittag auch noch einige
-OL,10,GSchauer. Dazu hier lebhafter bis
-OL,11,Gkr{ftiger W-Wind. Am Nachmittag meist
-OL,12,G4 bis 12 Grad.
-OL,14,FMi:GSonne und Wolkenfelder, in
-OL,15,Gmanchen T{lern und rund um die Alpen
-OL,16,Gstellenweise auch z{her Nebel oder
-OL,17,GHochnebel. Eher wenig Wind, auf
-OL,18,Gmanchen Bergen auflebender S- bis
-OL,19,GW-Wind. H|chstwerte 2 bis 10 Grad.
-OL,21,F                             ORF 16:00h
+OL,5,FMi:GSonne und Wolkenfelder, in
+OL,6,Gmanchen T{lern und rund um die Alpen
+OL,7,Gstellenweise auch z{her Nebel oder
+OL,8,GHochnebel. Eher wenig Wind, auf
+OL,9,Gmanchen Bergen auflebender S- bis
+OL,10,GW-Wind. H|chstwerte 2 bis 10 Grad.
+OL,12,FDo (Silvester):GMeist nebelig oder
+OL,13,Gbew|lkt und von Westen und S}den
+OL,14,Gvermehrt Regen und Schneefall.
+OL,15,GSchneefallgrenze von Norden her auf
+OL,16,Gknapp unter 1000m H|he sinkend. Auf
+OL,17,Gmanchen Bergen und im S}dosten leb-
+OL,18,Ghafter S-Wind, an der Alpennordseite
+OL,19,Gallm{hlich W-Wind. Am Nachmittag
+OL,20,G1 bis 9, im S}dosten bis 11 Grad.
+OL,21,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -55,20 +56,11 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FDo (Silvester):GMeist nebelig oder
-OL,6,Gbew|lkt und von Westen und S}den
-OL,7,Gvermehrt Regen und Schneefall.
-OL,8,GSchneefallgrenze von Norden her auf
-OL,9,Gknapp unter 1000m H|he sinkend. Auf
-OL,10,Gmanchen Bergen und im S}dosten leb-
-OL,11,Ghafter S-Wind, an der Alpennordseite
-OL,12,Gallm{hlich W-Wind. Am Nachmittag
-OL,13,G1 bis 9, im S}dosten bis 11 Grad.
-OL,15,FFr (Neujahr):GWolken und etwas Sonne,
-OL,16,Gim Bergland und im S}den ein paar
-OL,17,GSchauer mit Schnee bis in die meisten
-OL,18,GT{ler. ]berwiegend m{~iger Wind,
-OL,19,GH|chstwerte von meist 0 bis 8 Grad.
-OL,21,F                             ORF 16:00h
+OL,5,FFr (Neujahr):GWolken und etwas Sonne,
+OL,6,Gim Bergland und im S}den ein paar
+OL,7,GSchauer mit Schnee bis in die meisten
+OL,8,GT{ler. ]berwiegend m{~iger Wind,
+OL,9,GH|chstwerte von meist 0 bis 8 Grad.
+OL,21,F                             ORF 00:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -3,20 +3,20 @@ PN,70201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 1/12
+OL,1,Q5]G               ]AService    D 1/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FSonntag, 27. Dezember
-OL,6, 52. Kalenderwoche / 361.Tag des Jahres
-OL,7, Noch 4 Tage bis zum Jahresende
+OL,4,FMontag, 28. Dezember
+OL,6, 53. Kalenderwoche / 362.Tag des Jahres
+OL,7, Noch 3 Tage bis zum Jahresende
 OL,9,FSternzeichen:   GSteinbock
-OL,11,FNamenstag:      GFabiola, Christina,
-OL,12,                  Ezzo, Johannes, Rudger
-OL,13,                 FRaunacht
+OL,11,FNamenstag:      GHermine, Hermann,
+OL,12,                  Franz, Otto, Theodor,
+OL,13,                  Julius,FRaunacht
 OL,15,FSonnenaufgang:  G08:27 Uhr
-OL,16,FSonnenuntergang:G16:20 Uhr
-OL,18,FMondaufgang:    G21:02 Uhr
-OL,19,FMonduntergang:  GMorgen 11:04 Uhr
+OL,16,FSonnenuntergang:G16:21 Uhr
+OL,18,FMondaufgang:    G22:26 Uhr
+OL,19,FMonduntergang:  GMorgen 11:18 Uhr
 OL,21,                  MEZ (Kassel)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
@@ -25,53 +25,54 @@ PN,70202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 2/12
+OL,1,Q5]G               ]AService    D 2/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage 27.Dezember
-OL,6,C1961FGuido Westerwelle (Politiker)
-OL,7,      Zun{chst oft markig ("Mindestlohn
-OL,8,      ist DDR pur ohne Mauer"/2007),
-OL,9,      wurde der FDP-Mann leiser und
-OL,10,      nachdenklicher (+18.3.2016)
-OL,11,C1949FKlaus Fischer (Fu~baller)
-OL,12,      Nur vier Fallr}ckzieher-Treffer
-OL,13,      erzielte er, dennoch wurden sie
-OL,14,      sein Markenzeichen. 268 Bundesli-
-OL,15,      ga-Tore machte die S04-Legende
-OL,16,C1948FGerard Depardieu (Schauspieler)
-OL,17,      Er spielte schon Balzac, Obelix
-OL,18,      und Cyrano de Bergerac.  "Der Mann
-OL,19,      ist finster, aber der Schauspieler
-OL,20,      ist }berragend", sagte Catherine
-OL,21,      Deneuve einmal }ber ihn
+OL,4,FGeburtstage: 28.Dezember
+OL,6,C1989FSalvador Sobral (Musiker)
+OL,7,      Als der Portugiese 2017 herzkrank
+OL,8,      beim Eurovision Song Contest sang,
+OL,9,      r}hrte sein Vortrag halb Europa an
+OL,10,C1984FMartin Kaymer (Golfer)
+OL,11,      Er gewann bisher zwei Major-Tur-
+OL,12,      niere, gelangte 2011 }berraschend
+OL,13,      an die Spitze der Weltrangliste
+OL,14,C1954FDenzel Washington (Schauspieler)
+OL,15,      Einer der bestbezahlten afroame-
+OL,16,      rikanischen Schauspieler Holly-
+OL,17,      woods, mit zwei Oscars pr{miert
+OL,18,C1953FRichard Clayderman (Pianist)
+OL,19,      Geboren als Philippe Pages, wurde
+OL,20,      er bekannt mit der "Ballade pour
+OL,21,      Adeline" und leichter Muse
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@{DO^qr
 PN,70203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 3/12
+OL,1,Q5]G               ]AService    D 3/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage 27.Dezember
-OL,6,C1939FBarbara Klemm (Fotojournalistin)
-OL,7,      35 Jahre lang war sie "FAZ"-Foto-
-OL,8,      grafin, lichtete Staatschefs und
-OL,9,      Models ab
-OL,10,C1934FLarissa Latytina (Turnerin)
-OL,11,      Die geb}rtige Ukrainerin gewann
-OL,12,      18 Olympia-Medaillen (9x Gold) im
-OL,13,      Kunstturnen - bei den Frauen bekam
-OL,14,      bisher keine mehr Edelmetall als
-OL,15,      sie
-OL,16,C1925FMichel Piccoli (Schauspieler)
-OL,17,      Als grandioser, bisweilen ruppiger
-OL,18,      Verf}hrer spielte er mit Diven wie
-OL,19,      Brigitte Bardot, Catherine Deneu-
-OL,20,      ve, Sophia Loren und Romy
-OL,21,      Schneider (+12.5.2020)
+OL,4,FGeburtstage: 28.Dezember
+OL,6,C1934FMaggie Smith (Schauspielerin)
+OL,7,      Die Britin konnte so sch|n sarkas-
+OL,8,      tisch sein, etwa als Aristokratin
+OL,9,      in "Downton Abbey" und Lehrerin
+OL,10,      f}r Harry Potter (+27.9.2024)
+OL,11,C1932FNichelle Nichols (Schauspielerin)
+OL,12,      In "Star Trek" war sie Lieutenant
+OL,13,      Uhura, ihr Fernsehkuss mit Captain
+OL,14,      Kirk 1968 ging in die Geschichts-
+OL,15,      b}cher ein (+30.7.2022)
+OL,16,C1925FHildegard Knef (Schausp./S{ng.)
+OL,17,      Eine Diva - mit Skandalen und Eh-
+OL,18,      rungen, Erfolgen und Pleiten,
+OL,19,      Reichtum und Armut, als US-Star
+OL,20,      und deutsche Buh-Frau. Sie starb
+OL,21,      hochgeehrt in Berlin (+1.2.2002)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -79,26 +80,26 @@ PN,70204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 4/12
+OL,1,Q5]G               ]AService    D 4/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage 27.Dezember
-OL,6,C1906FErwin Geschonneck (Schauspieler)
-OL,7,      Schon im Klassiker "Kuhle Wampe"
-OL,8,      war er dabei. Er spielte Anti-
-OL,9,      faschisten und Arbeiterhelden und
-OL,10,      auch den b|sen Holl{nder-Michel in
-OL,11,      "Das kalte Herz" (+12.3.2008)
-OL,12,C1901FMarlene Dietrich (Schauspielerin)
-OL,13,      Sie sang "Ich bin von Kopf bis Fu~
-OL,14,      auf Liebe eingestellt" und wurde
-OL,15,      als Lola-Lola ein Weltstar. 1930
-OL,16,      zog sie nach Hollywood (+6.5.1992)
-OL,17,C1822FLouis Pasteur (Biologe)
-OL,18,      Er entwickelte Impfstoffe wie ge-
-OL,19,      gen Tollwut und entdeckte, dass
-OL,20,      sich Mikroorganismen durch Erw{r-
-OL,21,      men abt|ten lassen (+28.9.1895)
+OL,4,FGeburtstage: 28.Dezember
+OL,6,C1922FStan Lee (Comic-Autor)
+OL,7,      Spider-Man, Hulk, Iron-Man - der
+OL,8,      Sohn j}discher Einwanderer aus
+OL,9,      Rum{nien schuf Superhelden mit
+OL,10,      privaten Problemen und Selbst-
+OL,11,      zweifeln (*18.11.2018)
+OL,12,C1922FIvan Desny (Schauspieler)
+OL,13,      In fr}hen K|lner "Tatort"-Krimis
+OL,14,      spielte er den geheimnisvollen
+OL,15,      Herrn Sievers, der nie gefasst
+OL,16,      werden konnte (+13.4.2002)
+OL,17,C1888FFriedrich W.Murnau (Regisseur)
+OL,18,      Ein Star der Stummfilm{ra. Meis-
+OL,19,      terhaft lie~ er Max Schreck in
+OL,20,      "Nosferatu" die Treppe hinauf-
+OL,21,      schleichen (+11.3.1931)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -106,25 +107,26 @@ PN,70205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 5/12
+OL,1,Q5]G               ]AService    D 5/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 27.Dezember
-OL,6,C2023FJacques Delors (Politiker)
-OL,7,      Der Franzose trieb als Pr{sident
-OL,8,      der EU-Kommission von 1985 bis
-OL,9,      1995 die europ{ische Integration
-OL,10,      voran (*20.7.1925)
-OL,11,C2016FCarrie Fisher (Schauspielerin)
-OL,12,      Mit 21 kam f}r die Tochter von
-OL,13,      Debbie Reynolds der Durchbruch als
-OL,14,      Prinzessin Leia. Markenzeichen:
-OL,15,      Schneckenfrisur (*21.10.1956)
-OL,16,C2013FRollo Gebhard (Weltumsegler)
-OL,17,      Er war ein Pionier und umsegelte
-OL,18,      als erster Deutscher zweimal al-
-OL,19,      lein die Welt. Seine Dokus im ZDF
-OL,20,      hatten Top-Quoten (*7.7.1921)
+OL,4,FTodestage: 28.Dezember
+OL,6,C2025FBrigitte Bardot (Schauspielerin)
+OL,7,      Die Franz|sin folgte ihrer eigenen
+OL,8,      Definition von Freiheit - ob als
+OL,9,      rebellisches Sexsymbol oder mili-
+OL,10,      tante Tiersch}tzerin (*28.9.1934)
+OL,11,C2022FPhilomena Franz (Autorin)
+OL,12,      Die Sintiza }berlebte die KZ
+OL,13,      Auschwitz und Ravensbr}ck, sp{ter
+OL,14,      engagierte sie sich als Zeitzeugin
+OL,15,      und schuf Erinnerungsliteratur
+OL,16,      (*21.7.1922)
+OL,17,C2018FAmos Oz (Schriftsteller)
+OL,18,      Der Friedenspreistr{ger aus Israel
+OL,19,      ("Eine Geschichte von Liebe und
+OL,20,      Finsternis") galt lange als Anw{r-
+OL,21,      ter auf den Nobelpreis (*4.5.1939)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -132,26 +134,25 @@ PN,70206
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 6/12
+OL,1,Q5]G               ]AService    D 6/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 27.Dezember
-OL,6,C2007FBenazir Bhutto (Politikerin)
-OL,7,      Sie war die 1.Regierungschefin ei-
-OL,8,      nes islamischen Landes (Pakistan),
-OL,9,      ging 1997 ins Exil. Sie starb
-OL,10,      durch ein Attentat (*21.6.1953)
-OL,11,C1997FHans Blickensd|rfer (Journalist)
-OL,12,      Er wusste Niveau in die Sport-Be-
-OL,13,      richterstattung zu bringen. In
-OL,14,      seiner Biografie "Die Baskenm}tze"
-OL,15,      geht es aber nicht nur um Radsport
-OL,16,      und Fu~ball (*21.2.1923)
-OL,17,C1988FHal Ashby (Filmregisseur)
-OL,18,      Sein zweiter Film "Harold und Mau-
-OL,19,      de" schien zun{chst ein Misser-
-OL,20,      folg, avancierte aber im Nachhi-
-OL,21,      nein zum Klassiker (*2.9.1929)
+OL,4,FTodestage: 28.Dezember
+OL,6,C2016FDebbie Reynolds (Schauspielerin)
+OL,7,      Ihr Durchbruch: "Singin' in the
+OL,8,      Rain", darin tanzte, steppte und
+OL,9,      sang sie. Sie starb einen Tag nach
+OL,10,      Tochter Carrie Fisher (*1.4.1932)
+OL,11,C2015FLemmy Kilmister (Musiker)
+OL,12,      Der Roadie bei Jimi Hendrix gr}n-
+OL,13,      dete 1975 die Hardrock- und Metal-
+OL,14,      Band "Mot|rhead" (*24.12.1945)
+OL,15,C2004FSusan Sontag (Schriftstellerin)
+OL,16,      In ihrem ber}hmten Essay "Krank-
+OL,17,      heit als Metapher" analysiert sie
+OL,18,      den sprachlichen Umgang mit Krebs.
+OL,19,      Daran starb sie sp{ter selbst ei-
+OL,20,      nen |ffentlichen Tod (*16.1.1933)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -159,26 +160,26 @@ PN,70207
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 7/12
+OL,1,Q5]G               ]AService    D 7/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 27.Dezember
-OL,6,C1987FHarry Buckwitz (Theaterregisseur)
-OL,7,      An seinen Brecht-Inszenierungen
-OL,8,      rieb sich das Frankfurter Publikum
-OL,9,      heftig. Er bereitete dem politi-
-OL,10,      schen Theater den Weg (*31.3.1904)
-OL,11,C1950FMax Beckmann (Maler)
-OL,12,      Der Impressionist sagte, der erste
-OL,13,      Weltkrieg habe seiner Kunst "zu
-OL,14,      fressen" gegeben (*12.2.1884)
-OL,15,C1923FGustave Eiffel (Ingenieur)
-OL,16,      Der nach ihm benannte Stahlturm in
-OL,17,      Paris war f}r die Weltausstellung
-OL,18,      1889 gebaut worden (*15.12.1832)
-OL,19,C1874FErnst Theodor Litfa~ (Drucker)
-OL,20,      Er errichtete Anschlags{ulen und
-OL,21,      wurde steinreich (*11.2.1816)
+OL,4,FTodestage: 28.Dezember
+OL,6,C1989FHermann Oberth (Raketenpionier)
+OL,7,      Jules Vernes Romane brachten ihn
+OL,8,      auf den Geschmack. 1917 entwarf er
+OL,9,      seine 1.Rakete. Auf seinen Theori-
+OL,10,      en baute vieles auf (*25.6.1894)
+OL,11,C1973FRudi Schuricke (S{nger)
+OL,12,      "Wenn bei Capri die rote Sonne im
+OL,13,      Meer versinkt...": Die von Italien
+OL,14,      tr{umenden Deutschen liebten seine
+OL,15,      50er-Jahre-Schnulzen (*16.3.1913)
+OL,16,C1963FPaul Hindemith (Komponist)
+OL,17,      Er geriet neben den anderen Stars
+OL,18,      der fr}hen Moderne - Strawinsky,
+OL,19,      Bartok, Sch|nberg - ein wenig in
+OL,20,      Vergessenheit. Seine Liebe galt
+OL,21,      der Kammermusik (*16.11.1895)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -186,25 +187,26 @@ PN,70208
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 8/12
+OL,1,Q5]G               ]AService    D 8/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 27.Dezember
-OL,6,C2020GImpfstart in Deutschland: Gegen
-OL,7,      das Coronavirus werden zuerst }ber
-OL,8,      80-J{hrige, Bewohner und Pflege-
-OL,9,      kr{fte von Heimen sowie Kranken-
-OL,10,      hauspersonal immunisiert
-OL,11,C2018GNach 38 Jahren erscheint die letz-
-OL,12,      te gedruckte Ausgabe des Popmusik-
-OL,13,      Magazins "Spex"
-OL,14,C1999GDas Industriekraftwerk Brieske
-OL,15,      wird abgeschaltet / 150-j{hrige
-OL,16,      Geschichte des Braunkohlebergbaus
-OL,17,      im Senftenberger Revier endet
-OL,18,C1985GAnschl{ge der Terrorgruppe Abu
-OL,19,      Nidal auf die Flugh{fen von Wien
-OL,20,      und Rom. 18 Menschen get|tet
+OL,4,FHistorische Daten: 28.Dezember
+OL,6,C2015GZwangsprostitution im Zweiten
+OL,7,      Weltkrieg: Japan und S}dkorea
+OL,8,      einigen sich auf Entsch{digungs-
+OL,9,      zahlungen
+OL,10,C2015GUmstrittene Gesetzes{nderung in
+OL,11,      Polen, Kritiker monieren Entmach-
+OL,12,      tung des Verfassungsgerichts
+OL,13,C2014GEin Pilotenfehler f}hrt zum Ab-
+OL,14,      sturz einer AirAsia-Maschine von-
+OL,15,      Surabaya nach Singapur: 162 Tote
+OL,16,C2013GChina lockert die Ein-Kind-Politik
+OL,17,C2005GDer fr}here deutsche Staatssekre-
+OL,18,      t{r J}rgen Chrobog wird im Jemen
+OL,19,      entf}hrt
+OL,20,C1999GLawinenungl}ck bei der Jamtalh}tte
+OL,21,      in \sterreich: 9 Deutsche sterben
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -212,26 +214,26 @@ PN,70209
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 9/12
+OL,1,Q5]G               ]AService    D 9/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 27.Dezember
-OL,6,C1984GDer erste Kongress des Chaos Com-
-OL,7,      puter Clubs (CCC), ein Treffen der
-OL,8,      internationalen Hackerszene,
-OL,9,      findet in Hamburg statt
-OL,10,C1982GDas US-Magazin "Time" w{hlt den
-OL,11,      Computer zum "Mann des Jahres"
-OL,12,C1978GSpaniens K|nig Juan Carlos I. un-
-OL,13,      terzeichnet - drei Jahre nach
-OL,14,      Francos Tod - die neue demokrati-
-OL,15,      sche Verfassung seines Landes
-OL,16,C1954GPariser Vertr{ge: Frankreich
-OL,17,      stimmt der Wiederbewaffnung der
-OL,18,      Bundesrepublik im NATO-Rahmen zu
-OL,19,C1951GIn der Bundesrepublik wird das
-OL,20,      Recht des Lehrherren abgeschafft,
-OL,21,      seinen Lehrling zu schlagen
+OL,4,FHistorische Daten: 28.Dezember
+OL,6,C1989GAlexander Dubcek wird einstimmig
+OL,7,      zum neuen Pr{sidenten des tsche-
+OL,8,      choslowakischen Parlaments gew{hlt
+OL,9,C1982G14 Mio.Deutsche sehen im Fernsehen
+OL,10,      eine Folge der Seifenoper "Dallas"
+OL,11,C1981GDas erste US-amerikanische Retor-
+OL,12,      tenbaby, Elizabeth Jordan Carr,
+OL,13,      wird geboren
+OL,14,C1978GBeginn der Schneekatastrophe in
+OL,15,      Norddeutschland: D|rfer m}ssen
+OL,16,      aus der Luft versorgt werden
+OL,17,C1908GEin schweres Erdbeben zerst|rt die
+OL,18,      italienischen St{dte Messina und
+OL,19,      Reggio di Calabria: 100.000 Tote
+OL,20,C1904GAlphonse Borrelly entdeckt einen
+OL,21,      Kometen, der nach ihm benannt wird
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -239,76 +241,51 @@ PN,70210
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D10/12
+OL,1,Q5]G               ]AService    D10/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 27.Dezember
-OL,6,C1949GNiederlande entlassen Indonesien
-OL,7,      unter dem Druck der UN nach fast
-OL,8,      350 Jahren in die Unabh{ngigkeit
-OL,9,C1934GTeheran: Die Regierung bestimmt
-OL,10,      den Namen Iran als Staatsnamen an
-OL,11,      Stelle von Persien
-OL,12,C1925GOberstdorf: Die "Schattenberg"-
-OL,13,      Sprungschanze wird eingeweiht
-OL,14,C1831GCharles Darwin startet auf der HMS
-OL,15,      Beagle zu seiner f}nfj{hrigen For-
-OL,16,      schungsfahrt
-OL,17,C1703GMethuenvertrag: Nur Portugal darf
-OL,18,      an England Wein liefern. Seitdem
-OL,19,      liebt England Portwein
-OL,20, C537GDie "Hagia Sophia" wird im heuti-
-OL,21,      gen Istanbul als Kirche geweiht
+OL,4,FHistorische Daten: 28.Dezember
+OL,6,C1897GUrauff}hrung des Versdramas "Cyra-
+OL,7,      no de Bergerac" in Frankreich
+OL,8,C1895GDie Br}der Lumiere veranstalten in
+OL,9,      Paris die erste |ffentliche Film-
+OL,10,      vorf}hrung
+OL,11,C1895GWilhelm Conrad R|ntgen ver|ffent-
+OL,12,      licht seine erste Mitteilung zu
+OL,13,      den so genannten R|ntgenstrahlen
+OL,14,C1831GDas Gro~herzogtum Baden hebt als
+OL,15,      Folge der Karlsbader Beschl}sse
+OL,16,      die Pressezensur auf
+OL,17,C1612GGalileo Galilei sieht als erster
+OL,18,      Astronom den Planeten Neptun in
+OL,19,      seinem Teleskop, h{lt ihn aber f}r
+OL,20,      einen Fixstern
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@pdJUqr
 PN,70211
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D11/12
+OL,1,Q5]G               ]AService    D11/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGedenk- und Feiertage: 27.Dezember
-OL,6,FFest der Heiligen Familie
-OL,8, In der heiligen Familie von Nazareth -
-OL,9, Jesus, Maria und Josef - sehen viele
-OL,10, Menschen ein Vorbild f}r alle christli-
-OL,11, chen Familien. Wird die Weihnachtsge-
-OL,12, schichte abgebildet, so ist die drei-
-OL,13, k|pfige Familie fast immer dabei.
-OL,15, Das Fest setzte sich erst im 19.Jahr-
-OL,16, hundert durch, als die katholische
-OL,17, Kirche im Zuge der Industrialisierung
-OL,18, den Wert der Familie betonen wollte. Es
-OL,19, f{llt auf den Sonntag in der Weih-
-OL,20, nachtsoktav - die acht Tage von Weih-
-OL,21, nachten bis Neujahr.
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70212
-SC,0012
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D12/12
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FGedenk- und Feiertage: 27.Dezember
-OL,6,FNordkorea: Tag der Verfassung
-OL,8, Die neue Verfassung vom 27.Dezember
-OL,9, 1972 machte den damaligen F}hrer der
-OL,10, kommunistischen Partei und Diktator Kim
-OL,11, Il Sung offiziell zum Pr{sidenten des
-OL,12, Landes. Der Personenkult nahm weiter
-OL,13, zu. Nach dessen Tod 1994 }bernahm Sohn
-OL,14, Kim Jong Il die Macht (+17.12.2011),
-OL,15, der wiederum seinen Sohn Kim Jong Un
-OL,16, als Nachfolger und damit "Obersten
-OL,17, F}hrer" bestimmte.
-OL,19, Das Amt des Pr{sidenten blieb aber
-OL,20, unbesetzt, weil Kim Il Sung als "Ewiger
-OL,21, Pr{sident" gilt.
+OL,4,FGedenk- und Feiertage: 28.Dezember
+OL,6,FKatholisch:Fest der unschuldigen Kinder
+OL,8, Die Katholiken gedenken der ermordeten
+OL,9, Kinder von Bethlehem. Laut Bibel lie~
+OL,10, K|nig Herodes alle Jungen der Stadt
+OL,11, t|ten, nachdem er erfahren hatte, dass
+OL,12, ein neuer K|nig der Juden geboren sei -
+OL,13, Jesus. Im Mittelalter feierten die
+OL,14, Sch}ler der Kl|ster und Domschulen
+OL,15, Narrenfeste, die bald verp|nt waren.
+OL,17, In Spanien und Lateinamerika spielt man
+OL,18, seinen Mitmenschen heute Streiche. Der
+OL,19, Grund: Das spanische Wort f}r unschul-
+OL,20, dig, "inocente", bedeutet auch "naiv"
+OL,21, oder "Einfaltspinsel".
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
