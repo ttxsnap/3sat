@@ -1,31 +1,46 @@
 DE,3sat HD
-PN,35700
-SC,0000
+PN,35701
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GMontag, 28. Dezember
-OL,3,                       EX1D107X281226Xss
-OL,4,  07:46 - 08:30 Uhr          EEVPSE0745G
-OL,5,FFAustraliens wilde K}sten
-OL,6,
-OL,7, Die ausgedehnte K}stenlinie Australiens
-OL,8, ist eine der l{ngsten der Welt und wird
-OL,9, von }ber 8000 Inseln geschm}ckt, die
-OL,10, }ber die umliegenden Meere verstreut
-OL,11, sind.
-OL,12,
-OL,13,FSie ist ein Naturparadies und Heimat
-OL,14,Feiner einzigartigen Vielfalt an bizar-
-OL,15,Fren und faszinierenden Lebewesen, die
-OL,16,Fnirgendwo sonst auf der Welt zu finden
-OL,17,Fsind - wie das flinke Wallaby, die tan-
-OL,18,Fzende Pfauenspinne oder die schillernde
-OL,19,FRiesensepia.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,3,                       EX1D107X291226Xss
+OL,4,  07:30 - 09:00 Uhr          EXVPSX0730G
+OL,5,FFLederstrumpf (1/4)C4:3
+OL,6,FFDer Wildt|ter
+OL,7,FFFernsehfilm BRD/FRA/1969
+OL,9, Nat Bumppo hat das Tal, in dem er auf-
+OL,10, gewachsen ist, verlassen, weil ihn die
+OL,11, unbekannten W{lder und Seen anziehen.
+OL,12, Damit beginnt eine Serie von dramati-
+OL,13, schen Abenteuern.
+OL,15,FSein erstes Abenteuer, der lebensge-
+OL,16,Ff{hrliche Zusammensto~ mit einer Gruppe
+OL,17,Fvon Mohikanern, beschert ihm nicht nur
+OL,18,Fdie Begegnung mit einem weisen und ur-
+OL,19,Falten Indianer, der im Sterben liegt,
+OL,20,Fsondern auch mit dem jungen Chingach-
+OL,21,Fgook, der sein Freund wird.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@yDCFOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,3,                       EX1D107X291226Xss
+OL,4,  07:30 - 09:00 Uhr          EXVPSX0730G
+OL,5,FFLederstrumpf (1/4)C4:3
+OL,6,FFDer Wildt|ter
+OL,7,FFFernsehfilm BRD/FRA/1969
+OL,9, Lederstrumpf ...... Hellmut Lange
+OL,10, Chingachgook ...... Pierre Massimi
+OL,11, Judith Hutter ..... Sophie Agacinski
+OL,12, Hetty Hutter ...... Carola Wied
+OL,13, Harry March ....... Patrick Peuvion
+OL,15,FRegie: Pierre Gaspard-Huit
+OL,16,FBuch/Autor: Walter Ulbrich
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

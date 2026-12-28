@@ -6,21 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 1/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FSaicic erreicht mehr als 82 Prozent
-OL,6, GBei der Pr{sidentschaftswahl in
-OL,7, GSerbien hat der von der Studenten-
-OL,8, Gliste nominierte Kandidat Radomir
-OL,9, GSaicic klar gewonnen. Der 65-j{hri-
-OL,10, Gge Chemieprofessor erhielt mehr als
-OL,11, G82 Prozent der Stimmen, wie die Wahl-
-OL,12, Gkommission am Abend nach Ausz{hlung
-OL,13, Gder meisten Wahllokale erkl{rte.
-OL,15, GDie Oppositionsbewegung hatte schon
-OL,16, Gbei der Parlamentswahl im Oktober
-OL,17, Geinen Erdrutschsieg gegen die rechts-
-OL,18, Gnationalistische Serbische Fort-
-OL,19, Gschrittspartei des langj{hrigen Pr{-
-OL,20, Gsidenten Vucic eingefahren.F
+OL,4, FTrump: "Pr{zisionsangriff" auf Kuba
+OL,6, GDas US-Milit{r hat nach Angaben von
+OL,7, GPr{sident Trump Kuba angegriffen.
+OL,8, GTrump sprach heute von einem "Pr{zi-
+OL,9, Gsionsschlag", bei dem im Hafen von
+OL,10, GHavanna eine Milit{reinrichtung und
+OL,11, Geine Marinewerft zerst|rt worden sei.
+OL,12, GDer Angriff auf Kuba sei vollkommen
+OL,13, Gerfolgreich gewesen, so Trump.
+OL,15, GKurz zuvor hatten sich Demokraten und
+OL,16, Geinige Republikaner im US-Kongress
+OL,17, Gbesorgt }ber m|gliche Milit{rschl{ge
+OL,18, Ggegen Kuba gezeigt. Ein Angriff ohne
+OL,19, GZustimmung des Kongresses sei
+OL,20, Gillegal, erkl{rten sie.F
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15002
@@ -34,13 +34,13 @@ OL,4,FBundesheer investiert 2027 weiter
 OL,5,
 OL,6, Das Bundesheer bekommt 2027 neue Waffen
 OL,7, und Fahrzeuge, als Teil des Aufbauplans
-OL,8, 2032. Darunter sind die neue Skyranger-
-OL,9, Systeme zum Schutz vor Drohnen. Auch
-OL,10, neue Hubschrauber und modernisierte
-OL,11, Panzer werden geliefert. Zudem stehen
-OL,12, gr|~ere Entscheidungen an, etwa }ber
-OL,13, den Kauf von Luftabwehrraketen. Auch
-OL,14, die Luftraum}berwachung wird ausgebaut.
+OL,8, 2032, u.a. die neuen Skyranger-Systeme
+OL,9, zum Schutz vor Drohnen. Auch neue
+OL,10, Hubschrauber und modernisierte Panzer
+OL,11, werden geliefert. Zudem stehen gr|~ere
+OL,12, Entscheidungen an, etwa }ber den Kauf
+OL,13, von Luftabwehrraketen. Auch die
+OL,14, Luftraum}berwachung wird ausgebaut.
 OL,15,
 OL,16, Das Heer investiert im neuen Jahr }ber
 OL,17, 500 Millionen Euro in Infrastruktur, so
@@ -61,19 +61,19 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FWaffengesetznovelle: Weiterer Schritt
+OL,4,FWaffengesetz-Novelle: Weiterer Schritt
 OL,5,
 OL,6, Mit der automationsunterst}tzten
 OL,7, ]bermittlung der Stellungsergebnisse
 OL,8, des Bundesheeres an die Waffenbeh|rden
 OL,9, wird im J{nner ein weiterer Teil der
-OL,10, Waffengesetznovelle umgesetzt. Daf}r
+OL,10, Waffengesetz-Novelle umgesetzt. Daf}r
 OL,11, wurden die erforderlichen technischen
 OL,12, und organisatorischen Voraussetzungen
 OL,13, zwischen Innen- und Verteidigungs-
 OL,14, ministerium geschaffen, hie~ es heute.
 OL,15,
-OL,16, Laut Zentralem Waffenregister stieg die
+OL,16, Laut zentralem Waffenregister stieg die
 OL,17, Gesamtzahl der registrierten Schuss-
 OL,18, waffen und Zubeh|rteile von September
 OL,19, 2025 bis September 2026 um 42.557 oder
@@ -89,27 +89,33 @@ PN,15004
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/10
+OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FFP\ von Hackerangriff betroffen
-OL,6, Die FP\ ist von einem Hackerangriff
-OL,7, betroffen, konkret der Newsletter der
-OL,8, Freiheitlichen. In einer Aussendung
-OL,9, hie~ es, dass man als Kunde eines
-OL,10, Cloud-Anbieters }ber eine Hackerattacke
-OL,11, informiert worden sei.
-OL,13, Die FP\ speichert in der Cloud des
-OL,14, international t{tigen Anbieters Daten
-OL,15, wie die E-Mail-Adressen von Newsletter-
-OL,16, Empf{ngern. Diese k|nnten entwendet
-OL,17, worden sein, die Betroffenen seien
-OL,18, kontaktiert worden, so die FP\.
-OL,20, Die Sicherheitsl}cke wurde nach Angaben
-OL,21, des Dienstleisters bereits wieder
-OL,22, geschlossen.
+OL,4,FWeiter kaum Interesse an Teilpension
+OL,5,
+OL,6, Die von der Regierung zu Jahresbeginn
+OL,7, eingef}hrte Teilpension wird kaum ge-
+OL,8, nutzt. Nur insgesamt 542 Antr{ge auf
+OL,9, Teilpension sind bis Ende November
+OL,10, gestellt worden, 307 davon wurden auch
+OL,11, zuerkannt. 293 Personen traten die
+OL,12, Teilpension auch tats{chlich an.
+OL,13,
+OL,14, Auch die angepeilten Einsparungsziele
+OL,15, werden damit verfehlt. Der Budgetdienst
+OL,16, des Parlaments geht in seiner Analyse
+OL,17, davon aus, dass die tats{chlichen
+OL,18, Einsparungen 2026 und 2027 nur einen
+OL,19, geringen Anteil der Planwerte aus-
+OL,20, machen. Rund 200 Millionen Euro
+OL,21, wollte die Regierung heuer einsparen,
+OL,22, 400 Millionen Euro im kommenden Jahr.
 OL,23,A]G111 <-               Schweiz -> 151
+OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,15005
 SC,0005
 PS,8240
@@ -117,21 +123,21 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 5/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FImpfangebot: Apotheken r}sten sich
-OL,5, GDie Apotheken r}sten sich f}r den
-OL,6, GImpfstart. Ab 1.J{nner d}rfen aus-
-OL,7, Ggebildete Apotheker/innen zun{chst
-OL,8, Ggegen FSME, Keuchhusten-Tetanus-
-OL,9, GDiphtherie-Polio und Hepatitis B
-OL,10, Gimpfen. Das Angebot soll noch ausge-
-OL,11, Gbaut werden. Viele Apotheker absol-
-OL,12, Gvierten schon eine Impfausbildung -
-OL,13, Gnach Inkrafttreten des Gesetzes ist
-OL,14, Gaber noch eine Schulung notwendig.
-OL,16, GF}r die Verabreichung einer Impfung
-OL,17, Gempfiehlt die Apothekerkammer einen
-OL,18, GKostenbeitrag von 25 Euro, dazu
-OL,19, Gkommen noch die Impfstoff-Kosten.
+OL,4, FFundsachen-Rekord bei den \BB
+OL,5, GNoch nie sind bei den \BB so viele
+OL,6, GGegenst{nde in Z}gen oder auf Bahn-
+OL,7, Gh|fen vergessen worden, wie 2026:
+OL,8, GKnapp 33.500 Fundst}cke wurden ab-
+OL,9, Ggegeben, um fast 8 % mehr als 2025.
+OL,11, GDurchschnittlich 92 Fundst}cke landen
+OL,12, Gt{glich bei den 7 \BB-Fundb}ros. Am
+OL,13, Gh{ufigsten sind es Koffer, Rucks{cke
+OL,14, Gund Taschen, gefolgt von Handys,
+OL,15, GKameras, Brieftaschen und Bargeld.
+OL,16, GHeuer wurden unter anderem auch
+OL,17, G63 Gehhilfen und 2 Zahnprothesen
+OL,18, Gabgegeben. Rund 38 Prozent der
+OL,19, GFundst}cke wurden wieder abgeholt.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,15006
@@ -178,10 +184,10 @@ OL,6, Gmehr als doppelt so viel Geld von
 OL,7, GInvestoren bekommen wie 2025 - }ber
 OL,8, Geine halbe Milliarde Euro, wie eine
 OL,9, GErhebung der Consulting-Firma EY
-OL,10, Gzeigt. Ein Gro~teil des Geldes ging
+OL,10, Gzeigt. Ein Gro~teil des Geldes ist
 OL,11, Gan junge Tech-Firmen gegangen, etwa
 OL,12, Gaus den Bereichen Online-Handel,
-OL,13, GSoftware-Entwicklung oder KI.
+OL,13, GSoftware-Entwicklung und KI.
 OL,15, GNach vier Jahren mit r}ckl{ufigen
 OL,16, GFinanzierungsrunden gab es damit
 OL,17, Gwieder einen Anstieg, wenn auch auf
@@ -227,25 +233,25 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4,FTrump: US-Notenbank "gr|~ter Feind"
+OL,4,FStrom- und Gasverbrauch gestiegen
 OL,5,
-OL,6,GUS-Pr{sident Trump hat die Notenbank
-OL,7,Gseines Landes als den "gr|~ten und
-OL,8,Ggef{hrlichsten Feind" der Vereinigten
-OL,9,GStaaten bezeichnet. "Die Federal
-OL,10,GReserve, nicht China, nicht Russland
-OL,11,Gund auch niemand sonst ist der gr|~te
-OL,12,Gund gef{hrlichste Feind unseres Lan-
-OL,13,Gdes", schrieb er nun in seinem Online-
-OL,14,GDienst Truth Social.
-OL,15,
-OL,16,GDie USA "sollten die niedrigsten Zins-
-OL,17,Gs{tze der Welt haben", forderte Trump.
-OL,18,
-OL,19,GDie Fed hatte Anfang Dezember gegen
-OL,20,GTrumps Willen erneut den Leitzins
-OL,21,Gerh|ht, um die Inflation zu d{mpfen.
-OL,22,
+OL,6, Der Energieverbrauch in \sterreich ist
+OL,7, im November 2026 im Jahresvergleich
+OL,8, gestiegen. Das geht aus der j}ngsten
+OL,9, Strom- und Gasstatistik der Regulie-
+OL,10, rungsbeh|rde E-Control hervor.
+OL,11,
+OL,12, Der Strom-Endverbrauch (inklusive
+OL,13, gesch{tzter Klein- und Kleinstanlagen)
+OL,14, legte gegen}ber November 2025 um 3,2
+OL,15, Prozent auf 6,19 Terawattstunden (TWh)
+OL,16, zu. Deutlich st{rker als beim Strom
+OL,17, fiel der Anstieg beim Gas aus: Die
+OL,18, |sterreichischen Endkunden verbrauchten
+OL,19, im November rund 10,4 TWh, was einem
+OL,20, Plus von 13,2 Prozent gegen}ber dem
+OL,21, Vergleichsmonat des Vorjahres ent-
+OL,22, spricht.
 OL,23,A]G111 <-               Schweiz -> 151
 OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -258,8 +264,8 @@ CT,8,T
 OL,1,Q5]G               ]ANachrichtenD10/10
 OL,2,Q5]G                 \sterreich
 OL,3,JK
-OL,4, FNeujahrskonzert: Sokhiev wehrt sich
-OL,5, GDer russische Dirigent Tugan Sokhiev
+OL,4, FNeujahrskonzert: Sochijew wehrt sich
+OL,5, GDer russische Dirigent Tugan Sochijew
 OL,6, Gwehrt sich gegen die Kritik, dass
 OL,7, Ger das Neujahrskonzert der Wiener
 OL,8, GPhilharmoniker leitet. "Wir Musiker
@@ -270,7 +276,7 @@ OL,12, Gwortung tragen f}r das, was andere
 OL,13, Gverbrechen?", sagte er in der ZIB2.
 OL,15, GDer ukrainische Botschafter in Wien,
 OL,16, GChymynez, hatte es eine "Verh|hnung
-OL,17, Gder Opfer" genannt, dass mit Sokhiev
+OL,17, Gder Opfer" genannt, dass mit Sochijew
 OL,18, G"ein Vertreter des Aggressorstaates"
 OL,19, Gam Dirigentenpult stehe.F
 OL,20,KJ

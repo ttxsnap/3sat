@@ -1,30 +1,81 @@
 DE,3sat HD
-PN,21100
-SC,0000
+PN,21101
+SC,0001
 PS,8240
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                 Sport:FEishockey
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/4
+OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FAuftaktpleite bei der U20-WM
-OL,5,
-OL,6, Die deutschen Eishockey-Junioren haben
-OL,7, zum Auftakt der U20-WM in Kanada die
-OL,8, erwartete Niederlage kassiert. In Red
-OL,9, Deer verlor die Mannschaft um Toptalent
-OL,10, Max Calce gegen Mitfavorit USA klar mit
-OL,11, 3:6 (0:2, 1:1, 2:3). In der Gruppe A
-OL,12, wartet am Montag als n{chstes Finnland.
-OL,13,
-OL,14, Elias Schneider (50./54.) und David
-OL,15, Lewandowski (35.) trafen f}r die Aus-
-OL,16, wahl von Trainer Tobias Abstreiter, die
-OL,17, wieder vorrangig um den Klassenerhalt
-OL,18, k{mpft. In den vergangenen drei Jahren
-OL,19, musste Deutschland stets ins Ent-
-OL,20, scheidungsspiel, am Ende stand immer
-OL,21, der Verbleib in der Top-Division.
+OL,4,FDie deutschen Starterinnen
+OL,6,CAgnes Reisch (27/WSV Isny)
+OL,7, 1.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GWM-Dritte Team (2025),
+OL,10, Junioren-Weltmeisterin Team (2017)
+OL,12,FBestes Weltcup-Resultat:G2. (Lake
+OL,13, Placid 2025 und Engelberg 2026)
+OL,15,FBestes Resultat 2026/27:G2. (Engelberg)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,21102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starterinnen
+OL,6,CAnna-Fay Scharfenberg (20/SC Motor
+OL,7,CZella-Mehlis)
+OL,8, 1.Tournee-Teilnahme
+OL,10,FGr|~te Erfolge:GJunioren-Weltmeisterin
+OL,11, Team (2025), Junioren-WM-Zweite Mixed-
+OL,12, Team (2026)
+OL,14,FBestes Weltcup-Resultat:G14. (Titisee-
+OL,15, Neustadt 2026)
+OL,17,FBestes Resultat 2026/27:G14. (Titisee-
+OL,18, Neustadt)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 212
+PN,21103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starterinnen
+OL,6,CAlvine Holz (22/WSV 1923 Bad
+OL,7,CFreienwalde)
+OL,8, 1.Tournee-Teilnahme
+OL,10,FGr|~te Erfolge:GJunioren-WM-Dritte Team
+OL,11, (2024), Junioren-WM-Dritte Mixed-Team
+OL,12, (2024)
+OL,14,FBestes Weltcup-Resultat:G20. (Zao 2025)
+OL,16,FBestes Resultat 2026/27:G26. (Lille-
+OL,17, hammer)
+OL,19,CNur in Oberstdorf/Garmisch-
+OL,20,CPartenkirchen am Start
+OL,22,KJ
+OL,23,A]G200 <-                       -> 212
+PN,21104
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 4/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starterinnen
+OL,6,CJuliane Seyfarth (36/WSC 07 Ruhla)
+OL,7, 1.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GWeltmeisterin Team
+OL,10, (2019), Weltmeisterin Mixed-Team
+OL,11, (2019), WM-Dritte Team (2025), Junio-
+OL,12, ren-Weltmeisterin (2006)
+OL,14,FWeltcup:GVier Siege, 1. erstmals in
+OL,15, Lillehammer 2018, zuletzt Tschaikowski
+OL,16, 2019
+OL,18,FBestes Resultat 2026/27:G22. (Lilleham-
+OL,19, mer)
+OL,21,CNur in Innsbruck/Bischofshofen am Start
+OL,22,KJ
+OL,23,A]G200 <-                       -> 212

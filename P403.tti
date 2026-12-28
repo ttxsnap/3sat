@@ -1,5 +1,33 @@
 DE,3sat HD
 PN,40301
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter
+OL,2,Q5]G                 D Aussichten
+OL,3,KJ
+OL,4,FDeutschland morgen
+OL,6, In derFNachtGzum Dienstag ist es vor
+OL,7, allem in der Mitte und im S}den noch
+OL,8, stark bew|lkt und gelegentlich treten
+OL,9, Schauer auf, die an den Alpen auch in
+OL,10, Schnee }bergehen. Im Norden gibt es
+OL,11, h{ufiger Wolkenl}cken und nur noch sel-
+OL,12, ten ein paar Tropfen. Im Verlauf l{sst
+OL,13, die Schaueraktivit{t von etwas nach und
+OL,14, |rtlich lockern die Wolken etwas auf.
+OL,15, Im Norden verdichten sich in der zwei-
+OL,16, ten Nachth{lfte wieder die Wolken und
+OL,17, dann treten hier wieder h{ufiger Schau-
+OL,18, er auf. Die Temperaturen sinken auf 7
+OL,19, Grad am Rhein und an der Nordseek}ste
+OL,20, und bis auf 1 Grad im Erzgebirge.
+OL,21,
+OL,22,KJ
+OL,23,A]G401 <-     Wetter \sterreich -> 404
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,40302
 SC,0001
 PS,8240
 CT,8,T
@@ -7,25 +35,25 @@ OL,1,Q5]G               ]AWetter     D 1/2
 OL,2,Q5]G                 D Aussichten
 OL,3,KJ
 OL,4,FDeutschland morgen
-OL,6, In derFNachtGzum Montag ist es vor al-
-OL,7, lem in der S}dosth{lfte zu Beginn noch
-OL,8, teilweise aufgelockert und im S}den
-OL,9, gibt es noch vereinzelte Schauer. Sonst
-OL,10, }berwiegen schon zu Beginn die Wolken
-OL,11, und in Schleswig-Holstein regnet es
-OL,12, schon gebietsweise. Im Laufe der Nacht
-OL,13, breitet sich der Regen mit dichten Wol-
-OL,14, ken }ber weite Landesteile aus. Im h|-
-OL,15, heren Bergland f{llt zum Teil Schnee.
-OL,16, Zum Morgen hin geht der Regen in der
-OL,17, Nordh{lfte in Schauer }ber mit ersten
-OL,18, Auflockerungen. Die Temperaturen sinken
-OL,19, auf 8 Grad am Oberrhein und bis auf -1
-OL,20, Grad an den Alpen.
+OL,6, In derFNachtGzum Dienstag ist es vor
+OL,7, allem in der Mitte und im S}den noch
+OL,8, stark bew|lkt und gelegentlich treten
+OL,9, Schauer auf, die an den Alpen auch in
+OL,10, Schnee }bergehen. Im Norden gibt es
+OL,11, h{ufiger Wolkenl}cken und nur noch sel-
+OL,12, ten ein paar Tropfen. Im Verlauf l{sst
+OL,13, die Schaueraktivit{t von etwas nach und
+OL,14, |rtlich lockern die Wolken etwas auf.
+OL,15, Im Norden verdichten sich in der zwei-
+OL,16, ten Nachth{lfte wieder die Wolken und
+OL,17, dann treten hier wieder h{ufiger Schau-
+OL,18, er auf. Die Temperaturen sinken auf 7
+OL,19, Grad am Rhein und an der Nordseek}ste
+OL,20, und bis auf 1 Grad im Erzgebirge.
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40302
+PN,40303
 SC,0002
 PS,8240
 CT,8,T
@@ -33,22 +61,22 @@ OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 D Aussichten
 OL,3,KJ
 OL,4,FDeutschland morgen
-OL,6, AmFMontagGbleibt der Himmel im S}den
-OL,7, meistens bedeckt und es f{llt zeitweise
-OL,8, Regen, nur in den Hochlagen ab 1000 bis
-OL,9, 1400 Metern H|he Schnee. Im Norden und
-OL,10, in der Mitte ist es wechselhaft mit
-OL,11, vielen Wolken, ab und zu etwas Sonne
-OL,12, und Schauern. Die Schneefallgrenze
-OL,13, liegt hier um 1000 Meter. Die Schauer
-OL,14, werden im Laufe des Nachmittags weni-
-OL,15, ger, an der Ostsee ist es dann l{nger
-OL,16, trocken. Der Westwind weht lebhaft. Die
-OL,17, H|chstwerte liegen zwischen 5 Grad im
-OL,18, Bayerischen Wald und 12 Grad am Ober-
-OL,19, rhein. Am Montag weht verbreitet fri-
-OL,20, scher Westwind mit starken bis steifen,
-OL,21, an der See und im Bergland mit st}rmi-
+OL,6, AmFDienstagGsind viele dichte Wolken am
+OL,7, Himmel und vor allem im Norden und
+OL,8, Nordosten f{llt gebietsweise etwas Re-
+OL,9, gen. Sonst sind gelegentlich Schauer
+OL,10, unterwegs, die im S}den am Nachmittag
+OL,11, zahlreicher werden. In den Hochlagen
+OL,12, mischen sich ein paar Flocken unter.
+OL,13, Bevorzugt im Westen und auch am Alpen-
+OL,14, rand kann sich immer mal wieder die
+OL,15, Sonne zwischen den dichten Wolken zei-
+OL,16, gen. Sonst gibt es nur selten mal ein
+OL,17, paar Lichtblicke. Die Temperaturen
+OL,18, steigen auf 4 Grad im Erzgebirge und
+OL,19, bis auf 11 Grad am Oberrhein. Der Wind
+OL,20, weht am Dienstag m{~ig und zeitweise
+OL,21, auch frisch aus S}dwesten, dabei gibt
 OL,22,KJ
 OL,23,A]G401 <-     Wetter \sterreich -> 404
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

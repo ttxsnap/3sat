@@ -1,30 +1,85 @@
 DE,3sat HD
-PN,21000
-SC,0000
+PN,21001
+SC,0001
 PS,8240
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                 Sport:FEishockey
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/4
+OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FNHL: Boston beendet Niederlagen-Serie
-OL,5,
-OL,6, Marco Sturm und die Boston Bruins haben
-OL,7, in der Eishockey-Profiliga NHL ihre
-OL,8, Serie von vier Niederlagen gestoppt.
-OL,9, Gegen die New York Islanders gelang der
-OL,10, Mannschaft des deutschen Cheftrainers
-OL,11, ein 5:2. Der Tscheche Pavel Zacha traf
-OL,12, dabei doppelt, Nationalspieler John-
-OL,13, Jason Peterka blieb ohne Scorerpunkt.
-OL,14,
-OL,15, Niederlagen kassierten die deutschen
-OL,16, Nationalspieler Moritz Seider und Nico
-OL,17, Sturm. Seider unterlag mit den Detroit
-OL,18, Red Wings 1:3 bei den Nashville Preda-
-OL,19, tors, Sturm verlor mit Minnesota Wild
-OL,20,  2:3 gegen die New York Jets.@       57
-OL,21,
+OL,4,FDie deutschen Starter
+OL,6,CLuca Roth (26/SV Me~stetten)
+OL,7, 7.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GJunioren-WM-Zweiter
+OL,10, (2019), Junioren-Weltmeister Team
+OL,11, (2019), Junioren-WM-Dritter Mixed
+OL,12, (2019), Junioren-WM-Dritter Team (2020)
+OL,14,FBestes Weltcup-Resultat:G16. in Engel-
+OL,15, berg 2026
+OL,17,FBestes Resultat 2026/27:G16./Engelberg
+OL,19,FBeste Tournee-Platzierung:G46.
+OL,20, (2019/20)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 211
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,21002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CAndreas Wellinger (31/SC Ruhpolding)
+OL,7, 13.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GOlympiasieger Normal-
+OL,10, schanze (2018), Olympia-Zweiter Gro~-
+OL,11, schanze (2018), Olympiasieger Team
+OL,12, (2014), Olympia-Zweiter Team (2018),
+OL,13, Weltmeister Mixed Team (2017/'23)
+OL,15,FWeltcup:Gneun Weltcup-Siege. 1. in
+OL,16, Wisla 2014, zuletzt in Vikersund 2025
+OL,18,FBestes Resultat 2026/27:G19. in
+OL,19, Titisee-Neustadt
+OL,20,FBeste Tournee-Platzierung:G2. (2017/18
+OL,21, und 2023/24)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 211
+PN,21003
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starterinnen
+OL,6,CSelina Freitag (25/WSC Erzgebirge
+OL,7,COberwiesenthal)
+OL,8, 1.Tournee-Teilnahme
+OL,10,FGr|~te Erfolge:GWeltmeisterin Team
+OL,11, (2023), Weltmeisterin Mixed-Team
+OL,12, (2023), WM-Zweite Normalschanze (2025),
+OL,13, WM-Zweite Gro~schanze (2025)
+OL,15,FBestes Weltcup-Resultat:G2. (erstmals
+OL,16, Zao 2023, zuletzt Garmisch-P. 2025)
+OL,18,FBestes Resultat 2026/27:G8. (Lille-
+OL,19, hammer)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 211
+PN,21004
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 4/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starterinnen
+OL,6,CLuisa G|rlich (28/WSV 08 Lauscha)
+OL,7, 1.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GWeltmeisterin Team
+OL,10, (2023), Junioren-Weltmeisterin Team
+OL,11, (2017)
+OL,13,FBestes Weltcup-Resultat:G6. (zweimal
+OL,14, Hinzenbach 2026)
+OL,16,FBestes Resultat 2026/27:G6. (Hinzen-
+OL,17, bach)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 211

@@ -1,85 +1,30 @@
 DE,3sat HD
-PN,22401
-SC,0001
+PN,22400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/4
-OL,2,Q5]G               Sport:FSkispringen
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                Sport:FBasketball
 OL,3,KJ
-OL,4,FDie deutschen Starter
-OL,6,CLuca Roth (26/SV Me~stetten)
-OL,7, 7.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GJunioren-WM-Zweiter
-OL,10, (2019), Junioren-Weltmeister Team
-OL,11, (2019), Junioren-WM-Dritter Mixed
-OL,12, (2019), Junioren-WM-Dritter Team (2020)
-OL,14,FBestes Weltcup-Resultat:G16. in Engel-
-OL,15, berg 2026
-OL,17,FBestes Resultat 2026/27:G16./Engelberg
-OL,19,FBeste Tournee-Platzierung:G46.
-OL,20, (2019/20)
+OL,4,FBerlins Siegesserie rei~t in Hamburg
+OL,5,
+OL,6, Nach zuletzt sechs Pflichtspielsiegen
+OL,7, in Serie hat Alba Berlin eine schmerz-
+OL,8, liche Niederlage kassiert: Die Berliner
+OL,9, mussten sich in der Basketball-Bundes-
+OL,10, liga bei den Veolia Towers Hamburg mit
+OL,11, 91:95 geschlagen geben. Bester Berliner
+OL,12, Werfer war Sam Griesel mit 21 Punkten.
+OL,13,
+OL,14, Gut zweieinhalb Minuten vor Ende ging
+OL,15, Alba noch mit 84:83 in F}hrung. Aber
+OL,16, die Hamburger hatten immer eine Antwort
+OL,17, parat - in der Schlussphase vor allem
+OL,18, durch den }berragenden Ex-Berliner
+OL,19, Kenneth Ogbe, der auf insgesamt 29 Z{h-
+OL,20,                      ler kam.@       65
+OL,21,
 OL,22,KJ
 OL,23,A]G200 <-                       -> 225
-PN,22402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starter
-OL,6,CAndreas Wellinger (31/SC Ruhpolding)
-OL,7, 13.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GOlympiasieger Normal-
-OL,10, schanze (2018), Olympia-Zweiter Gro~-
-OL,11, schanze (2018), Olympiasieger Team
-OL,12, (2014), Olympia-Zweiter Team (2018),
-OL,13, Weltmeister Mixed Team (2017/'23)
-OL,15,FWeltcup:Gneun Weltcup-Siege. 1. in
-OL,16, Wisla 2014, zuletzt in Vikersund 2025
-OL,18,FBestes Resultat 2026/27:G19. in
-OL,19, Titisee-Neustadt
-OL,20,FBeste Tournee-Platzierung:G2. (2017/18
-OL,21, und 2023/24)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 225
-PN,22403
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CSelina Freitag (25/WSC Erzgebirge
-OL,7,COberwiesenthal)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GWeltmeisterin Team
-OL,11, (2023), Weltmeisterin Mixed-Team
-OL,12, (2023), WM-Zweite Normalschanze (2025),
-OL,13, WM-Zweite Gro~schanze (2025)
-OL,15,FBestes Weltcup-Resultat:G2. (erstmals
-OL,16, Zao 2023, zuletzt Garmisch-P. 2025)
-OL,18,FBestes Resultat 2026/27:G8. (Lille-
-OL,19, hammer)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 225
-PN,22404
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 4/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CLuisa G|rlich (28/WSV 08 Lauscha)
-OL,7, 1.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GWeltmeisterin Team
-OL,10, (2023), Junioren-Weltmeisterin Team
-OL,11, (2017)
-OL,13,FBestes Weltcup-Resultat:G6. (zweimal
-OL,14, Hinzenbach 2026)
-OL,16,FBestes Resultat 2026/27:G6. (Hinzen-
-OL,17, bach)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 225
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

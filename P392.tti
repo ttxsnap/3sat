@@ -4,35 +4,49 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,Q5]GProgramm       ]AVorschau   D 1/2
-OL,2,Q5]GDienstag, 29. Dezember
-OL,4, 05:30  Australiens S}dosten - Von
-OL,5,        Sydney nach Melbourne
-OL,6,F06:05  Im Zauber der Wildnis -
-OL,7,       FYellowstoneCUT
-OL,8, 06:50  Unsere Kontinente: Nordamerika
-OL,9,       CUT 5.1
-OL,10,F07:30  Lederstrumpf (1/4)C4:3
-OL,11, 09:00  Lederstrumpf (2/4)C4:3
-OL,12,F10:20  Lederstrumpf (3/4)C4:3
-OL,13, 11:55  Lederstrumpf (4/4)C4:3
-OL,14,F13:30  Das Geheimnis der f}nf Gr{ber
-OL,23,Q]G300 <-          ab 14:50 Uhr -> 392/2
+OL,2,Q5]GDienstag, 5. Januar
+OL,4, 06:00  Ein Schloss in den Rocky
+OL,5,        Mountains
+OL,6,F06:25  Metropolen des Pop: Stockholm
+OL,7, 07:00  Salzburg, Land der PerchtenCUT
+OL,8,F07:30  Alpenpanorama
+OL,9, 09:00  ZIBCUT
+OL,10,F09:05  Metropolen des Pop: Stockholm
+OL,11, 09:45  Paris - Im Glanz der Geschichte
+OL,12,F10:15  Weltst{dte: LondonCUT AD
+OL,13, 11:00  Weltst{dte: RomCUT AD
+OL,14,F11:45  Weltst{dte: IstanbulCUT AD
+OL,15, 12:25  Weltst{dte: New YorkCUT AD
+OL,16,F13:10  Die Schatzinsel (1/4)CAD 4:3
+OL,17, 14:30  Die Schatzinsel (2/4)CAD 4:3
+OL,18,F16:00  Die Schatzinsel (3/4)CAD 4:3
+OL,19, 17:35  Die Schatzinsel (4/4)CAD 4:3
+OL,20,F19:00  heuteCUT
+OL,21, 19:18  3sat-Wetter
+OL,23,Q]G300 <-          ab 19:20 Uhr -> 392/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,39202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,Q5]GProgramm       ]AVorschau   D 2/2
-OL,2,Q5]GDienstag, 29. Dezember
-OL,4, 14:50  Z{hl bis drei und beteCs/w
-OL,5,F16:20  Rio Lobo
-OL,6, 18:10  SilveradoCUT 2K
-OL,7,F20:15  Zwei ritten zusammenCUT 2K
-OL,8, 22:00  Feinde - HostilesCUT 5.1 2K
-OL,9,F00:00  Todeszug nach Yuma
-OL,10, 01:55  Feinde - HostilesCUT 5.1 2K
-OL,11,F04:00  Z{hl bis drei und beteCs/w
-OL,12, 05:25  Unsere Kontinente: Nordamerika
-OL,13,       CUT 5.1
+OL,2,Q5]GDienstag, 5. Januar
+OL,4, 19:20  Metropolen des Pop: Wien
+OL,5,F20:00  TagesschauCUT
+OL,6, 20:15  Erzgebirgskrimi - T|dlicher
+OL,7,        AkkordCUT AD
+OL,8,F21:45  Madeira - Juwel im AtlantikCUT
+OL,9, 22:00  ZIB 2CUT
+OL,10,F22:25  La Maison - Haus der LustCUT AD
+OL,11,       C5.1 2K
+OL,12, 23:55  10 vor 10
+OL,13,F00:20  Erzgebirgskrimi - T|dlicher
+OL,14,       FAkkordCUT AD
+OL,15, 01:50  La Maison - Haus der LustCUT AD
+OL,16,       C5.1 2K
+OL,17,F03:15  Weltst{dte: LondonCUT AD
+OL,18, 04:00  Weltst{dte: RomCUT AD
+OL,19,F04:45  Weltst{dte: IstanbulCUT AD
+OL,20, 05:25  Weltst{dte: New YorkCUT AD
 OL,23,Q]G300 <-          ab 06:10 Uhr -> 393
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

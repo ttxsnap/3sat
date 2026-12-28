@@ -5,24 +5,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CGrosswetterlageG
 OL,6,CNordwestlageG
-OL,7,GAus Nordwesten gelangt schubweise
-OL,8,Gfeuchte Luft zur Schweiz. Am Montag
-OL,9,G}berquert uns am Vormittag eine
-OL,10,GWarmfront. Am Dienstag trocknet die
-OL,11,GLuft von oben her allm{hlich ab. Im
-OL,12,GS}den ist die Luft mit Nordf|hn bis am
-OL,13,GDienstag deutlich trockener. Am
-OL,14,GMittwoch gelangen wir allm{hlich auf
-OL,15,Gdie Vorderseite eines Tiefs bei
-OL,16,GGrossbritannien.
-OL,17,CTops und Flops morgenG
-OL,18,GStarker Wind auf exponierten
-OL,19,GAlpengipfeln: B|en 70 bis 100 km/h.
-OL,20,GGanztags sonnig: Mittel- und S}dtessin
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute gelangt aus Nordwesten feuchte
+OL,8,GLuft zur Alpennordseite. Im S}den ist
+OL,9,Gdie Luft trockener. Am Dienstag l{sst
+OL,10,Gder Feuchtenachschub nach. Am Mittwoch
+OL,11,Gdreht die Str|mung auf S}dwest. In den
+OL,12,GAlpen kommt F|hn auf, im S}den staut
+OL,13,Gsich feuchte Luft. An Silvester
+OL,14,G}berquert uns eine Kaltfront.
+OL,17,CTops und Flops heuteG
+OL,18,GAm sonnigsten: Mittel- und S}dtessin
+OL,19,GAm mildesten: Mendrisiotto/TI, 12 Grad
+OL,20,GAm windigsten: S{ntis, um 100 km/h
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40602
@@ -31,19 +29,15 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis MontagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GIn der Nacht ist es oft bew|lkt und
-OL,8,Glokal nass. Tiefstwerte 2 bis 5 Grad.
-OL,10,GAm Montag dominieren Wolken, es gibt
-OL,11,Gh|chstens kurze Aufhellungen. Zeitweise
-OL,12,Gregnet es, insbesondere in den fr}hen
-OL,13,GMorgenstunden und am Vormittag. Die
-OL,14,GSchneefallgrenze steigt von 1000 gegen
-OL,15,G1400 m an.
-OL,16,GMit m{ssigem S}dwestwind milde 9 Grad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute ist es oft bew|lkt. Da und dort
+OL,8,Gregnet es zeitweise leicht.
+OL,10,GDie Temperaturen erreichen 8 bis 10
+OL,11,GGrad. Zeitweise m{ssiger und auf den
+OL,12,GBergen starker S}dwestwind.
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40603
@@ -52,24 +46,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis MontagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GIn der Nacht ist es wechselnd bew|lkt,
-OL,8,Glokal nass. Abk}hlung auf +3 bis -2
-OL,9,GGrad.
-OL,11,GAm Montag ist es wechselnd bis stark
-OL,12,Gbew|lkt. Vor allem am Vormittag f{llt
-OL,13,Ggebietsweise Niederschlag. Die
-OL,14,GSchneefallgrenze steigt von teils 800 m
-OL,15,Gauf 1300 bis 1600 m. L{ngere sonnige
-OL,16,GPhasen gibt es am ehesten im Wallis. 5
-OL,17,Gbis 9 Grad. Auf 2000 m um 0 Grad. Auf
-OL,18,Gden Voralpengipfeln m{ssiger
-OL,19,GS}dwestwind, auf exponierten
-OL,20,GAlpengipfeln teils st}rmischer Wind aus
-OL,21,GNordwesten.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute ist es wechselnd bis stark
+OL,8,Gbew|lkt. Vor allem am Vormittag f{llt
+OL,9,Gstellenweise etwas Regen, die
+OL,10,GSchneefallgrenze steigt auf 1200 bis
+OL,11,G1600 m. Im Wallis lockern die Wolken
+OL,12,Gtags}ber auf und es wird l{nger sonnig.
+OL,14,GH|chstwerte zwischen 6 bis 9 Grad. Auf
+OL,15,G2000 m um 0 Grad. Auf den
+OL,16,GVoralpengipfeln starker S}dwestwind,
+OL,17,Gauf exponierten Alpengipfeln starker
+OL,18,GNordwind.
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40604
@@ -78,23 +69,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Mittwoch, 30. DezemberG
 OL,6,CAlpennordseite und WallisG
-OL,7,GAm Dienstag gibt es im Flachland und
-OL,8,GJura ein Gemisch aus Hochnebel und
-OL,9,GSonne. Am Nordrand zeigt sich die Sonne
-OL,10,Gam seltensten. In den }brigen Regionen
-OL,11,Gscheint die Sonne h{ufig. Am meisten
-OL,12,GSonne gibt es in der H|he, in den
-OL,13,GT{lern liegt zum Teil zun{chst
-OL,14,GHochnebel. Je nach Sonne 4 bis 9 Grad.
-OL,15,GSchwacher bis m{ssiger S}dwestwind.
-OL,17,GAm Mittwoch liegt im Mittelland
-OL,18,Ggebietsweise Nebel, dar}ber hat es
-OL,19,GWolkenfelder, die tags}ber zunehmend
-OL,20,Gdichter werden. 6 bis 9 Grad. In den
-OL,21,GAlpen allm{hlich f|hnig.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GAm Dienstag ist es im Jura und am
+OL,8,GNordrand der Schweiz wechselnd bew|lkt
+OL,9,Gund stellenweise nass. Sonst lassen
+OL,10,GHochnebel und Wolkenfelder zeitweise
+OL,11,Gdie Sonne durch. In den Alpen wird es
+OL,12,Gtags}ber meist sonnig. 6 bis 10 Grad.
+OL,14,GAm Mittwoch liegt im Mittelland
+OL,15,Ggebietsweise Nebel. Sonst scheint trotz
+OL,16,GWolkenfeldern zeitweise die Sonne, am
+OL,17,GNachmittag werden die Wolken dichter.
+OL,18,GH|chstwerte 6 bis 10 Grad. In den Alpen
+OL,19,Gkommt F|hn auf.
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

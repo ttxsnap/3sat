@@ -3,29 +3,7 @@ PN,53501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/4
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FSonntag, 27.12.
-OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
-OL,7, Kenji Herbert & Golnar Shahyar  F16.00h
-OL,8, Zur Eisernen Zeit feat. Wolfram Berger
-OL,9,                                 F20.30h
-OL,10,FJazzlandG(1., Franz-Josefs-Kai 29)
-OL,11, Herbert Swoboda Quintett        F21.00h
-OL,13,FJazzcafe ZWEG(2., Flo~g.4)
-OL,14, Patrizia Ferrara & Julian Eggenhofer
-OL,15,                                 F20.00h
-OL,16,FEhrbar SaalG(4., M}hlg.30)
-OL,17,CBach, Beethoven, Chopin, Liszt
-OL,18, Klavier: Henrietta Lukacs       F19.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/4
+OL,1,Q5]G               ]AKultur     D 1/7
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 28.12.
@@ -42,11 +20,11 @@ OL,17, Lesung: Fritz Orter
 OL,18, Klavier: Bela Koreny            F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53503
-SC,0003
+PN,53502
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/4
+OL,1,Q5]G               ]AKultur     D 2/7
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 28.12.
@@ -62,11 +40,11 @@ OL,15, Sopran: Elisabeth Breuer
 OL,16, Dirigent: Alfred Eschwe         F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53504
-SC,0004
+PN,53503
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/4
+OL,1,Q5]G               ]AKultur     D 3/7
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMontag, 28.12.
@@ -80,5 +58,84 @@ OL,13, Carole Alsten & Markus Gaudriot Trio
 OL,14,                                 F21.00h
 OL,15,FG5 BarG(19., Heiligenst{dter Str.31)
 OL,16, Time Shift                      F19.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53504
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 4/7
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 29.12.
+OL,6,FKapuzinerkircheG(1., Tegetthoffstr.2)
+OL,7,CBach, H{ndel, Vivaldi, Mozart, Corelli,
+OL,8,CBruckner, Schubert, Weihnachtslieder
+OL,9, Wiener Kaiserquartett & Friends F19.00h
+OL,11,FKonzerthaus:
+OL,13,FGro~er Saal C
+OL,14,CFam.Strauss
+OL,15, Strauss Festival Orchester Wien
+OL,16, Dirigent: Christoph Koncz       F19.00h
+OL,18,FMozart-Saal
+OL,19, Tini Kainrath
+OL,20, & klezmer reloaded extended     F19.30h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53505
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 5/7
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 29.12.
+OL,6,FMusikverein (Gro~er Saal)
+OL,7,CVerdi, Donizetti, Bizet, Offenbach,
+OL,8,CDelibes, Puccini, Strauaa, Lehar, Stolz
+OL,9, Tonk}nstler-Orchester Nieder|sterreich
+OL,10, Sopran: Elisabeth Breuer
+OL,11, Dirigent: Alfred Eschwe         F19.30h
+OL,13,FSankt Stephan
+OL,14,CBach, Schubert, Mozart, Korngold
+OL,15, Riesenorgel: Konstantin ReymaierF20.30h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53506
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 6/7
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 29.12.
+OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
+OL,7, Rudi Berger & New Vienna CallingF20.30h
+OL,9,FJazzlandG(1., Franz-Josefs-Kai 29)
+OL,10, Marianne Mendt & Band           F21.00h
+OL,12,FRoter EngelG(1., Rabensteig 5)
+OL,13, Pilat & Pross                   F21.00h
+OL,15,FJazzcafe ZWEG(2., Flo~g.4)
+OL,16, Vladimir Kostadinovic Trio      F20.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53507
+SC,0007
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 7/7
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FDienstag, 29.12.
+OL,6,FViper RoomG(3, Landstra~er Hauptstr.38)
+OL,7, Shirenc Plays Pungent Stench
+OL,8, / Master / Distaste             F19.00h
+OL,10,FEhrbar SaalG(4., M}hlg.30)
+OL,11,CVival|di, Pachelbel, Fam.Strauss,
+OL,12,CPuccini, Donizetti, Verdi
+OL,13, Artpassion Orchester
+OL,14, Tenor: Valon Imeri
+OL,15, Dirigent, Violine: Daniele De Vecchi
+OL,16,                                 F19.15h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

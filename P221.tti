@@ -1,74 +1,30 @@
 DE,3sat HD
-PN,22101
-SC,0001
+PN,22100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/3
-OL,2,Q5]G               Sport:FSkispringen
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
 OL,3,KJ
-OL,4,FWas hat sich ge{ndert?
-OL,6, Durch die Premiere der Frauen-Tournee
-OL,7, ist das Programm besonders umfangreich.
-OL,8, Die Springerinnen absolvieren Qualifi-
-OL,9, kation und Wettkampf jeweils am Tag der
-OL,10, M{nner-Qualifikation.
-OL,12, F}r die M{nner hei~t es dann teils un-
-OL,13, gewohnt fr}h aufstehen. Denn an den
-OL,14, Qualifikationstagen steht bereits am
-OL,15, fr}hen Morgen das Training auf dem Pro-
-OL,16, gramm, ehe zun{chst die Frauen springen
-OL,17, und dann am Abend die M{nner-Qualifika-
-OL,18, tion folgt. "Es wird definitiv ein
-OL,19, l{ngerer Tag. Da muss man sich geistig
-OL,20, drauf einstellen", sagte Pius Paschke.
+OL,4,FRashford l{sst ManUnited jubeln
+OL,5,
+OL,6, Marcus Rashford hat Manchester United
+OL,7, zu einem Befreiungsschlag verholfen.
+OL,8, Der englische Nationalspieler erzielte
+OL,9, beim 2:0 gegen Nottingham Forest seinen
+OL,10, ersten Treffer f}r United seit 756 Ta-
+OL,11, gen. Die Mannschaft von Mauricio Po-
+OL,12, chettino sprang mit dem Erfolg aus der
+OL,13, Abstiegszone auf Platz 17.F>> 522
+OL,14,
+OL,15, Zwei Eckballvarianten binnen vier Minu-
+OL,16, ten brachten United auf Siegkurs: Youri
+OL,17, Tielemans (47.) verwertete einen abge-
+OL,18, f{lschten Schuss, ehe Rashford (51.)
+OL,19, traf. Der FC Arsenal kam derweil trotz
+OL,20, des Tores von Kai Havertz nicht }ber
+OL,21, ein 1:1 bei Crystal Palace hinaus.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 224
-PN,22102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas bleibt gleich?
-OL,6, Bei der Tournee kommt das bekannte K.-
-OL,7, o.-System zum Einsatz. Bei den M{nnern
-OL,8, treten die 50 qualifizierten Springer
-OL,9, im ersten Durchgang in 25 Duellen ge-
-OL,10, geneinander an. Die jeweiligen Sieger
-OL,11, sowie die f}nf punktbesten Verlierer
-OL,12, (Lucky Loser) erreichen das Finale. Die
-OL,13, Punkte aller acht Wettkampf-Durchg{nge
-OL,14, werden f}r den Gesamtsieg addiert.
-OL,16, Bei den Frauen schaffen 30 von 40 Ath-
-OL,17, letinnen die Qualifikation. Dann gibt
-OL,18, es im Wettkampf 15 Duelle im K.o.-
-OL,19, Modus, ehe im Finaldurchgang die besten
-OL,20, 20 Springerinnen antreten. Auch daf}r
-OL,21, sind f}nf Lucky Loser qualifiziert.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 224
-PN,22103
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FWas gibt es zu gewinnen?
-OL,6, Neben dem Goldenen Adler f}r die beste
-OL,7, Springerin und den besten Springer gibt
-OL,8, es insgesamt fast 700.000 Euro zu ge-
-OL,9, winnen - ein Rekordpreisgeld, aller-
-OL,10, dings sehr ungleich verteilt. Bei den
-OL,11, M{nnern erh{lt der Sieger rund 100.000
-OL,12, Euro, f}r die erste Tourneesiegerin
-OL,13, liegt eine Siegpr{mie von 30.000 Euro
-OL,14, bereit.
-OL,16, F}r einen Tagessieg gibt es - wie auch
-OL,17, f}r andere Weltcup-Erfolge - bei den
-OL,18, Frauen 5.000 und bei den M{nnern 15.000
-OL,19, Euro. Der Sieg in der Qualifikation ist
-OL,20, mit jeweils 3.175 Euro dotiert.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 224
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

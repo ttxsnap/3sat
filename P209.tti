@@ -1,30 +1,71 @@
 DE,3sat HD
-PN,20900
-SC,0000
+PN,20901
+SC,0001
 PS,8240
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                 Sport:FEishockey
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/4
+OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FSpengler Cup: Adler verlieren erneut
-OL,5,
-OL,6, Die Adler Mannheim haben beim Spengler
-OL,7, Cup auch ihr zweites Gruppenspiel ver-
-OL,8, loren und den direkten Halbfinaleinzug
-OL,9, verpasst. Der achtmalige deutsche Eis-
-OL,10, hockey-Meister unterlag dem finnischen
-OL,11, Vertreter Ilves Tampere mit 1:4 (0:0,
-OL,12, 1:1, 0:3) und steht beim Traditionstur-
-OL,13, nier in Davos bereits als Letzter der
-OL,14, Gruppe Torriani fest.
-OL,15,
-OL,16, Die Adler k|nnen dennoch das Halbfinale
-OL,17, erreichen. W{hrend sich die beiden
-OL,18, Gruppensieger direkt f}r die Vor-
-OL,19, schlussrunde qualifizieren, spielen die
-OL,20, vier }brigen Mannschaften in K.o.-Duel-
-OL,21, len die restlichen Pl{tze aus.
+OL,4,FDie deutschen Starter
+OL,6,CKarl Geiger (33/SC Oberstdorf)
+OL,7, 15.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GSkiflug-Weltmeister
+OL,10, (2020), Weltmeister Team (2019, 2021),
+OL,11, Weltmeister Mixed-Team (2019/'21/'23),
+OL,12, WM-Zweiter Gro~schanze (2019), WM-
+OL,13, Zweiter Normalschanze (2021), Olympia-
+OL,14, Zweiter Team (2018), Olympia-Dritter
+OL,15, Gro~schanze und Team (2022)
+OL,17,FWeltcup:G15 Weltcup-Siege, zuletzt in
+OL,18, Klingenthal (Dezember 2023)
+OL,20,FBeste Tournee-Platzierung:G2. 2020/21
 OL,22,KJ
 OL,23,A]G200 <-                       -> 210
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,20902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CPius Paschke (36/WSV Kiefersfelden)
+OL,7, 12.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GWeltmeister Team
+OL,10, (2021), Skiflug-WM-Zweiter Team (2020)
+OL,12,FWeltcup:Gsechs Weltcupsiege. Erster
+OL,13, erstmals in Engelberg 2023, zuletzt in
+OL,14, Titisee-Neustadt 2024
+OL,16,FBestes Resultat 2026/27:G5. in Kuusamo
+OL,18,FBeste Tournee-Platzierung:G6. (2024/25)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 210
+PN,20903
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,6,CPhilipp Raimund (26/SC Oberstdorf)
+OL,7, 6.Tournee-Teilnahme
+OL,9,FGr|~te Erfolge:GOlympiasieger Normal-
+OL,10, schanze (2026), Junioren-Weltmeister
+OL,11, Team (2018 und 2019)
+OL,13,FWeltcup:Gein Weltcup-Sieg (Lahti 2026)
+OL,15,FBestes Resultat 2026/27:G6. in Titisee-
+OL,16, Neustadt
+OL,18,FBeste Tournee-Platzierung:G8. (2025/26)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 210
+PN,20904
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 4/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FDie deutschen Starter
+OL,22,KJ
+OL,23,A]G200 <-                       -> 210

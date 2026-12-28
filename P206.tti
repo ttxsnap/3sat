@@ -1,30 +1,94 @@
 DE,3sat HD
-PN,20600
-SC,0000
+PN,20601
+SC,0001
 PS,8240
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                   Sport:FFu~ball
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/4
+OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FRashford l{sst ManUnited jubeln
-OL,5,
-OL,6, Marcus Rashford hat Manchester United
-OL,7, zu einem Befreiungsschlag verholfen.
-OL,8, Der englische Nationalspieler erzielte
-OL,9, beim 2:0 gegen Nottingham Forest seinen
-OL,10, ersten Treffer f}r United seit 756 Ta-
-OL,11, gen. Die Mannschaft von Mauricio Po-
-OL,12, chettino sprang mit dem Erfolg aus der
-OL,13, Abstiegszone auf Platz 17.F>> 522
-OL,14,
-OL,15, Zwei Eckballvarianten binnen vier Minu-
-OL,16, ten brachten United auf Siegkurs: Youri
-OL,17, Tielemans (47.) verwertete einen abge-
-OL,18, f{lschten Schuss, ehe Rashford (51.)
-OL,19, traf. Der FC Arsenal kam derweil trotz
-OL,20, des Tores von Kai Havertz nicht }ber
-OL,21, ein 1:1 bei Crystal Palace hinaus.
+OL,4,FWer sind die Favoriten?
+OL,6, Der |sterreichische Gesamtweltcupf}h-
+OL,7, rende Stephan Embacher z{hlt zu den
+OL,8, Topfavoriten. Auch seine Landsm{nner
+OL,9, Maximilian Ortner und Raffael Zimmer-
+OL,10, mann }berzeugten zuletzt. Der Norweger
+OL,11, Marius Lindvik reist mit zwei Siegen
+OL,12, bei der Generalprobe in Engelberg an.
+OL,14, Japans dreimaliger Gesamtsieger Ryoyu
+OL,15, Kobayashi scheint rechtzeitig zu alter
+OL,16, St{rke zu finden, w{hrend Titelvertei-
+OL,17, diger Domen Prevc aus Slowenien bislang
+OL,18, deutliche hinter den Erwartungen
+OL,19, zur}ckbleibt.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 207
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,20602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FWas ist mit den deutschen Springern?
+OL,6, F}r die deutschen Skispringer verlief
+OL,7, der bisherige Winter entt{uschend: Pius
+OL,8, Paschke erzielte mit Rang f}nf in Ruka
+OL,9, Ende November das bislang beste Einzel-
+OL,10, resultat. Im Gesamtweltcup ist Philipp
+OL,11, Raimund als 21. bester Deutscher.
+OL,13, Zum f}nfk|pfigen Aufgebot geh|ren neben
+OL,14, den beiden auch Andreas Wellinger sowie
+OL,15, Luca Roth und Karl Geiger. Ein deut-
+OL,16, scher H|henflug bei der Tournee w{re
+OL,17, derzeit eine riesige ]berraschung.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 207
+PN,20603
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FWer sind die Favoritinnen?
+OL,6, Bei den Frauen f}hrt Nika Prevc den
+OL,7, Gesamtweltcup an. Die Slowenin gewann
+OL,8, alle drei bisherigen Ausgaben der Two-
+OL,9, Nights-Tour, dem verk}rzten Vorg{nger-
+OL,10, format der Tournee.
+OL,12, Daneben }berzeugten in diesem Winter
+OL,13, aber auch die Norwegerinnen mit einer
+OL,14, extrem starken Leistungsbreite: Eirin
+OL,15, Maria Kvandal, Anna Odine Str|m und
+OL,16, Ingvild Synn|ve Midtskogen gewannen
+OL,17, bereits Weltcupspringen. Auf dem Zettel
+OL,18, haben sollte man auch die Japanerinnen
+OL,19, Yuki Ito und Nozomi Maruyama.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 207
+OL,26,@xdFMo|
+PN,20604
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 4/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FWas ist mit den DSV-Springerinnen?
+OL,6, Wie bei den M{nnern reist Deutschland
+OL,7, mit f}nf Springerinnen an. Agnes Reisch
+OL,8, zeigte sich beim letzten Formtest in
+OL,9, der Schweiz mit einem 2.Platz stark und
+OL,10, ist als Siebte im Gesamtweltcup beste
+OL,11, Deutsche. "Ich w}rde da gerne auf das
+OL,12, Podest springen", gibt sie als Ziel f}r
+OL,13, die Tournee aus.
+OL,15, Selina Freitag wurde durch einen Trai-
+OL,16, ningssturz in Engelberg }bel ausge-
+OL,17, bremst. Auch mit dabei sind Luisa G|r-
+OL,18, lich und Anna-Fay Scharfenberg. In
+OL,19, Oberstdorf und Garmisch-Partenkirchen
+OL,20, springt au~erdem Alvine Holz, die dann
+OL,21, von Juliane Seyfarth abgel|st wird.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 207

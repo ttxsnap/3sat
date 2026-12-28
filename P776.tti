@@ -3,68 +3,66 @@ PN,77601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 1/6
+OL,1,Q5]G               ]AUntertitel D 1/7
 OL,2,Q5]G                 Vorschau
 OL,4,       CMontag, 28. Dezember
-OL,5, 10:44  Durch die Rote W}ste
-OL,6,        Westaustraliens - Karijini
-OL,7,        Nationalpark
-OL,8,F12:54  Mythos Australien
-OL,9, 13:39  Traumorte - Von Sydney nach
-OL,10,        Melbourne
-OL,11,F14:24  Traumorte - Queensland
-OL,12, 15:09  Faszination Erde: Brennendes
-OL,13,        Australien
-OL,14,F15:52  Unsere Kontinente: Australien
-OL,15,       Fund Ozeanien
-OL,16, 16:36  Wildes Neuseeland (1/3)
-OL,17,F17:20  Wildes Neuseeland (2/3)
-OL,18, 18:04  Wildes Neuseeland (3/3)
-OL,19,F18:48  Mit dem Zug durch Neuseeland
-OL,20,       F(1/2)
-OL,21, 19:32  Mit dem Zug durch Neuseeland
-OL,22,        (2/2)
+OL,5, 12:54  Mythos Australien
+OL,6,F13:39  Traumorte - Von Sydney nach
+OL,7,       FMelbourne
+OL,8, 14:24  Traumorte - Queensland
+OL,9,F15:09  Faszination Erde: Brennendes
+OL,10,       FAustralien
+OL,11, 15:52  Unsere Kontinente: Australien
+OL,12,        und Ozeanien
+OL,13,F16:36  Wildes Neuseeland (1/3)
+OL,14, 17:20  Wildes Neuseeland (2/3)
+OL,15,F18:04  Wildes Neuseeland (3/3)
+OL,16, 18:48  Mit dem Zug durch Neuseeland
+OL,17,        (1/2)
+OL,18,F19:32  Mit dem Zug durch Neuseeland
+OL,19,       F(2/2)
+OL,20, 21:45  Brokenwood - Mord in Neuseeland:
+OL,21,        Im freien Fall
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|ITmJHHF`mkHHfQpJIHFhqjIHfZsJJHFPtjJ
-OL,26,AHfBvjJHFhxJKHfZyjKHFPzJLHF@{JLHfb}jLHFX
-OL,26,B}KPHFJ
+OL,26,@}hc|ITmJIHFhnjIHfZpJJHFPqjJHfBsjJHFhuJK
+OL,26,AHfZvjKHFPwJLHF@xJLHfbzjLHFX|JPHfJ|kPHfd
+OL,26,B
 PN,77602
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 2/6
+OL,1,Q5]G               ]AUntertitel D 2/7
 OL,2,Q5]G                 Vorschau
 OL,4,       CMontag, 28. Dezember
-OL,5, 21:45  Brokenwood - Mord in Neuseeland:
-OL,6,        Im freien Fall
-OL,7,F23:19  The Convert - Krieg der Maori
-OL,8, 01:07  Mit dem Zug durch Neuseeland
-OL,9,        (1/2)
-OL,10,F01:51  Mit dem Zug durch Neuseeland
-OL,11,       F(2/2)
-OL,12, 02:35  Wildes Neuseeland (1/3)
-OL,13,F03:19  Wildes Neuseeland (2/3)
-OL,14, 04:03  Wildes Neuseeland (3/3)
-OL,15,F04:47  Unsere Kontinente: Australien
-OL,16,       Fund Ozeanien
-OL,17,       CDienstag, 29. Dezember
-OL,18, 06:05  Im Zauber der Wildnis -
-OL,19,        Yellowstone
-OL,20,F06:50  Unsere Kontinente: Nordamerika
-OL,21, 18:10  Silverado
-OL,22,F20:15  Zwei ritten zusammen
+OL,5, 23:19  The Convert - Krieg der Maori
+OL,6,F01:07  Mit dem Zug durch Neuseeland
+OL,7,       F(1/2)
+OL,8, 01:51  Mit dem Zug durch Neuseeland
+OL,9,        (2/2)
+OL,10,F02:35  Wildes Neuseeland (1/3)
+OL,11, 03:19  Wildes Neuseeland (2/3)
+OL,12,F04:03  Wildes Neuseeland (3/3)
+OL,13, 04:47  Unsere Kontinente: Australien
+OL,14,        und Ozeanien
+OL,15,       CDienstag, 29. Dezember
+OL,16,F06:05  Im Zauber der Wildnis -
+OL,17,       FYellowstone
+OL,18, 06:50  Unsere Kontinente: Nordamerika
+OL,19,F18:10  Silverado
+OL,20, 20:15  Zwei ritten zusammen
+OL,21,F22:00  Feinde - Hostiles
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|ITmJPHfJmkPHfdojQHFP|iTpj@HfBrj@HFh
-OL,26,AtJAHfZujAHFPvJBHF@wJBHfbzJCHfB|JCHFh|kC
-OL,26,BHFX}JLHFH~JPHfJ~KQHF@
+OL,26,@}hc|ITmjQHFP|iTnj@HfBpj@HFhrJAHfZsjAHFP
+OL,26,AtJBHF@uJBHfbxJCHfBzJCHFhzkCHFX{JLHFH|JP
+OL,26,BHfJ}JQHF@}K@HF@
 PN,77603
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 3/6
+OL,1,Q5]G               ]AUntertitel D 3/7
 OL,2,Q5]G                 Vorschau
 OL,4,       CDienstag, 29. Dezember
-OL,5, 22:00  Feinde - Hostiles
+OL,5, 00:00  Todeszug nach Yuma
 OL,6,F01:55  Feinde - Hostiles
 OL,7, 05:25  Unsere Kontinente: Nordamerika
 OL,8,       CMittwoch, 30. Dezember
@@ -81,15 +79,15 @@ OL,18,F17:45  Ladies Night
 OL,19, 21:45  Die Anstalt
 OL,20,F22:55  Mitternachtsspitzen
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hc|iTmJQHF@mK@HF@|IXnj@HfjnKBHF@ojBHfR
-OL,26,AoKCHFHqjDHfJqKHHfJrjIHfRtjIHfjvJJHfRxjJ
-OL,26,BHF@yjJHFXyKKHF@zjKHfbzKLHFX{jPHfb|JQHfj
-OL,26,C|K@HfR
+OL,26,@}hc|IXmJ@HF@nj@HfjnKBHF@ojBHfRoKCHFHqjD
+OL,26,AHfJqKHHfJrjIHfRtjIHfjvJJHfRxjJHF@yjJHFX
+OL,26,ByKKHF@zjKHfbzKLHFX{jPHfb|JQHfj|K@HfR
+OL,26,C
 PN,77604
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 4/6
+OL,1,Q5]G               ]AUntertitel D 4/7
 OL,2,Q5]G                 Vorschau
 OL,4,       CFreitag, 1. Januar
 OL,5, 12:45  Beethoven - Louis Philippson
@@ -118,7 +116,7 @@ PN,77605
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 5/6
+OL,1,Q5]G               ]AUntertitel D 5/7
 OL,2,Q5]G                 Vorschau
 OL,4,       CSamstag, 2. Januar
 OL,5, 13:00  ZIB
@@ -147,7 +145,7 @@ PN,77606
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 6/6
+OL,1,Q5]G               ]AUntertitel D 6/7
 OL,2,Q5]G                 Vorschau
 OL,4,       CSamstag, 2. Januar
 OL,5, 04:15  Die Bretagne - Frankreichs rauer
@@ -171,3 +169,21 @@ OL,23,A]G Teletext-Untertitel auf Seite 777
 OL,26,@}hcqiAmJBHfJpjBHfbpKCHfJqjDHF@qkDHfBrJH
 OL,26,AHfbtjHHFXuJIHfJvjIHF@vkIHFHwjLHF@xjLHFH
 OL,26,BzJPHF@zKPHfJ{jPHfb}jQHfJ}k@HFH
+PN,77607
+SC,0007
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AUntertitel D 7/7
+OL,2,Q5]G                 Vorschau
+OL,4,       CMontag, 4. Januar
+OL,5, 05:35  Traumorte - Queensland
+OL,6,F07:00  Im Reich des Watzmann - Winter
+OL,7,       Fim Berchtesgadener Land
+OL,8, 09:00  ZIB
+OL,9,F10:05  Im Zauber der Wildnis - Die
+OL,10,       FKrone Nordamerikas:
+OL,11, 10:50  Im Zauber der Wildnis -
+OL,12,        Yellowstone
+OL,23,A]G Teletext-Untertitel auf Seite 777
+OL,26,@}hcqIBmjBHfZnjCHF@nkCHFXpjDHF@pkDHfBqJH
+OL,26,AHfBsJHHFhskHHfZ

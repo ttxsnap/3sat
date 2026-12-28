@@ -1,30 +1,107 @@
 DE,3sat HD
-PN,21200
-SC,0000
+PN,21201
+SC,0001
 PS,8240
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                Sport:FBasketball
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/4
+OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FBerlins Siegesserie rei~t in Hamburg
-OL,5,
-OL,6, Nach zuletzt sechs Pflichtspielsiegen
-OL,7, in Serie hat Alba Berlin eine schmerz-
-OL,8, liche Niederlage kassiert: Die Berliner
-OL,9, mussten sich in der Basketball-Bundes-
-OL,10, liga bei den Veolia Towers Hamburg mit
-OL,11, 91:95 geschlagen geben. Bester Berliner
-OL,12, Werfer war Sam Griesel mit 21 Punkten.
-OL,13,
-OL,14, Gut zweieinhalb Minuten vor Ende ging
-OL,15, Alba noch mit 84:83 in F}hrung. Aber
-OL,16, die Hamburger hatten immer eine Antwort
-OL,17, parat - in der Schlussphase vor allem
-OL,18, durch den }berragenden Ex-Berliner
-OL,19, Kenneth Ogbe, der auf insgesamt 29 Z{h-
-OL,20,                      ler kam.@       65
-OL,21,
+OL,4,FSiegerliste der Vierschanzentournee
+OL,6,F2026/27
+OL,7,F2025/26GDomen Prevc (SLO)
+OL,8,F2024/25GDaniel Tschofenig (AUT)
+OL,9,F2023/24GRyoyu Kobayashi (JPN)
+OL,10,F2022/23GHalvor Egner Granerud (NOR)
+OL,11,F2021/22GRyoyu Kobayashi (JPN)
+OL,12,F2020/21GKamil Stoch (POL)
+OL,13,F2019/20GDawid Kubacki (POL)
+OL,14,F2018/19GRyoyu Kobayashi (JPN)
+OL,15,F2016/17, 2017/18GKamil Stoch (POL)
+OL,16,F2015/16GPeter Prevc (SLO)
+OL,17,F2014/15GStefan Kraft (AUT)
+OL,18,F2013/14GThomas Diethart (AUT)
+OL,19,F2011/12, 2012/13GG.Schlierenzauer (AUT)
+OL,20,F2010/11GThomas Morgenstern (AUT)
+OL,21,F2009/10GAndreas Kofler (AUT)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 213
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,21202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FSiegerliste der Vierschanzentournee
+OL,6,F2008/09GWolfgang Loitzl (AUT)
+OL,7,F2007/08GJanne Ahonen (FIN)
+OL,8,F2006/07GAnders Jacobsen (NOR)
+OL,9,F2005/06GJ.Janda (CZE)/J.Ahonen (FIN)
+OL,10,F2004/05GJanne Ahonen (FIN)
+OL,11,F2003/04GSigurd Pettersen (NOR)
+OL,12,F2002/03GJanne Ahonen (FIN)
+OL,13,F2001/02GSven Hannawald (GER)
+OL,14,F2000/01GAdam Malysz (POL)
+OL,15,F1999/00GAndreas Widh|lzl (AUT)
+OL,16,F1998/99GJanne Ahonen (FIN)
+OL,17,F1997/98GKazuyoshi Funaki (JPN)
+OL,18,F1996/97GPrimoz Peterka (SLO)
+OL,19,F1995/96GJens Wei~flog (GER)
+OL,20,F1994/95GAndreas Goldberger (AUT)
+OL,21,F1993/94GEspen Bredesen (NOR)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 213
+PN,21203
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FSiegerliste der Vierschanzentournee
+OL,5,F1992/93GAndreas Goldberger (AUT)
+OL,6,F1991/92GToni Nieminen (FIN)
+OL,7,F1990/91GJens Wei~flog (GER)
+OL,8,F1989/90GDieter Thoma (BR Deutschland)
+OL,9,F1988/89GRisto Laakonen (FIN)
+OL,10,F1987/88GMatti Nyk{nen (FIN)
+OL,11,F1985/86, 1986/87GErnst Vettori (AUT)
+OL,12,F1983/84, 1984/85GJens Wei~flog (DDR)
+OL,13,F1982/83GMatti Nyk{nen (FIN)
+OL,14,F1981/82GManfred Deckert (DDR)
+OL,15,F1979/80, 1980/81GHubert Neuper (AUT)
+OL,16,F1978/79GPentti Kokkonen (FIN)
+OL,17,F1977/78GKari Ylianttila (FIN)
+OL,18,F1975/76, 1976/77GJochen Danneberg (DDR)
+OL,19,F1974/75GWilli P}rstl (AUT)
+OL,20,F1973/74GHans-Georg Aschenbach (DDR)
+OL,21,F1972/73GRainer Schmidt (DDR)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 213
+PN,21204
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 4/4
+OL,2,Q5]G               Sport:FSkispringen
+OL,3,KJ
+OL,4,FSiegerliste der Vierschanzentournee
+OL,5,F1971/72GIngolf Mork (NOR)
+OL,6,F1970/71GJiri Raska (CSSR)
+OL,7,F1969/70GHorst Queck (DDR)
+OL,8,F1966/67 - 1968/69GBj|rn Wirkola (NOR)
+OL,9,F1965/66GVeikko Kankkonen (FIN)
+OL,10,F1964/65GTorgeir Brandtz{g (NOR)
+OL,11,F1963/64GVeikko Kankkonen (FIN)
+OL,12,F1962/63GToralf Engan (NOR)
+OL,13,F1961/62GEino Kirjonen (FIN)
+OL,14,F1960/61GHelmut Recknagel (DDR)
+OL,15,F1959/60GMax Bolkart (BR Deutschland)
+OL,16,F1957/58, 1958/59GHelmut Recknagel (DDR)
+OL,17,F1956/57GPentti Uotinen (FIN)
+OL,18,F1955/56GNikolai Kamenski (UdSSR)
+OL,19,F1954/55GHemmo Silvennoinen (FIN)
+OL,20,F1953/54GOlav Bj|rnstad (NOR)
+OL,21,F1953G   Sepp Bradl (AUT)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 213

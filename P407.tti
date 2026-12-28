@@ -5,22 +5,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis MontagabendG
 OL,6,CTessin und EngadinG
-OL,7,GIn der Nacht wechselnd bew|lkt, vor
-OL,8,Gallem im Unterengadin wenig
-OL,9,GNiederschlag m|glich. Tiefstwerte im
-OL,10,GTessin -1 bis +3 Grad, im Engadin -8
-OL,11,Gbis -2 Grad.
-OL,13,GAm Montag ist es im Mittel- und
-OL,14,GS}dtessin  meist sonnig. Im Nordtessin,
-OL,15,GMisox, Bergell und Puschlav ist es
-OL,16,Gteils sonnig, teils bew|lkt. Sonst ist
-OL,17,Ges wechselnd bew|lkt und ab und zu
-OL,18,Gschneit es. Im Tessin 12, im Engadin 3
-OL,19,GGrad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute ist es im Mittel- und S}dtessin
+OL,8,Gmeist sonnig. Im Nordtessin, Misox,
+OL,9,GBergell und Puschlav ist es teils
+OL,10,Gsonnig, teils bew|lkt. Im Engadin und
+OL,11,Gim M}nstertal dominieren Wolken, vor
+OL,12,Gallem im Unterengadin f{llt am
+OL,13,GVormittag noch stellenweise Schnee.
+OL,15,GIm Tessin 10 bis 12 Grad, im Engadin
+OL,16,Getwa 3 Grad.
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -29,22 +26,20 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Mittwoch, 30. DezemberG
 OL,6,CAlpens}dseite und EngadinG
-OL,7,GAm Dienstag scheint meist die Sonne. Im
-OL,8,GEngadin und M}nstertal hat es zun{chst
-OL,9,Gnoch Wolken- und Hochnebelreste. Der
-OL,10,GNordf|hn l{sst nach, im Tessin
-OL,11,GH|chstwerte um 10 Grad, im Engadin 3
-OL,12,GGrad.
-OL,14,GAm Mittwoch scheint die Sonne nur noch
-OL,15,Gselten, am l{ngsten im Unterengadin.
-OL,16,GVon S}den her werden die Wolken immer
-OL,17,Gdichter. Gegen Abend f{llt im Tessin
-OL,18,Gerster Regen. Im Tessin 6, im Engadin 2
-OL,19,GGrad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GAm Dienstag scheint meist die Sonne.
+OL,8,GVor allem in S}db}nden ziehen am
+OL,9,GVormittag einige Wolkenfelder vor}ber.
+OL,10,GIm Tessin H|chstwerte um 10 Grad, im
+OL,11,GEngadin etwa 2 Grad.
+OL,13,GAm Mittwoch scheint im Engadin und
+OL,14,GM}nstertal noch zeitweise die Sonne.
+OL,15,GSonst werden die Wolken rasch dichter,
+OL,16,Ggegen Abend breitet sich Regen aus. Im
+OL,17,GTessin etwa 6 Grad, im Engadin 1 Grad.
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703

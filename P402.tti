@@ -1,5 +1,23 @@
 DE,3sat HD
 PN,40201
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter
+OL,2,Q5]G                 D aktuell
+OL,3,KJ
+OL,4,FDeutschland heute
+OL,6, schen B|en. Exponiert gibt es Sturm-
+OL,7, b|en.
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,KJ
+OL,23,A]G401 <-            Aussichten -> 403
+OL,24,
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,40202
 SC,0001
 PS,8240
 CT,8,T
@@ -7,26 +25,26 @@ OL,1,Q5]G               ]AWetter     D 1/2
 OL,2,Q5]G                 D aktuell
 OL,3,KJ
 OL,4,FDeutschland heute
-OL,6, AmFSonntagGist der Himmel im Osten und
-OL,7, S}dosten anfangs noch bedeckt und vor
-OL,8, allem von der Donau bis zu den Alpen
-OL,9, regnet es noch. Ansonsten wechseln sich
-OL,10, viele und immer wieder dichte Wolken
-OL,11, mit Auflockerungen ab. In den meisten
-OL,12, Regionen Deutschlands wird man am Sonn-
-OL,13, tag die Sonne zumindest kurz zu sehen
-OL,14, bekommen. Dazu gibt es vor allem in der
-OL,15, Mitte und im S}den ein paar Schauer,
-OL,16, die im h|heren Bergland ab 500 bis 800
-OL,17, Metern H|he als Schnee niedergehen. Im
-OL,18, Norddeutschen Tiefland ist es meistens
-OL,19, trocken, rund um die K}sten kann es al-
-OL,20, lerdings gelegentlich Schauer geben.
-OL,21, Die H|chstwerte liegen zwischen 4 Grad
+OL,6, AmFMontagGbleibt der Himmel im S}den
+OL,7, meistens bedeckt und es f{llt zeitweise
+OL,8, Regen, nur in den Hochlagen ab 1000 bis
+OL,9, 1400 Metern H|he Schnee. Im Norden und
+OL,10, in der Mitte ist es wechselhaft mit
+OL,11, vielen Wolken, ab und zu etwas Sonne
+OL,12, und Schauern. Die Schneefallgrenze
+OL,13, liegt hier um 1000 Meter. Die Schauer
+OL,14, werden im Laufe des Nachmittags weni-
+OL,15, ger, an der Ostsee ist es dann l{nger
+OL,16, trocken. Der Westwind weht lebhaft. Die
+OL,17, H|chstwerte liegen zwischen 5 Grad im
+OL,18, Bayerischen Wald und 12 Grad am Ober-
+OL,19, rhein. Am Montag weht verbreitet fri-
+OL,20, scher Westwind mit starken bis steifen,
+OL,21, an der See und im Bergland mit st}rmi-
 OL,22,KJ
 OL,23,A]G401 <-            Aussichten -> 403
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40202
+PN,40203
 SC,0002
 PS,8240
 CT,8,T
@@ -34,10 +52,8 @@ OL,1,Q5]G               ]AWetter     D 2/2
 OL,2,Q5]G                 D aktuell
 OL,3,KJ
 OL,4,FDeutschland heute
-OL,6, in einigen Gebirgen und 10 Grad im
-OL,7, Breisgau. Am Sonntag m{~iger, im Norden
-OL,8, frischer Westwind. Dabei starke, an der
-OL,9, See und im Bergland st}rmische B|en.
+OL,6, schen B|en. Exponiert gibt es Sturm-
+OL,7, b|en.
 OL,22,KJ
 OL,23,A]G401 <-            Aussichten -> 403
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
