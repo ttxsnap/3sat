@@ -3,7 +3,7 @@ PN,70201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 1/11
+OL,1,Q5]G               ]AService    D 1/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FDienstag, 29. Dezember
@@ -25,7 +25,7 @@ PN,70202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 2/11
+OL,1,Q5]G               ]AService    D 2/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FGeburtstage: 29.Dezember
@@ -51,34 +51,7 @@ PN,70203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 3/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FGeburtstage: 29.Dezember
-OL,6,C1940FBrigitte Kronauer (Schriftstell.)
-OL,7,      Die B}chner-Preistr{gerin war eine
-OL,8,      gro~e Stilistin. Ihr letztes Buch
-OL,9,      "Das Sch|ne, Sch{bige, Schwanken-
-OL,10,      de" erschien posthum (+22.7.2019)
-OL,11,C1938FJon Voight (Schauspieler)
-OL,12,      Einer seiner bekanntesten Titel-
-OL,13,      rollen ist die als "Asphalt-Cow-
-OL,14,      boy" (1969). Mit Tochter Angelina
-OL,15,      Jolie versteht er sich nicht gut
-OL,16,C1937FDieter Thomas Heck (Entertainer)
-OL,17,      Er war der Schnellredner bei der
-OL,18,      ZDF-Hitparade - 183x. Auch f}hrte
-OL,19,      er durch Samstagabendshows wie
-OL,20,      "Melodien f}r Millionen" und "Mu-
-OL,21,      sik liegt in der Luft"(+23.8.2018)
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70204
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D 4/11
+OL,1,Q5]G               ]AService    D 3/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FGeburtstage: 29.Dezember
@@ -101,11 +74,11 @@ OL,21,      hergesagt worden ((+15.4.1764)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70205
-SC,0005
+PN,70204
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 5/11
+OL,1,Q5]G               ]AService    D 4/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FTodestage: 29.Dezember
@@ -129,38 +102,11 @@ OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@tdDIrr
-PN,70206
-SC,0006
+PN,70205
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 6/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FTodestage: 29.Dezember
-OL,6,C2019FManfred Stolpe (Politiker)
-OL,7,      Der SPD-Mann war von 1990 bis 2002
-OL,8,      erster Ministerpr{sident Branden-
-OL,9,      burgs. Vorher hatte er als "kirch-
-OL,10,      licher Chefdiplomat" bei vielen
-OL,11,      Ausreisen geholfen (*16.5.1936)
-OL,12,C1986FGrete Mosheim (Schauspielerin)
-OL,13,      Sie spielte in ihrer Heimatstadt
-OL,14,      Berlin, vor allem am Deutschen
-OL,15,      Theater. Bis sie emigrieren musste
-OL,16,      (*8.1.1905)
-OL,17,C1929FWilhelm Maybach (Autobauer)
-OL,18,      Nach Jahren als Daimler-Konstruk-
-OL,19,      teur machte er sich selbstst{ndig.
-OL,20,      Sp{ter kaufte und verkaufte Daim-
-OL,21,      ler sein Motorenwerk (*9.2.1846)
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70207
-SC,0007
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D 7/11
+OL,1,Q5]G               ]AService    D 5/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FTodestage: 29.Dezember
@@ -182,11 +128,11 @@ OL,20,      deten ihn am Altar (*21.12.1118)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70208
-SC,0008
+PN,70206
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 8/11
+OL,1,Q5]G               ]AService    D 6/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FHistorische Daten: 29.Dezember
@@ -209,37 +155,11 @@ OL,21,      Akten
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70209
-SC,0009
+PN,70207
+SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 9/11
-OL,2,Q5]G                 Kalendarium
-OL,3,KJ
-OL,4,FHistorische Daten: 29.Dezember
-OL,6,C1989GVaclav Havel zum Staatspr{sidenten
-OL,7,      der Tschechoslowakei gew{hlt
-OL,8,C1983GPrinzessin Caroline von Monaco
-OL,9,      heiratet den Industriellensohn
-OL,10,      Stefano Casiraghi
-OL,11,C1978GNorddeutschland versinkt unter ei-
-OL,12,      ner bis zu 2 m hohen Schneedecke
-OL,13,C1978GDie Verfassung des K|nigreiches
-OL,14,      Spanien tritt in Kraft: Spanien
-OL,15,      wird eine Demokratie
-OL,16,C1959GDer Axel Springer Verlag }bernimmt
-OL,17,      die Aktienmehrheit der Ullstein AG
-OL,18,C1958GDas Europ{ische W{hrungsabkommen
-OL,19,      tritt in Kraft: W{hrungen mehrerer
-OL,20,      Staaten werden frei konvertierbar
-OL,22,KJ
-OL,23,A]G700 <-              Horoskop -> 703
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70210
-SC,0010
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AService    D10/11
+OL,1,Q5]G               ]AService    D 7/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FHistorische Daten: 29.Dezember
@@ -262,11 +182,11 @@ OL,21,      brennt komplett aus
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,70211
-SC,0011
+PN,70208
+SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D11/11
+OL,1,Q5]G               ]AService    D 8/8
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
 OL,4,FGedenk- und Feiertage: 29.Dezember

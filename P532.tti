@@ -31,17 +31,15 @@ OL,4,FSo 27.12. bis So 03.01.
 OL,6,FLinz:
 OL,8,FLandestheater, Tel: 0732/7611-400
 OL,10,FMusiktheater, Gro~er Saal
-OL,11, Divine Matter     FSo 17.00h,FSa 19.30h
-OL,12, Lohengrin                    FDi 18.00h
-OL,13, Matilda                      FMi 19.30h
-OL,14, Die Csardasf}rstinFDo 19.00h,FSo 19.30h
-OL,15, Jagged Little Pill           FFr 19.30h
-OL,16,FMusiktheater, Black Box
-OL,17, Agrippina             FSo 27.12. 17.00h
-OL,18,FMusiktheater, Orchestersaal
-OL,19, Johann Strauss Ensemble:
-OL,20,  Silvesterkonzert    FDo 17.00 & 20.00h
-OL,21,  Neujahrskonzert             FFr 20.00h
+OL,11, Lohengrin                    FDi 18.00h
+OL,12, Matilda                      FMi 19.30h
+OL,13, Die Csardasf}rstinFDo 19.00h,FSo 19.30h
+OL,14, Jagged Little Pill           FFr 19.30h
+OL,15, Divine Matter     F           Sa 19.30h
+OL,16,FMusiktheater, Orchestersaal
+OL,17, Johann Strauss Ensemble:
+OL,18,  Silvesterkonzert    FDo 17.00 & 20.00h
+OL,19,  Neujahrskonzert             FFr 20.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53203
@@ -76,16 +74,14 @@ OL,4,FSo 27.12. bis So 03.01.
 OL,6,FGraz:
 OL,8,FB}hnen Graz, Tel: 0316/8008
 OL,10,FOper
-OL,11, La Boheme                    FSo 15.00h
-OL,12, Perfect Match                FDo 18.00h
-OL,13, Neujahrskonzert      FFr 15.00 & 19.30h
-OL,15,FSchauspielhaus
-OL,16, Werner & Lotte & Albert      FMo 19.30h
-OL,17, Best Of Poetry Slam          FDi 19.30h
-OL,18, Drehb}hnenbeat               FMi 22.00h
-OL,19, Fr}here Verh{ltnisse
-OL,20, / Von nun an ging's bergab
-OL,21,                      FDo 16.30 & 20.30h
+OL,11, Perfect Match                FDo 18.00h
+OL,12, Neujahrskonzert      FFr 15.00 & 19.30h
+OL,14,FSchauspielhaus
+OL,15, Best Of Poetry Slam          FDi 19.30h
+OL,16, Drehb}hnenbeat               FMi 22.00h
+OL,17, Fr}here Verh{ltnisse
+OL,18, / Von nun an ging's bergab
+OL,19,                      FDo 16.30 & 20.30h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53205
@@ -99,7 +95,7 @@ OL,4,FSo 27.12. bis So 03.01.
 OL,6,FGraz:
 OL,8,FB}hnen Graz, Tel: 0316/8008
 OL,10,FSchauspielhaus, Konsole
-OL,11, Undine geht               FMo/Mi 20.30h
+OL,11, Undine geht               F   Mi 20.30h
 OL,13,FSchauspielhaus, Schauraum
 OL,14, Otherland                    FDi 20.00h
 OL,15, I Am From Austria - Das Update!
@@ -120,14 +116,13 @@ OL,9,FTel: 0316/68 03 15
 OL,10, Shirley Valentine
 OL,11,           FMi 19.30h,FDo 16.30 & 19.30h
 OL,13,FOrpheum, Tel: 0316/8000
-OL,14, Gravity & Other Myths: Canon
-OL,15,           FSo 15.00 & 19.00h,FDi 17.00h
-OL,16, Sprenger & Seberg:
-OL,17, Offene Zweierbeziehung       FDo 16.00h
-OL,18, Michael Gro~sch{dl: Silvestercocktail
-OL,19,                              FDo 19.30h
-OL,20, Compania de Circo: Eia
-OL,21,                   FSa 19.00h,FSo 17.00h
+OL,14, Gravity & Other Myths: Canon FDi 17.00h
+OL,15, Sprenger & Seberg:
+OL,16, Offene Zweierbeziehung       FDo 16.00h
+OL,17, Michael Gro~sch{dl: Silvestercocktail
+OL,18,                              FDo 19.30h
+OL,19, Compania de Circo: Eia
+OL,20,                   FSa 19.00h,FSo 17.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53207
@@ -140,15 +135,13 @@ OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
 OL,8,FLandestheater, Tel: 0662/87 15 12-222
-OL,9, Rennschwein Rudi R}ssel
-OL,10,          FSo 11.00h & 15.00h,FMi 11.00h
-OL,11, The Sound Of Music           FMo 19.30h
-OL,12, Schachnovelle                FDi 19.30h
-OL,13, H{nsel und Gretel            FMi 19.30h
-OL,14, Tschitti Tschitti B{ng B{ng  FDo 20.00h
-OL,15, Fridas Welt                  FSa 19.00h
-OL,16,FKammerspiele
-OL,17, Animal Farm       FSo 19.00h,FDi 19.30h
+OL,9, Schachnovelle                FDi 19.30h
+OL,10, Rennschwein Rudi R}ssel     F Mi 11.00h
+OL,11, H{nsel und Gretel            FMi 19.30h
+OL,12, Tschitti Tschitti B{ng B{ng  FDo 20.00h
+OL,13, Fridas Welt                  FSa 19.00h
+OL,15,FKammerspiele
+OL,16, Animal Farm       F           Di 19.30h
 OL,18,FSchloss Leopoldskron
 OL,19, Declaracao:
 OL,20,GIch habe das Leben zu sehrGgeliebt
@@ -166,15 +159,11 @@ OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
 OL,8,FKleines Theater, Tel: 0662/87 21 54
-OL,9, Prinzessin Mara und die
-OL,10, GeschichteGder Geschichten   FSo 15.00h
-OL,11, Prima Facie                  FSo 19.30h
-OL,12, Die Clempanei: Leben muasch  FMo 19.30h
-OL,13, Woyzeck                      FDi 19.30h
-OL,14, Die Banane                   FMi 19.30h
-OL,15, Blaikner & Band: Wos sogga?
-OL,16,                      FDo 17.00 & 21.00h
-OL,17, Edi J{ger: Es ist nur eine Phase, Hase
-OL,18,                              FSo 19.30h
+OL,9, Woyzeck                      FDi 19.30h
+OL,10, Die Banane                   FMi 19.30h
+OL,11, Blaikner & Band: Wos sogga?
+OL,12,                      FDo 17.00 & 21.00h
+OL,13, Edi J{ger: Es ist nur eine Phase, Hase
+OL,14,                              FSo 19.30h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

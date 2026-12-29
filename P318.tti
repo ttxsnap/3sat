@@ -1,31 +1,43 @@
 DE,3sat HD
-PN,31800
-SC,0000
+PN,31801
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMontag, 28. Dezember
-OL,3,                       EX1D107X281226Xss
-OL,4,  12:54 - 13:39 Uhr          EEVPSE1250G
-OL,5,FFMythos AustralienCUT
-OL,6,
-OL,7, Sydney gilt als eine der sch|nsten
-OL,8, St{dte weltweit. Ihr Opernhaus am Hafen
-OL,9, ist ein ebenso unverkennbares Marken-
-OL,10, zeichen wie der Eiffelturm in Paris
-OL,11, oder die Freiheitsstatue in New York.
-OL,12,
-OL,13,FSydney ist zwar nicht die Hauptstadt
-OL,14,FAustraliens, sondern "nur" die des Bun-
-OL,15,Fdesstaates New South Wales, aber mit
-OL,16,Ffast f}nf Millionen Einwohnern ist es
-OL,17,Fdie gr|~te Stadt des Kontinents und ein
-OL,18,FAnziehungspunkt f}r Besucher aus der
-OL,19,Fganzen Welt.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,3,                       EX1D107X291226Xss
+OL,4,  18:11 - 20:16 Uhr          EEVPSE1810G
+OL,5,FFSilveradoCUT 2K
+OL,6,FFWestern USA/1985
+OL,8, Vier Revolverhelden reiten gemeinsam
+OL,9, nach Silverado, das von einem gierigen
+OL,10, Gro~grundbesitzer beherrscht wird. Dort
+OL,11, angekommen, werden die M{nner in einen
+OL,12, Kampf um Leben und Tod verwickelt.
+OL,14,FDenn in Silverado bedroht der m{chtige
+OL,15,FViehz}chter neu angekommene Siedler und
+OL,16,Fjeden, der auf Recht und Gesetz be-
+OL,17,Fsteht. - Temporeicher, actiongeladener
+OL,18,FSp{twestern mit tiefschwarzem Humor und
+OL,19,Fbis in die Nebenrollen hinein top be-
+OL,20,Fsetzt.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,3,                       EX1D107X291226Xss
+OL,4,  18:11 - 20:16 Uhr          EEVPSE1810G
+OL,5,FFSilveradoCUT 2K
+OL,6,FFWestern USA/1985
+OL,8, Paden ............. Kevin Kline
+OL,9, Emmett ............ Scott Glenn
+OL,10, Jake .............. Kevin Costner
+OL,11, Mal ............... Danny Glover
+OL,12, Sheriff Cobb ...... Brian Dennehy
+OL,14,FRegie: Lawrence Kasdan
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

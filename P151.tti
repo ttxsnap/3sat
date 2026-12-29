@@ -3,7 +3,7 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/3
+OL,1,Q5]G               ]ANachrichtenD 1/4
 OL,2,Q5]G                 Schweiz
 OL,3,CIT der Stadt Lausanne gehackt
 OL,4,FDie Stadt Lausanne ist Opfer eines Cy-
@@ -27,7 +27,31 @@ PN,15102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/3
+OL,1,Q5]G               ]ANachrichtenD 2/4
+OL,2,Q5]G                 Schweiz
+OL,3,CFR: Mann stirbt nach Rauch in Haus
+OL,4,FNach einer starken Rauchentwicklung in
+OL,5,Feiner Wohnung in einem Mehrfamilienhaus
+OL,6,Fin Freiburg ist ein Mann verstorben.
+OL,7,FDie Einsatzkr{fte h{tten ihn bewusstlos
+OL,8,Faus der betroffenen Wohnung geborgen,
+OL,9,Fschreibt die Kantonspolizei.
+OL,11,GReanimationsmassnahmen seien erfolglos
+OL,12,Ggeblieben. Noch sei unklar, warum es in
+OL,13,Gder Nacht auf Dienstag in der Wohnung
+OL,14,Gzur starken Rauchentwicklung gekommen
+OL,15,Gsei.
+OL,17,FRund ein dutzend Bewohnerinnnen und Be-
+OL,18,Fwohner h{tten ihre Wohnungen vor}berge-
+OL,19,Fhend verlassen m}ssen. Eine Person sei
+OL,20,Ff}r medizinische Abkl{rungen in ein
+OL,21,FSpital gebracht worden, so die Kantons-
+OL,22,Fpolizei Freiburg weiter.
+PN,15103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 3/4
 OL,2,Q5]G                 Schweiz
 OL,3,CBetriebe achten st{rker auf Brandschutz
 OL,4,FBei Brandschutzkontrollen im Kanton
@@ -48,11 +72,11 @@ OL,20,Fmit. Ein Grund daf}r d}rfte die erh|hte
 OL,21,FSensibilisierung der Betriebe sein,
 OL,22,Fauch im Zusammenhang mit der Brandkata-
 OL,23,Fstrophe von Crans-Montana.
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/3
+OL,1,Q5]G               ]ANachrichtenD 4/4
 OL,2,Q5]G                 Schweiz
 OL,3,CAnstieg von Cyberattacken bef}rchtet
 OL,4,FDer Swisscom-Chef Christoph Aeschlimann

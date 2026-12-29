@@ -5,18 +5,17 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis DienstagabendG
 OL,6,CTessin und EngadinG
-OL,7,GIn der Nacht sinken die Temperaturen in
-OL,8,GLugano auf +3 Grad, in Scuol auf -3
-OL,9,GGrad und in Samedan auf -9 Grad.
-OL,11,GAm Dienstag scheint meist die Sonne. Um
-OL,12,Gdie Mittagszeit ziehen jedoch einige
-OL,13,GWolkenfelder vor}ber, die die Sonne
-OL,14,Gzeitweise verdecken. H|chstwerte im
-OL,15,GTessin um 9 Grad, im Engadin um 2 Grad.
-OL,22,FSina Lenggenhager, SRF MeteoG
+OL,7,GAm Vormittag gibt es ein Gemisch aus
+OL,8,GSonne und Wolkenfeldern, vor allem in
+OL,9,GS}db}nden sind die Wolken zeitweise
+OL,10,Gdichter. Am Nachmittag wird es meist
+OL,11,Gsonnig.
+OL,13,GH|chstwerte im Tessin um 10 Grad, im
+OL,14,GEngadin etwa 2 Grad.
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -25,7 +24,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Donnerstag, 31. Dezember
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAm Mittwoch verdichten sich die Wolken
@@ -35,14 +34,14 @@ OL,10,Gtrocken, gegen Abend kommt Regen auf,
 OL,11,Goberhalb von rund 1200 m Schnee. Im
 OL,12,GEngadin scheint zwischen Wolkenfeldern
 OL,13,Gzeitweise die Sonne.
-OL,14,GAn Silvester ist es meist bew|lkt und
-OL,15,Gzeitweise f{llt etwas Regen oder
-OL,16,GSchnee. Im Tessin l{sst der
-OL,17,GNiederschlag am Nachmittag nach. Die
-OL,18,GSchneefallgrenze liegt bei rund 900 m.
+OL,14,GAn Silvester bringen dichte Wolken
+OL,15,Gzuerst Regen, am Nachmittag gibt es
+OL,16,Gzwischen weiteren Schauern auch sonnige
+OL,17,GPhasen. Die Schneefallgrenze sinkt
+OL,18,Ggegen 1000 m.
 OL,20,GH|chstwerte im Tessin um 6 Grad, im
 OL,21,GEngadin um 1 Grad.
-OL,22,FSina Lenggenhager, SRF MeteoG
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703

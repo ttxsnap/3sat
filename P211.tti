@@ -1,81 +1,30 @@
 DE,3sat HD
-PN,21101
-SC,0001
+PN,21100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/4
-OL,2,Q5]G               Sport:FSkispringen
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
 OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAgnes Reisch (27/WSV Isny)
-OL,7, 1.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GWM-Dritte Team (2025),
-OL,10, Junioren-Weltmeisterin Team (2017)
-OL,12,FBestes Weltcup-Resultat:G2. (Lake
-OL,13, Placid 2025 und Engelberg 2026)
-OL,15,FBestes Resultat 2026/27:G2. (Engelberg)
+OL,4,FF}rth trennt sich von Trainer Vogel
+OL,5,
+OL,6, Nach etwas mehr als einem Jahr trennt
+OL,7, sich die SpVgg Greuther F}rth von Trai-
+OL,8, ner Heiko Vogel. Der auf den vorletzten
+OL,9, Tabellenplatz der 2.Liga abgerutschte
+OL,10, Traditionsverein gab die Freistellung
+OL,11, bekannt. Wer die Mannschaft an Vogels
+OL,12, Stelle }bernimmt, blieb zun{chst offen.
+OL,13, Man befinde sich mit einem Kandidaten
+OL,14, "in finalen Gespr{chen", hie~ es.
+OL,15,
+OL,16, Der 51-j{hrige Vogel - fr}her Nach-
+OL,17, wuchscoach des FC Bayern und Chefcoach
+OL,18, des FC Basel - hatte die F}rther am 1.
+OL,19, Dezember 2025 }bernommen von Thomas
+OL,20, Klein. Am 15.Januar kommt es zum Duell
+OL,21, gegen Schlusslicht Karlsruher SC.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212
-PN,21102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAnna-Fay Scharfenberg (20/SC Motor
-OL,7,CZella-Mehlis)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-Weltmeisterin
-OL,11, Team (2025), Junioren-WM-Zweite Mixed-
-OL,12, Team (2026)
-OL,14,FBestes Weltcup-Resultat:G14. (Titisee-
-OL,15, Neustadt 2026)
-OL,17,FBestes Resultat 2026/27:G14. (Titisee-
-OL,18, Neustadt)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 212
-PN,21103
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CAlvine Holz (22/WSV 1923 Bad
-OL,7,CFreienwalde)
-OL,8, 1.Tournee-Teilnahme
-OL,10,FGr|~te Erfolge:GJunioren-WM-Dritte Team
-OL,11, (2024), Junioren-WM-Dritte Mixed-Team
-OL,12, (2024)
-OL,14,FBestes Weltcup-Resultat:G20. (Zao 2025)
-OL,16,FBestes Resultat 2026/27:G26. (Lille-
-OL,17, hammer)
-OL,19,CNur in Oberstdorf/Garmisch-
-OL,20,CPartenkirchen am Start
-OL,22,KJ
-OL,23,A]G200 <-                       -> 212
-PN,21104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 4/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie deutschen Starterinnen
-OL,6,CJuliane Seyfarth (36/WSC 07 Ruhla)
-OL,7, 1.Tournee-Teilnahme
-OL,9,FGr|~te Erfolge:GWeltmeisterin Team
-OL,10, (2019), Weltmeisterin Mixed-Team
-OL,11, (2019), WM-Dritte Team (2025), Junio-
-OL,12, ren-Weltmeisterin (2006)
-OL,14,FWeltcup:GVier Siege, 1. erstmals in
-OL,15, Lillehammer 2018, zuletzt Tschaikowski
-OL,16, 2019
-OL,18,FBestes Resultat 2026/27:G22. (Lilleham-
-OL,19, mer)
-OL,21,CNur in Innsbruck/Bischofshofen am Start
-OL,22,KJ
-OL,23,A]G200 <-                       -> 212
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

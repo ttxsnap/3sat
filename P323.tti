@@ -1,31 +1,43 @@
 DE,3sat HD
-PN,32300
-SC,0000
+PN,32301
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMontag, 28. Dezember
-OL,3,                       EX1D107X281226Xss
-OL,4,  16:36 - 17:20 Uhr          EEVPSE1635G
-OL,5,FFWildes Neuseeland (1/3)CUT AD
-OL,6,FFInseln am Ende der Welt
-OL,7,
-OL,8, Berge, Gletscher und die weiten Ebenen
-OL,9, Neuseelands erinnern vielerorts an
-OL,10, Nordamerika oder Europa. Doch die Tier-
-OL,11, und Pflanzenwelt der Inseln ist er-
-OL,12, staunlich anders und extrem skurril.
-OL,13,
-OL,14,FPinguine br}ten im Wald, Urzeitechsen
-OL,15,Fbegeben sich im Unterholz auf die Jagd
-OL,16,Fnach ihrem eigenen Nachwuchs, und Kiwis
-OL,17,Fgeben sich im Dunkel der Nacht ein
-OL,18,FStelldichein. Isolation, die Kr{fte des
-OL,19,FWassers und der Einfluss des Menschen
-OL,20,Fhaben Neuseeland gepr{gt.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,3,                       EX1D107X301226Xss
+OL,4,  04:00 - 05:29 Uhr          EXVPSX0400G
+OL,5,FFZ{hl bis drei und beteCs/w
+OL,6,FFWestern USA/1957
+OL,8, Ein mittelloser, doch gradliniger Ran-
+OL,9, cher muss mit seinen jungen S|hnen
+OL,10, einen  Raub}berfall mitansehen, bei dem
+OL,11, zwei M{nner erschossen werden. Die Tat
+OL,12, bringt ihn selbst  in Todesgefahr.
+OL,14,FDelmer Daves' Spielfilm mit Glenn Ford
+OL,15,Fnach einer Vorlage von  Elmore Leonard
+OL,16,F gilt als Westernklassiker und einer
+OL,17,Fder besten Filme des  Regisseurs. Die
+OL,18,Fgekonnte  Schwarz-Wei~-Gestaltung sowie
+OL,19,Fdie differenzierten  Charaktere heben
+OL,20,Fihn vom Genre- Durchschnitt ab.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,3,                       EX1D107X301226Xss
+OL,4,  04:00 - 05:29 Uhr          EXVPSX0400G
+OL,5,FFZ{hl bis drei und beteCs/w
+OL,6,FFWestern USA/1957
+OL,8, Ben Wade .......... Glenn Ford
+OL,9, Dan Evans ......... Van Heflin
+OL,10, Emmy .............. Felicia Farr
+OL,11, Alice Evans ....... Leora Dana
+OL,12, Alex Potter ....... Henry Jones
+OL,14,FRegie: Delmer Daves
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

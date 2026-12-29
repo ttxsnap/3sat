@@ -1,41 +1,31 @@
 DE,3sat HD
-PN,36701
-SC,0001
+PN,36700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 1/2
-OL,2,Q5]GDienstag, 29. Dezember
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GMittwoch, 30. Dezember
 OL,3,                       EX1D107X301226Xss
-OL,4,  00:04 - 01:58 Uhr          EEVPSE0000G
-OL,5,FFTodeszug nach YumaCUT
-OL,6,FFWestern USA/2007
-OL,8, Die Ranch von Dan Evans wirft f}r Dan
-OL,9, und seine Familie kaum Geld ab. Dann
-OL,10, erh{lt er die Chance, 200 Dollar bei
-OL,11, einer H{ftlings-Eskorte zu verdienen.
-OL,12, Doch der Job ist lebensgef{hrlich.
-OL,14,FIn dem hervorragend besetzten Western-
-OL,15,FAbenteuer von Regisseur James Mangold
-OL,16,Fliefern sich die Stars Russell Crowe
-OL,17,Fund Christian Bale ein packend insze-
-OL,18,Fniertes Action- und Psychoduell.
+OL,4,  14:25 - 15:00 Uhr          EXVPSX1425G
+OL,5,FFZDF Comedy Sommer mit Till ReinersCUT
+OL,6,
+OL,7, In dieser Folge begr}~t Till Reiners
+OL,8, seinen Freund und Podcast-Partner Mo-
+OL,9, ritz Neumeier sowie die Jungstars Ana
+OL,10, Lucia und Carl Josef auf der B}hne.
+OL,11,
+OL,12,FSommer macht lustig: In sechs stim-
+OL,13,Fmungsvollen Shows unter freiem Himmel
+OL,14,Fpr{sentiert der erfolgreiche Satiriker
+OL,15,FTill Reiners die gr|~ten Stars und ta-
+OL,16,Flentiertesten Newcomer der deutschen
+OL,17,FStand-up-Comedy.
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,A]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 2/2
-OL,2,Q5]GDienstag, 29. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  00:04 - 01:58 Uhr          EEVPSE0000G
-OL,5,FFTodeszug nach YumaCUT
-OL,6,FFWestern USA/2007
-OL,8, Dan Evans ......... Christian Bale
-OL,9, Ben Wade .......... Russell Crowe
-OL,10, Charlie Prince .... Ben Foster
-OL,11, Byron McElroy ..... Peter Fonda
-OL,12, Crawley ........... Chris Browning
-OL,14,FRegie: James Mangold
-OL,23,A]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@rDBDrt
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -52,14 +52,12 @@ OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
 OL,5,FT{gliche Ziehung
 OL,7,FEndziffern je 10.000 Euro:
-OL,9,FSonntag, 20.12.2026
-OL,10, -.-31.826  -.-56.756
-OL,12,FDienstag, 22.12.2026
-OL,13, -.-78.373  -.-93.357
-OL,15,FDonnerstag, 24.12.2026
-OL,16, -.-67.060 -.-75.899
-OL,18,FSonntag, 27.12.2026
-OL,19,F-.-33.250 -.-35.131
+OL,9,FDonnerstag, 24.12.2026
+OL,10, -.-67.060 -.-75.899
+OL,12,FSonntag, 27.12.2026
+OL,13,F-.-33.250 -.-35.131
+OL,15,FDienstag, 29.12.2026
+OL,16, -.-50.742  -.-89.621
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292
@@ -96,11 +94,11 @@ OL,1,Q5]GGewinnzahlen   ]ANKL        D 5/6
 OL,2,Q5]G
 OL,3,K
 OL,4,F157.Lotterie / 3.Runde
-OL,5,FExtra-Joker, Montag, 28.12.2026
+OL,5,FExtra-Joker, Dienstag, 29.12.2026
 OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
-OL,8, 3.911.149
+OL,8, 4.043.805
 OL,10,FBetrag in H|he von 20 Euro:
-OL,11, -.---.603
+OL,11, -.---.341
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,Q]G280 <-                       -> 292

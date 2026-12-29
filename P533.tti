@@ -9,16 +9,12 @@ OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
 OL,8,FMarionettentheater, Tel: 0662/87 24 06
-OL,9, Die Zauberfl|te (Kurzfassung)FSo 16.00h
-OL,10, Der Nussknacker
-OL,11,  FSo/Mo 19.30h,FDi 16.00h, Mi/Sa 19.30h
-OL,12, Peter und der Wolf / Rotk{ppchen
-OL,13,                              FMo 16.00h
-OL,14, Die Zauberfl|te              FDi 19.30h
-OL,15, Der kleine Prinz             FMi 16.00h
-OL,16, Die Fledermaus    FDo 19.30h,FSo 16.00h
-OL,17, Die Zauberfl|te (Kurzfassung)FFr 16.00h
-OL,18, Schneewittchen               FSa 16.00h
+OL,9, Der NussknackerFDi 16.00h, Mi/Sa 19.30h
+OL,10, Die Zauberfl|te              FDi 19.30h
+OL,11, Der kleine Prinz             FMi 16.00h
+OL,12, Die Fledermaus    FDo 19.30h,FSo 16.00h
+OL,13, Die Zauberfl|te (Kurzfassung)FFr 16.00h
+OL,14, Schneewittchen               FSa 16.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53302
@@ -32,9 +28,9 @@ OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
 OL,8,FOval, Tel: 0662/87 21 54
 OL,9, Max - Das Schnorchelmonster
-OL,10,                        FMo/Di/Mi 15.00h
+OL,10,                        F   Di/Mi 15.00h
 OL,11, K|chl & J{ger: Loriot Meisterwerke
-OL,12,                           FMo/Di 19.30h
+OL,12,                           F   Di 19.30h
 OL,14,FSchauspielhaus, Tel: 0662/80 85 85
 OL,15, Bunbury                   FDi/Mi 19.30h
 OL,16,           FDo 15.00 & 19.30h,FSa 19.00h
@@ -52,16 +48,13 @@ OL,6,FSalzburg:
 OL,8,CWinterfest, Tel: 0662/887 58 01
 OL,10,FGro~es Zelt im Volksgarten
 OL,11, Zip Zap Cirucs: Moya
-OL,12,     FSo/Mo/Di 15.00h,FMi 15.00 & 20.00h
+OL,12,     F      Di 15.00h,FMi 15.00 & 20.00h
 OL,13,        FDo/Sa 15.00h,FSo 15.00 & 20.00h
 OL,14, Wes Peden: Rollercoster
-OL,15,             FSo/Mo/Di 18.30h,FMi 11.00h
+OL,15,             F      Di 18.30h,FMi 11.00h
 OL,16,        FDo 17.00h,FSa 18.30h,FSo 11.00h
-OL,17,FCompagniezelt im Volksgarten
-OL,18, Rasposo: HourvariFSo/Mo/Di/Sa/So 17.00h
-OL,20,FCircusfoyer im Volksgarten
-OL,21, Mildenburg Survival Orchestra: Konzert
-OL,22,                              FMo 20.00h
+OL,18,FCompagniezelt im Volksgarten
+OL,19, Rasposo: HourvariF      Di/Sa/So 17.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53304
@@ -75,11 +68,11 @@ OL,4,FSo 27.12. bis So 03.01.
 OL,6,FKlagenfurt:
 OL,8,FStadttheater, Tel: 0463/52266
 OL,9, Die lustigen Weiber von Windsor
-OL,10,        FSo 15.00h,FDo 18.00h,FSa 19.30h
+OL,10,        F           Do 18.00h,FSa 19.30h
 OL,12,FVillach:
 OL,14,Fneuebuehnevillach, Tel: 04242/28 71 64
 OL,15, Oh mein Gott
-OL,16,  FMo/Do/Mi 20.00h,FDo 21.00h,FSa 20.00h
+OL,16,     FDi/Mi 20.00h,FDo 21.00h,FSa 20.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53305
@@ -93,16 +86,14 @@ OL,4,FSo 27.12. bis So 03.01.
 OL,6,FInnsbruck:
 OL,8,FLandestheater, Tel: 0512/52074
 OL,9,FGro~es Haus
-OL,10, Bodies                       FSo 19.00h
-OL,11, The Rocky Horror Show        FMi 19.30h
-OL,12, Ball im Savoy                FDo 19.30h
-OL,13, The Rocky Horror Show        FSo 18.00h
-OL,14,FKammerspiele
+OL,10, The Rocky Horror Show        FMi 19.30h
+OL,11, Ball im Savoy                FDo 19.30h
+OL,12, The Rocky Horror Show        FSo 18.00h
+OL,13,FKammerspiele
+OL,14, Troublemakers                FDo 20.00h
 OL,15, Das doppelte LottchenFSo 11.00 & 14.30h
-OL,16, Troublemakers                FDo 20.00h
-OL,17, Das doppelte LottchenFSo 11.00 & 14.30h
-OL,19,FKellertheater, Tel: 0664/358 26 72
-OL,20, Doppelt gemoppelt     FMo bis Do 20.00h
+OL,17,FKellertheater, Tel: 0664/358 26 72
+OL,18, Doppelt gemoppelt     FDi bis Do 20.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53306
@@ -117,12 +108,12 @@ OL,6,FInnsbruck:
 OL,8,FTreibhaus, Tel: 0512/57 20 00
 OL,9, Markus Koschuh:
 OL,10, Jahrmarkt der Heiterkeiten 2026
-OL,11,                  FSo bis Mi / Sa 19.30h
+OL,11,                  FDi und Mi / Sa 19.30h
 OL,12, Christoph & Lollo: Skispringerlieder
 OL,13,                       FSo 03.01. 20.00h
 OL,15,FErl:
 OL,17,FFestspielhaus, Tel: 05373/81000
-OL,18, La Traviata               FSo/Mi 18.00h
+OL,18, La Traviata               F   Mi 18.00h
 OL,19, Anna Bolena                  FSa 18.00h
 OL,20, La Traviata                  FSo 18.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
@@ -137,12 +128,11 @@ OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FBregenz:
 OL,8,FTheater Kosmos, Tel: 05574/440 34 13
-OL,9, Das Wamperl
-OL,10,        FSo 14.00 & 16.00h,FMo/Di 14.00h
-OL,12,FG|tzis:
-OL,14,FKulturb}hne Ambach, Tel: 05523/64060
-OL,15, Vorarlberger Volkstheater:
-OL,16, Schaffa, schaffe, H}sle baua - Teil 3
-OL,17,                       FMo bis Do 20.00h
+OL,9, Das Wamperl                 F Di 14.00h
+OL,11,FG|tzis:
+OL,13,FKulturb}hne Ambach, Tel: 05523/64060
+OL,14, Vorarlberger Volkstheater:
+OL,15, Schaffa, schaffe, H}sle baua - Teil 3
+OL,16,                       FDi bis Do 20.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -3,68 +3,7 @@ PN,53501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/7
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMontag, 28.12.
-OL,6,FKonzerthaus:
-OL,8,FGro~er Saal C
-OL,9,CFam.Strauss
-OL,10, Strauss Festival Orchester Wien
-OL,11, Dirigent: Christoph Koncz       F19.00h
-OL,13,FMozart-Saal
-OL,14,CSchlager & Hits von 1920-2020
-OL,15, Gesang: Ethel Merhaut, Lilian Klebow,
-OL,16, Wolf Bachofner, Barbara Wallner
-OL,17, Lesung: Fritz Orter
-OL,18, Klavier: Bela Koreny            F19.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/7
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMontag, 28.12.
-OL,6,FKapuzinerkircheG(1., Tegetthoffstr.2)
-OL,7,CBach, H{ndel, Vivaldi, Mozart, Corelli,
-OL,8,CBruckner, Schubert, Weihnachtslieder
-OL,9, Wiener Kaiserquartett & Friends F19.00h
-OL,11,FMusikverein (Gro~er Saal)
-OL,12,CVerdi, Donizetti, Bizet, Offenbach,
-OL,13,CDelibes, Puccini, Strauaa, Lehar, Stolz
-OL,14, Tonk}nstler-Orchester Nieder|sterreich
-OL,15, Sopran: Elisabeth Breuer
-OL,16, Dirigent: Alfred Eschwe         F19.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53503
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/7
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMontag, 28.12.
-OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
-OL,7, Ostinato                        F20.30h
-OL,8,FStrenge Kammer
-OL,9, Alexander J.Eberhard
-OL,10, & Igor Gross & Wolfgang MittererF19.00h
-OL,12,FJazzlandG(1., Franz-Josefs-Kai 29)
-OL,13, Carole Alsten & Markus Gaudriot Trio
-OL,14,                                 F21.00h
-OL,15,FG5 BarG(19., Heiligenst{dter Str.31)
-OL,16, Time Shift                      F19.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53504
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/7
+OL,1,Q5]G               ]AKultur     D 1/8
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 29.12.
@@ -82,11 +21,11 @@ OL,19, Tini Kainrath
 OL,20, & klezmer reloaded extended     F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53505
-SC,0005
+PN,53502
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/7
+OL,1,Q5]G               ]AKultur     D 2/8
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 29.12.
@@ -101,11 +40,11 @@ OL,14,CBach, Schubert, Mozart, Korngold
 OL,15, Riesenorgel: Konstantin ReymaierF20.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53506
-SC,0006
+PN,53503
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/7
+OL,1,Q5]G               ]AKultur     D 3/8
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 29.12.
@@ -119,11 +58,11 @@ OL,15,FJazzcafe ZWEG(2., Flo~g.4)
 OL,16, Vladimir Kostadinovic Trio      F20.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53507
-SC,0007
+PN,53504
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/7
+OL,1,Q5]G               ]AKultur     D 4/8
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDienstag, 29.12.
@@ -137,5 +76,100 @@ OL,13, Artpassion Orchester
 OL,14, Tenor: Valon Imeri
 OL,15, Dirigent, Violine: Daniele De Vecchi
 OL,16,                                 F19.15h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53505
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 5/8
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FMittwoch, 30.12.
+OL,6,FMusikverein:
+OL,7,FGro~er Saal C
+OL,8,CNeujahrskonzert (Vorauff}hrung)
+OL,9, Wiener Philharmoniker
+OL,10, Wiener Chorm{dchen
+OL,11, Dirigent: Tugan Sokhiev         F11.00h
+OL,12,FBrahms-Saal
+OL,13,CSilvesterkonzert
+OL,14, Wiener Ring Ensemble            F19.30h
+OL,16,FKapuzinerkircheG(1., Tegetthoffstr.2)
+OL,17,CBach, H{ndel, Vivaldi, Mozart, Corelli,
+OL,18,CBruckner, Schubert, Weihnachtslieder
+OL,19, Wiener Kaiserquartett & Friends F19.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53506
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 6/8
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FMittwoch, 30.12.
+OL,6,FKonzerthaus:
+OL,7,FMozart-Saal C
+OL,8,CH{ndel, Mozart,Schubert,Verdi,Kreisler
+OL,9, nexus now ensemble
+OL,10, Klavier: Ines Sch}ttengruber
+OL,11,GKunstpfeifen,GPuppenspiel, Gesang:
+OL,12, Nikolaus Habjan                 F19.00h
+OL,13,C"Bauernsilvester"
+OL,14, Frau Thomas & Herr Martin & BandF21.00h
+OL,15,FGro~er Saal
+OL,16,CBeethoven: 9.Symphonie
+OL,17, Wiener Symphoniker, Wiener Singakademie
+OL,18, Gesang:
+OL,19,GChristina Landshamer,GCatriona Morison,
+OL,20, Maximilian Schmitt, Tareq Nazmi
+OL,21, Dirigent: Manfred Honeck        F19.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53507
+SC,0007
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 7/8
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FMittwoch, 30.12.
+OL,6,FSankt Stephan
+OL,7,CBach, Schubert, Mozart, Korngold
+OL,8, Riesenorgel: Konstantin ReymaierF20.30h
+OL,10,FJazzclub Porgy & BessG(1., Riemerg.11)
+OL,11, Harri Stojka & Band & Peter D}rrF20.30h
+OL,13,FJazzlandG(1., Franz-Josefs-Kai 29)
+OL,14, Marianne Mendt & Band           F21.00h
+OL,16,FRoter EngelG(1., Rabensteig 5)
+OL,17, 'sFUNKtioniert Reloaded         F21.00h
+OL,19,FJazzcafe zweG(2., Flo~g.4)
+OL,20,CLet's Groove Jam Session
+OL,21, Ray Aichinger u.a.              F20.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53508
+SC,0008
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 8/8
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FMittwoch, 30.12.
+OL,6,FViper RoomG(3, Landstra~er Hauptstr.38)
+OL,7, Shirenc Plays Pungent Stench
+OL,8, / Disharmonic Orchestra / Nekrodeus
+OL,9,                                 F19.00h
+OL,10,FLouisianaG(4., Prinz-Eugen-Str.4/2)
+OL,11,CSilvestersession
+OL,12, Hannes Kasehs                   F20.00h
+OL,14,FG'schamster DienerG(6., Stumperg.19)
+OL,15,CAmateurshow "Ihr Auftritt bitte!"
+OL,16,                                 F18.30h
+OL,17,FStadthalleG(15., Roland Rainer Pl.1)
+OL,18, Gernot & Stipsits               F19.30h
+OL,20,FG5 BarG(19., Heiligenst{dter Str.31)
+OL,21, Jam SEssion                     F19.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

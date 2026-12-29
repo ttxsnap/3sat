@@ -1,31 +1,42 @@
 DE,3sat HD
-PN,32000
-SC,0000
+PN,32001
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMontag, 28. Dezember
-OL,3,                       EX1D107X281226Xss
-OL,4,  14:24 - 15:09 Uhr          EEVPSE1420G
-OL,5,FFTraumorte - QueenslandCUT
-OL,6,
-OL,7, Von der sonnigen Millionenstadt Brisba-
-OL,8, ne bis ins verschlafene Cooktown im
-OL,9, tropischen Monsung}rtel: Queensland ist
-OL,10, die wohl abwechslungsreichste Region
-OL,11, Australiens.
-OL,12,
-OL,13,FBei einer Reise von S}den nach Norden
-OL,14,Ferlebt das Filmteam die vielen Facetten
-OL,15,Fdes australischen Bundesstaats. Und
-OL,16,Ftrifft auf interessante Gespr{chspart-
-OL,17,Fner, atemberaubende Natur und eine
-OL,18,Fweltweit einzigartige Tier- und Pflan-
-OL,19,Fzenwelt.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,3,                       EX1D107X291226Xss
+OL,4,  22:01 - 00:04 Uhr          EEVPSE2200G
+OL,5,FFFeinde - HostilesCUT 5.1 2K
+OL,7, 1892 muss ein Captain der US-Army einen
+OL,8, alten Feind, den seit Jahren inhaftier-
+OL,9, ten, todkranken Cheyenne-H{uptling und
+OL,10, dessen Familie von New Mexico nach Mon-
+OL,11, tana ins Land seiner V{ter bringen.
+OL,13,FDenn das Stammesoberhaupt will auf ge-
+OL,14,Fheiligter Erde sterben. Kurz nach dem
+OL,15,FAufbruch st|~t der Trupp auf eine trau-
+OL,16,Fmatisierte Farmersfrau, die bei einem
+OL,17,F]berfall der Komantschen ihre gesamte
+OL,18,FFamilie verloren hat. Gemeinsam setzen
+OL,19,Fsie die extrem gef{hrliche Reise fort.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDienstag, 29. Dezember
+OL,3,                       EX1D107X291226Xss
+OL,4,  22:01 - 00:04 Uhr          EEVPSE2200G
+OL,5,FFFeinde - HostilesCUT 5.1 2K
+OL,7, Capt. J. J. Blocker Christian Bale
+OL,8, Rosalee Quaid ..... Rosamund Pike
+OL,9, Chief Yellow Hawk . Wes Studi
+OL,10, Corp. Henry Woodson Jonathan Majors
+OL,11, Black Hawk ........ Adam Beach
+OL,12, Philip Wills ...... Ben Foster
+OL,14,FRegie: Scott Cooper
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
