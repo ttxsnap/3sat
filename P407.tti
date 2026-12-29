@@ -5,24 +5,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis MittwochabendG
 OL,6,CTessin und EngadinG
-OL,7,GTrotz ein paar Wolkenfeldern geht es
-OL,8,Gheute Nachmittag mit viel Sonnenschein
-OL,9,Gweiter. Morgen ist es im Engadin und in
-OL,10,Gden B}ndner S}dt{lern zun{chst
-OL,11,Gwechselnd bew|lkt und vor allem am
-OL,12,GVormittag gibt es noch l{ngere sonnige
-OL,13,GPhasen. Im Tessin nimmt die Bew|lkung
-OL,14,Gbereits am Vormittag aus S}den zu und
-OL,15,Ggegen Abend kommt Regen oder oberhalb
-OL,16,Gvon rund 1200 m Schneefall auf. Im
-OL,17,GS}dtessin wird es stellenweise bereits
-OL,18,Gam Nachmittag nass.
-OL,19,GH|chstwerte im Tessin heute bis 10
-OL,20,GGrad, morgen um 6 Grad. Im Engadin
-OL,21,Gjeweils 0 bis 4 Grad.
+OL,7,GSternenklare Nacht mit Tiefstwerten im
+OL,8,GTessin zwischen -1 und 3 Grad, in
+OL,9,GSamedan -15 Grad, in Scuol -6 Grad. Am
+OL,10,GMittwoch ist es im Engadin und in den
+OL,11,GB}ndner S}dt{lern wechselnd bew|lkt und
+OL,12,Gvor allem am Vormittag gibt es noch
+OL,13,Gl{ngere sonnige Phasen. Im Tessin nimmt
+OL,14,Gdie Bew|lkung bereits am Vormittag aus
+OL,15,GS}den zu und gegen Abend kommt Regen
+OL,16,Goder oberhalb von rund 1200 m
+OL,17,GSchneefall auf. Im S}dtessin wird es
+OL,18,Gstellenweise bereits am Nachmittag
+OL,19,Gnass.
+OL,20,GH|chstwerte im Tessin um 6 Grad. Im
+OL,21,GEngadin 0 bis 3 Grad.
 OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -32,11 +32,11 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Freitag, 1. JanuarG
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAn Silvester bringen dichte Wolken
-OL,8,Gzuerst Regen, am Nachmittag gibt es
+OL,8,Gzuerst Regen. Am Nachmittag gibt es
 OL,9,Gzwischen weiteren Schauern auch sonnige
 OL,10,GPhasen. Die Schneefallgrenze liegt um
 OL,11,G1000 m.
@@ -46,9 +46,10 @@ OL,14,Gam Nachmittag und Abend kommt aus
 OL,15,GWesten verbreitet Schneefall auf. Nur
 OL,16,Gin den tiefsten Lagen des Tessins ist
 OL,17,Ges Schneeregen oder Regen.
-OL,18,GH|chstwerte im Tessin um 6 Grad, im
-OL,19,GEngadin um 1 Grad. Auf den Berggipfeln
-OL,20,Gdes Engadins jeweils starker Westwind.
+OL,18,GH|chstwerte im Tessin um 7 Grad, im
+OL,19,GEngadin an Silvester 1 Grad, an Neujahr
+OL,20,G-5 bis -1 Grad. Auf den Berggipfeln des
+OL,21,GEngadins jeweils starker Westwind.
 OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -58,7 +59,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 21.45)
+OL,4,G                 F21.30 (neu ca. 12.00)
 OL,5,CTrend bis Dienstag, 5. JanuarG
 OL,6,CKommt nach dem Sturm der Schnee?G
 OL,7,GDas Sturmtief zieht am Samstag weiter

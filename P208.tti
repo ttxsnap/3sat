@@ -1,172 +1,30 @@
 DE,3sat HD
-PN,20801
+PN,20800
 SC,0000
 PS,8240
-CT,8,T
 OL,1,Q5]G               ]ASport
 OL,2,Q5]G               Sport:FSkispringen
 OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,COberstdorf: Schattenberg-Arena
-OL,8,FSchanzenrekord/M:GSigurd Pettersen/
-OL,9, Norwegen mit 143,5 m (2003)
-OL,10,FSchanzenrekord/F:GChiara H|lzl mit
-OL,11, 141,5 m (2020)
-OL,13,FMontag, 28.Dezember
-OL,14, 1.Tourneespringen/F .....FKvandal (NOR)
-OL,16,FDienstag, 29.Dezember
-OL,17, 16.30 Uhr: 1.Tourneespringen/M
-OL,18, (alles ZDF/ZDF-Stream und Eurosport)
+OL,4,F75.Vierschanzentournee: Frauen
+OL,5,FStand nach 1.Springen in Oberstdorf
+OL,6,
+OL,7,  1. Eirin Maria Kvandal (NOR) ... 294,8
+OL,8,  2. Nika Prevc (SLO) ............ 291,2
+OL,9,  3. Nozomi Maruyama (JPN) ....... 288,6
+OL,10,  4. Frida Westman (SWE) ......... 281,9
+OL,11,  5. Selina Freitag (GER) ........ 264,7
+OL,12,  6. Gyda Westvold Hansen (NOR) .. 257,6
+OL,13,  7. Yuki Ito (JAP) .............. 256,9
+OL,14,  8. Josephine Pagnier (FRA) ..... 251,9
+OL,15,  9. Heidi Dyhre Traaserud (NOR) . 250,8
+OL,16, 10. Ingvild S.Midtskogen (NOR) .. 247,9
+OL,17,
+OL,18, 12. Anna-Fay Scharfenberg (GER) . 247,1
+OL,19, 17. Luisa G|rlich (GER) ......... 241,4
+OL,20, 20. Agnes Reisch (GER) .......... 229,9
+OL,21,                @Stand im Weltcup
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
+OL,24,
+OL,26,@vDDHrr
 FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,20802
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,COberstdorf: Schattenberg-Arena
-OL,8,FSchanzenrekord/M:GSigurd Pettersen/
-OL,9, Norwegen mit 143,5 m (2003)
-OL,10,FSchanzenrekord/F:GChiara H|lzl mit
-OL,11, 141,5 m (2020)
-OL,13,FMontag, 28.Dezember
-OL,14, 1.Tourneespringen/F .....FKvandal (NOR)
-OL,16,FDienstag, 29.Dezember
-OL,17, 16.30 Uhr: 1.Tourneespringen/M
-OL,18, (alles ZDF/ZDF-Stream und Eurosport)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20803
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,COberstdorf: Schattenberg-Arena
-OL,8,FSchanzenrekord/M:GSigurd Pettersen/
-OL,9, Norwegen mit 143,5 m (2003)
-OL,10,FSchanzenrekord/F:GChiara H|lzl mit
-OL,11, 141,5 m (2020)
-OL,13,FMontag, 28.Dezember
-OL,14, 1.Tourneespringen/F .....FKvandal (NOR)
-OL,16,FDienstag, 29.Dezember
-OL,17, 16.30 Uhr: 1.Tourneespringen/M
-OL,18, (alles ZDF/ZDF-Stream und Eurosport)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20804
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,CGarmisch-Partenkirchen: Olympiaschanze
-OL,8,FSchanzenrekord/M:GStephan Embacher/
-OL,9, \sterreich mit 145,5 m (2025)F
-OL,10,FSchanzenrekord/F:GEva Pinkelnig/
-OL,11, \sterreich mit 137,5 m (2024)
-OL,13,FDonnerstag, 31.Dezember
-OL,14, 12.15 Uhr: Qualifikation/F
-OL,15, 14.00 Uhr: 2.Tourneespringen/F
-OL,16, 16.30 Uhr: Qualifikation/M
-OL,18,FFreitag, 1.Januar
-OL,19, 16.30 Uhr: 2.Tourneespringen M{nner
-OL,20, (alles ARD und Eurosport)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20805
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,CGarmisch-Partenkirchen: Olympiaschanze
-OL,8,FSchanzenrekord/M:GStephan Embacher/
-OL,9, \sterreich mit 145,5 m (2025)F
-OL,10,FSchanzenrekord/F:GEva Pinkelnig/
-OL,11, \sterreich mit 137,5 m (2024)
-OL,13,FDonnerstag, 31.Dezember
-OL,14, 12.15 Uhr: Qualifikation/F
-OL,15, 14.00 Uhr: 2.Tourneespringen/F
-OL,16, 16.30 Uhr: Qualifikation/M
-OL,18,FFreitag, 1.Januar
-OL,19, 16.30 Uhr: 2.Tourneespringen M{nner
-OL,20, (alles ARD und Eurosport)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20806
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,CInnsbruck: Bergisel-Stadion
-OL,8,FSchanzenrekord/M:GMichael Hayb|ck/
-OL,9, \sterreich mit 138,0 m (2015)
-OL,10,FSchanzenrekord/F:GSara Takanashi/Japan
-OL,11, mit 136,0 m (2022)
-OL,13,FSamstag, 2.Januar:
-OL,14, 13.30 Uhr: Qualifikation/F
-OL,15, 15.30 Uhr: 3.Tourneespringen/F
-OL,16, 17.45 Uhr: Qualifikation M{nner
-OL,18,FSonntag, 3.Januar
-OL,19, 16.30 Uhr: 3.Tourneespringen M{nner
-OL,20, (alles ARD und Eurosport)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20807
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,CInnsbruck: Bergisel-Stadion
-OL,8,FSchanzenrekord/M:GMichael Hayb|ck/
-OL,9, \sterreich mit 138,0 m (2015)
-OL,10,FSchanzenrekord/F:GSara Takanashi/Japan
-OL,11, mit 136,0 m (2022)
-OL,13,FSamstag, 2.Januar:
-OL,14, 13.30 Uhr: Qualifikation/F
-OL,15, 15.30 Uhr: 3.Tourneespringen/F
-OL,16, 17.45 Uhr: Qualifikation M{nner
-OL,18,FSonntag, 3.Januar
-OL,19, 16.30 Uhr: 3.Tourneespringen M{nner
-OL,20, (alles ARD und Eurosport)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20808
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 4/4
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,CBischofshofen:Paul-Au~erleitner-Schanze
-OL,8,FSchanzenrekord/M:GDawid Kubacki/Polen
-OL,9, mit 145,0 m (2019)F
-OL,10,FSchanzenrekord/F:GChiara H|lzl mit
-OL,11, 140,5 m (2020)
-OL,13,FDienstag, 5.Januar
-OL,14, 12.15 Uhr: Qualifikation/F
-OL,15, 14.15 Uhr: 4.Tourneespringen/F
-OL,16, 16.40 Uhr: Qualifikation/M
-OL,18,FMittwoch, 6.Januar
-OL,19, 16.30 Uhr: 4.Tourneespringen/M
-OL,20, (alles ZDF und Eurosport)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209

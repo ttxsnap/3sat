@@ -52,10 +52,11 @@ OL,17,        Schwarzwaldkrimi
 OL,18,       CDonnerstag, 7. Januar
 OL,19,F14:35  Naturwunder Okawango (1/3)
 OL,20, 15:20  Naturwunder Okawango (2/3)
+OL,21,F16:00  Naturwunder Okawango (3/3)
 OL,23,A]G
 OL,26,@}hcqiBmJQHfRqICnJ@HFPpj@HFhqjAHfJrJBHF@
 OL,26,AsJBHfbtjBHfRtKCHFHvJPHfJxjPHfbqiC{JJHfZ
-OL,26,B|jJHFP|KKHF@
+OL,26,B|jJHFP}JKHF@}KKHfb
 PN,77903
 SC,0003
 PS,8240
@@ -63,28 +64,27 @@ CT,8,T
 OL,1,Q5]G               ]AH|rfilm    D 3/4
 OL,2,Q5]G                 Vorschau
 OL,4,       CDonnerstag, 7. Januar
-OL,5, 16:00  Naturwunder Okawango (3/3)
-OL,6,F20:15  Vogelfrei - Ein Schwarzwaldkrimi
-OL,7,       F(1/2)
-OL,8, 21:45  Vogelfrei - Ein Schwarzwaldkrimi
-OL,9,        (2/2)
-OL,10,       CFreitag, 8. Januar
-OL,11,F12:20  Wasserparadiese in Europa (1/5)
-OL,12, 13:05  Wasserparadiese in Europa (2/5)
-OL,13,F13:50  Wasserparadiese in Europa (3/5)
-OL,14, 14:30  Wasserparadiese in Europa (4/5)
-OL,15,F16:00  Die Eifelpraxis - V{ter und
-OL,16,       FS|hne
-OL,17, 17:30  Die Eifelpraxis - Eine Frage des
-OL,18,        Muts
-OL,19,F22:35  Visions - T|dliches Verlangen
-OL,20,       CSamstag, 9. Januar
-OL,21, 03:15  Wasserparadiese in Europa: Die
-OL,22,        Dordogne
+OL,5, 20:15  Vogelfrei - Ein Schwarzwaldkrimi
+OL,6,        (1/2)
+OL,7,F21:45  Vogelfrei - Ein Schwarzwaldkrimi
+OL,8,       F(2/2)
+OL,9,       CFreitag, 8. Januar
+OL,10, 12:20  Wasserparadiese in Europa (1/5)
+OL,11,F13:05  Wasserparadiese in Europa (2/5)
+OL,12, 13:50  Wasserparadiese in Europa (3/5)
+OL,13,F14:30  Wasserparadiese in Europa (4/5)
+OL,14, 16:00  Die Eifelpraxis - V{ter und
+OL,15,        S|hne
+OL,16,F17:30  Die Eifelpraxis - Eine Frage des
+OL,17,       FMuts
+OL,18, 22:35  Visions - T|dliches Verlangen
+OL,19,       CSamstag, 9. Januar
+OL,20,F03:15  Wasserparadiese in Europa: Die
+OL,21,       FDordogne
 OL,23,A]G
-OL,26,@}hcqiCmJKHF@mKKHfbnJPHfJpjPHfbqIDsJIHFP
-OL,26,AtjIHfBujIHFhvJJHFXwJKHF@yjKHFXykLHF@{JQ
-OL,26,BHfZ{K@HFPqIH}jAHfJ}KBHF@
+OL,26,@}hcqiCmJPHfJojPHfbqIDrJIHFPsjIHfBtjIHFh
+OL,26,AuJJHFXvJKHF@xjKHFXxkLHF@zJQHfZzK@HFPqIH
+OL,26,B|jAHfJ|KBHF@
 PN,77904
 SC,0004
 PS,8240
@@ -107,7 +107,10 @@ OL,16,        Afrikas
 OL,17,F22:25  Riefenstahl
 OL,18, 00:10  37`: M{nner unter sich: Alte
 OL,19,        Wunden
+OL,20,       CDienstag, 12. Januar
+OL,21,F17:00  Tanganjikasee - Das blaue Herz
+OL,22,       FAfrikas
 OL,23,A]G
 OL,26,@}hcqIHmJBHF@ojBHfRoKCHfRrjJHFhrkKHfJsJP
 OL,26,AHfJtjPHfbujQHfJuK@HfbqiHwJPHfJwkPHF@yJQ
-OL,26,BHfRqIIzJ@HFHzK@HfZ
+OL,26,BHfRqIIzJ@HFHzK@HfZ}jKHF@}kKHfb

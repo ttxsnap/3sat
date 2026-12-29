@@ -5,18 +5,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CGrosswetterlageG
 OL,6,CDie Ruhe vor dem SturmG
-OL,7,GDer Hochdruckeinfluss l{sst allm{hlich
-OL,8,Gnach und ab morgen wird ein Tief mit
-OL,9,GZentrum bei Schottland wetterbestimmend
-OL,10,Gund f}hrt feuchtere Luft zur Schweiz.
-OL,11,GAn Silvester }berquert uns am Vormittag
-OL,12,Geine Kaltfront, dahinter erreicht uns
-OL,13,Gimmer k}hlere Schauerluft. In der Nacht
-OL,14,Gvon Neujahr auf Samstag zieht ein
-OL,15,GSturmtief knapp n|rdlich an uns vorbei.
+OL,7,GAb Mittwoch wird ein Tief mit Zentrum
+OL,8,Gbei Schottland wetterbestimmend und
+OL,9,Gf}hrt feuchtere Luft zur Schweiz. An
+OL,10,GSilvester }berquert uns am Vormittag
+OL,11,Geine Kaltfront, dahinter erreicht uns
+OL,12,Gimmer k}hlere und schaueranf{llige
+OL,13,GLuft. In der Nacht von Neujahr auf
+OL,14,GSamstag zieht ein Sturmtief knapp
+OL,15,Gn|rdlich an uns vorbei und bringt auch
+OL,16,Gim Flachland Sturmb|en.
 OL,17,CTops und Flops morgenG
 OL,18,GAm sonnigsten: Pr{ttigau
 OL,19,GAm w{rmsten: Chur, 10 Grad
@@ -30,18 +31,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis MittwochabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GHeute und morgen ist es wechselnd
-OL,8,Gbew|lkt mit ein paar sonnigen
-OL,9,GAbschnitten. Vor allem am Nordrand der
-OL,10,GSchweiz sind heute ein paar
-OL,11,GRegentropfen nicht ganz ausgeschlossen.
-OL,12,GMild mit 7 bis 10 Grad. Heute im
-OL,13,GFlachland nur schwachwindig. Morgen
-OL,14,GNachmittag vor allem auf den Jurah|hen
-OL,15,Gauffrischender S}dwestwind.
+OL,7,GIn der Nacht zun{chst bew|lkt und
+OL,8,Gvereinzelt nass. Dann teilweise
+OL,9,Gaufgelockert. Tiefstwerte zwischen 1
+OL,10,Gund 4 Grad.
+OL,11,GAm Mittwoch ist es wechselnd bew|lkt
+OL,12,Gmit ein paar sonnigen Abschnitten. Am
+OL,13,GMorgen sind im Mittelland ein paar
+OL,14,GNebelfelder m|glich.
+OL,15,GMild mit 7 bis 9 Grad. Auf den
+OL,16,GJurah|hen auffrischender S}dwestwind.
 OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -51,23 +53,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis MittwochabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GHeute Nachmittag ist es in den Alpen
-OL,8,Gtrotz ein paar Wolkenfeldern ziemlich
-OL,9,Gsonnig. In den Voralpen liegt unterhalb
-OL,10,Gvon rund 2000 m teilweise Hochnebel.
-OL,11,GMorgen ist es wechselnd bew|lkt mit
-OL,12,Gsonnigen Phasen. Am Vormittag ist es
-OL,13,Ggenerell sonniger als am Nachmittag.
-OL,14,GH|chstwerte meist zwischen 4 und 9
-OL,15,GGrad, auf 2000 m um 2 Grad. Auf den
-OL,16,GVoralpengipfeln heute m{ssiger
-OL,17,GWestwind. Morgen in den Alpen
-OL,18,Gaufkommender F|hn. Auf den Gipfeln ab
-OL,19,Gdem Nachmittag starke bis st}rmische
-OL,20,GB|en.
+OL,7,GIn den Alpen meist klare Nacht. In den
+OL,8,GVoralpen zun{chst noch Hochnebel, der
+OL,9,Gsich auflockert. Tiefstwerte zwischen -
+OL,10,G5 und 0 Grad. In den h|heren
+OL,11,GAlpent{lern deutlich k{lter.
+OL,12,GAm Mittwoch ist es wechselnd bew|lkt
+OL,13,Gmit sonnigen Phasen. Am Vormittag ist
+OL,14,Ges generell sonniger als am Nachmittag.
+OL,15,GH|chstwerte zwischen 5 und lokal 10
+OL,16,GGrad, auf 2000 m 3 Grad. Aufkommender
+OL,17,GF|hn. Auf den Gipfeln teils starke bis
+OL,18,Gst}rmische B|en.
 OL,22,FLuzian Schmassmann, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -77,22 +77,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Freitag, 1. JanuarG
 OL,6,CAlpennordseite und WallisG
-OL,7,GAn Silvester zieht in den Morgenstunden
-OL,8,GRegen von West nach Ost. Die
-OL,9,GSchneefallgrenze liegt um 1000 m. Am
-OL,10,GNachmittag gibt es l{ngere trockene und
-OL,11,Gsonnige Phasen. Bis am Neujahrsmorgen
-OL,12,Ggibt es jedoch auch weitere Schauer.
-OL,13,GDie Schneefallgrenze sinkt dabei bis
-OL,14,Gauf etwa 500 m. Nach einer freundlichen
-OL,15,GPhase am Vormittag vom 1. Januar nimmt
-OL,16,Gdie Bew|lkung am Nachmittag aus Westen
-OL,17,Gzu und es kommt Niederschlag auf.
-OL,18,GSchneefallgrenze steigt vor}bergehend
-OL,19,Gauf rund 1000 m. 4 bis 8 Grad. M{ssiger
+OL,7,GAn Silvester zieht am Vormittag Regen
+OL,8,Gvon West nach Ost. Die Schneefallgrenze
+OL,9,Gliegt um 1000 m. Am Nachmittag gibt es
+OL,10,Gl{ngere trockene und sonnige Phasen.
+OL,11,GBis am Neujahrsmorgen gibt es jedoch
+OL,12,Gauch weitere Schauer. Schneefallgrenze
+OL,13,Gbis auf knapp 400 m sinkend. Nach einer
+OL,14,Gfreundlichen Phase am Vormittag vom 1.
+OL,15,GJanuar nimmt die Bew|lkung am
+OL,16,GNachmittag aus Westen zu und es kommt
+OL,17,GNiederschlag auf. Die Schneefallgrenze
+OL,18,Gsteigt vor}bergehend auf rund 1000 m.
+OL,19,GH|chstwerte bei 4 bis 8 Grad. M{ssiger
 OL,20,Gbis starker Westwind. In der Nacht auf
 OL,21,GSamstag st}rmisch.
 OL,22,FLuzian Schmassmann, SRF MeteoG
