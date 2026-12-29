@@ -106,7 +106,7 @@ OL,3,KJ
 OL,4,FHaus der Geschichte
 OL,5, (1, Heldenplatz, Tel: 01/53410-805)
 OL,6, t{glich au~er Mo 10-18h (Do 10-21h)
-OL,7,F28.12.:G10-18h,F31.12.:G10-18h F
+OL,7,F31.12.:G10-18h F
 OL,8,CAlles Arbeit. Frauen zwischen
 OL,9,CErwerbs-Cund Sorget{tigkeit    F-10.01.
 OL,11,FHaus des Meeres
@@ -136,7 +136,7 @@ OL,13,F31.12., 01.01. geschlossen
 OL,15,FHofmobiliendepot / M|belmuseum Wien
 OL,16, (7, Andreasg.7,GTel: 01/524 33 57)
 OL,17, t{glich au~er Mo 10-17h
-OL,18,F28.12.,F01.01.:G10-17h
+OL,18,F04.01.:G10-17h
 OL,19,CMade In Austria: M|beldesign 1948-1960
 OL,20,                          F      -08.12.
 OL,23,A]G500 <-                       -> 519
@@ -151,18 +151,15 @@ OL,3,KJ
 OL,4,FJ}disches Museum
 OL,5, (1, Dorotheerg.11,GTel: 01/535 04 31)
 OL,6, t{glich au~er Sa 10-18h
-OL,7,F26.12.:G10-18h,F28.12. geschlossen
-OL,8,CSteffy Goldner                 F-22.03.
-OL,9,CDie Morgenl{nder               F-09.05.
-OL,10,FMuseum Judenplatz
-OL,11, So-Do 10-18h, Fr 10-17h
-OL,12,F26.12.:G10-18h,F27.12.:G10-14h,
-OL,13,F28.12. geschlossen
-OL,14,CHeimatlos: Wiener Juden im ExilF-04.04.
-OL,16,FKunstHausWien - Museum Hundertwasser
-OL,17, (3, Untere Wei~gerberstr.13,
-OL,18, Tel: 01/712 04 91) t{glich 10-18hG
-OL,19,CSeeds                          F-14.02.
+OL,7,CSteffy Goldner                 F-22.03.
+OL,8,CDie Morgenl{nder               F-09.05.
+OL,9,FMuseum Judenplatz
+OL,10, So-Do 10-18h, Fr 10-17h
+OL,11,CHeimatlos: Wiener Juden im ExilF-04.04.
+OL,13,FKunstHausWien - Museum Hundertwasser
+OL,14, (3, Untere Wei~gerberstr.13,
+OL,15, Tel: 01/712 04 91) t{glich 10-18hG
+OL,16,CSeeds                          F-14.02.
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51808
@@ -175,19 +172,17 @@ OL,3,KJ
 OL,4,FKunsthistorisches Museum
 OL,5, (1, M.Theresien-Platz, Tel: 01/52524-0)
 OL,6, t{glich au~er Mo 10-18h (Do 10-21h)
-OL,7,F28.12.:G10-18h
-OL,8,CMeisterwerke japanischer Keramik
-OL,9,C/ Bernini. Malerei und Marmor  F-04.04.
-OL,11,FAu~enstellen:
-OL,13,FEphesos Museum, Hofjagd- & R}stkammer,
-OL,14,FSammlung alter Musikinstrumente
-OL,15, (1, Heldenplatz)G
-OL,16, t{glich au~er Mo 10-18h (Di 10-21h)
-OL,17,F28.12.:G10-18h
-OL,18,CTatort Ephesos: Kleopatra & RomF-29.03.
-OL,20,FSchatzkammerG(1, Hofburg, Schweizerhof)
-OL,21, t{glich au~er Di 09-17.30hG
-OL,22,F29.12.:G09-17.30h,F05.01.:G09-17.30h
+OL,7,CMeisterwerke japanischer Keramik
+OL,8,C/ Bernini. Malerei und Marmor  F-04.04.
+OL,10,FAu~enstellen:
+OL,12,FEphesos Museum, Hofjagd- & R}stkammer,
+OL,13,FSammlung alter Musikinstrumente
+OL,14, (1, Heldenplatz)G
+OL,15, t{glich au~er Mo 10-18h (Di 10-21h)
+OL,16,CTatort Ephesos: Kleopatra & RomF-29.03.
+OL,18,FSchatzkammerG(1, Hofburg, Schweizerhof)
+OL,19, t{glich au~er Di 09-17.30hG
+OL,20,F29.12.:G09-17.30h,F05.01.:G09-17.30h
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51809
@@ -211,7 +206,7 @@ OL,16,FMETAStadt
 OL,17, (Neurath-G.3, Tel: 0900/949 60 96)
 OL,18, Mi/Do/So/Ftg 10-18h, Fr/Sa 10-19h
 OL,19,CHouse Of Banksy          F      -28.02.
-OL,20,F28.12., 29.12.:G10-18h,F31.12.:G10-16h,
+OL,20,F29.12.:G10-18h,F31.12.:G10-16h,
 OL,21,F01.01. geschlossen
 OL,22,F04.01., 06.01.:G10-18h
 OL,23,A]G500 <-                       -> 519
@@ -230,7 +225,7 @@ OL,7,F31.12.:G10-18h
 OL,9,FMAK - Museum f}r Angewandte Kunst
 OL,10, (1, Stubenring 5, Tel: 01/71136-0)
 OL,11, t{glich au~er Mo 10-18h (Di 10-21h)
-OL,12,F28.12.:G10.18h,F31.12.:G10-15h
+OL,12,F31.12.:G10-15h
 OL,13,CVally Wieselthier        F      -10.01.
 OL,14,CThomas Demand                  F-24.01.
 OL,15,CArchitekturbauk{sten           F-14.03.

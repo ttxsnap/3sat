@@ -3,7 +3,31 @@ PN,15101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/4
+OL,1,Q5]G               ]ANachrichtenD 1/3
+OL,2,Q5]G                 Schweiz
+OL,3,CCyberangriffe: Warnung vor neuer Masche
+OL,4,FDas Bundesamt f}r Cybersicherheit warnt
+OL,5,Fvor einer neuen Masche bei Cyberangrif-
+OL,6,Ffen, n{mlich vor gef{lschten Rechnungen
+OL,7,Fper E-Mail.
+OL,9,GKriminelle geben sich als echte Unter-
+OL,10,Gnehmen aus und behaupten, die Datei sei
+OL,11,Gzu gross f}r einen normalen Anhang. Wer
+OL,12,Gauf den Link klickt, l{dt sich im
+OL,13,Gschlimmsten Fall Schadsoftware herunter
+OL,14,Goder landet auf einer gef{lschten Mi-
+OL,15,Gcrosoft-Anmeldeseite. So stehlen die
+OL,16,GT{ter Passw|rter und kapern ganze Fir-
+OL,17,Gmennetzwerke.
+OL,19,FDas Bundesamt f}r Cybersicherheit r{t,
+OL,20,Fskeptisch zu bleiben, nichts zu instal-
+OL,21,Flieren und im Zweifel telefonisch
+OL,22,Fdirekt beim Absender nachzufragen.  C>>
+PN,15102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 2/3
 OL,2,Q5]G                 Schweiz
 OL,3,CIT der Stadt Lausanne gehackt
 OL,4,FDie Stadt Lausanne ist Opfer eines Cy-
@@ -23,11 +47,11 @@ OL,19,Fder Cyberangriff auf die Dienstleistun-
 OL,20,Fgen der Beh|rden hat. Die Internetseite
 OL,21,Flausanne.ch war am Montag nicht er-
 OL,22,Freichbar.
-PN,15102
-SC,0002
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 2/4
+OL,1,Q5]G               ]ANachrichtenD 3/3
 OL,2,Q5]G                 Schweiz
 OL,3,CFR: Mann stirbt nach Rauch in Haus
 OL,4,FNach einer starken Rauchentwicklung in
@@ -47,52 +71,3 @@ OL,19,Fhend verlassen m}ssen. Eine Person sei
 OL,20,Ff}r medizinische Abkl{rungen in ein
 OL,21,FSpital gebracht worden, so die Kantons-
 OL,22,Fpolizei Freiburg weiter.
-PN,15103
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/4
-OL,2,Q5]G                 Schweiz
-OL,3,CBetriebe achten st{rker auf Brandschutz
-OL,4,FBei Brandschutzkontrollen im Kanton
-OL,5,FGraub}nden sind bei rund 37 Prozent der
-OL,6,FKontrollen M{ngel festgestellt worden.
-OL,7,FDie Geb{udeversicherung Graub}nden hat
-OL,8,F2026 rund 5000 Kontrollen durchgef}hrt,
-OL,9,Fwie Keystone-SDA berichtet.
-OL,11,GAm h{ufigsten beanstandeten die Fach-
-OL,12,Gleute verstellte oder blockierte
-OL,13,GFluchtwege. Generelle Benutzungsverbote
-OL,14,Gmussten jedoch keine ausgesprochen wer-
-OL,15,Gden.
-OL,17,FDie Zahl der festgestellten M{ngel lie-
-OL,18,Fge am unteren Rand des }blichen Rah-
-OL,19,Fmens, teilt die Geb{udeversicherung
-OL,20,Fmit. Ein Grund daf}r d}rfte die erh|hte
-OL,21,FSensibilisierung der Betriebe sein,
-OL,22,Fauch im Zusammenhang mit der Brandkata-
-OL,23,Fstrophe von Crans-Montana.
-PN,15104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/4
-OL,2,Q5]G                 Schweiz
-OL,3,CAnstieg von Cyberattacken bef}rchtet
-OL,4,FDer Swisscom-Chef Christoph Aeschlimann
-OL,5,Fwarnt vor einer massiven Zunahme von
-OL,6,FCyberattacken. Seit Ende September habe
-OL,7,Fes eine regelrechte Explosion gegeben.
-OL,9,GEin Ende sei nicht in Sicht, sagt er
-OL,10,Gzur Zeitung "Le Temps". Softwareanbie-
-OL,11,Gter h{tten drei- bis viermal so viele
-OL,12,GSicherheitsl}cken entdeckt wie }blich.
-OL,13,GDiese seien zudem deutlich schwerwie-
-OL,14,Ggender als fr}her. Besonders problema-
-OL,15,Gtisch sei sogenannte Open-Source-Soft-
-OL,16,Gware, deren Programmcode |ffentlich zu-
-OL,17,Gg{nglich ist.
-OL,19,FDenn Angreifer k|nnten anhand von ver-
-OL,20,F|ffentlichten Korrekturen erkennen, wie
-OL,21,Fsie {ltere Versionen der Software an-
-OL,22,Fgreifen k|nnen.

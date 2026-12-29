@@ -8,13 +8,20 @@ OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
-OL,8,FMarionettentheater, Tel: 0662/87 24 06
-OL,9, Der NussknackerFDi 16.00h, Mi/Sa 19.30h
-OL,10, Die Zauberfl|te              FDi 19.30h
-OL,11, Der kleine Prinz             FMi 16.00h
-OL,12, Die Fledermaus    FDo 19.30h,FSo 16.00h
-OL,13, Die Zauberfl|te (Kurzfassung)FFr 16.00h
-OL,14, Schneewittchen               FSa 16.00h
+OL,8,FKleines Theater, Tel: 0662/87 21 54
+OL,9, Woyzeck                      FDi 19.30h
+OL,10, Die Banane                   FMi 19.30h
+OL,11, Blaikner & Band: Wos sogga?
+OL,12,                      FDo 17.00 & 21.00h
+OL,13, Edi J{ger: Es ist nur eine Phase, Hase
+OL,14,                              FSo 19.30h
+OL,16,FMarionettentheater, Tel: 0662/87 24 06
+OL,17, Die Zauberfl|te              FDi 19.30h
+OL,18, Der kleine Prinz             FMi 16.00h
+OL,19, Der Nussknacker           FMi/Sa 19.30h
+OL,20, Die Fledermaus    FDo 19.30h,FSo 16.00h
+OL,21, Die Zauberfl|te (Kurzfassung)FFr 16.00h
+OL,22, Schneewittchen               FSa 16.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53302
@@ -27,13 +34,12 @@ OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
 OL,8,FOval, Tel: 0662/87 21 54
-OL,9, Max - Das Schnorchelmonster
-OL,10,                        F   Di/Mi 15.00h
-OL,11, K|chl & J{ger: Loriot Meisterwerke
-OL,12,                           F   Di 19.30h
-OL,14,FSchauspielhaus, Tel: 0662/80 85 85
-OL,15, Bunbury                   FDi/Mi 19.30h
-OL,16,           FDo 15.00 & 19.30h,FSa 19.00h
+OL,9, K|chl & J{ger: Loriot Meisterwerke
+OL,10,                           F   Di 19.30h
+OL,11, Max - Das Schnorchelmonster  FMi 15.00h
+OL,13,FSchauspielhaus, Tel: 0662/80 85 85
+OL,14, Bunbury                   FDi/Mi 19.30h
+OL,15,           FDo 15.00 & 19.30h,FSa 19.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53303
@@ -47,14 +53,13 @@ OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
 OL,8,CWinterfest, Tel: 0662/887 58 01
 OL,10,FGro~es Zelt im Volksgarten
-OL,11, Zip Zap Cirucs: Moya
-OL,12,     F      Di 15.00h,FMi 15.00 & 20.00h
-OL,13,        FDo/Sa 15.00h,FSo 15.00 & 20.00h
-OL,14, Wes Peden: Rollercoster
-OL,15,             F      Di 18.30h,FMi 11.00h
-OL,16,        FDo 17.00h,FSa 18.30h,FSo 11.00h
-OL,18,FCompagniezelt im Volksgarten
-OL,19, Rasposo: HourvariF      Di/Sa/So 17.00h
+OL,11, Wes Peden: Rollercoster
+OL,12,             F      Di 18.30h,FMi 11.00h
+OL,13,        FDo 17.00h,FSa 18.30h,FSo 11.00h
+OL,14, Zip Zap Cirucs: Moya FMi 15.00 & 20.00h
+OL,15,        FDo/Sa 15.00h,FSo 15.00 & 20.00h
+OL,17,FCompagniezelt im Volksgarten
+OL,18, Rasposo: HourvariF      Di/Sa/So 17.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53304
@@ -108,9 +113,9 @@ OL,6,FInnsbruck:
 OL,8,FTreibhaus, Tel: 0512/57 20 00
 OL,9, Markus Koschuh:
 OL,10, Jahrmarkt der Heiterkeiten 2026
-OL,11,                  FDi und Mi / Sa 19.30h
+OL,11,                        FDi/Mi/Sa 19.30h
 OL,12, Christoph & Lollo: Skispringerlieder
-OL,13,                       FSo 03.01. 20.00h
+OL,13,                              FSo 20.00h
 OL,15,FErl:
 OL,17,FFestspielhaus, Tel: 05373/81000
 OL,18, La Traviata               F   Mi 18.00h
@@ -126,13 +131,10 @@ OL,1,Q5]G               ]AKultur     D 7/7
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
-OL,6,FBregenz:
-OL,8,FTheater Kosmos, Tel: 05574/440 34 13
-OL,9, Das Wamperl                 F Di 14.00h
-OL,11,FG|tzis:
-OL,13,FKulturb}hne Ambach, Tel: 05523/64060
-OL,14, Vorarlberger Volkstheater:
-OL,15, Schaffa, schaffe, H}sle baua - Teil 3
-OL,16,                       FDi bis Do 20.00h
+OL,6,FG|tzis:
+OL,8,FKulturb}hne Ambach, Tel: 05523/64060
+OL,9, Vorarlberger Volkstheater:
+OL,10, Schaffa, schaffe, H}sle baua - Teil 3
+OL,11,                       FDi bis Do 20.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

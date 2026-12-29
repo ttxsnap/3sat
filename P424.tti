@@ -22,7 +22,7 @@ OL,16,GEngadin
 OL,17,FChur Bram-  F 12/19 F  5/5 Ffhrb-gutF-
 OL,18,Fbruesch
 OL,19,GDavos       G197/247G 53/53Ggut     G-
-OL,22,KJ                        29.12.26 11:03
+OL,22,KJ                        29.12.26 17:03
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42402
@@ -42,13 +42,13 @@ OL,10,GSchatzalp
 OL,11,FDavos/Klos- F 86/102F 18/18Fgut     Fzu
 OL,12,Fters/Parsenn
 OL,13,GDisentis    G 23/52 G 11/12Ggut     G-
-OL,14,FEngadin     F 55/70 F 12/12Fgut     Fok
+OL,14,FEngadin     F 57/70 F 12/12Fgut     Fok
 OL,15,FScuol Zernez
 OL,16,GEngadin St. G253/330G 55/59Ggut     G-
 OL,17,GMoritz
-OL,18,FFlims Laax- F114/216F 23/26Fgut     F-
+OL,18,FFlims Laax- F134/216F  0/26Fgut     F-
 OL,19,FFalera
-OL,22,KJ                        29.12.26 11:03
+OL,22,KJ                        29.12.26 17:03
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42403
@@ -75,7 +75,7 @@ OL,17,FPontresina/ F  5/15 F  6/8 FS.ende  F-
 OL,18,FEngadin
 OL,19,GS-chanf/    G  0/1  G  0/1 Ggut     Gzu
 OL,20,GEngadin
-OL,22,KJ                        29.12.26 11:03
+OL,22,KJ                        29.12.26 17:03
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42404
@@ -85,11 +85,11 @@ CT,8,T
 OL,1,Q5]G               ]AWintersportD 4/5
 OL,2,Q5]G                 Pistenbericht CH
 OL,3,             CPist.km CAnlagCPisten CTal
-OL,4,FS.BernardinoF 16/27 F 11/11Fk.Info  Fzu
+OL,4,FS.BernardinoF 18/27 F 11/11Fk.Info  Fzu
 OL,5,FPian Cales
 OL,6,GSamedan     G  2/2  G  4/4 Ggut     Gzu
 OL,7,GEngadin
-OL,8,FSamnaun     F214/239F 43/46Fgut     Fok
+OL,8,FSamnaun     F214/239F 44/46Fgut     Fok
 OL,9,FIschgl
 OL,10,GSavognin    G 56/73 G 12/12Ggut     Gok
 OL,11,FSedrun      F 92/103F 20/21Fgut     Fzu
@@ -102,7 +102,7 @@ OL,17,FTschappina- F  9/25 F  4/4 Fgut-fhrbFzu
 OL,18,FHeinzenberg
 OL,19,GTschiert-   G 22/32 G  5/6 Ggut     Gzu
 OL,20,Gschen
-OL,22,KJ                        29.12.26 11:03
+OL,22,KJ                        29.12.26 17:03
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,42405
@@ -119,6 +119,6 @@ OL,8,CTessin
 OL,9,GAirolo      G 12/29 G  7/8 Gfahrbar G-
 OL,10,GNara/Leon-  G  0/18 G  2/6 GS.ende  Gzu
 OL,11,Gtica
-OL,22,KJ                        29.12.26 11:03
+OL,22,KJ                        29.12.26 17:03
 OL,23,A]G420 <-                       -> 425
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

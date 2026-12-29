@@ -3,55 +3,44 @@ PN,53101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/13
+OL,1,Q5]G               ]AKultur     D 1/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FTheater Akzent, Tel: 01/50165-13306
-OL,8, Silvester mit Sky du Mont FDi/Mi 19.30h
-OL,10, Silvester mit den Comedy Hirten
-OL,11,                              FDo 16.00h
-OL,12, Birgit Denk & Band & Tini Kainrath
-OL,13, & Nikolaus Habjan: DENK mit Kultur
-OL,14,G                             FDo 19.30h
-OL,15, Christian Dolezal: Herzensschlampereien
-OL,16,                              FDo 23.00h
+OL,7, Silvester mit Sky du Mont FDi/Mi 19.30h
+OL,8, Silvester mit den Comedy Hirten
+OL,9,                              FDo 16.00h
+OL,10, Birgit Denk & Band & Tini Kainrath
+OL,11, & Nikolaus Habjan: DENK mit Kultur
+OL,12,G                             FDo 19.30h
+OL,13, Christian Dolezal: Herzensschlampereien
+OL,14,                              FDo 23.00h
+OL,16,FCasaNova, Tel: 01/512 21 82
+OL,17, Flo & Wisch: Das Gl}ck hat a Vogerl
+OL,18,                              FDi 19.30h
+OL,19, Stefan Haider: Supplierstunde 2.0
+OL,20,                   FMi 19.30h,FDo 11.00h
+OL,21, Tricky Niki: Silvester-Special
+OL,22,                      FDo 17.00 & 21.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/13
-OL,2,Q5]G                 Theater Wien II
-OL,3,KJ
-OL,4,FSo 27.12. bis So 03.01.
-OL,6,FCasaNova, Tel: 01/512 21 82
-OL,8, Flo & Wisch: Das Gl}ck hat a Vogerl
-OL,9,                              FDi 19.30h
-OL,10, Stefan Haider: Supplierstunde 2.0
-OL,11,                   FMi 19.30h,FDo 11.00h
-OL,12, Tricky Niki: Silvester-Special
-OL,13,                      FDo 17.00 & 21.00h
-OL,23,A]G525 <-    Theater \sterreich -> 532
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53103
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/13
+OL,1,Q5]G               ]AKultur     D 2/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FDschungel Wien, Tel: 01/522 07 20-19
-OL,7, Die wundersamen Abenteuer
-OL,8,Gdes Baron vonGM}nchhausen
-OL,9,               F      Di/Mi/Sa/So 15.30h
-OL,10, Schimmer                     FSo 16.00h
-OL,11,     F   Di/Mi 10.00 & 16.00h,FDo 10.00h
-OL,12, Mit Gef}hl(t)       F   Di/Mi/Do 15.00h
-OL,13, Wenn die Tiere schlafen gehen
-OL,14,                      FSo 10.30 & 15.00h
+OL,7, Schimmer  FMi 10.00 & 16.00h,FDo 10.00h
+OL,8, Mit Gef}hl(t)             FMi/Do 15.00h
+OL,9, Die wundersamen Abenteuer
+OL,10,Gdes Baron vonGM}nchhausen
+OL,11,                        FMi/Sa/So 15.30h
+OL,12, Wenn die Tiere schlafen gehen
+OL,13,                      FSo 10.30 & 15.00h
 OL,15,FTheater Center Forum, Tel: 01/310 46 46
 OL,16,FI  GAu~er Kontrolle
 OL,17,        FDi/Mi 19.30h,FDo 16.00 & 19.30h
@@ -61,11 +50,11 @@ OL,20,FIIIGDie sch|ne Helena
 OL,21,        FDi/Mi 20.00h,FDo 16.30 & 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53104
-SC,0004
+PN,53103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/13
+OL,1,Q5]G               ]AKultur     D 3/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -84,11 +73,11 @@ OL,18,                              FDo 14.45h
 OL,19, Single Bells                 FSa 19.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53105
-SC,0005
+PN,53104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/13
+OL,1,Q5]G               ]AKultur     D 4/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -105,11 +94,11 @@ OL,18, Herby Stanonik: Bildungscheu
 OL,19,                       FSo 03.01. 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53106
-SC,0006
+PN,53105
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/13
+OL,1,Q5]G               ]AKultur     D 5/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -122,14 +111,14 @@ OL,12, Pepi Hopf: Das Beste kommt noch!
 OL,13,                              FDo 19.30h
 OL,15,FLucky Punch Comedy Club,
 OL,16,F>>www.luckypunch-comedyclub.at
-OL,17, Mixed Show       FDi und Mi / So 20.00h
+OL,17, Mixed Show             FDi/Mi/So 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53107
-SC,0007
+PN,53106
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/13
+OL,1,Q5]G               ]AKultur     D 6/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -140,19 +129,19 @@ OL,9, Die Kinderzauberfl|te     FFr/So 16.00h
 OL,10, H{nsel und Gretel            FSa 16.00h
 OL,11, Die Zauberfl|te              FSa 19.00h
 OL,13,FMuseumsQuartier, Tel: 01/524 33 21-0
-OL,14,FHalle E
-OL,15, Fack Ju G|hte - Das Musical
-OL,16,                FDi/Mi 20.00h,FDo 14.00h
-OL,17,           FSa 14.30 & 19.30h,FSo 14.00h
-OL,18,FHalle G        F
-OL,19, tanzt.: Schneewittchen       FDi 20.00h
+OL,15,FHalle E
+OL,16, Fack Ju G|hte - Das Musical
+OL,17,                FDi/Mi 20.00h,FDo 14.00h
+OL,18,           FSa 14.30 & 19.30h,FSo 14.00h
+OL,19,FHalle G        F
+OL,20, tanzt.: Schneewittchen       FDi 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53108
-SC,0008
+PN,53107
+SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 8/13
+OL,1,Q5]G               ]AKultur     D 7/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -168,52 +157,41 @@ OL,14, Severin Groebner: Ich bin das Volk!
 OL,15,                           FSa/So 19.30h
 OL,16, Thomas Maurer: Maurer.Kafka.Komisch
 OL,17,                              FSo 11.00h
+OL,19,FOdeon, Tel: 01/216 51 27
+OL,20, Salto Vitale        FDi/Mi/Do/So 20.00h
+OL,23,A]G525 <-    Theater \sterreich -> 532
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53108
+SC,0008
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 8/11
+OL,2,Q5]G                 Theater Wien II
+OL,3,KJ
+OL,4,FSo 27.12. bis So 03.01.
+OL,6,FOrpheum, Tel: 01/481 17 17
+OL,7, Roland D}ringer: Regenerationsabend 3.0
+OL,8,                              FDi 19.30h
+OL,9, Dolce Vita: Die ABBA-Show    FMi 19.30h
+OL,10, Jimmy Schlager: Das Beste aus 2026
+OL,11,                      FDo 13.30 & 18.30h
+OL,12, Peter & Tekal:
+OL,13, Es ist ein ArztGentsprungen  FSo 19.30h
+OL,15,FPeterskirche - Oper in der Krypta,
+OL,16,FTel: 0680/318 33 11
+OL,17, Bach bei Nacht               FDi 21.30h
+OL,18, Die Zauberfl|te              FMi 14.30h
+OL,19,        FDo/Sa 11.30 & 14.30h,FSo 11.30h
+OL,20, Silvester-Gala               FDo 19.00h
+OL,21, Die Fledermaus            FSa/So 18.00h
+OL,22, Don Giovanni                 FSo 14.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53109
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 9/13
-OL,2,Q5]G                 Theater Wien II
-OL,3,KJ
-OL,4,FSo 27.12. bis So 03.01.
-OL,6,FOdeon, Tel: 01/216 51 27
-OL,7, Salto Vitale        FDi/Mi/Do/So 20.00h
-OL,9,FOrpheum, Tel: 01/481 17 17
-OL,10, Roland D}ringer: Regenerationsabend 3.0
-OL,11,                              FDi 19.30h
-OL,12, Dolce Vita: Die ABBA-Show    FMi 19.30h
-OL,13, Jimmy Schlager: Das Beste aus 2026
-OL,14,                      FDo 13.30 & 18.30h
-OL,15, Peter & Tekal:
-OL,16, Es ist ein ArztGentsprungen  FSo 19.30h
-OL,23,A]G525 <-    Theater \sterreich -> 532
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53110
-SC,0010
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D10/13
-OL,2,Q5]G                 Theater Wien II
-OL,3,KJ
-OL,4,FSo 27.12. bis So 03.01.
-OL,6,FPeterskirche - Oper in der Krypta,
-OL,7,FTel: 0680/318 33 11
-OL,8, Goldberg-Variationen         FDi 17.00h
-OL,9, Bach bei Nacht               FDi 21.30h
-OL,10, Die Zauberfl|te              FMi 14.30h
-OL,11,        FDo/Sa 11.30 & 14.30h,FSo 11.30h
-OL,12, Silvester-Gala               FDo 19.00h
-OL,13, Die Fledermaus            FSa/So 18.00h
-OL,14, Don Giovanni                 FSo 14.30h
-OL,23,A]G525 <-    Theater \sterreich -> 532
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53111
-SC,0011
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D11/13
+OL,1,Q5]G               ]AKultur     D 9/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -232,11 +210,11 @@ OL,19, Maria Theresia            FDi/Mi 18.30h
 OL,20,FDo/Sa 15.00 & 19.30h,FSo 14.00 & 18.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53112
-SC,0012
+PN,53110
+SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D12/13
+OL,1,Q5]G               ]AKultur     D10/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -252,11 +230,11 @@ OL,16, Alles bleibt anders       FDi/Mi 20.00h
 OL,17,   FDo 19.00 & 22.30h,FSa 16.00 & 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53113
-SC,0013
+PN,53111
+SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D13/13
+OL,1,Q5]G               ]AKultur     D11/11
 OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.

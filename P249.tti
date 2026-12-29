@@ -1,5 +1,31 @@
 DE,3sat HD
 PN,24901
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G          Sport:FDie letzte Seite
+OL,3,KJ
+OL,4,FAbseits: Spr}che und Zitate
+OL,6, "Ohne Schei~? H|rl und Lanisek? Damn!
+OL,7, Das habe ich nicht mitbekommen, ich war
+OL,8, zu viel mit Medien besch{ftigt."
+OL,9,FSkisprung-Olympiasieger Philipp Raimund
+OL,10,Fin  seiner Interview-Runde, nachdem er
+OL,11,Fvom Qualifikations-Aus der Tournee-Mit-
+OL,12,Ffavoriten Jan H|rl (AUT) und Anze Lani-
+OL,13,Fsek (SLO) in Oberstdorf geh|rt hatte.
+OL,15, "Nein, ich m|chte weder Kommentator
+OL,16, noch Trainer werden. (...) Ich m|chte
+OL,17, f}r immer Skispringer bleiben. Mein ho-
+OL,18, hes Niveau halten und ein Superheld
+OL,19, bleiben."
+OL,20,FDer 54-j{hrige Noriaki Kasai, Skiflug-
+OL,21,Fweltmeister von 1994, zu seinen Pl{nen.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 250
+FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,24902
 SC,0001
 PS,8240
 CT,8,T
@@ -11,20 +37,20 @@ OL,6, "Ohne Schei~? H|rl und Lanisek? Damn!
 OL,7, Das habe ich nicht mitbekommen, ich war
 OL,8, zu viel mit Medien besch{ftigt."
 OL,9,FSkisprung-Olympiasieger Philipp Raimund
-OL,10,Ffiel w{hrend seiner Interview-Runde aus
-OL,11,Fallen Wolken, als er vom doppelten
-OL,12,FPaukenschlag in der Qualifikation von
-OL,13,FOberstdorf erfuhr: Die Tournee-Sieg-
-OL,14,FAnw{rter Jan H|rl (AUT) und Anze Lani-
-OL,15,Fsek (SLO) schieden bei Dauerregen aus.
-OL,17, "Gute Trainer bilden gute Fu~ballspie-
-OL,18, ler aus."
-OL,19,FLuis de la Fuente sieht den Schl}ssel
-OL,20,Ff}r die Erfolge im spanischen Fu~ball
-OL,21,Fin der Ausbildung der Trainer.
+OL,10,Fin  seiner Interview-Runde, nachdem er
+OL,11,Fvom Qualifikations-Aus der Tournee-Mit-
+OL,12,Ffavoriten Jan H|rl (AUT) und Anze Lani-
+OL,13,Fsek (SLO) in Oberstdorf geh|rt hatte.
+OL,15, "Nein, ich m|chte weder Kommentator
+OL,16, noch Trainer werden. (...) Ich m|chte
+OL,17, f}r immer Skispringer bleiben. Mein ho-
+OL,18, hes Niveau halten und ein Superheld
+OL,19, bleiben."
+OL,20,FDer 54-j{hrige Noriaki Kasai, Skiflug-
+OL,21,Fweltmeister von 1994, zu seinen Pl{nen.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 250
-PN,24902
+PN,24903
 SC,0002
 PS,8240
 CT,8,T
@@ -39,11 +65,13 @@ OL,9, brauchen wir nicht lange um den hei~en
 OL,10, Brei herumreden. Wir wissen ja, wir
 OL,11, werden die Tournee nicht gewinnen
 OL,12, dieses Jahr."
-OL,13,FSkisprung-Olympiasieger Andreas
-OL,14,FWellinger (Platz 39 in der Quali) hat
-OL,15,Fden desolaten Zustand des deutschen
-OL,16,FTeams vor Beginn der Vierschanzen-
-OL,17,Ftournee mit deutlichen Worten
-OL,18,Fbeschrieben.
+OL,13,FSkisprung-Olympiasieger Andreas Wellin-
+OL,14,Fger (Platz 39 in der Quali) beschreibt
+OL,15,Fden desolaten Zustand des DSV-Teams vor
+OL,16,FBeginn der Vierschanzentournee
+OL,18, "Gute Trainer bilden gute Fu~ballspie-
+OL,19, ler aus."
+OL,20,FLuis de la Fuente zum Schl}ssel f}r die
+OL,21,FErfolge des spanischen Fu~balls
 OL,22,KJ
 OL,23,A]G200 <-                       -> 250

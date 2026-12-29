@@ -6,21 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachmittagGvon Salzburg bis ins
-OL,6,GBurgenland windig und wechselhaft mit
-OL,7,GWolken, Regen-, ab rund 1000m Schnee-
-OL,8,Gschauern und ein bisschen Sonne. Im
-OL,9,GS}den und Westen zunehmend sonnig,
-OL,10,Gnur stellenweise l{nger nebelig tr}b.
-OL,11,GMild mit meist 5 bis 13 Grad, nur bei
-OL,12,Gz{hem Nebel um 2 Grad.
-OL,14,FMorgenGviele Wolken oder auch z{her
-OL,15,GNebel, weitgehend aber trocken.
-OL,16,GZwischendurch auch Sonne. Auf den
-OL,17,GBergen teils starker S-Wind.
-OL,18,GH|chstwerte: 2 bis 11, in 2000m H|he
-OL,19,Gzu Mittag um 0 Grad.
-OL,22,F                             ORF 10:00h
+OL,5,FHeute NachtGzun{chst noch einzelne
+OL,6,GRegenschauer, besonders entlang und
+OL,7,Gn|rdlich der Donau. Tiefstwerte zwi-
+OL,8,Gschen -7 Grad im Lungau und +7 Grad
+OL,9,Gin Wien.
+OL,11,FMorgenGviele Wolken oder auch z{her
+OL,12,GNebel, weitgehend aber trocken. In
+OL,13,Geinigen Regionen schimmert die Sonne
+OL,14,Gdurch die Wolkenfelder. Auf den
+OL,15,GBergen kommt starker S-Wind auf, in
+OL,16,Gtiefen Lagen ist der Wind nur schwach
+OL,17,Gbis m{~ig. H|chsttemperaturen: 2 bis
+OL,18,G11, in 2000m H|he zu Mittag um 0
+OL,19,GGrad.
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -36,15 +36,13 @@ OL,7,GSchneefall. Schneefallgrenze: von
 OL,8,GNord nach S}d 800 bis 1400m.
 OL,9,GZeitweise windig und 2 bis 9, im S}d-
 OL,10,Gosten bis 12 Grad.
-OL,12,GIn derFSilvesternachtGnur noch ein-
-OL,13,Gzelne Schnee- unter 1000m auch Regen-
-OL,14,Gschauer, vor allem im S}den und in
-OL,15,GVorarlberg. Um Mitternacht meist
-OL,16,Gleichte Plusgrade, in Tirol mit
-OL,17,GWolkenl}cken stellenweise frostig.
-OL,18,GMancherorts lebhafter SW-Wind,
-OL,19,Gspeziell in Nieder|sterreich.
-OL,21,F                             ORF 10:00h
+OL,12,GIn derFSilvesternachtGwerden die
+OL,13,GSchauer weniger. Um Mitternacht meist
+OL,14,Gleichte Plusgrade, in Tirol mit
+OL,15,GWolkenl}cken stellenweise frostig.
+OL,16,GMancherorts lebhafter SW-Wind,
+OL,17,Gspeziell in Nieder|sterreich.
+OL,19,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -69,6 +67,6 @@ OL,17,Gbis +7, im SO bis zu +10 Grad.
 OL,19,FSo:GZeitweise Schneefall, in tiefen
 OL,20,GLagen auch Regen. Teils windig und
 OL,21,Gmaximal -4 bis +4 Grad.
-OL,22,F                             ORF 10:00h
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

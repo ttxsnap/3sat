@@ -29,7 +29,7 @@ OL,3,KJ
 OL,4,FSalzburg - Museum der Moderne
 OL,5, (Tel: 0662/84 22 20)G
 OL,6, t{glich au~er Mo 10-18h
-OL,7,F28.12.:G10.18h,F31.12.:G10-14h
+OL,7,F31.12.:G10-14h
 OL,8,F01.01.:G12-18h,F04.01.:G10-18h
 OL,10,FM|nchsbergG(M|nchsberg 32)G
 OL,11,CStano Filko                    F-07.02.
@@ -68,11 +68,10 @@ OL,3,KJ
 OL,4,FKlagenfurt - Stadtgalerie
 OL,5, (Theaterg.4,GTel: 0463/537-5545)
 OL,6, t{glich au~er Mo 10-18hG
-OL,7,FBis 27.12. geschlossen
-OL,8,CKarlheinz Simonitsch
-OL,9,C/ Franz Grabmayr               F-31.01.
-OL,10,FAlpen-Adria-GalerieG(Theaterpl.3)
-OL,11,CDrago Druskovic          F16.12.-31.01.
+OL,7,CKarlheinz Simonitsch
+OL,8,C/ Franz Grabmayr               F-31.01.
+OL,9,FAlpen-Adria-GalerieG(Theaterpl.3)
+OL,10,CDrago Druskovic                F-31.01.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52105
@@ -158,7 +157,7 @@ OL,14,CTorkwase Tyson                 F-24.01.
 OL,16,FDornbirn  - Flatz Museum
 OL,17, (Marktstr.33, Tel: 05572/306 48 39)
 OL,18, Do 17-20h, Fr 15-17h, Sa 11-17h
-OL,19,FBis 29.12. geschlossen, 30.12.:G13-19h
+OL,19,F30.12.:G13-19h
 OL,20,CWalter Niedermayr              F-31.01.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

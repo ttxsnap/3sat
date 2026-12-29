@@ -3,7 +3,7 @@ PN,53701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/11
+OL,1,Q5]G               ]AKultur     D 1/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
 OL,4,FKarl Ratzer Trio & Extracello u.a.
@@ -18,276 +18,312 @@ OL,12,FThe Magic Of Hans Zimmer
 OL,13, Fr 01.01. Wien Stadthalle
 OL,14,FSimply The Quartet
 OL,15, Fr 01.01. Baden Cafe Central: 11.00h
-OL,16,FUdo Tribute Band
-OL,17, Fr 01.01. Sirnitz Schloss Albeck
-OL,18,FSir Oliver Mally
-OL,19, Fr 01.01. Krumpendorf Kirche: 15.00h
+OL,16,FSir Oliver Mally
+OL,17, Fr 01.01. Krumpendorf Kirche: 15.00h
+OL,18,FUdo Tribute Band
+OL,19, Fr 01.01. Sirnitz Schloss Albeck
+OL,20,FThe Music Of Star Wars
+OL,21, Sa 02.01. Wien Stadthalle
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/11
+OL,1,Q5]G               ]AKultur     D 2/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
-OL,4,FThe Music Of Star Wars
-OL,5, Sa 02.01. Wien Stadthalle
-OL,6,FHans Theessink
-OL,7, 02.01.-05.01. Wien Jazzland
-OL,8,FNekrodeus /Reign Of Vermin /Necroscopy
-OL,9, Sa 02.01. Freistadt Salzhof
+OL,4,FHans Theessink
+OL,5, 02.01.-05.01. Wien Jazzland
+OL,6,FNekrodeus /Reign Of Vermin /Necroscopy
+OL,7, Sa 02.01. Freistadt Salzhof
+OL,8,FDie Nacht der Musicals
+OL,9, Sa 02.01. Altenmarkt/Pongau Festhalle
 OL,10,FDie Nacht der Musicals
-OL,11, Sa 02.01. Altenmarkt/Pongau Festhalle
-OL,12,FDie Nacht der Musicals
-OL,13, Sa 02.01. Klagenfurt Messe-Arena 5
-OL,14,FBoogie Kathi & Band / Hot Blend
-OL,15, Sa 02.01. Innsbruck Bierstindl
-OL,16,FH.P. Zinker
-OL,17, Sa 02.01. Dornbirn Spielboden
-OL,18,FThe Original Golden Voices Of Gospel
-OL,19, Sa 02.01. G|tzis Kulturb}hne Ambach
+OL,11, Sa 02.01. Klagenfurt Messe-Arena 5
+OL,12,FBoogie Kathi & Band / Hot Blend
+OL,13, Sa 02.01. Innsbruck Bierstindl
+OL,14,FH.P. Zinker
+OL,15, Sa 02.01. Dornbirn Spielboden
+OL,16,FThe Original Golden Voices Of Gospel
+OL,17, Sa 02.01. G|tzis Kulturb}hne Ambach
+OL,18,FJazzorch.Vorarlberg & Phoebe Violat 4t
+OL,19, So 03.01. Wien Porgy & Bess
+OL,20,FGerhard Aflenzer Broadway Big Band
+OL,21, So 03.01. Baden Casino
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/11
+OL,1,Q5]G               ]AKultur     D 3/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
-OL,4,FJazzorch.Vorarlberg & Phoebe Violat 4t
-OL,5, So 03.01. Wien Porgy & Bess
-OL,6,FGerhard Aflenzer Broadway Big Band
-OL,7, So 03.01. Baden Casino
-OL,8,FDie Nacht der Musicals
-OL,9, So 03.01. Zell/See Congress Center
-OL,10,FDie Nacht der Musicals
-OL,11, So 03.01. Innsbruck Congress
-OL,12,FChristoph & Lollo
-OL,13, So 03.01. Innsbruck Treibhaus
-OL,14,FErika Stucky Trio
-OL,15, So 03.01. St.Johann/Tirol Alte Gerberei
-OL,16,FBravour Schrammeln
-OL,17, Mo 04.01. Wien Bockkeller
+OL,4,FDie Nacht der Musicals
+OL,5, So 03.01. Zell/See Congress Center
+OL,6,FDie Nacht der Musicals
+OL,7, So 03.01. Innsbruck Congress
+OL,8,FChristoph & Lollo
+OL,9, So 03.01. Innsbruck Treibhaus
+OL,10,FErika Stucky Trio
+OL,11, So 03.01. St.Johann/Tirol Alte Gerberei
+OL,12,FBravour Schrammeln
+OL,13, Mo 04.01. Wien Bockkeller
+OL,14,FDie Nacht der Musicals
+OL,15, Mo 04.01. Steyr Stadttheater
+OL,16,FJakob Helling Vienna Jazz Orchestra
+OL,17, Di 05.01. Wien Porgy & Bess
 OL,18,FDie Nacht der Musicals
-OL,19, Mi 04.01. Steyr Stadttheater
+OL,19, Di 05.01. Linz Brucknerhaus
+OL,20,FBlackout JA / Selectress Coco u.a.
+OL,21, Di 05.01. Linz Stadtwerkstatt
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/11
+OL,1,Q5]G               ]AKultur     D 4/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
-OL,4,FJakob Helling Vienna Jazz Orchestra
-OL,5, Di 05.01. Wien Porgy & Bess
-OL,6,FDie Nacht der Musicals
-OL,7, Di 05.01. Linz Brucknerhaus
-OL,8,FBlackout JA / Selectress Coco u.a.
-OL,9, Di 05.01. Linz Stadtwerkstatt
-OL,10,FABBA - Mamma Mia and much more
-OL,11, Di 05.01. Weiz Kunsthaus
-OL,12,FRaphael Wressnig Trio
-OL,13, Di 05.01. Frauental Bluegarage
-OL,14,FHeacysaurus
-OL,15, Di 05.01. Salzburg Szene: 17.00h
-OL,16,FBilgeri & Nussbaumer & Bonmassar u.v.a.
-OL,17, Di 05.01. Dornbirn Spielboden
-OL,18,FDie Nacht der Musicals
-OL,19, 06.01.+07.01. Amstetten J.P|lz-Halle
-OL,20,FABBA - Mamma Mia and much more
-OL,21, Mi 06.01. Salzburg Congress
+OL,4,FABBA - Mamma Mia and much more
+OL,5, Di 05.01. Weiz Kunsthaus
+OL,6,FRaphael Wressnig Trio
+OL,7, Di 05.01. Frauental Bluegarage
+OL,8,FHeacysaurus
+OL,9, Di 05.01. Salzburg Szene: 17.00h
+OL,10,FBilgeri & Nussbaumer & Bonmassar u.v.a.
+OL,11, Di 05.01. Dornbirn Spielboden
+OL,12,FDie Nacht der Musicals
+OL,13, 06.01.+07.01. Amstetten J.P|lz-Halle
+OL,14,FABBA - Mamma Mia and much more
+OL,15, Mi 06.01. Salzburg Congress
+OL,16,FDie Nacht der Musicals
+OL,17, Mi 06.01. Schwaz SZentrum
+OL,18,FOldSchoolBasterds & Holy Horns
+OL,19, Do 07.01. Salzburg Oval
+OL,20,FDrew Sarich & Mark Seibert & Jan Ammann
+OL,21, 08.01.-09.01. Wien Globe/Marx Halle
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53705
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/11
+OL,1,Q5]G               ]AKultur     D 5/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
-OL,4,FDie Nacht der Musicals
-OL,5, Mi 06.01. Schwaz SZentrum
-OL,6,FOldSchoolBasterds & Holy Horns
-OL,7, Do 07.01. Salzburg Oval
-OL,8,FDrew Sarich & Mark Seibert & Jan Ammann
-OL,9, 08.01.-09.01. Wien Globe/Marx Halle
-OL,10,FGro~m}tterchen Hatz & Jasna Sandic
-OL,11, Fr 08.01. Wien Sargfabrik
-OL,12,FCh.Steinbach & N.Rochelle & P.Kern u.a.
-OL,13, Fr 08.01. Wien Metropol
-OL,14,FMonti Beton
-OL,15, Fr 08.01. Wien Orpheum
-OL,16,FReinhard Reiskopf & Elvis Tribute
-OL,17, Fr 08.01. Mistelbach Altes Depot
-OL,18,FDie Nacht der Musicals
-OL,19, Fr 08.01. V|cklabruck Stadtsaal
-OL,20,FDie Nacht der Musicals
-OL,21, Fr 08.01. Salzburg Congress
+OL,4,FGro~m}tterchen Hatz & Jasna Sandic
+OL,5, Fr 08.01. Wien Sargfabrik
+OL,6,FCh.Steinbach & N.Rochelle & P.Kern u.a.
+OL,7, Fr 08.01. Wien Metropol
+OL,8,FMonti Beton
+OL,9, Fr 08.01. Wien Orpheum
+OL,10,FReinhard Reiskopf & Elvis Tribute
+OL,11, Fr 08.01. Mistelbach Altes Depot
+OL,12,FDie Nacht der Musicals
+OL,13, Fr 08.01. V|cklabruck Stadtsaal
+OL,14,FDie Nacht der Musicals
+OL,15, Fr 08.01. Salzburg Congress
+OL,16,FTulsadoom / Death Fuck Oasch Zipfi
+OL,17, Fr 08.01. Salzburg Rockhouse
+OL,18,FEuroteuro
+OL,19, Fr 08.01. Salzburg ARGEkultur
+OL,20,CRising Stars
+OL,21,FTres Caballeros / Vroni Frisch u.a.
+OL,22, 08.01.-10.01. Bad Hofgastein S{gewerk
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53706
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/11
+OL,1,Q5]G               ]AKultur     D 6/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
-OL,4,FTulsadoom / Death Fuck Oasch Zipfi
-OL,5, Fr 08.01. Salzburg Rockhouse
-OL,6,FEuroteuro
-OL,7, Fr 08.01. Salzburg ARGEkultur
-OL,8,CRising Stars
-OL,9,FTres Caballeros / Vroni Frisch u.a.
-OL,10, 08.01.-10.01. Bad Hofgastein S{gewerk
-OL,11,FThe Lost Angels - Tribute To Colosseum
-OL,12, Fr 08.01. Klagenfurt Eboardmuseum
-OL,13,FABBA - Mamma Mia and much more
-OL,14, Fr 08.01. Innsbruck Congress
-OL,15,FTOI
-OL,16, Fr 08.01. Innsbruck Treibhaus
-OL,17,FonQ Five
-OL,18, Fr 08.01. Imst Stadtb}hne
-OL,19,FDawood Sarkhosh
-OL,20, Sa 09.01. Wien Stadthalle
-OL,21,FLaFee / KafF Panda
-OL,22, Sa 09.01. Wien Gasometer
+OL,4,FThe Lost Angels - Tribute To Colosseum
+OL,5, Fr 08.01. Klagenfurt Eboardmuseum
+OL,6,FABBA - Mamma Mia and much more
+OL,7, Fr 08.01. Innsbruck Congress
+OL,8,FTOI
+OL,9, Fr 08.01. Innsbruck Treibhaus
+OL,10,FonQ Five
+OL,11, Fr 08.01. Imst Stadtb}hne
+OL,12,FDawood Sarkhosh
+OL,13, Sa 09.01. Wien Stadthalle
+OL,14,FLaFee / KafF Panda
+OL,15, Sa 09.01. Wien Gasometer
+OL,16,FOrges & The Ockus-Rockus Band & Strings
+OL,17, Sa 09.01. Wien Porgy & Bess
+OL,18,FMonti Beton
+OL,19, Sa 09.01. Wien Metropol
+OL,20,FThe Elvis Presley Roadshow
+OL,21, Sa 09.01. Linz Posthof
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53707
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/11
+OL,1,Q5]G               ]AKultur     D 7/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
-OL,4,FOrges & The Ockus-Rockus Band & Strings
-OL,5, Sa 09.01. Wien Porgy & Bess
-OL,6,FMonti Beton
-OL,7, Sa 09.01. Wien Metropol
-OL,8,FThe Elvis Presley Roadshow
-OL,9, Sa 09.01. Linz Posthof
-OL,10,FDie Nacht der Musicals
-OL,11, Sa 09.01. Ried/Innkreis O\V Saal
-OL,12,FGabry Ponte
-OL,13, Sa 09.01. Graz Stadthalle
-OL,14,FABBA - Mamma Mia and much more
-OL,15, Sa 09.01. Feldbach Zentrum
-OL,16,FGunther Schuller Band
-OL,17, Sa 09.01. Frauental Bluegarage
-OL,18,FOliver Welter
-OL,19, Sa 09.01. Innsbruck Treibhaus
-OL,20,FScoop /Incriminate /Ritualize /Bl!mey
-OL,21, Sa 09.01. Innsbruck p.m.k.
+OL,4,FDie Nacht der Musicals
+OL,5, Sa 09.01. Ried/Innkreis O\V Saal
+OL,6,FGabry Ponte
+OL,7, Sa 09.01. Graz Stadthalle
+OL,8,FABBA - Mamma Mia and much more
+OL,9, Sa 09.01. Feldbach Zentrum
+OL,10,FGunther Schuller Band
+OL,11, Sa 09.01. Frauental Bluegarage
+OL,12,FOliver Welter
+OL,13, Sa 09.01. Innsbruck Treibhaus
+OL,14,FScoop /Incriminate /Ritualize /Bl!mey
+OL,15, Sa 09.01. Innsbruck p.m.k.
+OL,16,FThomas Blugs Rockanarchie
+OL,17, Sa 09.01. Hard Kammgarn
+OL,18,FInsieme
+OL,19, So 10.01. Wien Metropol
+OL,20,FABBA - Mamma Mia and much more
+OL,21, So 10.01. Stockerau Stadtsaal Z 2000
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53708
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 8/11
+OL,1,Q5]G               ]AKultur     D 8/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
-OL,4,FThomas Blugs Rockanarchie
-OL,5, Sa 09.01. Hard Kammgarn
-OL,6,FInsieme
-OL,7, So 10.01. Wien Metropol
-OL,8,FABBA - Mamma Mia and much more
-OL,9, So 10.01. Stockerau Stadtsaal Z 2000
-OL,10,FDie Nacht der Musicals
-OL,11, So 10.01. Wels Stadttheater
-OL,12,FE.Steinbauer & O\ Concert-Schrammeln
-OL,13, So 10.01. Bad Schallerbach Atrium
-OL,14,FBig Band Traun
-OL,15, So 10.01. Traun Spinnerei
-OL,16,FSchlagertherapie
-OL,17, So 10.01. Weiz Kunsthaus
-OL,18,FAndres Coll Cosmic Trio
-OL,19, So 10.01. Salzburg Jazzit
-OL,20,FMonday Night Orchestra
-OL,21, Mo 11.01. Wels Alter Schl8hof
+OL,4,FDie Nacht der Musicals
+OL,5, So 10.01. Wels Stadttheater
+OL,6,FE.Steinbauer & O\ Concert-Schrammeln
+OL,7, So 10.01. Bad Schallerbach Atrium
+OL,8,FBig Band Traun
+OL,9, So 10.01. Traun Spinnerei
+OL,10,FSchlagertherapie
+OL,11, So 10.01. Weiz Kunsthaus
+OL,12,FAndres Coll Cosmic Trio
+OL,13, So 10.01. Salzburg Jazzit
+OL,14,FMonday Night Orchestra
+OL,15, Mo 11.01. Wels Alter Schl8hof
+OL,16,FDie Nacht der Musicals
+OL,17, Mo 11.01. Liezen Kulturhaus
+OL,18,FLaFee
+OL,19, Mo 11.01. Innsbruck Music Hall
+OL,20,FDOTA & Das klitzekleine Orchester
+OL,21, Di 12.01. Wien Konzerthaus
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53709
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 9/11
+OL,1,Q5]G               ]AKultur     D 9/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
-OL,4,FDie Nacht der Musicals
-OL,5, Mo 11.01. Liezen Kulturhaus
-OL,6,FLaFee
-OL,7, Mo 11.01. Innsbruck Music Hall
-OL,8,FDOTA & Das klitzekleine Orchester
-OL,9, Di 12.01. Wien Konzerthaus
-OL,10,FSeberg & Kolar & Hojsa
-OL,11, Di 12.01. Wr.Neustadt Kasematten
-OL,12,FEva Mattes & Ensemble Verve
-OL,13, Di 12.01. Linz Posthof
-OL,14,FKatrin Weber Sextett
-OL,15, Di 12.01. Wels Alter Schl8hof
-OL,16,FDie Nacht der Musicals
-OL,17, 12.01.+13.01. Graz Orpheum
-OL,18,FStrauss+Molden/Voodoo J}rgens/Mabo u.a.
-OL,19, Mi 13.01. Wien Globe/Marx Halle
-OL,20,FLukas Sch|nsgibl & Michael Schnell
-OL,21, 13.01. St.P|lten Cinema Paradiso:09.30h
+OL,4,FSeberg & Kolar & Hojsa
+OL,5, Di 12.01. Wr.Neustadt Kasematten
+OL,6,FEva Mattes & Ensemble Verve
+OL,7, Di 12.01. Linz Posthof
+OL,8,FKatrin Weber Sextett
+OL,9, Di 12.01. Wels Alter Schl8hof
+OL,10,FDie Nacht der Musicals
+OL,11, 12.01.+13.01. Graz Orpheum
+OL,12,FStrauss+Molden/Voodoo J}rgens/Mabo u.a.
+OL,13, Mi 13.01. Wien Globe/Marx Halle
+OL,14,FLukas Sch|nsgibl & Michael Schnell
+OL,15, 13.01. St.P|lten Cinema Paradiso:09.30h
+OL,16,FDer Nino aus Wien
+OL,17, Mi 13.01. Baden Cinema Paradiso
+OL,18,FBirgit Denk & Die Novaks
+OL,19, Do 14.01. Wien Metropol
+OL,20,FMary Broadcast Band
+OL,21, Do 14.01. Wien Chelsea
+OL,22,FMichael RussGDo 14.01. Wien The Loft
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53710
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D10/11
+OL,1,Q5]G               ]AKultur     D10/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
 OL,4,FDer Nino aus Wien
-OL,5, Mi 13.01. Baden Cinema Paradiso
-OL,6,FBirgit Denk & Die Novaks
-OL,7, Do 14.01. Wien Metropol
-OL,8,FMichael Russ
-OL,9, Do 14.01. Wien The Loft
-OL,10,FMary Broadcast Band
-OL,11, Do 14.01. Wien Chelsea
-OL,12,FDer Nino aus Wien
-OL,13, Do 14.01. St.P|lten Cinema Paradiso
-OL,14,FThe Magic Of ABBA
-OL,15, Do 14.01. St.Valentin Valentinum
-OL,16,FAustrofred & Kurt Razelli
-OL,17, Do 14.01. Linz Posthof
-OL,18,FThe Classic Rock Tribute plays Beatles
-OL,19, Do 14.01. Wels Alter Schl8hof
-OL,20,FThe Fugitives
-OL,21, Do 14.01. Stainach ccw
+OL,5, Do 14.01. St.P|lten Cinema Paradiso
+OL,6,FThe Magic Of ABBA
+OL,7, Do 14.01. St.Valentin Valentinum
+OL,8,FAustrofred & Kurt Razelli
+OL,9, Do 14.01. Linz Posthof
+OL,10,FThe Classic Rock Tribute plays Beatles
+OL,11, Do 14.01. Wels Alter Schl8hof
+OL,12,FThe Fugitives
+OL,13, Do 14.01. Stainach ccw
+OL,14,FBluatschink
+OL,15, Do 14.01. W|rgl VZ Komma
+OL,16,FDie Nacht der Musicals
+OL,17, Do 14.01. Bregenz Festspielhaus
+OL,18,FMoritz Molnar+Necessary Evil/High Brian
+OL,19, Fr 15.01. Wien Arena
+OL,20,FDafne Vicente-Sandoval's Royal Darkroom
+OL,21, Fr 15.01. Wien echoraum
+OL,22,F\zlem BulutGFr 15.01. Wien Sargfabrik
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53711
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D11/11
+OL,1,Q5]G               ]AKultur     D11/12
 OL,2,Q5]G                 Shows & Bands A
 OL,3,KJ
-OL,4,FBluatschink
-OL,5, Do 14.01. W|rgl VZ Komma
-OL,6,FDie Nacht der Musicals
-OL,7, Do 14.01. Bregenz Festspielhaus
-OL,8,FMoritz Molnar+Necessary Evil/High Brian
-OL,9, Fr 15.01. Wien Arena
-OL,10,F\zlem Bulut
-OL,11, Fr 15.01. Wien Sargfabrik
-OL,12,FDafne Vicente-Sandoval's Royal Darkroom
-OL,13, Fr 15.01. Wien echoraum
-OL,14,FThe Bad Powells
-OL,15, 15.01.+16.01. Wien Metropol
-OL,16,FSouad Massi
-OL,17, Fr 15.01. St.P|lten Festspielhaus
-OL,18,FBurnout Grannys / T}rb|witch
-OL,19, Fr 15.01. St.P|lten Freiraum
-OL,20,FClaudia Fenzl & Dominik Plangger
-OL,21, Fr 15.01. Gro~-Enzersdorf Kotter
+OL,4,FThe Bad Powells
+OL,5, 15.01.+16.01. Wien Metropol
+OL,6,FSouad Massi
+OL,7, Fr 15.01. St.P|lten Festspielhaus
+OL,8,FBurnout Grannys / T}rb|witch
+OL,9, Fr 15.01. St.P|lten Freiraum
+OL,10,FClaudia Fenzl & Dominik Plangger
+OL,11, Fr 15.01. Gro~-Enzersdorf Kotter
+OL,12,FOstw{rts
+OL,13, Fr 15.01. Kottingbrunn Schloss
+OL,14,FSix-Score/Vor die Hunde/Calories Impact
+OL,15, Fr 15.01. Linz Kapu
+OL,16,FElena Shirin / Sophia Andlinger
+OL,17, Fr 15.01. Linz Stadtwerkstatt
+OL,18,FLeandre & Harnik & Kaucic
+OL,19, Fr 15.01. Wels Alter Schl8hof
+OL,20,FFight From Within / Sacred Heart u.a.
+OL,21, Fr 15.01. Steyr r|da
+OL,23,A]G525 <-                       -> 538
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53712
+SC,0012
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D12/12
+OL,2,Q5]G                 Shows & Bands A
+OL,3,KJ
+OL,4,FRoyal Garden Jazzband
+OL,5, Fr 15.01. Graz Royal Garden Jazz Club
+OL,6,FMore Than Blues
+OL,7, Fr 15.01. Weiz Jupp
+OL,8,FSymphoniacs
+OL,9, Fr 15.01. Salzburg Salzburgarena
+OL,10,FSuperposition
+OL,11, Fr 15.01. Salzburg Jazzit
+OL,12,FStahlzeit
+OL,13, Fr 15.01. Innsbruck Music Hall
+OL,14,CB|hmische Liebe
+OL,15,FDunajska Kapela / Egerl{nder 6 u.a.
+OL,16, 15.01.-17.01. Achensee & Umgebung
+OL,17,FDie Nacht der Musicals
+OL,18, Fr 15.01. Kufstein Stadtsaal
+OL,19,FDIV|S
+OL,20, Fr 15.01. Hard Kammgarn
+OL,21,FPrinz Grizzley
+OL,22, Fr 15.01. Rankweil Altes Kino
 OL,23,A]G525 <-                       -> 538
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

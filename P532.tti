@@ -3,7 +3,7 @@ PN,53201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/8
+OL,1,Q5]G               ]AKultur     D 1/7
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -24,7 +24,7 @@ PN,53202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/8
+OL,1,Q5]G               ]AKultur     D 2/7
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -36,17 +36,17 @@ OL,12, Matilda                      FMi 19.30h
 OL,13, Die Csardasf}rstinFDo 19.00h,FSo 19.30h
 OL,14, Jagged Little Pill           FFr 19.30h
 OL,15, Divine Matter     F           Sa 19.30h
-OL,16,FMusiktheater, Orchestersaal
-OL,17, Johann Strauss Ensemble:
-OL,18,  Silvesterkonzert    FDo 17.00 & 20.00h
-OL,19,  Neujahrskonzert             FFr 20.00h
+OL,17,FMusiktheater, Orchestersaal
+OL,18, Johann Strauss Ensemble:
+OL,19,  Silvesterkonzert    FDo 17.00 & 20.00h
+OL,20,  Neujahrskonzert             FFr 20.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/8
+OL,1,Q5]G               ]AKultur     D 3/7
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -67,7 +67,7 @@ PN,53204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/8
+OL,1,Q5]G               ]AKultur     D 4/7
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -88,7 +88,7 @@ PN,53205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/8
+OL,1,Q5]G               ]AKultur     D 5/7
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -106,7 +106,7 @@ PN,53206
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/8
+OL,1,Q5]G               ]AKultur     D 6/7
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -129,7 +129,7 @@ PN,53207
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/8
+OL,1,Q5]G               ]AKultur     D 7/7
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -147,23 +147,5 @@ OL,19, Declaracao:
 OL,20,GIch habe das Leben zu sehrGgeliebt
 OL,21,G-GStefan, Friderike und LotteGZweig
 OL,22,                              FSa 19.00h
-OL,23,A]G525 <-                       -> 533
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53208
-SC,0008
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 8/8
-OL,2,Q5]G                 Theater A
-OL,3,KJ
-OL,4,FSo 27.12. bis So 03.01.
-OL,6,FSalzburg:
-OL,8,FKleines Theater, Tel: 0662/87 21 54
-OL,9, Woyzeck                      FDi 19.30h
-OL,10, Die Banane                   FMi 19.30h
-OL,11, Blaikner & Band: Wos sogga?
-OL,12,                      FDo 17.00 & 21.00h
-OL,13, Edi J{ger: Es ist nur eine Phase, Hase
-OL,14,                              FSo 19.30h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

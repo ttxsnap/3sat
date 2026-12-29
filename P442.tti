@@ -3,7 +3,7 @@ PN,44201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 1/19
+OL,1,Q5]G               ]ALawinen    D 1/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CErkl{rung der Gefahrenstufen
@@ -20,217 +20,208 @@ OL,14,   Steilh{ngen schwach verfestigt
 OL,15,F5-sehr gro~: Schneedecke ist allgemein
 OL,16,  Fschwach und weitgehend instabil
 OL,18,CBundesl{nder-Details auf Unterseiten
-OL,19,FK{rnten .....  2- 4  Steiermark  12-13
-OL,20, Nieder|sterr.  5- 6  Tirol ..... 14-17
-OL,21,FOber|sterr. .  7- 8  Vorarlberg  18-19
-OL,22, Salzburg ....  9-11
+OL,19,FK{rnten .....  2- 4  Steiermark  11-12
+OL,20, Nieder|sterr.  5     Tirol ..... 13-16
+OL,21,FOber|sterr. .  6- 7  Vorarlberg  17-18
+OL,22, Salzburg ....  8-10
 OL,23,A]G                             -> 450
 PN,44202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 2/19
+OL,1,Q5]G               ]ALawinen    D 2/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 28.12., 17:00
+OL,5,Cg}ltig ab 29.12., 17:00
 OL,6,GGlocknergruppe - KtnF2-3
-OL,7,GGoldberggruppe - KtnF2-3
-OL,8,GSchobergruppe - KtnF2-3
-OL,9,GAnkogelgruppe - KtnF2-3
+OL,7,GGoldberggruppe - KtnF1-3
+OL,8,GSchobergruppe - KtnF1-2
+OL,9,GAnkogelgruppe - KtnF1-3
 OL,10,GHafnergruppe - KtnF2-3
-OL,11,GKreuzeckgruppeF2-3
+OL,11,GKreuzeckgruppeF1-2
 OL,13,CLagebericht f}r Gebiet 1,
-OL,14,Cg}ltig ab 28.12., 17:00
-OL,15,GFrischen Triebschnee kritisch beurteil-
-OL,16,Gen. Schwacher Altschnee in der H|he.
-OL,18,CGefahrenstufen f}r Gebiet 2,
-OL,19,Cg}ltig ab 28.12., 17:00
-OL,20,GNockberge - KtnF2
-OL,21,Gs}dliche Nockberge - KtnF1
-OL,22,GGurktaler AlpenF1
+OL,14,Cg}ltig ab 29.12., 17:00
+OL,15,GVorsicht vor allem an windgesch}tzten
+OL,16,GNordwest-, Nord- und Nordosth{ngen
+OL,17,Goberhalb von rund 2400 m.
 OL,23,A]G                             -> 450
 PN,44203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 3/19
+OL,1,Q5]G               ]ALawinen    D 3/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 2 (Forts.)
-OL,5,GGurktaler Alpen S}dF1
-OL,6,GSaualpeF1
-OL,7,GPackalpeF1
-OL,8,GKoralpe WestF1
-OL,9,GGailtaler Alpen WestF2
-OL,10,GGailtaler Alpen MitteF1
-OL,11,GGoldeckgruppeF2
-OL,12,GVillacher AlpeF1
-OL,13,GKarnische Alpen OstF1-2
-OL,14,GKarawanken WestF1
-OL,15,GKarawanken MitteF1
-OL,16,GKarawanken OstF1
-OL,18,CLagebericht f}r Gebiet 2,
-OL,19,Cg}ltig ab 28.12., 17:00
-OL,20,GGeringe Lawinengefahr.
+OL,4,CGefahrenstufen f}r Gebiet 2,
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GLienzer Dolomiten - KtnF1-2
+OL,7,GKarnische Alpen WestF1-2
+OL,8,GKarnische Alpen MitteF1-2
+OL,10,CLagebericht f}r Gebiet 2,
+OL,11,Cg}ltig ab 29.12., 17:00
+OL,12,GSchwacher Altschnee in der H|he.
+OL,14,CGefahrenstufen f}r Gebiet 3,
+OL,15,Cg}ltig ab 29.12., 17:00
+OL,16,GNockberge - KtnF1-2
+OL,17,Gs}dliche Nockberge - KtnF1
+OL,18,GGurktaler AlpenF1
+OL,19,GGurktaler Alpen S}dF1
+OL,20,GSaualpeF1
+OL,21,GPackalpeF1
+OL,22,GKoralpe WestF1
 OL,23,A]G                             -> 450
 PN,44204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 4/19
+OL,1,Q5]G               ]ALawinen    D 4/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 3,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GLienzer Dolomiten - KtnF1-2
-OL,7,GKarnische Alpen WestF1-2
-OL,8,GKarnische Alpen MitteF1-2
-OL,10,CLagebericht f}r Gebiet 3,
-OL,11,Cg}ltig ab 28.12., 17:00
-OL,12,GFrischen Triebschnee vorsichtig beur-
-OL,13,Gteilen. Schwacher Altschnee in der
-OL,14,GH|he.
+OL,4,CGefahrenstufen f}r Gebiet 3 (Forts.)
+OL,5,GGailtaler Alpen WestF1-2
+OL,6,GGailtaler Alpen MitteF1
+OL,7,GGoldeckgruppeF1-2
+OL,8,GVillacher AlpeF1
+OL,9,GKarnische Alpen OstF1-2
+OL,10,GKarawanken WestF1
+OL,11,GKarawanken MitteF1
+OL,12,GKarawanken OstF1
+OL,14,CLagebericht f}r Gebiet 3,
+OL,15,Cg}ltig ab 29.12., 17:00
+OL,16,GGeringe Lawinengefahr.
 OL,23,A]G                             -> 450
 PN,44205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 5/19
+OL,1,Q5]G               ]ALawinen    D 5/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 28.12., 17:00
+OL,5,Cg}ltig ab 29.12., 17:00
 OL,6,GYbbstaler AlpenF1-2
 OL,7,GRax-SchneeberggebietF1-2
 OL,8,GGippel G|llergebietF1-2
 OL,10,CLagebericht f}r Gebiet 1,
-OL,11,Cg}ltig ab 28.12., 17:00
-OL,12,GM{~ige Lawinengefahr durch frischen
-OL,13,GTriebschnee.
-OL,15,CGefahrenstufen f}r Gebiet 2,
-OL,16,Cg}ltig ab 28.12., 17:00
-OL,17,GT}rnitzer AlpenF1
-OL,18,GGutensteiner AlpenF1
-OL,19,GSemmering-WechselgebietF1
+OL,11,Cg}ltig ab 29.12., 17:00
+OL,12,GVorsicht vor frischem Triebschnee
+OL,14,CGefahrenstufen f}r Gebiet 2,
+OL,15,Cg}ltig ab 29.12., 17:00
+OL,16,GT}rnitzer AlpenF1
+OL,17,GGutensteiner AlpenF1
+OL,18,GSemmering-WechselgebietF1
+OL,20,CLagebericht f}r Gebiet 2,
+OL,21,Cg}ltig ab 29.12., 17:00
+OL,22,GVereinzelte Gefahrenstellen beachten
 OL,23,A]G                             -> 450
 PN,44206
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 6/19
+OL,1,Q5]G               ]ALawinen    D 6/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CLagebericht f}r Gebiet 2,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GGeringe Lawinengefahr.
+OL,4,CGefahrenstufen f}r Gebiet 1,
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GDachstein, GosaukammF1-2
+OL,7,GKalmberg, KatergebirgeF1-2
+OL,8,GTotes GebirgeF1-2
+OL,9,GPyhrgas, Haller MauerF1-2
+OL,10,GZimnitz, H|llengebirgeF1-2
+OL,11,GTraunstein, EibenbergF1-2
+OL,12,GKasbergblockF1-2
+OL,13,GSengsengebirge, Reichraminger HGF1-2
+OL,15,CLagebericht f}r Gebiet 1,
+OL,16,Cg}ltig ab 29.12., 17:00
+OL,17,GIn h|heren Lagen Altschneeproblem und
+OL,18,Gab der Waldgrenze teils Triebschnee be-
+OL,19,Gachten!
 OL,23,A]G                             -> 450
 PN,44207
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 7/19
+OL,1,Q5]G               ]ALawinen    D 7/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GDachstein, GosaukammF2
-OL,7,GKalmberg, KatergebirgeF2
-OL,8,GTotes GebirgeF2
-OL,9,GPyhrgas, Haller MauerF2
-OL,10,GZimnitz, H|llengebirgeF2
-OL,11,GTraunstein, EibenbergF2
-OL,12,GKasbergblockF2
-OL,13,GSengsengebirge, Reichraminger HGF2
-OL,15,CLagebericht f}r Gebiet 1,
-OL,16,Cg}ltig ab 28.12., 17:00
-OL,17,GFrischen Triebschnee und lokale Gefah-
-OL,18,Grenstellen beachten!
+OL,4,CGefahrenstufen f}r Gebiet 2,
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GEnnstaler VoralpenF1
+OL,8,CLagebericht f}r Gebiet 2,
+OL,9,Cg}ltig ab 29.12., 17:00
+OL,10,GLokale Gefahrenstellen!
 OL,23,A]G                             -> 450
 PN,44208
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 8/19
+OL,1,Q5]G               ]ALawinen    D 8/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 2,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GEnnstaler VoralpenF1
-OL,8,CLagebericht f}r Gebiet 2,
-OL,9,Cg}ltig ab 28.12., 17:00
-OL,10,GNur lokale Gefahrenstellen!
+OL,4,CGefahrenstufen f}r Gebiet 1,
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GNockbergeF1-2
+OL,8,CLagebericht f}r Gebiet 1,
+OL,9,Cg}ltig ab 29.12., 17:00
+OL,10,GSteilbereiche mit frischem Triebschnee
+OL,11,Gkritisch beurteilen
+OL,13,CGefahrenstufen f}r Gebiet 2,
+OL,14,Cg}ltig ab 29.12., 17:00
+OL,15,GNiedere Tauern NordF1-2
+OL,16,GPongauer GrasbergeF1-2
+OL,17,GDientner GrasbergeF1-2
+OL,18,GKitzb}heler Alpen, GlemmtalF1-2
+OL,19,GOsterhorngruppe, GamsfeldgruppeF1-2
+OL,20,GUntersbergstockF1-2
+OL,21,GChiemgauer Alpen, Heutal, ReiteralpeF1-
 OL,23,A]G                             -> 450
 PN,44209
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D 9/19
+OL,1,Q5]G               ]ALawinen    D 9/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GNiedere Tauern S}dF1-2
-OL,7,GAnkogelgruppe, MuhrF1-2
-OL,8,GNiedere Tauern AlpenhauptkammF1-2
-OL,9,GGoldberggruppe AlpenhauptkammF1-2
-OL,10,GGlocknergruppe AlpenhauptkammF1-2
-OL,11,GGro~venedigergruppe AlpenhauptkammF1-2
-OL,12,GGoldberggruppe NordF1-2
-OL,13,GGlocknergruppe NordF1-2
-OL,14,GGro~venedigergruppe NordF1-2
-OL,15,GOberpinzgau, GrasbergeF1-2
-OL,16,GTennengebirge, GosaukammF1-2
-OL,17,GHochk|nig, Hagengebirge, G|llstockF1-2
-OL,19,CLagebericht f}r Gebiet 1,
-OL,20,Cg}ltig ab 28.12., 17:00
-OL,21,GTriebschnee- und hochalpines Altschnee-
-OL,22,Gproblem
+OL,4,CLagebericht f}r Gebiet 2,
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GGefahrenstellen im frischen Triebschnee
+OL,8,CGefahrenstufen f}r Gebiet 3,
+OL,9,Cg}ltig ab 29.12., 17:00
+OL,10,GNiedere Tauern S}dF1-2
+OL,11,GAnkogelgruppe, MuhrF1-2
+OL,12,GNiedere Tauern AlpenhauptkammF1-2
+OL,13,GGoldberggruppe AlpenhauptkammF1-2
+OL,14,GGlocknergruppe AlpenhauptkammF1-2
+OL,15,GGro~venedigergruppe AlpenhauptkammF1-2
+OL,16,GGoldberggruppe NordF1-2
+OL,17,GGlocknergruppe NordF1-2
+OL,18,GGro~venedigergruppe NordF1-2
+OL,19,GOberpinzgau, GrasbergeF1-2
+OL,20,GTennengebirge, GosaukammF1-2
+OL,21,GHochk|nig, Hagengebirge, G|llstockF1-2
+OL,22,GLoferer und Leoganger SteingebirgeF1-2
 OL,23,A]G                             -> 450
 PN,44210
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D10/19
+OL,1,Q5]G               ]ALawinen    D10/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 2,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GNockbergeF1-2
-OL,8,CLagebericht f}r Gebiet 2,
-OL,9,Cg}ltig ab 28.12., 17:00
-OL,10,GSteilbereiche mit frischem Triebschnee
-OL,11,Gkritisch beurteilen
-OL,13,CGefahrenstufen f}r Gebiet 3,
-OL,14,Cg}ltig ab 28.12., 17:00
-OL,15,GNiedere Tauern NordF1-2
-OL,16,GPongauer GrasbergeF1-2
-OL,17,GDientner GrasbergeF1-2
-OL,18,GKitzb}heler Alpen, GlemmtalF1-2
-OL,19,GLoferer und Leoganger SteingebirgeF1-2
-OL,20,GOsterhorngruppe, GamsfeldgruppeF1-2
-OL,21,GUntersbergstockF1-2
-OL,22,GChiemgauer Alpen, Heutal, ReiteralpeF1-
+OL,4,CLagebericht f}r Gebiet 3,
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GTriebschneeproblem, in den Hochlagen
+OL,7,Gauch Altschneeproblem
 OL,23,A]G                             -> 450
 PN,44211
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D11/19
+OL,1,Q5]G               ]ALawinen    D11/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CLagebericht f}r Gebiet 3,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GGefahrenstellen im frischen Triebschnee
-OL,23,A]G                             -> 450
-PN,44212
-SC,0012
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ALawinen    D12/19
-OL,2,Q5]G                \sterreich
-OL,3,KJ
-OL,4,CGefahrenstufen, g}ltig ab 28.12., 17:00
+OL,4,CGefahrenstufen, g}ltig ab 29.12., 17:00
 OL,5,GDachsteingebietF1-2
 OL,6,GTotes GebirgeF1-2
 OL,7,GEnnstaler AlpenF1-2
@@ -248,132 +239,129 @@ OL,18,G\stl.Fischb.Alpen, WechselgebietF1
 OL,19,GWestl.Fischb.Alpen, Grazer BerglandF1
 OL,20,GStub- und GleinalpeF1
 OL,21,GKoralpeF1
-OL,22,GSeetaler AlpenF1-2
+OL,22,GSeetaler AlpenF1
+OL,23,A]G                             -> 450
+PN,44212
+SC,0012
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ALawinen    D12/18
+OL,2,Q5]G                \sterreich
+OL,3,KJ
+OL,4,CGefahrenstufen (Fortsetzung)
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GGurktaler AlpenF1
+OL,8,CLagebericht, g}ltig ab 29.12., 17:00
+OL,9,GGeringe Lawinengefahr, aber auf frische
+OL,10,GTriebschneelinsen achten!
 OL,23,A]G                             -> 450
 PN,44213
 SC,0013
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D13/19
+OL,1,Q5]G               ]ALawinen    D13/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen (Fortsetzung)
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GGurktaler AlpenF1
-OL,8,CLagebericht, g}ltig ab 28.12., 17:00
-OL,9,GGeringe Lawinengefahr, aber auf frische
-OL,10,GTriebschneelinsen achten!
+OL,4,CGefahrenstufen f}r Gebiet 1,
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GGrieskogelgruppeF2-3
+OL,7,GSamnaungruppeF2-3
+OL,8,GKaunergratF2-3
+OL,9,GK}htai - GeigenkammF2-3
+OL,10,GSellrain - Alpeiner BergeF2-3
+OL,11,GKalkk|gelF2-3
+OL,12,GSerleskammF2-3
+OL,13,GWestliche Kitzb}heler AlpenF2-3
+OL,14,GZentrale Kitzb}heler AlpenF2-3
+OL,15,G\stliche Kitzb}heler AlpenF2-3
+OL,16,GGlockturmgruppeF2-3
+OL,17,GWei~kugelgruppeF1-2
+OL,18,GGurgler GruppeF1-2
+OL,19,GZentrale Stubaier AlpenF1-2
+OL,20,GN|rdliche Zillertaler AlpenF1-2
+OL,21,GVenedigergruppeF1-2
+OL,22,GLas|rling GruppeF1-2
 OL,23,A]G                             -> 450
 PN,44214
 SC,0014
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D14/19
+OL,1,Q5]G               ]ALawinen    D14/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GWestliche Kitzb}heler AlpenF2-3
-OL,7,GZentrale Kitzb}heler AlpenF2-3
-OL,8,G\stliche Kitzb}heler AlpenF2-3
-OL,9,GGlockturmgruppeF2-3
-OL,10,GWei~kugelgruppeF2-3
-OL,11,GGurgler GruppeF2-3
-OL,12,GZentrale Stubaier AlpenF2-3
-OL,13,GN|rdliche Zillertaler AlpenF2-3
-OL,14,GVenedigergruppeF2-3
-OL,15,GLas|rling GruppeF2-3
-OL,16,GSchobergruppeF2-3
-OL,18,CLagebericht f}r Gebiet 1,
-OL,19,Cg}ltig ab 28.12., 17:00
-OL,20,GFrischen Triebschnee kritisch beurteil-
-OL,21,Gen. Schwacher Altschnee in der H|he.
+OL,4,CLagebericht f}r Gebiet 1,
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GSchwacher Altschnee ist die Hauptge-
+OL,7,Gfahr. Frischen Triebschnee beachten.
+OL,9,CGefahrenstufen f}r Gebiet 2,
+OL,10,Cg}ltig ab 29.12., 17:00
+OL,11,GGlocknergruppeF1-2
+OL,12,G\stliche Deferegger AlpenF1-2
+OL,13,GSchobergruppeF1-2
+OL,15,CLagebericht f}r Gebiet 2,
+OL,16,Cg}ltig ab 29.12., 17:00
+OL,17,GSchwacher Altschnee in der H|he.
 OL,23,A]G                             -> 450
 PN,44215
 SC,0015
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D15/19
-OL,2,Q5]G                \sterreich
-OL,3,KJ
-OL,4,CGefahrenstufen f}r Gebiet 2,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GGrieskogelgruppeF2
-OL,7,GWestliche VerwallgruppeF2
-OL,8,G\stliche VerwallgruppeF2
-OL,9,GSilvrettaF2
-OL,10,GSamnaungruppeF2
-OL,11,GKaunergratF2
-OL,12,GK}htai - GeigenkammF2
-OL,13,GSellrain - Alpeiner BergeF2
-OL,14,GKalkk|gelF2
-OL,15,GSerleskammF2
-OL,17,CLagebericht f}r Gebiet 2,
-OL,18,Cg}ltig ab 28.12., 17:00
-OL,19,GFrischen Triebschnee beachten.
-OL,20,GSchwacher Altschnee in der H|he.
-OL,23,A]G                             -> 450
-PN,44216
-SC,0016
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ALawinen    D16/19
+OL,1,Q5]G               ]ALawinen    D15/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 3,
-OL,5,Cg}ltig ab 28.12., 17:00
+OL,5,Cg}ltig ab 29.12., 17:00
 OL,6,GAllg{uer AlpenF1-2
 OL,7,GAmmergauer AlpenF1-2
 OL,8,G\stliche Lechtaler AlpenF1-2
 OL,9,GMieminger GebirgeF1-2
 OL,10,GWestliches KarwendelF1-2
 OL,11,G\stliches KarwendelF1-2
-OL,12,GBrandenberger AlpenF1-2
-OL,13,GWilder Kaiser - Waidringer AlpenF1-2
-OL,14,GWestliche Lechtaler AlpenF1-2
-OL,15,GZentrale Lechtaler AlpenF1-2
-OL,16,GWestliche Tuxer AlpenF1-2
-OL,17,G\stliche Tuxer AlpenF1-2
-OL,19,CLagebericht f}r Gebiet 3,
-OL,20,Cg}ltig ab 28.12., 17:00
-OL,21,GFrischen Triebschnee beachten.
+OL,12,GWestliche Lechtaler AlpenF1-2
+OL,13,GZentrale Lechtaler AlpenF1-2
+OL,14,GWestliche VerwallgruppeF1-2
+OL,15,G\stliche VerwallgruppeF1-2
+OL,16,GSilvrettaF1-2
+OL,18,CLagebericht f}r Gebiet 3,
+OL,19,Cg}ltig ab 29.12., 17:00
+OL,20,GSchwacher Altschnee ist die Hauptge-
+OL,21,Gfahr. Zonen mit Gleitschneerissen soll-
+OL,22,Gten gemieden werden.
+OL,23,A]G                             -> 450
+PN,44216
+SC,0016
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ALawinen    D16/18
+OL,2,Q5]G                \sterreich
+OL,3,KJ
+OL,4,CGefahrenstufen f}r Gebiet 4,
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GBrandenberger AlpenF1
+OL,7,GWilder Kaiser - Waidringer AlpenF1
+OL,8,GWestliche Tuxer AlpenF1
+OL,9,G\stliche Tuxer AlpenF1
+OL,11,CLagebericht f}r Gebiet 4,
+OL,12,Cg}ltig ab 29.12., 17:00
+OL,13,GZonen mit Gleitschneerissen sollten ge-
+OL,14,Gmieden werden.
 OL,23,A]G                             -> 450
 PN,44217
 SC,0017
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D17/19
-OL,2,Q5]G                \sterreich
-OL,3,KJ
-OL,4,CLagebericht f}r Gebiet 3 (Forts.)
-OL,5,GZonen mit Gleitschneerissen sollten ge-
-OL,6,Gmieden werden.
-OL,8,CGefahrenstufen f}r Gebiet 4,
-OL,9,Cg}ltig ab 28.12., 17:00
-OL,10,GGlocknergruppeF1-2
-OL,11,G\stliche Deferegger AlpenF1-2
-OL,13,CLagebericht f}r Gebiet 4,
-OL,14,Cg}ltig ab 28.12., 17:00
-OL,15,GFrischen Triebschnee vorsichtig beur-
-OL,16,Gteilen. Schwacher Altschnee in der
-OL,17,GH|he.
-OL,23,A]G                             -> 450
-PN,44218
-SC,0018
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ALawinen    D18/19
+OL,1,Q5]G               ]ALawinen    D17/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 1,
-OL,5,Cg}ltig ab 28.12., 17:00
+OL,5,Cg}ltig ab 29.12., 17:00
 OL,6,GBregenzerwaldgebirgeF2
 OL,7,GAllg{uer Alpen / HochtannbergF2
 OL,9,CLagebericht f}r Gebiet 1,
-OL,10,Cg}ltig ab 28.12., 17:00
-OL,11,GTriebschnee auf Harschkruste
+OL,10,Cg}ltig ab 29.12., 17:00
+OL,11,GTriebschnee auf harter Harschkruste
 OL,13,CGefahrenstufen f}r Gebiet 2,
-OL,14,Cg}ltig ab 28.12., 17:00
+OL,14,Cg}ltig ab 29.12., 17:00
 OL,15,GLechtaler AlpenF2
 OL,16,GLechquellengebirgeF2
 OL,17,GVerwallF2
@@ -381,23 +369,24 @@ OL,18,GR{tikon OstF2
 OL,19,GR{tikon WestF2
 OL,20,GSilvrettaF2
 OL,23,A]G                             -> 450
-PN,44219
-SC,0019
+PN,44218
+SC,0018
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ALawinen    D19/19
+OL,1,Q5]G               ]ALawinen    D18/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CLagebericht f}r Gebiet 2,
-OL,5,Cg}ltig ab 28.12., 17:00
-OL,6,GFrischer Triebschnee, verharschte Ober-
-OL,7,Gfl{chen und in der H|he m{~ig ver-
-OL,8,Gfestigte Zwischenschichten
-OL,10,CGefahrenstufen f}r Gebiet 3,
-OL,11,Cg}ltig ab 28.12., 17:00
-OL,12,GVoralpenbereichF1
-OL,14,CLagebericht f}r Gebiet 3,
-OL,15,Cg}ltig ab 28.12., 17:00
-OL,16,GBereiche unterhalb von
-OL,17,GGleitschneerissen meiden.
+OL,5,Cg}ltig ab 29.12., 17:00
+OL,6,GFrischer Triebschnee ist st|ranf{llig
+OL,7,Gund in der H|he sind ]berg{nge von viel
+OL,8,Gzu wenig Schnee weiterhin Gefahrenstel-
+OL,9,Glen
+OL,11,CGefahrenstufen f}r Gebiet 3,
+OL,12,Cg}ltig ab 29.12., 17:00
+OL,13,GVoralpenbereichF1
+OL,15,CLagebericht f}r Gebiet 3,
+OL,16,Cg}ltig ab 29.12., 17:00
+OL,17,GBereiche unterhalb von
+OL,18,GGleitschneerissen meiden.
 OL,23,A]G                             -> 450

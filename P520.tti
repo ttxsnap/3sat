@@ -9,7 +9,7 @@ OL,3,KJ
 OL,4,FEisenstadt - Landesgalerie
 OL,5, (F.Schubert-Pl.6, Tel: 2682 719-5000)
 OL,6, Di-Fr 09-17h, Sa/So/FtgG10-17h
-OL,7,FBis29.01. geschlossen
+OL,7,FBis 29.01. geschlossen
 OL,8,CLebkuchenland                  F-23.12.
 OL,10,FEisenstadt - Schloss Esterhazy
 OL,11, (Tel: 02682/63004-7600)
@@ -30,14 +30,14 @@ OL,3,KJ
 OL,4,FSt.P|lten - Landesmuseum
 OL,5, (Kulturbezirk 5,GTel: 02742/90 80 90)
 OL,6, t{glich au~er Mo 09-17h
-OL,7,F28.12., 04.01.:G09-17h
-OL,8,F26.12., 31.12., 01.01.Fgeschlossen
+OL,7,F04.01.:G09-17h
+OL,8,F31.12., 01.01.Fgeschlossen
 OL,9,CKinder des Krieges             F-17.01.
 OL,10,CTiere der Nacht                F-07.02.
 OL,12,FSt.P|lten - DOK Nieder|sterreich
 OL,13, (Prandtauerstr.2, Tel: 02742/35 33 36)
 OL,14, t{glich au~er Mo/Di 10-17h
-OL,15,F26.12., 31.12., 01.01. geschlossen
+OL,15,F31.12., 01.01. geschlossen
 OL,16,CKulturpreise des Landes N\     F-10.01.
 OL,17,FStadtmuseumG(Tel: 02742/333-2643)
 OL,18,CJugendstil in St.P|lten  F      -31.12.
@@ -161,14 +161,12 @@ OL,3,KJ
 OL,4,FGmunden - Galerie 422G(An der
 OL,5, Traunbr}cke 9-11,GTel: 07612/62668-0)G
 OL,6, Mi/Do/Fr 12-18h, Sa 10-16h
-OL,7,F28.12., 29.12.:G12-18h
-OL,8,F31.12. geschlossen
-OL,9,C24 Positionen zum Fest         F-02.01.
-OL,11,FWels - Galerie der Stadt
-OL,12, (Minoritenpl.4, 0660/915 80 79)
-OL,13, Di-Fr 10-17h, Sa 14-17h, So/Ftg 10-16h
-OL,14,F26.12. geschlossen
-OL,15,CSebastian Gollub               F-10.01.
+OL,7,F29.12.:G12-18h,F31.12. geschlossen
+OL,8,C24 Positionen zum Fest         F-02.01.
+OL,10,FWels - Galerie der Stadt
+OL,11, (Minoritenpl.4, 0660/915 80 79)
+OL,12, Di-Fr 10-17h, Sa 14-17h, So/Ftg 10-16h
+OL,13,CSebastian Gollub               F-10.01.
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52009
@@ -202,14 +200,14 @@ OL,3,KJ
 OL,4,FGraz - Universalmuseum Joanneum
 OL,5, (Tel: 0316/8017)
 OL,6, t{glich au~er Mo 10-18hG
-OL,8,FMuseum f}r GeschichteG(Sackstr.16)
-OL,9,F01.01. geschlossen
-OL,10,CNach dem Krieg                 F-06.01.
-OL,11,CWalter Langhammer: Graz-Indien F-06.01.
-OL,13,FVolkskundemuseumG(Paulustorg.11-13a)
-OL,14,F01.01. geschlossen
-OL,15,CDurch die Blume:
-OL,16,CGeschichten vom Schenken       F-06.01.
+OL,7,FVolkskundemuseumG(Paulustorg.11-13a)
+OL,8,F01.01. geschlossen
+OL,9,CDurch die Blume:
+OL,10,CGeschichten vom Schenken       F-06.01.
+OL,12,FGraz - esc medien kunst labor
+OL,13, (B}rgerg.5, Tel: 0316/83 60 00)
+OL,14, St{ndig im Schaufenster
+OL,15,CReni Hofm}ller                 F-17.01.
 OL,23,A]G500 <-                       -> 521
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,52011

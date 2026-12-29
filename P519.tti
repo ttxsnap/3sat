@@ -34,8 +34,7 @@ OL,2,Q5]G                Ausstellungen A
 OL,3,KJ
 OL,4,FMuseumsQuartier Wien
 OL,5,G(7, Museumspl.1, Tel: 01/523 58 81)
-OL,6,FLeopold Museum
-OL,7, (Tel: 01/52570-1555)G
+OL,7,FLeopold MuseumG(Tel: 01/52570-1555)G
 OL,8,FBis 01.01.:Gt{glich 10-18h
 OL,9,F31.12.:G10-17h
 OL,10,CHerbert Boeckl
@@ -45,7 +44,7 @@ OL,13,Cder 1920er- und 1930er-Jahre   F-28.02.
 OL,15,FMuseum moderner Kunst - Stiftung Ludwig
 OL,16, (Tel: 01/52500-0)G
 OL,17, t{glich au~er Mo 10-18h
-OL,18,F28.12.:G10-18h,F31.12.:G10-16h
+OL,18,F31.12.:G10-16h
 OL,19,F01.01.:G12-18h,F04.01.:G10-18h
 OL,20,CTerminal Piece                 F-07.02.
 OL,21,CPush & Pull: A Furniture ComedyF-04.04.
@@ -140,10 +139,9 @@ OL,9,CMore Than Recycling            F-07.02.
 OL,11,FWeltmuseum Wien
 OL,12, (1, Heldenplatz, Tel: 01/53430-5052)
 OL,13, t{glich au~er Mo 10-18h (Di 10-21h)
-OL,14,F28.12.:G10-18h
-OL,15,CDie Ishir                      F-24.01.
-OL,16,CVerborgene Geschichten         F-30.05.
-OL,17,CFotografie und Waffenhandel    F-18.04.
+OL,14,CDie Ishir                      F-24.01.
+OL,15,CVerborgene Geschichten         F-30.05.
+OL,16,CFotografie und Waffenhandel    F-18.04.
 OL,23,A]G500 <-                       -> 520
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51907
