@@ -4,7 +4,6 @@ SC,0000
 PS,8240
 OL,1,Q5]GProgramm       ]AHeute in 3sat
 OL,2,Q5]GMontag, 28. Dezember
-OL,3,
 OL,4, 01:51  Mit dem Zug durch Neuseeland
 OL,5,        (2/2) ......................G332
 OL,6,        Die S}dinsel - Vom Pazifik in
@@ -17,15 +16,8 @@ OL,12,F04:03  Wildes Neuseeland (3/3) ....F336
 OL,13,       FKampf ums ParadiesCUT AD
 OL,14, 04:47  Unsere Kontinente: Australien
 OL,15,        und OzeanienCUT 5.1G........G337
-OL,16,F05:30  Australiens S}dosten - Von
-OL,17,       FSydney nach Melbourne ......F338
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
-OL,23,A]G300 <-          ab 06:05 Uhr -> 350
-OL,24,
+OL,16,C05:30  Australiens S}dosten - Von
+OL,17,       CSydney nach Melbourne ......C338
+OL,23,A]G300 <-          ab 06:03 Uhr -> 350
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

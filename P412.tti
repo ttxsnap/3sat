@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 23:00h
+OL,3,                           Stand: 05:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GWiener Neustadt/Fl. (NOE 288m).  10,7`C
-OL,7,GMattersburg (BGL 287m) ........  10,5`C
-OL,8,GEisenstadt/Nordost (BGL 192m) .  10,4`C
-OL,9,GBad V|slau (NOE 266m) .........   9,8`C
-OL,10,GKrems (NOE 204m) ..............   9,8`C
-OL,11,GSeibersdorf (NOE 186m) ........   9,8`C
-OL,12,GGumpoldskirchen (NOE 223m) ....   9,6`C
+OL,6,GWiener Neustadt/Fl. (NOE 288m).   9,3`C
+OL,7,GGross Enzersdorf (NOE 153m) ...   9,0`C
+OL,8,GPodersdorf (BGL 116m) .........   9,0`C
+OL,9,GBruck/Mur (STM 485m) ..........   9,0`C
+OL,10,GMattersburg (BGL 287m) ........   8,8`C
+OL,11,GBad V|slau (NOE 266m) .........   8,7`C
+OL,12,GGumpoldskirchen (NOE 223m) ....   8,7`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GSillian (TIR 1081m) ...........  -3,4`C
-OL,16,GDellach (KAE 625m) ............  -2,8`C
-OL,17,GK|tschach-Mauthen (KAE 706m) ..  -2,4`C
-OL,18,GFriesach (KAE 644m) ...........  -1,9`C
-OL,19,GWei~ensee (KAE 954m) ..........  -1,9`C
-OL,20,GWeitensfeld (KAE 705m) ........  -1,8`C
-OL,21,GLienz (TIR 659m) ..............  -1,7`C
+OL,15,GSillian (TIR 1081m) ...........  -4,7`C
+OL,16,GDellach (KAE 625m) ............  -4,5`C
+OL,17,GK|tschach-Mauthen (KAE 706m) ..  -3,5`C
+OL,18,GWeitensfeld (KAE 705m) ........  -3,4`C
+OL,19,GHermagor (KAE 558m) ...........  -3,4`C
+OL,20,GWei~ensee (KAE 954m) ..........  -3,4`C
+OL,21,GLienz (TIR 659m) ..............  -3,2`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
