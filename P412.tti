@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GWien/Stammersdorf (WIE 200m) ..  10,7`C
-OL,7,GDonaufeld (WIE 161m) ..........  10,4`C
-OL,8,GWien/Innere Stadt (WIE 178m) ..   9,9`C
-OL,9,GWien/Hohe Warte (WIE 208m) ....   9,8`C
-OL,10,GWolkersdorf (NOE 175m) ........   9,8`C
-OL,11,GMariabrunn (WIE 227m) .........   9,6`C
-OL,12,GGross Enzersdorf (NOE 153m) ...   9,5`C
+OL,6,GBrand (VBG 1040m) .............   9,5`C
+OL,7,GKolomannsberg (OOE 1114m) .....   8,6`C
+OL,8,GWien/Innere Stadt (WIE 178m) ..   8,4`C
+OL,9,GKolm-Saigurn (SBG 1618m) ......   8,1`C
+OL,10,GStockerau (NOE 202m) ..........   8,0`C
+OL,11,GLaa/Thaya (NOE 187m) ..........   8,0`C
+OL,12,GLangenlebarn (NOE 177m) .......   7,9`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GSeefeld (TIR 1182m) ...........  -5,5`C
-OL,16,GSillian (TIR 1081m) ...........  -4,8`C
-OL,17,GPrutz (TIR 871m) ..............  -4,5`C
-OL,18,GDellach (KAE 625m) ............  -4,4`C
-OL,19,GSt. Michael/Lungau (SBG 1094m).  -4,3`C
-OL,20,GTamsweg (SBG 1022m) ...........  -4,2`C
-OL,21,GMariapfarr (SBG 1153m) ........  -3,9`C
+OL,15,GMariapfarr (SBG 1153m) ........  -2,2`C
+OL,16,GSt. Michael/Lungau (SBG 1094m).  -1,9`C
+OL,17,GSaalbach (SBG 974m) ...........  -1,9`C
+OL,18,GRadstadt (SBG 836m) ...........  -1,8`C
+OL,19,GPreitenegg (KAE 1035m) ........  -1,6`C
+OL,20,GZell am See (SBG 763m) ........  -1,4`C
+OL,21,GGrossarltal (SBG 900m) ........  -1,2`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

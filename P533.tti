@@ -3,70 +3,51 @@ PN,53301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/7
+OL,1,Q5]G               ]AKultur     D 1/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
 OL,8,FKleines Theater, Tel: 0662/87 21 54
-OL,9, Woyzeck                      FDi 19.30h
-OL,10, Die Banane                   FMi 19.30h
-OL,11, Blaikner & Band: Wos sogga?
-OL,12,                      FDo 17.00 & 21.00h
-OL,13, Edi J{ger: Es ist nur eine Phase, Hase
-OL,14,                              FSo 19.30h
-OL,16,FMarionettentheater, Tel: 0662/87 24 06
-OL,17, Die Zauberfl|te              FDi 19.30h
-OL,18, Der kleine Prinz             FMi 16.00h
-OL,19, Der Nussknacker           FMi/Sa 19.30h
-OL,20, Die Fledermaus    FDo 19.30h,FSo 16.00h
-OL,21, Die Zauberfl|te (Kurzfassung)FFr 16.00h
-OL,22, Schneewittchen               FSa 16.00h
+OL,9, Die Banane                   FMi 19.30h
+OL,10, Blaikner & Band: Wos sogga?
+OL,11,                      FDo 17.00 & 21.00h
+OL,12, Edi J{ger: Es ist nur eine Phase, Hase
+OL,13,                              FSo 19.30h
+OL,15,FMarionettentheater, Tel: 0662/87 24 06
+OL,16, Der Nussknacker           FMi/Sa 19.30h
+OL,17, Die Fledermaus    FDo 19.30h,FSo 16.00h
+OL,18, Die Zauberfl|te (Kurzfassung)FFr 16.00h
+OL,19, Schneewittchen               FSa 16.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/7
+OL,1,Q5]G               ]AKultur     D 2/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
-OL,8,FOval, Tel: 0662/87 21 54
-OL,9, K|chl & J{ger: Loriot Meisterwerke
-OL,10,                           F   Di 19.30h
-OL,11, Max - Das Schnorchelmonster  FMi 15.00h
-OL,13,FSchauspielhaus, Tel: 0662/80 85 85
-OL,14, Bunbury                   FDi/Mi 19.30h
-OL,15,           FDo 15.00 & 19.30h,FSa 19.00h
+OL,8,FSchauspielhaus, Tel: 0662/80 85 85
+OL,9, Bunbury
+OL,10,FMi 19.30h,FDo 15.00 & 19.30h,FSa 19.00h
+OL,12,CWinterfest, Tel: 0662/887 58 01
+OL,14,FGro~es Zelt im Volksgarten
+OL,15, Zip Zap Cirucs: Moya         FMi 20.00h
+OL,16,        FDo/Sa 15.00h,FSo 15.00 & 20.00h
+OL,17, Wes Peden: Rollercoster
+OL,18,        FDo 17.00h,FSa 18.30h,FSo 11.00h
+OL,20,FCompagniezelt im Volksgarten
+OL,21, Rasposo: Hourvari         FSa/So 17.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53303
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/7
-OL,2,Q5]G                 Theater A
-OL,3,P!G
-OL,4,FSo 27.12. bis So 03.01.
-OL,6,FSalzburg:
-OL,8,CWinterfest, Tel: 0662/887 58 01
-OL,10,FGro~es Zelt im Volksgarten
-OL,11, Wes Peden: Rollercoster
-OL,12,             F      Di 18.30h,FMi 11.00h
-OL,13,        FDo 17.00h,FSa 18.30h,FSo 11.00h
-OL,14, Zip Zap Cirucs: Moya FMi 15.00 & 20.00h
-OL,15,        FDo/Sa 15.00h,FSo 15.00 & 20.00h
-OL,17,FCompagniezelt im Volksgarten
-OL,18, Rasposo: HourvariF      Di/Sa/So 17.00h
-OL,23,A]G525 <-           Konzerte AUT -> 535
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53304
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/7
+OL,1,Q5]G               ]AKultur     D 3/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
@@ -77,14 +58,14 @@ OL,10,        F           Do 18.00h,FSa 19.30h
 OL,12,FVillach:
 OL,14,Fneuebuehnevillach, Tel: 04242/28 71 64
 OL,15, Oh mein Gott
-OL,16,     FDi/Mi 20.00h,FDo 21.00h,FSa 20.00h
+OL,16,        FMi 20.00h,FDo 21.00h,FSa 20.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53305
-SC,0005
+PN,53304
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/7
+OL,1,Q5]G               ]AKultur     D 4/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
@@ -98,14 +79,14 @@ OL,13,FKammerspiele
 OL,14, Troublemakers                FDo 20.00h
 OL,15, Das doppelte LottchenFSo 11.00 & 14.30h
 OL,17,FKellertheater, Tel: 0664/358 26 72
-OL,18, Doppelt gemoppelt     FDi bis Do 20.00h
+OL,18, Doppelt gemoppelt         FMi/Do 20.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53306
-SC,0006
+PN,53305
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/7
+OL,1,Q5]G               ]AKultur     D 5/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
@@ -113,7 +94,7 @@ OL,6,FInnsbruck:
 OL,8,FTreibhaus, Tel: 0512/57 20 00
 OL,9, Markus Koschuh:
 OL,10, Jahrmarkt der Heiterkeiten 2026
-OL,11,                        FDi/Mi/Sa 19.30h
+OL,11,                           FMi/Sa 19.30h
 OL,12, Christoph & Lollo: Skispringerlieder
 OL,13,                              FSo 20.00h
 OL,15,FErl:
@@ -123,11 +104,11 @@ OL,19, Anna Bolena                  FSa 18.00h
 OL,20, La Traviata                  FSo 18.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53307
-SC,0007
+PN,53306
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/7
+OL,1,Q5]G               ]AKultur     D 6/6
 OL,2,Q5]G                 Theater A
 OL,3,P!G
 OL,4,FSo 27.12. bis So 03.01.
@@ -135,6 +116,6 @@ OL,6,FG|tzis:
 OL,8,FKulturb}hne Ambach, Tel: 05523/64060
 OL,9, Vorarlberger Volkstheater:
 OL,10, Schaffa, schaffe, H}sle baua - Teil 3
-OL,11,                       FDi bis Do 20.00h
+OL,11,                           FMi/Do 20.00h
 OL,23,A]G525 <-           Konzerte AUT -> 535
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

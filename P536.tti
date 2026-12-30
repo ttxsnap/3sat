@@ -3,46 +3,30 @@ PN,53601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/7
+OL,1,Q5]G               ]AKultur     D 1/6
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FMittwoch, 30.12.
-OL,6,FLinz / Brucknerhaus
-OL,7,CBeethoven: 9.Symphonie (Probe, Ausz}ge)
-OL,8, Bruckner Orchester Linz
-OL,9, Hard-Chor
-OL,10, Linzer Jeunesse Chor
-OL,11, Dirigent: Markus Poschner       F12.30h
-OL,13,FBad Zell / Arena
-OL,14,CSilvesterkonzert
-OL,15, Kammerorchester M}nzbach
-OL,16, Dirigent: Georg Prinz           F19.30h
+OL,6,FBad Zell / Arena
+OL,7,CSilvesterkonzert
+OL,8, Kammerorchester M}nzbach
+OL,9, Dirigent: Georg Prinz           F19.30h
+OL,11,FGraz / p.p.c.
+OL,12, Die Roten Knaben / Anna Absolut
+OL,13, / Zuser Beton / Antrieb         F20.00h
+OL,15,FWagna / Kultursaal
+OL,16, Sir Oliver Mally Trio           F20.00h
+OL,18,FFeldkirchen / Stadtsaal
+OL,19, Nockis                          F20.00h
+OL,21,FDornbirn / Spielboden
+OL,22, Cordoba78 / Stereo Ida          F20.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53602
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/7
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FMittwoch, 30.12.
-OL,6,FGraz / p.p.c.
-OL,7, Die Roten Knaben / Anna Absolut
-OL,8, / Zuser Beton / Antrieb         F20.00h
-OL,10,FWagna / Kultursaal
-OL,11, Sir Oliver Mally Trio           F20.00h
-OL,13,FFeldkirchen / Stadtsaal
-OL,14, Nockis                          F20.00h
-OL,16,FDornbirn / Spielboden
-OL,17, Cordoba78 / Stereo Ida          F20.00h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53603
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/7
+OL,1,Q5]G               ]AKultur     D 2/6
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FDonnerstag, 31.12.
@@ -59,11 +43,11 @@ OL,16, Sopran: Sophie Mitterhuber
 OL,17, Dirigent: Sascha Goetzel        F19.30h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53604
-SC,0004
+PN,53603
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/7
+OL,1,Q5]G               ]AKultur     D 3/6
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FDonnerstag, 31.12.
@@ -83,11 +67,11 @@ OL,19, Dirigentin: Alma DeutscherF
 OL,20,                         F16.00 & 19.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53605
-SC,0005
+PN,53604
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/7
+OL,1,Q5]G               ]AKultur     D 4/6
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FDonnerstag, 31.12.
@@ -107,11 +91,11 @@ OL,18, Violine: Margarita Pochebut
 OL,19, Dirigentin: Elisabeth Fuchs     F17.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53606
-SC,0006
+PN,53605
+SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/7
+OL,1,Q5]G               ]AKultur     D 5/6
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FDonnerstag, 31.12.
@@ -132,11 +116,11 @@ OL,20, Sopran: Maria Agresta
 OL,21, Dirigent: Riccardo Frizza       F18.00h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53607
-SC,0007
+PN,53606
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/7
+OL,1,Q5]G               ]AKultur     D 6/6
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FDonnerstag, 31.12.

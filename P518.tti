@@ -182,7 +182,7 @@ OL,15, t{glich au~er Mo 10-18h (Di 10-21h)
 OL,16,CTatort Ephesos: Kleopatra & RomF-29.03.
 OL,18,FSchatzkammerG(1, Hofburg, Schweizerhof)
 OL,19, t{glich au~er Di 09-17.30hG
-OL,20,F29.12.:G09-17.30h,F05.01.:G09-17.30h
+OL,20,F05.01.:G09-17.30h
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51809
@@ -206,9 +206,8 @@ OL,16,FMETAStadt
 OL,17, (Neurath-G.3, Tel: 0900/949 60 96)
 OL,18, Mi/Do/So/Ftg 10-18h, Fr/Sa 10-19h
 OL,19,CHouse Of Banksy          F      -28.02.
-OL,20,F29.12.:G10-18h,F31.12.:G10-16h,
-OL,21,F01.01. geschlossen
-OL,22,F04.01., 06.01.:G10-18h
+OL,20,F31.12.:G10-16h,F01.01. geschlossen
+OL,21,F04.01., 06.01.:G10-18h
 OL,23,A]G500 <-                       -> 519
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,51810

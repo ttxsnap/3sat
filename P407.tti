@@ -5,19 +5,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis MittwochabendG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis SilvesterG
 OL,6,CTessin und EngadinG
-OL,7,GIm Engadin, M}nstertal und Bergell ist
-OL,8,Ges zun{chst freundlich, dann zunehemnd
-OL,9,Gwechselnd bew|lkt. Sonst ziehen aus
-OL,10,GS}den rasch dichte Wolken auf und im
-OL,11,GVerlauf des Nachmittags kommt Regen
-OL,12,Goder oberhalb von rund 1200 m
-OL,13,GSchneefall auf.
-OL,14,GH|chstwerte im Tessin um 6 Grad. Im
-OL,15,GEngadin 0 bis 3 Grad.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GHeute Nachmittag bleibt es vor allem im
+OL,8,GUnterengadin und M}nstertal teilweise
+OL,9,Gsonnig. Sonst dominieren Wolken, vor
+OL,10,Gallem im S}dtessin regnet es. Um 6 Grad
+OL,11,Gim Tessin, 0 bis 2 Grad im Engadin.
+OL,13,GIn der Nacht und am Vormittag f{llt
+OL,14,Gverbreitet Regen, die Schneefallgrenze
+OL,15,Gsinkt auf etwa 1000 m. Am Nachmittag
+OL,16,Ggibt es nur noch lokale Schauer und
+OL,17,Gdazwischen auch sonnige Abschnitte, vor
+OL,18,Gallem im Tessin. H|chstwerte im Tessin
+OL,19,Gum 6 Grad, im Engadin etwa 1 Grad.
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -26,25 +29,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CAussichten bis Freitag, 1. JanuarG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CAussichten bis  Berchtoldstag, 2. Janua
 OL,6,CAlpens}dseite und EngadinG
-OL,7,GAn Silvester bringen dichte Wolken
-OL,8,Gzuerst Regen. Am Nachmittag gibt es
-OL,9,Gzwischen weiteren Schauern auch sonnige
-OL,10,GPhasen. Die Schneefallgrenze liegt um
-OL,11,G1000 m.
-OL,12,GAm Vormittag vom Neujahrstag scheint im
-OL,13,GTessin und in S}db}nden oft die Sonne,
-OL,14,Ggegen Abend kommt aus Westen verbreitet
-OL,15,GSchneefall auf. Nur in den tiefsten
-OL,16,GLagen des Tessins ist es Schneeregen
-OL,17,Goder Regen.
-OL,18,GH|chstwerte im Tessin um 7 Grad, im
-OL,19,GEngadin an Silvester 1 Grad, an Neujahr
-OL,20,G-5 bis -1 Grad. Auf den Berggipfeln des
-OL,21,GEngadins jeweils starker Westwind.
-OL,22,FStephanie Westerhuis, SRF MeteoG
+OL,7,GAn Neujahr ist es am Vormittag recht
+OL,8,Gsonnig. Am Nachmittag werden die Wolken
+OL,9,Gwieder zahlreicher und gegen Abend
+OL,10,Gbreitet sich aus Nordwesten Schneefall
+OL,11,Gaus, unterhalb von etwa 400 m ist auch
+OL,12,GRegen dabei. H|chstwerte im Tessin um 7
+OL,13,GGrad, im Engadin -5 bis -1 Grad. Auf
+OL,14,Gden Alpengipfeln kommt st}rmischer
+OL,15,GS}dwestwind auf.
+OL,16,GAm Berchtoldstag ist es wechselnd
+OL,17,Gbew|lkt und zeitweise f{llt Schnee und
+OL,18,Gtags}ber unterhalb von etwa 1000 m
+OL,19,GRegen. Im Mittel- und S}dtessin wird es
+OL,20,Gnur selten nass. Bis 6 Grad im Tessin,
+OL,21,Gum -1 Grad im Engadin.
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703
@@ -53,24 +56,24 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F21.30 (neu ca. 12.00)
-OL,5,CTrend bis Dienstag, 5. JanuarG
-OL,6,CKommt nach dem Sturm der Schnee?G
-OL,7,GDas Sturmtief zieht am Samstag weiter
-OL,8,Gund der Wind l{sst nach. Dazu bleibt es
-OL,9,Gam Samstag und Sonntag wechselnd
-OL,10,Gbew|lkt mit kurzen sonnigen
-OL,11,GAbschnitten, aber auch zeitweise
-OL,12,GNiederschlag. Dabei ist Schneefall bis
-OL,13,Gins Flachland m|glich. Vor allem am
-OL,14,GSamstag ist die Schneefallgrenze jedoch
-OL,15,Gnoch unsicher und auch Regen bis 1000 m
-OL,16,Gist nicht ausgeschlossen. Am Montag
-OL,17,Gsorgt ein Zwischenhoch f}r teilweise
-OL,18,Gsonniges Wetter, bevor uns am Dienstag
-OL,19,Gdie n{chste St|rung erreicht. 0 bis 5
-OL,20,GGrad im Norden. Im S}den generell
-OL,21,Gfreundlicher bei 5 bis 10 Grad.
-OL,22,FLuzian Schmassmann, SRF MeteoG
+OL,4,G                 F12.00 (neu ca. 21.45)
+OL,5,CTrend bis Mittwoch, 6. JanuarG
+OL,6,CK}hlere WetterphaseG
+OL,7,GAm Sonntag ist es im Norden wechselnd
+OL,8,Gbew|lkt mit ein paar Schneeschauern bis
+OL,9,Gins Flachland. Im S}den wird es mit
+OL,10,Gkr{ftigem Nordf|hn sonniger.
+OL,11,GAm Montag schneit es am Alpennordhang
+OL,12,Gund im Osten noch weiter. Sonst wird es
+OL,13,Gtrocken mit sonnigen Abschnitten, im
+OL,14,GS}den scheint die Sonne.
+OL,15,GAm Dienstag und Mittwoch geht es im
+OL,16,GNorden voraussichtlich wechselhaft und
+OL,17,Gzeitweise windig weiter, Schnee f{llt
+OL,18,Gab 500 bis 900 m. Im S}den bleibt es
+OL,19,Gvor allem am Dienstag sonniger.
+OL,20,GIm Norden um 2 Grad, am Mittwoch etwas
+OL,21,Gmilder. Im S}den 8 bis 10 Grad.
+OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

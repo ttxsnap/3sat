@@ -3,7 +3,7 @@ PN,53201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/7
+OL,1,Q5]G               ]AKultur     D 1/6
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -12,41 +12,40 @@ OL,8,FLandestheater, Tel: 02742/90 80 80-600
 OL,9, Sanatarium zur G{nsehaut     FDo 18.00h
 OL,10, Klub 27 & Party              FDo 22.00h
 OL,11,FB}hne im Hof
-OL,12, Die Sache mit dem Gruselwusel
-OL,13,           FMi 14.00 & 16.00h,FDo 14.00h
-OL,15,FBaden:
-OL,17,FStadttheater, Tel: 02252/22522
-OL,18, The Addams Family         FDo/Fr 19.00h
-OL,19, Neujahrskonzert              FSa 19.30h
+OL,12, Die Sache mit dem GruselwuselFDo 14.00h
+OL,14,FBaden:
+OL,16,FStadttheater, Tel: 02252/22522
+OL,17, The Addams Family         FDo/Fr 19.00h
+OL,18, Neujahrskonzert              FSa 19.30h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/7
+OL,1,Q5]G               ]AKultur     D 2/6
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FLinz:
 OL,8,FLandestheater, Tel: 0732/7611-400
 OL,10,FMusiktheater, Gro~er Saal
-OL,11, Lohengrin                    FDi 18.00h
-OL,12, Matilda                      FMi 19.30h
-OL,13, Die Csardasf}rstinFDo 19.00h,FSo 19.30h
-OL,14, Jagged Little Pill           FFr 19.30h
-OL,15, Divine Matter     F           Sa 19.30h
-OL,17,FMusiktheater, Orchestersaal
-OL,18, Johann Strauss Ensemble:
-OL,19,  Silvesterkonzert    FDo 17.00 & 20.00h
-OL,20,  Neujahrskonzert             FFr 20.00h
+OL,11, Matilda                      FMi 19.30h
+OL,12, Die Csardasf}rstinFDo 19.00h,FSo 19.30h
+OL,13, Jagged Little Pill           FFr 19.30h
+OL,14, Divine Matter     F           Sa 19.30h
+OL,16,FMusiktheater, Orchestersaal
+OL,17, Johann Strauss Ensemble:
+OL,18, Silvesterkonzert     FDo 17.00 & 20.00h
+OL,19, Johann Strauss Ensemble:
+OL,20, Neujahrskonzert              FFr 20.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/7
+OL,1,Q5]G               ]AKultur     D 3/6
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -60,14 +59,14 @@ OL,13,FKammerspiele
 OL,14, Der Menschenfeind     FSo 03.01. 17.00h
 OL,16,FTheater Ph|nix, Tel: 0732/666 500
 OL,17, Der zerbrochne Krug
-OL,18,             FDi/Mi/Do 19.30h,FSo 16.00h
+OL,18,                FMi/Do 19.30h,FSo 16.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/7
+OL,1,Q5]G               ]AKultur     D 4/6
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -76,37 +75,23 @@ OL,8,FB}hnen Graz, Tel: 0316/8008
 OL,10,FOper
 OL,11, Perfect Match                FDo 18.00h
 OL,12, Neujahrskonzert      FFr 15.00 & 19.30h
-OL,14,FSchauspielhaus
-OL,15, Best Of Poetry Slam          FDi 19.30h
-OL,16, Drehb}hnenbeat               FMi 22.00h
-OL,17, Fr}here Verh{ltnisse
-OL,18, / Von nun an ging's bergab
-OL,19,                      FDo 16.30 & 20.30h
+OL,13,FSchauspielhaus
+OL,14, Drehb}hnenbeat               FMi 22.00h
+OL,15, Fr}here Verh{ltnisse
+OL,16, / Von nun an ging's bergab
+OL,17,                      FDo 16.30 & 20.30h
+OL,18,FSchauspielhaus, Konsole
+OL,19, Undine geht               F   Mi 20.30h
+OL,20,FSchauspielhaus, Schauraum
+OL,21, I Am From Austria - Das Update!
+OL,22,                              FMi 20.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/7
-OL,2,Q5]G                 Theater A
-OL,3,KJ
-OL,4,FSo 27.12. bis So 03.01.
-OL,6,FGraz:
-OL,8,FB}hnen Graz, Tel: 0316/8008
-OL,10,FSchauspielhaus, Konsole
-OL,11, Undine geht               F   Mi 20.30h
-OL,13,FSchauspielhaus, Schauraum
-OL,14, Otherland                    FDi 20.00h
-OL,15, I Am From Austria - Das Update!
-OL,16,                              FMi 20.00h
-OL,23,A]G525 <-                       -> 533
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53206
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/7
+OL,1,Q5]G               ]AKultur     D 5/6
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
@@ -116,36 +101,31 @@ OL,9,FTel: 0316/68 03 15
 OL,10, Shirley Valentine
 OL,11,           FMi 19.30h,FDo 16.30 & 19.30h
 OL,13,FOrpheum, Tel: 0316/8000
-OL,14, Gravity & Other Myths: Canon FDi 17.00h
-OL,15, Sprenger & Seberg:
-OL,16, Offene Zweierbeziehung       FDo 16.00h
-OL,17, Michael Gro~sch{dl: Silvestercocktail
-OL,18,                              FDo 19.30h
-OL,19, Compania de Circo: Eia
-OL,20,                   FSa 19.00h,FSo 17.00h
+OL,14, Sprenger & Seberg:
+OL,15, Offene Zweierbeziehung       FDo 16.00h
+OL,16, Michael Gro~sch{dl: Silvestercocktail
+OL,17,                              FDo 19.30h
+OL,18, Compania de Circo: Eia
+OL,19,                   FSa 19.00h,FSo 17.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53207
-SC,0007
+PN,53206
+SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/7
+OL,1,Q5]G               ]AKultur     D 6/6
 OL,2,Q5]G                 Theater A
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FSalzburg:
 OL,8,FLandestheater, Tel: 0662/87 15 12-222
-OL,9, Schachnovelle                FDi 19.30h
-OL,10, Rennschwein Rudi R}ssel     F Mi 11.00h
-OL,11, H{nsel und Gretel            FMi 19.30h
-OL,12, Tschitti Tschitti B{ng B{ng  FDo 20.00h
-OL,13, Fridas Welt                  FSa 19.00h
-OL,15,FKammerspiele
-OL,16, Animal Farm       F           Di 19.30h
-OL,18,FSchloss Leopoldskron
-OL,19, Declaracao:
-OL,20,GIch habe das Leben zu sehrGgeliebt
-OL,21,G-GStefan, Friderike und LotteGZweig
-OL,22,                              FSa 19.00h
+OL,9, H{nsel und Gretel            FMi 19.30h
+OL,10, Tschitti Tschitti B{ng B{ng  FDo 20.00h
+OL,11, Fridas Welt                  FSa 19.00h
+OL,13,FSchloss Leopoldskron
+OL,14, Declaracao:
+OL,15,GIch habe das Leben zu sehrGgeliebt
+OL,16,G-GStefan, Friderike und LotteGZweig
+OL,17,                              FSa 19.00h
 OL,23,A]G525 <-                       -> 533
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

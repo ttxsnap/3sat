@@ -8,7 +8,7 @@ OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FTheater Akzent, Tel: 01/50165-13306
-OL,7, Silvester mit Sky du Mont FDi/Mi 19.30h
+OL,7, Silvester mit Sky du Mont    FMi 19.30h
 OL,8, Silvester mit den Comedy Hirten
 OL,9,                              FDo 16.00h
 OL,10, Birgit Denk & Band & Tini Kainrath
@@ -17,12 +17,10 @@ OL,12,G                             FDo 19.30h
 OL,13, Christian Dolezal: Herzensschlampereien
 OL,14,                              FDo 23.00h
 OL,16,FCasaNova, Tel: 01/512 21 82
-OL,17, Flo & Wisch: Das Gl}ck hat a Vogerl
-OL,18,                              FDi 19.30h
-OL,19, Stefan Haider: Supplierstunde 2.0
-OL,20,                   FMi 19.30h,FDo 11.00h
-OL,21, Tricky Niki: Silvester-Special
-OL,22,                      FDo 17.00 & 21.00h
+OL,17, Stefan Haider: Supplierstunde 2.0
+OL,18,                   FMi 19.30h,FDo 11.00h
+OL,19, Tricky Niki: Silvester-Special
+OL,20,                      FDo 17.00 & 21.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53102
@@ -34,20 +32,19 @@ OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FDschungel Wien, Tel: 01/522 07 20-19
-OL,7, Schimmer  FMi 10.00 & 16.00h,FDo 10.00h
-OL,8, Mit Gef}hl(t)             FMi/Do 15.00h
+OL,7, Schimmer                     FDo 10.00h
+OL,8, Mit Gef}hl(t)                FDo 15.00h
 OL,9, Die wundersamen Abenteuer
-OL,10,Gdes Baron vonGM}nchhausen
-OL,11,                        FMi/Sa/So 15.30h
-OL,12, Wenn die Tiere schlafen gehen
-OL,13,                      FSo 10.30 & 15.00h
-OL,15,FTheater Center Forum, Tel: 01/310 46 46
-OL,16,FI  GAu~er Kontrolle
-OL,17,        FDi/Mi 19.30h,FDo 16.00 & 19.30h
-OL,18,FII GRote Lippen soll man k}ssen
-OL,19,        FDi/Mi 20.00h,FDo 16.30 & 20.00h
-OL,20,FIIIGDie sch|ne Helena
-OL,21,        FDi/Mi 20.00h,FDo 16.30 & 20.00h
+OL,10,Gdes Baron vonGM}nchhausen FSa/So 15.30h
+OL,11, Wenn die Tiere schlafen gehen
+OL,12,                      FSo 10.30 & 15.00h
+OL,14,FTheater Center Forum, Tel: 01/310 46 46
+OL,15,FI  GAu~er Kontrolle
+OL,16,           FMi 19.30h,FDo 16.00 & 19.30h
+OL,17,FII GRote Lippen soll man k}ssen
+OL,18,           FMi 20.00h,FDo 16.30 & 20.00h
+OL,19,FIIIGDie sch|ne Helena
+OL,20,           FMi 20.00h,FDo 16.30 & 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53103
@@ -63,13 +60,13 @@ OL,7, Gernot Kranner:
 OL,8, Mitten ins Herz - Chansons von heute
 OL,9,                              FDo 19.30h
 OL,11,FGlobe Wien, Tel: 01/588 93 30
-OL,12, Michael Niavarani: Homo Idioticus 2.0
-OL,13,                   FDi 19.30h,FDo 22.30h
-OL,14, Klaus Eckel:
-OL,15,GThe Very Very Best OfGGreatest Hits
-OL,16,                      FDo 11.00 & 18.30h
-OL,17, Gernot Kulis: Ich kann nicht anders
-OL,18,                              FDo 14.45h
+OL,12, Klaus Eckel:
+OL,13,GThe Very Very Best OfGGreatest Hits
+OL,14,                      FDo 11.00 & 18.30h
+OL,15, Gernot Kulis: Ich kann nicht anders
+OL,16,                              FDo 14.45h
+OL,17, Michael Niavarani: Homo Idioticus 2.0
+OL,18,                              FDo 22.30h
 OL,19, Single Bells                 FSa 19.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -88,7 +85,7 @@ OL,10,FKleinKunstCafe, Tel: 01/402 54 78
 OL,11, Richard III    FDo 21.00h,FFr/Sa 20.00h
 OL,13,FKom|die am Kai, Tel: 01/533 24 34
 OL,14, Zwei M{nner ganz nackt
-OL,15,FDi 20.00h,FDo 17.30 & 21.00h,FSa 20.00h
+OL,15,           FDo 17.30 & 21.00h,FSa 20.00h
 OL,17,FKulisse, Tel: 0699/163 31 012
 OL,18, Herby Stanonik: Bildungscheu
 OL,19,                       FSo 03.01. 20.00h
@@ -111,7 +108,7 @@ OL,12, Pepi Hopf: Das Beste kommt noch!
 OL,13,                              FDo 19.30h
 OL,15,FLucky Punch Comedy Club,
 OL,16,F>>www.luckypunch-comedyclub.at
-OL,17, Mixed Show             FDi/Mi/So 20.00h
+OL,17, Mixed Show                FMi/So 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53106
@@ -128,13 +125,11 @@ OL,8, Die Fledermaus f}r Kinder    FDo 16.00h
 OL,9, Die Kinderzauberfl|te     FFr/So 16.00h
 OL,10, H{nsel und Gretel            FSa 16.00h
 OL,11, Die Zauberfl|te              FSa 19.00h
-OL,13,FMuseumsQuartier, Tel: 01/524 33 21-0
-OL,15,FHalle E
-OL,16, Fack Ju G|hte - Das Musical
-OL,17,                FDi/Mi 20.00h,FDo 14.00h
-OL,18,           FSa 14.30 & 19.30h,FSo 14.00h
-OL,19,FHalle G        F
-OL,20, tanzt.: Schneewittchen       FDi 20.00h
+OL,13,FMuseumsQuartier / Halle E,
+OL,14,FTel: 01/524 33 21-0G
+OL,15, Fack Ju G|hte - Das Musical
+OL,16,                   FMi 20.00h,FDo 14.00h
+OL,17,           FSa 14.30 & 19.30h,FSo 14.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53107
@@ -146,19 +141,17 @@ OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FKabarett Niedermair, Tel: 01/408 44 92
-OL,7, Aliosha Biz & Roland Neuwirth: Ortstaxe
-OL,8,                              FDi 19.30h
-OL,9, Maria Muhar: Mariannengraben FMi 19.30h
-OL,10, Clemens Maria Schreiner:
-OL,11, Das Beste vomGGuten  FDo 18.00 & 21.00h
-OL,12, Christoph & Lollo: Neujahrsspringen
-OL,13,                              FFr 19.30h
-OL,14, Severin Groebner: Ich bin das Volk!
-OL,15,                           FSa/So 19.30h
-OL,16, Thomas Maurer: Maurer.Kafka.Komisch
-OL,17,                              FSo 11.00h
-OL,19,FOdeon, Tel: 01/216 51 27
-OL,20, Salto Vitale        FDi/Mi/Do/So 20.00h
+OL,7, Maria Muhar: Mariannengraben FMi 19.30h
+OL,8, Clemens Maria Schreiner:
+OL,9, Das Beste vomGGuten  FDo 18.00 & 21.00h
+OL,10, Christoph & Lollo: Neujahrsspringen
+OL,11,                              FFr 19.30h
+OL,12, Severin Groebner: Ich bin das Volk!
+OL,13,                           FSa/So 19.30h
+OL,14, Thomas Maurer: Maurer.Kafka.Komisch
+OL,15,                              FSo 11.00h
+OL,17,FOdeon, Tel: 01/216 51 27
+OL,18, Salto Vitale           FMi/Do/So 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53108
@@ -170,21 +163,18 @@ OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FOrpheum, Tel: 01/481 17 17
-OL,7, Roland D}ringer: Regenerationsabend 3.0
-OL,8,                              FDi 19.30h
-OL,9, Dolce Vita: Die ABBA-Show    FMi 19.30h
-OL,10, Jimmy Schlager: Das Beste aus 2026
-OL,11,                      FDo 13.30 & 18.30h
-OL,12, Peter & Tekal:
-OL,13, Es ist ein ArztGentsprungen  FSo 19.30h
-OL,15,FPeterskirche - Oper in der Krypta,
-OL,16,FTel: 0680/318 33 11
-OL,17, Bach bei Nacht               FDi 21.30h
-OL,18, Die Zauberfl|te              FMi 14.30h
-OL,19,        FDo/Sa 11.30 & 14.30h,FSo 11.30h
-OL,20, Silvester-Gala               FDo 19.00h
-OL,21, Die Fledermaus            FSa/So 18.00h
-OL,22, Don Giovanni                 FSo 14.30h
+OL,7, Dolce Vita: Die ABBA-Show    FMi 19.30h
+OL,8, Jimmy Schlager: Das Beste aus 2026
+OL,9,                      FDo 13.30 & 18.30h
+OL,10, Peter & Tekal:
+OL,11, Es ist ein ArztGentsprungen  FSo 19.30h
+OL,13,FPeterskirche - Oper in der Krypta,
+OL,14,FTel: 0680/318 33 11
+OL,15, Die Zauberfl|te
+OL,16,        FDo/Sa 11.30 & 14.30h,FSo 11.30h
+OL,17, Silvester-Gala               FDo 19.00h
+OL,18, Die Fledermaus            FSa/So 18.00h
+OL,19, Don Giovanni                 FSo 14.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53109
@@ -197,16 +187,16 @@ OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FRabenhof Theater, Tel: 01/712 82 82
 OL,7, Wir Staatsk}nstler:
-OL,8,  Jahresr}ckblick 2026
-OL,9,                     FDi/Mi/Sa/So 20.00h
-OL,10,  Silvester-Special
+OL,8, Jahresr}ckblick 2026   FMi/Sa/So 20.00h
+OL,9, Wir Staatsk}nstler:
+OL,10, Silvester-Special
 OL,11,              FDo 15.00 & 18.00 & 21.00h
 OL,12, Polly Adler: Heiter weiter   FDo 11.00h
 OL,14,FRaimundtheater, Tel: 01/58830
-OL,15, Die Sch|ne und das Biest  FDi/Mi 18.30h
+OL,15, Die Sch|ne und das Biest     FMi 18.30h
 OL,16,FDo/Sa 15.00 & 19.30h,FSo 14.00 & 18.30h
 OL,18,FRonacher, Tel: 01/58830
-OL,19, Maria Theresia            FDi/Mi 18.30h
+OL,19, Maria Theresia               FMi 18.30h
 OL,20,FDo/Sa 15.00 & 19.30h,FSo 14.00 & 18.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -226,7 +216,7 @@ OL,11,FSch|nbrunner St|ckl,
 OL,12,FTel: 0660/63 63 200G
 OL,13, Silvestergala                FDo 19.30h
 OL,15,FKabarett Simpl, Tel: 01/512 47 42-14
-OL,16, Alles bleibt anders       FDi/Mi 20.00h
+OL,16, Alles bleibt anders          FMi 20.00h
 OL,17,   FDo 19.00 & 22.30h,FSa 16.00 & 20.00h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -239,14 +229,12 @@ OL,2,Q5]G                 Theater Wien II
 OL,3,KJ
 OL,4,FSo 27.12. bis So 03.01.
 OL,6,FStadtsaal, Tel: 01/909 22 44
-OL,7, Science Busters For Kids     FMi 15.30h
-OL,8, Science Busters: Bauernsilvester 2026
-OL,9,                             FFMi 19.30h
-OL,10, Andreas Vitasek: Wie es mit gef{llt
-OL,11,                      FDo 18.00 & 21.00h
-OL,12, Nadja Maleh: Zuckergoscherl  FSo 19.30h
-OL,14,FVindobona, Tel: 01/512 39 03
-OL,15, Club Coleur               F   Di 19.30h
-OL,16, Vindobona Silvestergale      FDo 19.30h
+OL,7, Science Busters: Bauernsilvester 2026
+OL,8,                             FFMi 19.30h
+OL,9, Andreas Vitasek: Wie es mit gef{llt
+OL,10,                      FDo 18.00 & 21.00h
+OL,11, Nadja Maleh: Zuckergoscherl  FSo 19.30h
+OL,13,FVindobona, Tel: 01/512 39 03
+OL,14, Vindobona Silvestergale      FDo 19.30h
 OL,23,A]G525 <-    Theater \sterreich -> 532
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

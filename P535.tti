@@ -7,29 +7,6 @@ OL,1,Q5]G               ]AKultur     D 1/7
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMittwoch, 30.12.
-OL,6,FMusikverein:
-OL,7,FGro~er Saal C
-OL,8,CNeujahrskonzert (Vorauff}hrung)
-OL,9, Wiener Philharmoniker
-OL,10, Wiener Chorm{dchen
-OL,11, Dirigent: Tugan Sokhiev         F11.00h
-OL,12,FBrahms-Saal
-OL,13,CSilvesterkonzert
-OL,14, Wiener Ring Ensemble            F19.30h
-OL,16,FKapuzinerkircheG(1., Tegetthoffstr.2)
-OL,17,CBach, H{ndel, Vivaldi, Mozart, Corelli,
-OL,18,CBruckner, Schubert, Weihnachtslieder
-OL,19, Wiener Kaiserquartett & Friends F19.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/7
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMittwoch, 30.12.
 OL,6,FKonzerthaus:
 OL,7,FMozart-Saal C
 OL,8,CH{ndel, Mozart,Schubert,Verdi,Kreisler
@@ -48,6 +25,26 @@ OL,20, Maximilian Schmitt, Tareq Nazmi
 OL,21, Dirigent: Manfred Honeck        F19.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 2/7
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FMittwoch, 30.12.
+OL,6,FKapuzinerkircheG(1., Tegetthoffstr.2)
+OL,7,CBach, H{ndel, Vivaldi, Mozart, Corelli,
+OL,8,CBruckner, Schubert, Weihnachtslieder
+OL,9, Wiener Kaiserquartett & Friends F19.00h
+OL,11,FMusikverein (Brahms-Saal)
+OL,12,CSilvesterkonzert
+OL,13, Wiener Ring Ensemble            F19.30h
+OL,15,FSankt Stephan
+OL,16,CBach, Schubert, Mozart, Korngold
+OL,17, Riesenorgel: Konstantin ReymaierF20.30h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53503
 SC,0003
 PS,8240
@@ -56,18 +53,19 @@ OL,1,Q5]G               ]AKultur     D 3/7
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMittwoch, 30.12.
-OL,6,FSankt Stephan
-OL,7,CBach, Schubert, Mozart, Korngold
-OL,8, Riesenorgel: Konstantin ReymaierF20.30h
-OL,10,FJazzclub Porgy & BessG(1., Riemerg.11)
-OL,11, Harri Stojka & Band & Peter D}rrF20.30h
-OL,13,FJazzlandG(1., Franz-Josefs-Kai 29)
-OL,14, Marianne Mendt & Band           F21.00h
-OL,16,FRoter EngelG(1., Rabensteig 5)
-OL,17, 'sFUNKtioniert Reloaded         F21.00h
-OL,19,FJazzcafe zweG(2., Flo~g.4)
-OL,20,CLet's Groove Jam Session
-OL,21, Ray Aichinger u.a.              F20.00h
+OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
+OL,7, Harri Stojka & Band & Peter D}rrF20.30h
+OL,9,FJazzlandG(1., Franz-Josefs-Kai 29)
+OL,10, Marianne Mendt & Band           F21.00h
+OL,12,FRoter EngelG(1., Rabensteig 5)
+OL,13, 'sFUNKtioniert Reloaded         F21.00h
+OL,15,FJazzcafe zweG(2., Flo~g.4)
+OL,16,CLet's Groove Jam Session
+OL,17, Ray Aichinger u.a.              F20.00h
+OL,19,FViper RoomG(3, Landstra~er Hauptstr.38)
+OL,20, Shirenc Plays Pungent Stench
+OL,21, / Disharmonic Orchestra / Nekrodeus
+OL,22,                                 F19.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53504
@@ -78,20 +76,16 @@ OL,1,Q5]G               ]AKultur     D 4/7
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FMittwoch, 30.12.
-OL,6,FViper RoomG(3, Landstra~er Hauptstr.38)
-OL,7, Shirenc Plays Pungent Stench
-OL,8, / Disharmonic Orchestra / Nekrodeus
-OL,9,                                 F19.00h
-OL,10,FLouisianaG(4., Prinz-Eugen-Str.4/2)
-OL,11,CSilvestersession
-OL,12, Hannes Kasehs                   F20.00h
-OL,14,FG'schamster DienerG(6., Stumperg.19)
-OL,15,CAmateurshow "Ihr Auftritt bitte!"
-OL,16,                                 F18.30h
-OL,17,FStadthalleG(15., Roland Rainer Pl.1)
-OL,18, Gernot & Stipsits               F19.30h
-OL,20,FG5 BarG(19., Heiligenst{dter Str.31)
-OL,21,CJam Session                     F19.00h
+OL,6,FLouisianaG(4., Prinz-Eugen-Str.4/2)
+OL,7,CSilvestersession
+OL,8, Hannes Kasehs                   F20.00h
+OL,10,FG'schamster DienerG(6., Stumperg.19)
+OL,11,CAmateurshow "Ihr Auftritt bitte!"
+OL,12,                                 F18.30h
+OL,13,FStadthalleG(15., Roland Rainer Pl.1)
+OL,14, Gernot & Stipsits               F19.30h
+OL,16,FG5 BarG(19., Heiligenst{dter Str.31)
+OL,17,CJam Session                     F19.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53505
@@ -110,7 +104,7 @@ OL,12,FGro~er Saal C
 OL,13,CSilvesterkonzert
 OL,14, Wiener Philharmoniker
 OL,15, Wiener Chorm{dchen
-OL,16, Dirigent: Tugan Sokhiev         F11.00h
+OL,16, Dirigent: Tugan Sokhiev         F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53506
