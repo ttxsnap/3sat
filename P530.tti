@@ -3,180 +3,170 @@ PN,53001
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/10
+OL,1,Q5]G               ]AKultur     D 1/9
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FStaatsoper, Tel: 01/51444-2250
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi:GLa Damnation De Faust       F19.00h
-OL,9,FMi:GSchwanensee                 F19.00h
-OL,11,FDo:GDie Fledermaus              F18.00h
-OL,13,FFr:GDie Fledermaus              F19.00h
-OL,15,FSa:GSchwanensee                 F19.00h
-OL,17,FSo:GGeheimmission Zauberfl|te   F11.00h
-OL,18,     Die Fledermaus              F19.00h
-OL,19,FMo:GWerther                     F19.00h
-OL,21,FDi:GSchwanensee                 F19.00h
+OL,5,FMi 30.12. bis Mi 06.01.
+OL,7,FMi:GSchwanensee                 F19.00h
+OL,9,FDo:GDie Fledermaus              F18.00h
+OL,11,FFr:GDie Fledermaus              F19.00h
+OL,13,FSa:GSchwanensee                 F19.00h
+OL,15,FSo:GGeheimmission Zauberfl|te   F11.00h
+OL,16,     Die Fledermaus              F19.00h
+OL,17,FMo:GWerther                     F19.00h
+OL,19,FDi:GSchwanensee                 F19.00h
+OL,21,FMi:GGeheimmission Zauberfl|te   F11.00h
+OL,22,     Die Fledermaus              F19.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53002
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/10
+OL,1,Q5]G               ]AKultur     D 2/9
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FStaatsoper: Das Nest, Tel:01/51444-2250
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi-Mi:GKeine Vorstellung
+OL,5,FMi 30.12. bis Mi 06.01.
+OL,7,FMi:   GKeine Vorstellung
 OL,12,FDo:   GSilvesterkonzert f}r Kinder
 OL,13,                                 F11.00h
 OL,14,        Silvesterkonzert f}r Kinder
 OL,15,                                 F13.00h
-OL,17,FFr-Di:GKeine Vorstellung
+OL,17,FFr-Mi:GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53003
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/10
+OL,1,Q5]G               ]AKultur     D 3/9
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FVolksoper, Tel: 01/51444-3670
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi:GMax und Moritz              F19.00h
-OL,9,FMi:GChicago                     F19.00h
-OL,11,FDo:GDie Fledermaus              F13.30h
+OL,5,FMi 30.12. bis Mi 06.01.
+OL,7,FMi:GChicago                     F19.00h
+OL,9,FDo:GDie Fledermaus              F13.30h
+OL,10,     Die Fledermaus              F19.00h
+OL,11,FFr:GNeujahrskonzert             F11.00h
 OL,12,     Die Fledermaus              F19.00h
-OL,13,FFr:GNeujahrskonzert             F11.00h
-OL,14,     Die Fledermaus              F19.00h
-OL,15,FSa:GChicago                     F18.00h
-OL,17,FSo:GH{nsel und Gretel           F11.00h
-OL,18,     H{nsel und Gretel           F18.00h
-OL,19,FMo:GKeine Vorstellung
-OL,21,FDi:GChicago                     F19.00h
+OL,13,FSa:GChicago                     F18.00h
+OL,15,FSo:GH{nsel und Gretel           F11.00h
+OL,16,     H{nsel und Gretel           F18.00h
+OL,17,FMo:GKeine Vorstellung
+OL,19,FDi:GChicago                     F19.00h
+OL,21,FMi:GH{nsel und Gretel           F16.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53004
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/10
+OL,1,Q5]G               ]AKultur     D 4/9
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FBurgtheater, Tel: 01/51444-4140
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi:GHeldenplatz                 F18.00h
-OL,9,FMi:GWir sind noch einmal ...    F18.00h
-OL,11,FDo:GHotel Savoy                 F18.00h
-OL,13,FFr:GDie Zauberfl|te             F16.00h
-OL,15,FSa:GDas Ferienhaus              F18.00h
-OL,17,FSo:GElisabeth!                  F19.00h
-OL,19,FMo:GHeldenplatz                 F18.00h
-OL,21,FDi:GDie Physiker                F19.30h
+OL,5,FMi 30.12. bis Mi 06.01.
+OL,7,FMi:GWir sind noch einmal ...    F18.00h
+OL,9,FDo:GHotel Savoy                 F18.00h
+OL,11,FFr:GDie Zauberfl|te             F16.00h
+OL,13,FSa:GDas Ferienhaus              F18.00h
+OL,15,FSo:GElisabeth!                  F19.00h
+OL,17,FMo:GHeldenplatz                 F18.00h
+OL,19,FDi:GDie Physiker                F19.30h
+OL,21,FMi:GWir sind noch einmal ...    F18.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53005
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/10
+OL,1,Q5]G               ]AKultur     D 5/9
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FAkademietheater, Tel: 01/51444-4140
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi:GIsidor                      F19.00h
-OL,9,FMi:GDer irrende Planet          F19.30h
-OL,11,FDo:GUngeduld des Herzens        F18.00h
-OL,13,FFr:GEgal                        F18.00h
-OL,15,FSa:GDie Traumdeutung            F19.30h
-OL,17,FSo:GDie Wurzel aus sein         F18.00h
-OL,19,FMo:G3000 Einzelteile            F19.00h
-OL,21,FDi:GSelbstbezichtigung          F20.00h
+OL,5,FMi 30.12. bis Mi 06.01.
+OL,7,FMi:GDer irrende Planet          F19.30h
+OL,9,FDo:GUngeduld des Herzens        F18.00h
+OL,11,FFr:GEgal                        F18.00h
+OL,13,FSa:GDie Traumdeutung            F19.30h
+OL,15,FSo:GDie Wurzel aus sein         F18.00h
+OL,17,FMo:G3000 Einzelteile            F19.00h
+OL,19,FDi:GSelbstbezichtigung          F20.00h
+OL,21,FMi:GDie Verwandlung             F19.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53006
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/10
+OL,1,Q5]G               ]AKultur     D 6/9
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FTheater in der Josefstadt, Tel:01/4270
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi-Mi:GKom|die der Verf}hrung   F19.30h
-OL,10,FDo:   GDas M{dl aus der VorstadtF15.30h
-OL,11,       GDas M{dl aus der VorstadtF20.00h
-OL,13,FFr:   GKeine Vorstellung
-OL,16,FSa:   GDas M{dl aus der VorstadtF19.30h
-OL,19,FSo-Mo:GInter alia               F19.30h
-OL,22,FDi:   GKom|die der Verf}hrung   F19.30h
+OL,5,FMi 30.12. bis Mi 06.01.
+OL,7,FMi:   GKom|die der Verf}hrung   F19.30h
+OL,9,FDo:   GDas M{dl aus der VorstadtF15.30h
+OL,10,       GDas M{dl aus der VorstadtF20.00h
+OL,11,FFr:   GKeine Vorstellung
+OL,13,FSa:   GDas M{dl aus der VorstadtF19.30h
+OL,15,FSo-Mo:GInter alia               F19.30h
+OL,17,FDi:   GKom|die der Verf}hrung   F19.30h
+OL,19,FMi:   GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53007
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/10
+OL,1,Q5]G               ]AKultur     D 7/9
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FKammerspiele, Tel: 01/42700
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi:GDer tollste Tag             F19.30h
-OL,9,FMi:GLetzte Runde                F19.30h
-OL,11,FDo:GLetzte Runde                F15.30h
-OL,12,    GLetzte Runde                F20.00h
-OL,14,FFr:GKeine Vorstellung
-OL,16,FSa:GGuten Abend, Herr Morgan!   F15.00h
-OL,18,FSo:GGuten Abend, Herr Morgan!   F19.30h
-OL,20,FMo:GGuten Abend, Herr Morgan!   F19.30h
-OL,22,FDi:GDer tollste Tag             F19.30h
+OL,5,FMi 30.12. bis Mi 06.01.
+OL,7,FMi:GLetzte Runde                F19.30h
+OL,9,FDo:GLetzte Runde                F15.30h
+OL,10,    GLetzte Runde                F20.00h
+OL,12,FFr:GKeine Vorstellung
+OL,14,FSa:GGuten Abend, Herr Morgan!   F15.00h
+OL,16,FSo:GGuten Abend, Herr Morgan!   F19.30h
+OL,18,FMo:GGuten Abend, Herr Morgan!   F19.30h
+OL,20,FDi:GDer tollste Tag             F19.30h
+OL,22,FMi:GKeine Vorstellung
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53008
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 8/10
+OL,1,Q5]G               ]AKultur     D 8/9
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FVolkstheater, Tel: 01/52111
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi:GKeine Vorstellung
-OL,9,FMi:GUkrainomania                F19.30h
-OL,11,FDo:GNa gut, dann Action!        F19.00h
-OL,13,FFr:GMir san net nur mir         F18.00h
-OL,15,FSa:GWoyzeck                     F19.30h
-OL,17,FSo:GDer Untergang der Titanic   F18.00h
-OL,19,FMo:GKeine Vorstellung
-OL,21,FDi:GKeine Vorstellung
+OL,5,FMi 30.12. bis Mi 06.01.
+OL,7,FMi:GUkrainomania                F19.30h
+OL,9,FDo:GNa gut, dann Action!        F19.00h
+OL,11,FFr:GMir san net nur mir         F18.00h
+OL,13,FSa:GWoyzeck                     F19.30h
+OL,15,FSo:GDer Untergang der Titanic   F18.00h
+OL,17,FMo:GKeine Vorstellung
+OL,19,FDi:GKeine Vorstellung
+OL,21,FMi:GMacbeth                     F19.30h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,53009
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 9/10
+OL,1,Q5]G               ]AKultur     D 9/9
 OL,2,Q5]G                 Theater Wien I
 OL,3,KJ
 OL,4,FVolkstheater:Dunkelkammer, Tel:01/52111
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi-Sa:GKeine Vorstellung
+OL,5,FMi 30.12. bis Mi 06.01.
+OL,7,FMi-Sa:GKeine Vorstellung
 OL,12,FSo:   GDie kleine Hexe          F16.00h
 OL,17,FMo-Di:GKeine Vorstellung
-OL,23,A]G525 <-                       -> 531
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53010
-SC,0010
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D10/10
-OL,2,Q5]G                 Theater Wien I
-OL,3,KJ
-OL,4,FVolkstheater: Rote Bar, Tel: 01/52111
-OL,5,FDi 29.12. bis Di 05.01.
-OL,7,FDi:   GDas Monster              F20.00h
-OL,11,FMi-Di:GKeine Vorstellung
+OL,22,FMi:   GPettersson und Findus    F16.00h
 OL,23,A]G525 <-                       -> 531
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

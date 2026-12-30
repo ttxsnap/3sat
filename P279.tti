@@ -3,7 +3,7 @@ PN,27901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 1/6
+OL,1,Q5]G               ]ASport AUT  D 1/3
 OL,2,Q5]G                        Eishockey
 OL,4,FViertelfinale
 OL,5,FIlves       - Davos       4:3
@@ -26,57 +26,7 @@ PN,27902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 2/6
-OL,2,Q5]G                        Eishockey
-OL,4,FLeader Bozen bezwingt Salzburg
-OL,6, Tabellenf}hrer Bozen bekundete daheim
-OL,7, gegen Salzburg zwar einige M}he, blieb
-OL,8, am Ende gegen den Ex-Meister aber 3:2
-OL,9, erfolgreich. Damit liegen die S}dtiro-
-OL,10, ler drei Punkte vor Vorjahrsfinalist
-OL,11, Pustertal: Die Brunecker feierten ein
-OL,12, 3:2 nach Penaltyschie~en bei Milano.
-OL,14, Schneider brachte mit einem abgef{lsch-
-OL,15, ten Schuss Bozen in F}hrung (7.), doch
-OL,16, Robertson vollendete einen Konter zum
-OL,17, 1:1 (18.). Im Mitteldrittel traf Rat-
-OL,18, cliffe im Powerplay zum 2:1 ins Kreuz-
-OL,19, eck (22.), Nissner gelang aus wenigen
-OL,20, Metern erneut der Ausgleich (38.). Die
-OL,21, Entscheidung erzwang Schneider, wieder
-OL,22, wurde sein Schuss abgelenkt (41./PP).
-OL,23,A]G200 <-          Gewinnzahlen -> 280
-PN,27903
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 3/6
-OL,2,Q5]G                        Eishockey
-OL,4,CMontag
-OL,5,FBozen      - Salzburg   3:2G1:1 1:1 1:0
-OL,6, 3.900; Schneider 7.,41./PP, Ratcliffe
-OL,7, 22./PP; Robertson 17., Nissner 38.;
-OL,8, Strafminuten: 2 bzw. 6
-OL,9,FMilano     - Pustertal  2:3 n.P.
-OL,10, 2.500; Houde 9.,    1:1 0:1 1:0/0:0 0:1
-OL,11, Pietroniro 50.; Lauridsen 4.,
-OL,12, Zandegiacomo 22., Lipon entsch.Penalty;
-OL,13, Strafminuten: 2 bzw. 4
-OL,14,FGraz       - Ljubljana  4:2G3:1 0:0 1:1
-OL,15, 3.900; Schiechl 4., Feldner 5.,
-OL,16, Conley 9., Berzolla 60./EN,
-OL,17, Brennan 18., Urbas 41./PP
-OL,18, Strafminuten: 2 bzw. 4
-OL,19,FVSV        - Capitals   0:6G0:1 0:5 0:0
-OL,20, 3.400; Gregoire 11., Peeters 23.,
-OL,21, Gersich 25.,36., Vey 27., Lilja 33.
-OL,22, Strafminuten: 4 bzw. 10
-OL,23,A]G200 <-          Gewinnzahlen -> 280
-PN,27904
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 4/6
+OL,1,Q5]G               ]ASport AUT  D 2/3
 OL,2,Q5]G                        Eishockey
 OL,4,CMontag
 OL,5,FFehervar   - Budapest   4:3 n.V.
@@ -97,35 +47,11 @@ OL,20, Nickl 11., MacKinnon 25.,
 OL,21, Schwinger 27./PP, Herburger 53./PP
 OL,22, Strafminuten: 16 bzw. 10
 OL,23,A]G200 <-          Gewinnzahlen -> 280
-PN,27905
-SC,0005
+PN,27903
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 5/6
-OL,2,Q5]G                        Eishockey
-OL,4,CMittwoch
-OL,5, Budapest   - Graz       18.30h
-OL,6, Linz       - VSV        18.45h
-OL,7, Salzburg   - Innsbruck  19.15h
-OL,8, Ljubljana  - Fehervar   19.15h
-OL,9, Capitals   - KAC        19.15h
-OL,10, Vorarlberg - Pustertal  19.30h
-OL,11, Milano     - Bozen      19.45h
-OL,13,CFreitag
-OL,14, Innsbruck  - Linz       17.30h
-OL,15, Graz       - Salzburg   17.30h
-OL,16, Capitals   - Fehervar   17.30h
-OL,17, VSV        - Budapest   18.00h
-OL,18, Pustertal  - Bozen      18.00h
-OL,19, KAC        - Ljubljana  19.15h
-OL,21,CSamstag
-OL,22, Milano     - Vorarlberg 17.00h
-OL,23,A]G200 <-          Gewinnzahlen -> 280
-PN,27906
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport AUT  D 6/6
+OL,1,Q5]G               ]ASport AUT  D 3/3
 OL,2,Q5]G                       GEishockey
 OL,4,FGrunddurchgang
 OL,5,  1.Bozen S}dtirol Alp. 34 21 3  4  6 73

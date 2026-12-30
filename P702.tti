@@ -3,20 +3,19 @@ PN,70201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 1/8
+OL,1,Q5]G               ]AService    D 1/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FDienstag, 29. Dezember
-OL,6, 53. Kalenderwoche / 363.Tag des Jahres
-OL,7, Noch 2 Tage bis zum Jahresende
+OL,4,FMittwoch, 30. Dezember
+OL,6, 53. Kalenderwoche / 364.Tag des Jahres
+OL,7, Noch 1 Tage bis zum Jahresende
 OL,9,FSternzeichen:   GSteinbock
-OL,11,FNamenstag:      GTamara, Thomas, Tommy,
-OL,12,                  Lothar, David
-OL,13,                 FRaunacht
+OL,11,FNamenstag:      GFelix, Germar, Egwin
+OL,12,                 FRaunacht
 OL,15,FSonnenaufgang:  G08:27 Uhr
-OL,16,FSonnenuntergang:G16:22 Uhr
-OL,18,FMondaufgang:    G23:46 Uhr
-OL,19,FMonduntergang:  GMorgen 11:31 Uhr
+OL,16,FSonnenuntergang:G16:23 Uhr
+OL,18,FMondaufgang:    GGestern 23:46 Uhr
+OL,19,FMonduntergang:  G11:31 Uhr
 OL,21,                  MEZ (Kassel)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
@@ -25,25 +24,26 @@ PN,70202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 2/8
+OL,1,Q5]G               ]AService    D 2/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 29.Dezember
-OL,6,C1972FJude Law (Schauspieler)
-OL,7,      Seine Darstellung des Dickie
-OL,8,      Greenleaf im Film "Der talentierte
-OL,9,      Mr.Ripley" brachte ihm 2000 seine
-OL,10,      erste Oscar-Nominierung ein
-OL,11,C1946FMarianne Faithfull (S{ng./Schaus.)
-OL,12,      Die Ex von Mick Jagger schaffte
-OL,13,      den Schritt aus der Drogenszene.
-OL,14,      Gro~artig war ihre Leistung im
-OL,15,      Film "Irina Palm" (+30.1.2025)
-OL,16,C1953FThomas Bach (Fechter/Sportfunkt.)
-OL,17,      Der Fecht-Mannschafts-Olympiasie-
-OL,18,      ger und Ex-DOSB-Chef kr|nte seine
-OL,19,      Karriere 2013 mit der Wahl zum
-OL,20,      IOC-Chef, 2025 trat er ab.
+OL,4,FGeburtstage: 30.Dezember
+OL,6,C1975FTiger Woods (Golfspieler)
+OL,7,      2001 gelang ihm ein einmaliger
+OL,8,      Coup ("Tiger Slam"): Er hatte alle
+OL,9,      vier Major-Titel gleichzeitig in-
+OL,10,      ne. 2019 feierte er eins der gr|~-
+OL,11,      ten Comebacks der Sportgeschichte
+OL,12,C1961FBen Johnson (gedopter L{ufer)
+OL,13,      Sportfreunde begeisterten die 100-
+OL,14,      m-Duelle gegen Carl Lewis - dass
+OL,15,      die nicht sauber waren,zeigte sich
+OL,16,      nach den 9,79 Sek. in Seoul 1988
+OL,17,C1961FDouglas Coupland (Schriftsteller)
+OL,18,      Der Kanadier gab mit seinem Buch
+OL,19,      der "Generation X" (geboren etwa
+OL,20,      zwischen 1965 und 1980) ihren Na-
+OL,21,      men und pr{gte den Begriff "McJob"
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -51,26 +51,26 @@ PN,70203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 3/8
+OL,1,Q5]G               ]AService    D 3/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGeburtstage: 29.Dezember
-OL,6,C1927FJ}rgen Graf (Journalist)
-OL,7,      Der "Mr.RIAS" war ber}hmt f}r sei-
-OL,8,      ne Live-Reportagen. Er moderierte
-OL,9,      das Quiz "Die sechs Siebeng'schei-
-OL,10,      ten" in der ARD (+20.10.2007)
-OL,11,C1876FPablo Casals (Musiker)
-OL,12,      Der Spanier wurde mit seinem Cel-
-OL,13,      lospiel weltber}hmt (+22.10.1973)
-OL,14,C1766FCharles Macintosh (Chemiker)
-OL,15,      Der Schotte erfand den wasserdich-
-OL,16,      ten Regenmantel, den "Mackintosh"
-OL,17,      (+25.7.1843)
-OL,18,C1721FMadame de Pompadour (M{tresse)
-OL,19,      Ihr Verh{ltnis mit K|nig Ludwig
-OL,20,      XV. war von einer Wahrsagerin vor-
-OL,21,      hergesagt worden ((+15.4.1764)
+OL,4,FGeburtstage: 30.Dezember
+OL,6,C1946FHans-Hubert Vogts (Fu~baller)
+OL,7,      Einst ein gef}rchteter Verteidi-
+OL,8,      ger bei Borussia M|nchengladbach.
+OL,9,      "Berti" trainierte die DFB-Elf von
+OL,10,      1990 bis 1998, dann auch Kuwait,
+OL,11,      Schottland, Nigeria und Aserbaid-
+OL,12,      schan
+OL,13,C1946FPatti Smith (S{ngerin)
+OL,14,      "Because the night" war ihr gr|~-
+OL,15,      ter Hit. Punk, Rock'n'Roll: Sie
+OL,16,      ist eine Ikone
+OL,17,C1928FBo Diddley (Musiker)
+OL,18,      Lange vor Jimi Hendrix probierte
+OL,19,      er Gitarreneffekte wie Verzerrung
+OL,20,      und R}ckkopplung gezielt aus
+OL,21,      (+2.6.2008)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -78,53 +78,53 @@ PN,70204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 4/8
+OL,1,Q5]G               ]AService    D 4/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 29.Dezember
-OL,6,C2024FJimmy Carter (Politiker)
-OL,7,      Als 39.US-Pr{sident blass und ohne
-OL,8,      Fortune, etwa beim Geiseldrama von
-OL,9,      Teheran. Sein humanit{res Engage-
-OL,10,      ment (Friedensnobelpreis 2002)
-OL,11,      priesen aber alle (*1.10.1924)
-OL,12,C2022FPele (Fu~baller)
-OL,13,      In Brasilien nannten sie ihn "O
-OL,14,      Rei", den K|nig. Zur Legende wurde
-OL,15,      der dreifache Weltmeister schon
-OL,16,      mit 17, ein freundlicher Mensch
-OL,17,      blieb er zeitlebens (*23.10.1940)
-OL,18,C2022FVivienne Westwood (Modedesignerin)
-OL,19,      Die Britin brachte Punk und Mode
-OL,20,      zusammen, die orangen Haare wurden
-OL,21,      ihr Markenzeichen (*8.4.1941)
+OL,4,FGeburtstage: 30.Dezember
+OL,6,C1865FRudyard Kipling (Schriftsteller)
+OL,7,      Sehr dem Kolonialismus verhaftet,
+OL,8,      wurde er unsterblich mit seinem
+OL,9,      "Dschungelbuch", der Urwald-Ge-
+OL,10,      schichte des Findelkindes Mowgli
+OL,11,      (+18.1.1936)
+OL,12,C1819FTheodor Fontane (Schriftsteller)
+OL,13,      Der Apotheker begann als Journa-
+OL,14,      list in London. Seine Romane
+OL,15,      spielten in der m{rkischen Heimat:
+OL,16,      "Irrungen, Wirrungen", "Frau Jenny
+OL,17,      Treibel", "Effi Briest", "Der
+OL,18,      Stechlin" (+20.9.1898)
+OL,19,C1814FBetty Paoli (Schriftstellerin)
+OL,20,      F}r Grillparzer war sie "der erste
+OL,21,      Lyriker \sterreichs" (+5.7.1894)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@tdDIrr
 PN,70205
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 5/8
+OL,1,Q5]G               ]AService    D 5/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FTodestage: 29.Dezember
-OL,6,C1926FRainer Maria Rilke (Schriftstel.)
-OL,7,      Sein Herbstgedicht kennen die
-OL,8,      meisten. Seinen einzigen Roman
-OL,9,      nicht: "Die Aufzeichnungen des
-OL,10,      Malte Laurids Brigge" (*4.12.1875)
-OL,11,C1832FJohann Friedrich Cotta (Verleger)
-OL,12,      Seine "Verlagsbuchhandlung" ver-
-OL,13,      legte neben Goethe und Schiller
-OL,14,      auch  Kleist, Hegel, H|lderlin,
-OL,15,      Fichte, Pestalozzi... (*27.4.1764)
-OL,16,C1170FThomas Becket (Erzbischof)
-OL,17,      Der Konflikt mit Henry II. um die
-OL,18,      Rechte des Klerus endete im Zer-
-OL,19,      w}rfnis. K|nigliche Ritter ermor-
-OL,20,      deten ihn am Altar (*21.12.1118)
+OL,4,FTodestage: 30.Dezember
+OL,6,C2022FBarbara Walters (Journalistin)
+OL,7,      Sie war die erste Nachrichtenmode-
+OL,8,      ratorin im US-Fernsehen. Als sie
+OL,9,      in den Beruf startete, war Kennedy
+OL,10,      Pr{sident - als sie 2014 aufh|rte,
+OL,11,      Obama (*25.9.1929)
+OL,12,C2020FWalther Tr|ger (Sportfunktion{r)
+OL,13,      "Mr.Olympia" - achtmal f}hrte er
+OL,14,      die deutsche Mannschaft an, von
+OL,15,      1976 bis 2002. Die Kommerzialisie-
+OL,16,      rung gefiel ihm nicht (*4.2.1929)
+OL,17,C2019FJan Fedder (Schauspieler)
+OL,18,      Die erste gro~e Rolle hatte er im
+OL,19,      Film: In Wolfgang Petersens Klas-
+OL,20,      siker "Das Boot" (1981) spielte er
+OL,21,      Bootsmaat Pilgrim (*14.1.1955)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -132,26 +132,26 @@ PN,70206
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 6/8
+OL,1,Q5]G               ]AService    D 6/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 29.Dezember
-OL,6,C2013GFormel 1-Rennfahrer Michael Schu-
-OL,7,      macher verungl}ckt nahe Grenoble
-OL,8,      beim Skifahren und f{llt ins Koma
-OL,9,C2005GUntersuchungsbericht aus Seoul:
-OL,10,      Klonpionier Hwang Woo Suk hat
-OL,11,      seine Studie }ber ma~geschneiderte
-OL,12,      Stammzellen komplett gef{lscht
-OL,13,C2001GPeru: Bei einem Gro~brand in der
-OL,14,      Altstadt von Lima sterben knapp
-OL,15,      300 Menschen / Verk{ufer hatte
-OL,16,      einen Silvesterb|ller gez}ndet
-OL,17,C2000GAuch der Vatikan f}hrt Euro ein
-OL,18,C1991GIn Deutschland tritt das Stasi-
-OL,19,      Unterlagen-Gesetz in Kraft. Es re-
-OL,20,      gelt die vollst{ndige \ffnung der
-OL,21,      Akten
+OL,4,FTodestage: 30.Dezember
+OL,6,C2014FLuise Rainer (Schauspielerin)
+OL,7,      1937 gewann die geb}rtige D}ssel-
+OL,8,      dorferin einen Oscar f}r "Der gro-
+OL,9,      ~e Ziegfeld", 1938 einen weiteren
+OL,10,      f}r "Die gute Erde" (*12.1.1910)
+OL,11,C1995FHeiner M}ller (Dramatiker)
+OL,12,      Ob Heinrich-Mann-Preis, Lessing-
+OL,13,      Preis, B}chner-Preis oder Kleist-
+OL,14,      Preis - der Autor und Regisseur am
+OL,15,      BE bekam sie alle (*9.1.1929)
+OL,16,C1970FCharles Sonny Liston (Boxer)
+OL,17,      Tiefschl{ge, Mafia, Gef{ngnis:
+OL,18,      Liston war beileibe kein "good
+OL,19,      guy". Cassius Clay nahm ihm den
+OL,20,      WM-Titel im Schwergewicht 1964
+OL,21,      wieder ab (*8.5.1932)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -159,26 +159,25 @@ PN,70207
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 7/8
+OL,1,Q5]G               ]AService    D 7/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FHistorische Daten: 29.Dezember
-OL,6,C1952GIn den USA wird das erste transis-
-OL,7,      torgesteuerte H|rger{t vorgestellt
-OL,8,C1940GFeuersturm im Zentrum Londons nach
-OL,9,      deutschem Bombenangriff
-OL,10,C1937GIrland erkl{rt sich zur souver{nen
-OL,11,      Republik
-OL,12,C1933GPremiere f}r den Laurel-und-Hardy-
-OL,13,      Film "Die W}stens|hne"
-OL,14,C1890GDie US-Kavallerie schl{gt den
-OL,15,      letzten gro~en Aufstand der Lako-
-OL,16,      ta-Sioux-Indianer nieder: Massaker
-OL,17,      am Wounded Knee in South Dakota
-OL,18,C1845GTexas wird als 28.Bundesstaat in
-OL,19,      die USA aufgenommen
-OL,20,C1837GDer Winterpalast in St.Petersburg
-OL,21,      brennt komplett aus
+OL,4,FTodestage: 30.Dezember
+OL,6,C1944FRomain Rolland (Schriftsteller)
+OL,7,      Der Pazifist besch{ftigte sich
+OL,8,      sein Leben lang mit Beethoven. Das
+OL,9,      Geld vom Literatur-Nobelpreis gab
+OL,10,      er dem Roten Kreuz (*29.1.1866)
+OL,11,C1916FGrigori Rasputin (Wanderprediger)
+OL,12,      Er wusste Russlands Zarin Alexan-
+OL,13,      dra f}r sich einzunehmen. In Un-
+OL,14,      gnade gefallen, wurde er ermordet
+OL,15,      (*22.1.1869)
+OL,16,C1525FJakob Fugger (Kaufmann/Bankier)
+OL,17,      Er schaffte die Basis f}r eine
+OL,18,      Dynastie in Augsburg und finan-
+OL,19,      zierte so manchen K|nig
+OL,20,      (*6.3.1459)
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -186,24 +185,103 @@ PN,70208
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AService    D 8/8
+OL,1,Q5]G               ]AService    D 8/11
 OL,2,Q5]G                 Kalendarium
 OL,3,KJ
-OL,4,FGedenk- und Feiertage: 29.Dezember
-OL,6,FChristlich: Gedenktag f}r Thomas Becket
-OL,8, Als Lordkanzler pr{gte der Spross einer
-OL,9, wohlhabenden Kaufmannsfamilie ma~geb-
-OL,10, lich die Politik des englischen K|nigs
-OL,11, Heinrich II. 1162 ernannte der K|nig
-OL,12, ihn zum Erzbischof von Canterbury, wo-
-OL,13, von sich der Herrscher gr|~eren Ein-
-OL,14, fluss auf die Kirchenpolitik erhoffte.
-OL,16, Doch Thomas Becket gab seine Stellung
-OL,17, als Lordkanzler auf und wurde zum Ver-
-OL,18, fechter kirchlicher Rechte gegen}ber
-OL,19, der weltlichen Macht. Es kam zum Bruch
-OL,20, mit dem K|nig, der ihn am 29.Dezember
-OL,21, 1170 vor dem Altar ermorden lie~.
+OL,4,FHistorische Daten: 30.Dezember
+OL,6,C2010GIsraels Ex-Staatspr{sident Mosche
+OL,7,      Katzav wegen Vergewaltigung ver-
+OL,8,      urteilt: 7 Jahre Haft
+OL,9,C2006GHinrichtung des ehemaligen iraki-
+OL,10,      schen Machthabers Saddam Hussein
+OL,11,C2006GAutobombenanschlag der ETA auf den
+OL,12,      Madrider Flughafen Barajas: 2 Tote
+OL,13,C1994GDie Treuhand wird nach f}nf Jahren
+OL,14,      aufgel|st
+OL,15,C1993GDer Vatikan vereinbart die Aufnah-
+OL,16,      me diplomatischer Beziehungen zu
+OL,17,      Israel
+OL,18,C1967GDie katholischen Bisch|fe Gro~bri-
+OL,19,      tanniens streichen das Verbot des
+OL,20,      Fleischverzehrs an Freitagen
 OL,22,KJ
 OL,23,A]G700 <-              Horoskop -> 703
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,70209
+SC,0009
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 9/11
+OL,2,Q5]G                 Kalendarium
+OL,3,KJ
+OL,4,FHistorische Daten: 30.Dezember
+OL,6,C1948GUrauff}hrung des Musicals "Kiss me
+OL,7,      Kate" in New York: Durchbruch f}r
+OL,8,      Cole Porter
+OL,9,C1947GRum{nische Regierung zwingt K|nig
+OL,10,      Michael I. zur Abdankung und ruft
+OL,11,      die Volksrepublik Rum{nien aus
+OL,12,C1925GUrauff}hrung des Films "Ben Hur"
+OL,13,C1922GRussland, Ukraine, Wei~russland
+OL,14,      und Transkaukasien beschlie~en die
+OL,15,      Gr}ndung einer Union der Sozialis-
+OL,16,      tischen Sowjetrepubliken (UdSSR)
+OL,17,C1918GAuf der Reichskonferenz des Spar-
+OL,18,      takusbundes in Berlin wird die
+OL,19,      Kommunistische Partei Deutschlands
+OL,20,      gegr}ndet
+OL,22,KJ
+OL,23,A]G700 <-              Horoskop -> 703
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,70210
+SC,0010
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D10/11
+OL,2,Q5]G                 Kalendarium
+OL,3,KJ
+OL,4,FHistorische Daten: 30.Dezember
+OL,6,C1914GDie Volksb}hne in Berlin wird er-
+OL,7,      |ffnet
+OL,8,C1905GOperette "Die lustige Witwe" von
+OL,9,      Franz Lehar in Wien uraufgef}hrt
+OL,10,C1903GIn Chicago sterben 602 Personen
+OL,11,      bei einem Theaterbrand
+OL,12,C1899GAT&T kauft das Unternehmen Ameri-
+OL,13,      can Bell und baut sich damit das
+OL,14,      Telefonmonopol in den USA auf
+OL,15,C1880GFrankreich annektiert Tahiti
+OL,16,C1812GKonvention von Tauroggen: Der
+OL,17,      preu~ische General York von War-
+OL,18,      tenburg bricht mit Napoleon und
+OL,19,      leitet die Erhebung Preu~ens gegen
+OL,20,      Frankreich ein
+OL,22,KJ
+OL,23,A]G700 <-              Horoskop -> 703
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,70211
+SC,0011
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D11/11
+OL,2,Q5]G                 Kalendarium
+OL,3,KJ
+OL,4,FGedenk- und Feiertage: 30.Dezember
+OL,6,FPhilippinen: Rizal-Tag
+OL,8, Erinnert wird an den Nationalhelden
+OL,9, Jose Rizal. Der Arzt und Dichter wurde
+OL,10, am 30.Dezember 1896 als Revolution{r
+OL,11, hingerichtet. In "Noli me tangere"
+OL,12, prangerte er die Unterdr}ckung durch
+OL,13, die katholische Kirche an, kritisierte
+OL,14, auch die spanische Kolonialmacht.
+OL,16, In der Festung Fuerza de Santiago in
+OL,17, Manila, wo er vor seiner Hinrichtung
+OL,18, einsa~, ist heute ein Museum unterge-
+OL,19, bracht. Sein dort verfasstes Gedicht
+OL,20, "Mein letztes Lebewohl" war Inspiration
+OL,21, f}r die philippinische Revolution.
+OL,22,KJ
+OL,23,A]G700 <-              Horoskop -> 703
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qDBDrr
