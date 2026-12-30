@@ -1,31 +1,38 @@
 DE,3sat HD
-PN,35900
-SC,0000
+PN,35901
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GMittwoch, 30. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  08:30 - 09:15 Uhr          EXVPSX0830G
-OL,5,FFChristian Ehring: Nebensaison. Das
-OL,6,FFMusikprogramm
-OL,7,
-OL,8, Seit Langem tr{umt Christian Ehring da-
-OL,9, von, auch dort zu sein, wo die Musik
-OL,10, spielt ... das ist am einfachsten, wenn
-OL,11, man sie selbst macht. So entstand sein
-OL,12, musikalisches Programm "Nebensaison".
-OL,13,
-OL,14,FWo der vielfach ausgezeichnete Kabaret-
-OL,15,Ftist sonst mit scharfen Worten das
-OL,16,Fpolitische Geschehen analysiert, wirft
-OL,17,Fer hier Note f}r Note mit feinem Sar-
-OL,18,Fkasmus und Melancholie seinen scharf-
-OL,19,Fsinnigen Blick auf die Gesellschaft.
-OL,20,FEin Crescendo aus Comedy und Kunst!
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  12:15 - 13:15 Uhr          EXVPSX1215G
+OL,5,FFNicole Scherzinger: Live at Royal
+OL,6,FFAlbert Hall
+OL,8, Am 6. Oktober 2025 gibt Nicole Scher-
+OL,9, zinger ihr Deb}t in der Royal Albert
+OL,10, Hall. Begleitet von Band und Orchester
+OL,11, begeistert die Pussycat-Dolls-S{ngerin
+OL,12, mit Broadway-Klassikern und Popsongs.
+OL,14,FSeit 2019 arbeitet die Diva an ihrer
+OL,15,Fzweiten Karriere als Musical-S{ngerin.
+OL,16,FEntt{uscht von ausbleibenden Engage-
+OL,17,Fments, entwickelt sie ihre eigene Musi-
+OL,18,Fcal-Show. Der Erfolg verschafft ihr
+OL,19,F2023 die Rolle der Norma Desmond im Mu-
+OL,20,Fsical "Sunset Boulevard".
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  12:15 - 13:15 Uhr          EXVPSX1215G
+OL,5,FFNicole Scherzinger: Live at Royal
+OL,6,FFAlbert Hall
+OL,8,FRegie: Ryan Mackfall
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

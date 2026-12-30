@@ -1,31 +1,38 @@
 DE,3sat HD
-PN,36800
-SC,0000
+PN,36801
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GMittwoch, 30. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  15:00 - 15:30 Uhr          EXVPSX1500G
-OL,5,FFDas Gipfeltreffen - Best of 2025CUT
-OL,6,
-OL,7, 2025 hat sich angef}hlt wie eine Party,
-OL,8, zu der man nicht eingeladen war. Doch
-OL,9, "Das Gipfeltreffen" hat es zumindest
-OL,10, ertr{glich gemacht.
-OL,11,
-OL,12,FOlaf Schubert, Torsten Str{ter und Jo-
-OL,13,Fhann K|nig haben wieder mal die Welt
-OL,14,Fgerettet. Sie haben das Wehrpflicht-
-OL,15,Fund das Rentenproblem mit einem Streich
-OL,16,Fgel|st, die Stromk{sten in Deutschland
-OL,17,Fgesenkt und einen Lifehack f}r jeden
-OL,18,FIdiotentest verraten: n}chtern bleiben!
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X010127Xss
+OL,4,  00:30 - 01:55 Uhr          EXVPSX0030G
+OL,5,FFSpice Girls: Live at Wembley Stadium
+OL,6,CC4:3
+OL,8, Im September 1998 feiern die Spice
+OL,9, Girls das Finale der "Spiceworld Tour"
+OL,10, mit einem Konzert im Londoner Wembley-
+OL,11, Stadion. Victoria Beckham, Mel B, Emma
+OL,12, Bunton und Melanie C sind in Topform.
+OL,14,FDas Finale der umsatzst{rksten Tour al-
+OL,15,Fler Zeiten einer Frauenband wird live
+OL,16,Fim TV }bertragen. Die "New York Times"
+OL,17,Fschreibt: "Die Songs sind mitrei~end
+OL,18,Fund haben aus hart arbeitenden, m{~ig
+OL,19,Fbegabten Darstellern Stars gemacht."
+OL,20,F50.000 Fans sind aus dem H{uschen.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X010127Xss
+OL,4,  00:30 - 01:55 Uhr          EXVPSX0030G
+OL,5,FFSpice Girls: Live at Wembley Stadium
+OL,6,CC4:3
+OL,8,FRegie: Declan Lowney
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

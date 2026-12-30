@@ -3,25 +3,7 @@ PN,53601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/3
-OL,2,Q5]G                 Konzerte A
-OL,3,KJ
-OL,4,FDienstag, 29.12.
-OL,6,FSalzburg / Jazzit
-OL,7, Czihak & Haslauer
-OL,8,G& KronreifsG& NykrinG& Friends  F20.30h
-OL,10,FDornbirn / Spielboden
-OL,11, Jazzorchester Vorarlberg
-OL,12, & Phoebe VioletG                F20.30h
-OL,14,FHard / Kammgarn
-OL,15, Luigi e Fudelio & Friends       F20.30h
-OL,23,A]G525 <-       Shows & Bands A -> 537
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/3
+OL,1,Q5]G               ]AKultur     D 1/7
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FMittwoch, 30.12.
@@ -37,11 +19,11 @@ OL,15, Kammerorchester M}nzbach
 OL,16, Dirigent: Georg Prinz           F19.30h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53603
-SC,0003
+PN,53602
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/3
+OL,1,Q5]G               ]AKultur     D 2/7
 OL,2,Q5]G                 Konzerte A
 OL,3,KJ
 OL,4,FMittwoch, 30.12.
@@ -54,5 +36,119 @@ OL,13,FFeldkirchen / Stadtsaal
 OL,14, Nockis                          F20.00h
 OL,16,FDornbirn / Spielboden
 OL,17, Cordoba78 / Stereo Ida          F20.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53603
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 3/7
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FDonnerstag, 31.12.
+OL,6,FWiener Neustadt / Stadttheater
+OL,7,CSilvesterkonzert
+OL,8, StraussArt Octett
+OL,9, Mezzosopran: Zoryana Kushpler
+OL,10, Tenor: Carlos Osuna
+OL,11, Leitung: Michael Salamon        F19.30h
+OL,13,FHaitzendorf / Schloss Grafenegg
+OL,14,CSilvesterkonzert
+OL,15, Tonk}nstler-Orchester Nieder|sterreich
+OL,16, Sopran: Sophie Mitterhuber
+OL,17, Dirigent: Sascha Goetzel        F19.30h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53604
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 4/7
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FDonnerstag, 31.12.
+OL,6,FLinz / Brucknerhaus
+OL,7,CVivaldi, H{ndel, Bach
+OL,8, Ensemble Castor
+OL,9, Sopran: Johanna Rosa Falkinger  F18.00h
+OL,10,CWeber, J.Strauss, Verdi,
+OL,11, Philharmonices mundi
+OL,12, Sopran: Erica Eloff
+OL,13, Dirigent: Josef Sabaini         F19.30h
+OL,15,FGraz / Congress (Stefaniensaal)
+OL,16,CSilvesterkonzert
+OL,17, Recreation - Das Orchester
+OL,18, Erz{hlerin: Christiane Willms
+OL,19, Dirigentin: Alma DeutscherF
+OL,20,                         F16.00 & 19.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53605
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 5/7
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FDonnerstag, 31.12.
+OL,6,FSalzburg / Szene
+OL,7, Das Ballaststofforchester
+OL,8,                         F16.00 & 19.30h
+OL,9,FSalzburg / Stiftung Mozarteum
+OL,10,CSilvesterkonzert
+OL,11, Camerata Salzburg
+OL,12, Moderation: Josef Radauer
+OL,13, Dirigent, Violine: Afanasy Chupin
+OL,14,                                 F18.00h
+OL,15,FZell am See / Congress Center
+OL,16,CSilvesterkonzert
+OL,17, Philharmonie Salzburg
+OL,18, Violine: Margarita Pochebut
+OL,19, Dirigentin: Elisabeth Fuchs     F17.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53606
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 6/7
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FDonnerstag, 31.12.
+OL,6,FKlagenfurt / Konzerthaus
+OL,7,CWiener Johann Strauss Konzert-Gala
+OL,8,GK&K Philharmoniker &GBallett
+OL,9, Dirigent: Max Kendlinger        F18.00h
+OL,11,FInnsbruck / Congress
+OL,12,CNeujahrskonzert (Generalprobe)
+OL,13, Tiroler Symphonieorchester Innsbruck
+OL,14, Sopran: Julia Gr}ter
+OL,15, Dirigent, Moderation: Gerrit Prie~nitz
+OL,16,                                 F10.00h
+OL,17,FErl / Festspielhaus
+OL,18,CSilvesterkonzert
+OL,19, Orchester der Tiroler Festspiele Erl
+OL,20, Sopran: Maria Agresta
+OL,21, Dirigent: Riccardo Frizza       F18.00h
+OL,23,A]G525 <-       Shows & Bands A -> 537
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53607
+SC,0007
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 7/7
+OL,2,Q5]G                 Konzerte A
+OL,3,KJ
+OL,4,FDonnerstag, 31.12.
+OL,6,FHall in Tirol / Salzlager
+OL,7,CFrescobaldi, Machaut, Kerschbaumer u.a.
+OL,8, Akkordeon: Margherita Berlanda
+OL,9, Organetto: Catalina Vicens
+OL,10, Cello: Nicola Nigrelli          F21.30h
+OL,12,FG|tzis / Kulturb}hne Ambach
+OL,13,CSilvesterkonzert
+OL,14, tonart Jugendsinfonieorchester
+OL,15, Tanzhaus Hohenems
+OL,16, Dirigent: Markus Pferscher      F16.30h
 OL,23,A]G525 <-       Shows & Bands A -> 537
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

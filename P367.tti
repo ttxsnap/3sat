@@ -1,31 +1,36 @@
 DE,3sat HD
-PN,36700
-SC,0000
+PN,36701
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GMittwoch, 30. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  14:27 - 15:00 Uhr          EEVPSE1425G
-OL,5,FFZDF Comedy Sommer mit Till ReinersCUT
-OL,6,
-OL,7, In dieser Folge begr}~t Till Reiners
-OL,8, seinen Freund und Podcast-Partner Mo-
-OL,9, ritz Neumeier sowie die Jungstars Ana
-OL,10, Lucia und Carl Josef auf der B}hne.
-OL,11,
-OL,12,FSommer macht lustig: In sechs stim-
-OL,13,Fmungsvollen Shows unter freiem Himmel
-OL,14,Fpr{sentiert der erfolgreiche Satiriker
-OL,15,FTill Reiners die gr|~ten Stars und ta-
-OL,16,Flentiertesten Newcomer der deutschen
-OL,17,FStand-up-Comedy.
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  23:00 - 00:30 Uhr          EXVPSX2300G
+OL,5,FFTina Turner: What's Love? - LiveC4:3
+OL,7, "Simply the Best" titelt der "Rolling
+OL,8, Stone" zum Konzert von Tina Turner 1993
+OL,9, im Rahmen der "What's Love?"-Tour. An-
+OL,10, lass ist der autobiografische Film
+OL,11, "What's Love Got to Do with It?"
+OL,13,FEigentlich will Tina Turner keine Tour-
+OL,14,Fnee mehr machen um Zeit f}r Filmrollen
+OL,15,Fzu haben. Aber die Fans wollen Tina auf
+OL,16,Fder B}hne sehen: "Also kein Platz an
+OL,17,Fder Sonne f}r mich", l{sst die Queen of
+OL,18,FRock 'n' Roll verlauten und verabschie-
+OL,19,Fdet sich erst 2009 von der B}hne.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rDBDrt
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  23:00 - 00:30 Uhr          EXVPSX2300G
+OL,5,FFTina Turner: What's Love? - LiveC4:3
+OL,7,FRegie: David Mallet
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

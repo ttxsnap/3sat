@@ -6,21 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeuteGviele Wolken, besonders in
-OL,6,GUnterk{rnten z{her Nebel. In einigen
-OL,7,GRegionen schimmert die Sonne durch
-OL,8,Gdie Wolkenfelder. Auf den Bergen
-OL,9,Gkommt starker S-Wind auf, in tiefen
-OL,10,GLagen ist der Wind nur schwach bis
-OL,11,Gm{~ig. H|chsttemperaturen: 1 bis 11,
-OL,12,Gin 2000m H|he zu Mittag um 0 Grad.
+OL,5,FHeute NachmittagGscheint verbreitet
+OL,6,Gzeitweise die Sonne oder schimmert
+OL,7,Gdurch Wolken. Der Hochnebel in Unter-
+OL,8,Gk{rnten bleibt jedoch z{h.
+OL,9,GH|chstwerte: bei Dauernebel um 0,
+OL,10,Gmeist aber 4 bis 11 Grad. Auf den
+OL,11,GBergen kommt allm{hlich starker
+OL,12,GS-Wind auf.
 OL,14,FMorgen, zu Silvester,Gmeist bew|lkt
 OL,15,Gund von Westen und S}den her Regen
 OL,16,Gund Schneefall. Schneefallgrenze: von
 OL,17,GNord nach S}d 800 bis 1400m.
-OL,18,GZeitweise windig. H|chstwerte: 2 bis
-OL,19,G9, im S}dosten bis 12 Grad.
-OL,22,F                             ORF 00:00h
+OL,18,GZeitweise windig. H|chstwerte: 1 bis
+OL,19,G8, im Osten und S}dosten bis 13 Grad.
+OL,22,F                             ORF 10:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -32,19 +32,21 @@ OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
 OL,5,FIn der SilvesternachtGwerden die
 OL,6,GSchauer weniger. Um Mitternacht meist
-OL,7,Gleichte Plusgrade, in Tirol mit
-OL,8,GWolkenl}cken stellenweise frostig.
-OL,9,GMancherorts lebhafter SW-Wind,
-OL,10,Gspeziell in Nieder|sterreich.
+OL,7,Gleichte Plusgrade, in manchen Alpen-
+OL,8,Gt{lern leicht frostig. Mancherorts
+OL,9,Glebhafter SW-Wind, speziell in
+OL,10,GNieder|sterreich und auf manchen
+OL,11,GBergen.
 OL,12,FFr, Neujahr:GAnfangs noch Wolken und
 OL,13,Gvor allem im S}den und Westen etwas
 OL,14,GSchneefall, unter 600m auch Regen.
 OL,15,GNach und nach zeitweise sonnig. Im
 OL,16,GWesten am Nachmittag wieder vermehrt
-OL,17,GWolken. Windig, am Abend auf den
-OL,18,GBergen im Westen F|hnsturm. H|chst-
-OL,19,Gwerte: 0 bis 7, im Osten bis 9 Grad.
-OL,21,F                             ORF 00:00h
+OL,17,GWolken und am Abend Schneefall, unter
+OL,18,G800m auch Regen. Windig, am Abend auf
+OL,19,Gden Bergen im Westen F|hnsturm.
+OL,20,GHW: 0 bis 7, im Osten bis 9 Grad.
+OL,21,F                             ORF 10:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -54,13 +56,20 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FSa:GUnbest{ndig, ein bisschen Schnee-
-OL,6,Gfall oder Schneeregen, aber auch
-OL,7,Getwas Sonne. Teils sehr windig und -1
-OL,8,Gbis +7, im SO bis zu +10 Grad.
-OL,10,FSo:GZeitweise Schneefall, in tiefen
-OL,11,GLagen auch Regen. Teils windig und
-OL,12,Gmaximal -4 bis +4 Grad.
-OL,22,F                             ORF 00:00h
+OL,5,FSa:GViele Wolken und vor allem im
+OL,6,GBergland und im S}den wiederholt
+OL,7,GRegen und Schneefall. Schneefall-
+OL,8,Ggrenze: zwischen tiefen Lagen und
+OL,9,G900m H|he. Nach Norden hin eventuell
+OL,10,Getwas Sonne. Sehr windig und maximal
+OL,11,G-1 bis +6, im Osten und S}dosten bis
+OL,12,G10 Grad.
+OL,14,FSo und Mo:GVoraussichtlich zeitweise
+OL,15,GSchneefall, am meisten im Bergland
+OL,16,Gund nur in ganz tiefen Lagen auch
+OL,17,GSchneeregen oder Regen. Teils kr{fti-
+OL,18,Gger NW-Wind und H|chstwerte von -3
+OL,19,Gbis +4 Grad.
+OL,21,F                             ORF 10:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

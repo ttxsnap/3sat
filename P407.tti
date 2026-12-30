@@ -5,25 +5,19 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis MittwochabendG
 OL,6,CTessin und EngadinG
-OL,7,GSternenklare Nacht mit Tiefstwerten im
-OL,8,GTessin zwischen -1 und 3 Grad, in
-OL,9,GSamedan -15 Grad, in Scuol -6 Grad. Am
-OL,10,GMittwoch ist es im Engadin und in den
-OL,11,GB}ndner S}dt{lern wechselnd bew|lkt und
-OL,12,Gvor allem am Vormittag gibt es noch
-OL,13,Gl{ngere sonnige Phasen. Im Tessin nimmt
-OL,14,Gdie Bew|lkung bereits am Vormittag aus
-OL,15,GS}den zu und gegen Abend kommt Regen
-OL,16,Goder oberhalb von rund 1200 m
-OL,17,GSchneefall auf. Im S}dtessin wird es
-OL,18,Gstellenweise bereits am Nachmittag
-OL,19,Gnass.
-OL,20,GH|chstwerte im Tessin um 6 Grad. Im
-OL,21,GEngadin 0 bis 3 Grad.
-OL,22,FLuzian Schmassmann, SRF MeteoG
+OL,7,GIm Engadin, M}nstertal und Bergell ist
+OL,8,Ges zun{chst freundlich, dann zunehemnd
+OL,9,Gwechselnd bew|lkt. Sonst ziehen aus
+OL,10,GS}den rasch dichte Wolken auf und im
+OL,11,GVerlauf des Nachmittags kommt Regen
+OL,12,Goder oberhalb von rund 1200 m
+OL,13,GSchneefall auf.
+OL,14,GH|chstwerte im Tessin um 6 Grad. Im
+OL,15,GEngadin 0 bis 3 Grad.
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -32,7 +26,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis Freitag, 1. JanuarG
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAn Silvester bringen dichte Wolken
@@ -42,15 +36,15 @@ OL,10,GPhasen. Die Schneefallgrenze liegt um
 OL,11,G1000 m.
 OL,12,GAm Vormittag vom Neujahrstag scheint im
 OL,13,GTessin und in S}db}nden oft die Sonne,
-OL,14,Gam Nachmittag und Abend kommt aus
-OL,15,GWesten verbreitet Schneefall auf. Nur
-OL,16,Gin den tiefsten Lagen des Tessins ist
-OL,17,Ges Schneeregen oder Regen.
+OL,14,Ggegen Abend kommt aus Westen verbreitet
+OL,15,GSchneefall auf. Nur in den tiefsten
+OL,16,GLagen des Tessins ist es Schneeregen
+OL,17,Goder Regen.
 OL,18,GH|chstwerte im Tessin um 7 Grad, im
 OL,19,GEngadin an Silvester 1 Grad, an Neujahr
 OL,20,G-5 bis -1 Grad. Auf den Berggipfeln des
 OL,21,GEngadins jeweils starker Westwind.
-OL,22,FLuzian Schmassmann, SRF MeteoG
+OL,22,FStephanie Westerhuis, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703

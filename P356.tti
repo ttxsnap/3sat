@@ -1,31 +1,38 @@
 DE,3sat HD
-PN,35600
-SC,0000
+PN,35601
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GMittwoch, 30. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  07:01 - 07:31 Uhr          EEVPSE0700G
-OL,5,FFUrsus & Nadeschkin: PRSPKTVNWCHSL
-OL,6,
-OL,7, Lustig, unberechenbar und scharfsinnig:
-OL,8, Das beschreibt das neue B}hnenprogramm
-OL,9, von Ursus & Nadeschkin wohl nur im An-
-OL,10, satz - ein wilder Dada-Mix aus Sprach-
-OL,11, akrobatik, Kabarett und Clownerie.
-OL,12,
-OL,13,FDenn dieses Kabarettduo meistert die
-OL,14,Ffeine Gratwanderung zwischen Verwirrung
-OL,15,Fund Unterhaltung schon seit drei Jahr-
-OL,16,Fzehnten grandios. Ihr elftes B}hnenpro-
-OL,17,Fgramm PRSPKTVNWCHSL l{dt {hnlich Mutige
-OL,18,Fein, das Bekannte auf unbekannte Art
-OL,19,Fund Weise neu kennenzulernen.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  09:00 - 09:45 Uhr          EXVPSX0900G
+OL,5,FFBruce Springsteen: Nebraska Acoustic
+OL,6,FF2025
+OL,8, Eine schlichte B}hne, ein Mann, eine
+OL,9, Gitarre, eine Mundharmonika: Viel mehr
+OL,10, gibt es nicht in dem Konzertspecial
+OL,11, "Nebraska Acoustic 2025" - ein Album,
+OL,12, zum ersten Mal live gespielt.
+OL,14,FMit einem Mehrspurrekorder nimmt der
+OL,15,F"Boss" im Herbst 1982 zehn Folksongs
+OL,16,Fauf. Es ist etwas Neues f}r Bruce, aber
+OL,17,Fes passt nicht zu seiner E-Street Band,
+OL,18,Fund die Lieder gehen nicht auf Tour.
+OL,19,FF}r den "Rolling Stone" ist es Platz 75
+OL,20,Fder 500 besten Alben aller Zeiten.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  09:00 - 09:45 Uhr          EXVPSX0900G
+OL,5,FFBruce Springsteen: Nebraska Acoustic
+OL,6,FF2025
+OL,8,FRegie: Thom Zimny
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
