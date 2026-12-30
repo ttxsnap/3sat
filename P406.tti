@@ -5,14 +5,14 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CGrosswetterlageG
-OL,6,CSturmtief Eric am FreitagG
-OL,7,GEin Tiefdruckgebiet zieht heute }ber
-OL,8,GSchottland hinweg und liegt morgen }ber
-OL,9,Gdem Nordmeer. Es steuert in der Nacht
-OL,10,Gund am Silvestermorgen eine Kaltfront
-OL,11,Gzur Schweiz. Tags}ber folgt immer
+OL,6,CAm Freitag kommt Sturmtief EricG
+OL,7,GEin Tief zieht }ber Schottland hinweg
+OL,8,Gund liegt an Silvester }ber dem
+OL,9,GNordmeer. Es steuert in der Nacht und
+OL,10,Gin den Morgenstunden eine Kaltfront zur
+OL,11,GSchweiz. Tags}ber folgt allm{hlich
 OL,12,Gk}hlere Schauerluft. Am Freitag rast
 OL,13,GSturmtief Eric von England Richtung
 OL,14,GDeutschland. Es sorgt zuerst in der
@@ -31,24 +31,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis SilvesterG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GZun{chst zeigt sich trotz Wolkenfeldern
-OL,8,Gnoch da und dort die Sonne. Gegen Abend
-OL,9,Gwerden die Wolken dichter, in der Nacht
-OL,10,Gbreitet sich Regen aus. H|chstwerte 7
-OL,11,Gbis 9 Grad, in der Nacht um 3 Grad.
-OL,12,GIn den Morgenstunden f{llt verbreitet
-OL,13,GRegen, die Schneefallgrenze sinkt auf
-OL,14,Getwa 1000 m. Tags}ber ziehen weitere
-OL,15,GSchauerstaffeln vor}ber, dazwischen
-OL,16,Ggibt es l{ngere trockene und teils
-OL,17,Gsonnige Phasen. Schnee am Nachmittag
-OL,18,Gbis etwa 700 m, in der Nacht bis 500 m.
-OL,19,GH|chstwerte zwischen 6 und 8 Grad.
-OL,20,GWestwind mit starken B|en im Flachland
-OL,21,Gund Sturmb|en auf den Bergen.
+OL,7,GIm Laufe der Nacht breitet sich aus
+OL,8,GWesten Regen aus, ab etwa 1200 m f{llt
+OL,9,GSchnee. Tiefstwerte zwischen 3 und 5
+OL,10,GGrad.
+OL,12,GAn Silvester ziehen mehrere Staffeln
+OL,13,Gmit Regenschauern von West nach Ost,
+OL,14,Gdie Schneefallgrenze sinkt im Laufe des
+OL,15,GTages auf 1000 bis 600 m. Dazwischen
+OL,16,Ggibt es trockene und teils sonnige
+OL,17,GPhasen, vor allem am Nachmittag.
+OL,18,GH|chstwerte zwischen 6 und 8 Grad.
+OL,19,GWestwind mit starken B|en im Flachland
+OL,20,Gund Sturmb|en auf den Bergen.
 OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -58,24 +56,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CPrognosen bis SilvesterG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GAm Nachmittag ist es noch teils sonnig,
-OL,8,Gallm{hlich werden die Wolkenfelder aber
-OL,9,Gdichter. 6 bis 10 Grad, in den Alpen
-OL,10,Gkommt m{ssiger bis starker F|hn. Im
-OL,11,GLaufe der Nacht wird der F|hn wieder
-OL,12,Gschw{cher und aus Westen breitet sich
-OL,13,GRegen aus. Tiefstwerte zwischen 1 und 5
-OL,14,GGrad.
-OL,15,GAn Silvester f{llt zuerst zeitweise
-OL,16,GRegen und allm{hlich Schnee bis etwa
-OL,17,G1000 m. Am Nachmittag gibt es trockene
-OL,18,Gund teils sonnige Phasen, gegen Abend
-OL,19,Gbreiten sich neue Schneeschauer aus. 4
-OL,20,Gbis 8 Grad. Auf den Bergen S}dwestwind
-OL,21,Gmit Sturmb|en.
+OL,7,GIn der Nacht ist es in der Zentral- und
+OL,8,GOstschweiz sowie in Nordb}nden mit F|hn
+OL,9,Gnoch lange trocken. Sonst kommt Regen
+OL,10,Gauf, ab 1200 bis 1400 m f{llt Schnee.
+OL,11,GTiefstwerte zwischen 1 und 5 Grad.
+OL,13,GAn Silvester f{llt zeitweise Regen, die
+OL,14,GSchneefallgrenze sinkt im Laufe des
+OL,15,GTages auf 1000 bis 600 m. Vor allem am
+OL,16,GNachmittag ist es auch l{nger trocken
+OL,17,Gmit sonnigen Abschnitten. H|chstwerte
+OL,18,Gzwischen 4 und 8 Grad. Auf den Bergen
+OL,19,GS}dwestwind mit Sturmb|en.
 OL,22,FJ}rg Zogg, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -85,7 +80,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis  Berchtoldstag, 2. Janua
 OL,6,CAlpennordseite und WallisG
 OL,7,GAn Neujahr im Osten vor}bergehend
@@ -97,8 +92,8 @@ OL,12,Gallem auf den Bergen windig und in den
 OL,13,GAlpen immer st{rkerer F|hn. 5 bis 9
 OL,14,GGrad. Am Abend und in der Nacht auf
 OL,15,GSamstag im Flachland Sturmb|en mit 70
-OL,16,Gbis lokal 100 km/h, auf den Bergen 100
-OL,17,Gbis 160 km/h.
+OL,16,Gbis lokal 100 km/h, auf den Bergen 120
+OL,17,Gbis 170 km/h.
 OL,18,GAm Berchtoldstag flaut der Wind bald
 OL,19,Gab. Viele Wolken und zeitweise Regen
 OL,20,Gund ab 400 bis 900 m Schnee. 3 bis 7

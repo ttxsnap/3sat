@@ -30,30 +30,6 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 2/4
 OL,2,Q5]G                 Schweiz
-OL,3,CCyberangriffe: Warnung vor neuer Masche
-OL,4,FDas Bundesamt f}r Cybersicherheit warnt
-OL,5,Fvor einer neuen Masche bei Cyberangrif-
-OL,6,Ffen, n{mlich vor gef{lschten Rechnungen
-OL,7,Fper E-Mail.
-OL,9,GKriminelle geben sich als echte Unter-
-OL,10,Gnehmen aus und behaupten, die Datei sei
-OL,11,Gzu gross f}r einen normalen Anhang. Wer
-OL,12,Gauf den Link klickt, l{dt sich im
-OL,13,Gschlimmsten Fall Schadsoftware herunter
-OL,14,Goder landet auf einer gef{lschten Mi-
-OL,15,Gcrosoft-Anmeldeseite. So stehlen die
-OL,16,GT{ter Passw|rter und kapern ganze Fir-
-OL,17,Gmennetzwerke.
-OL,19,FDas Bundesamt f}r Cybersicherheit r{t,
-OL,20,Fskeptisch zu bleiben, nichts zu instal-
-OL,21,Flieren und im Zweifel telefonisch
-OL,22,Fdirekt beim Absender nachzufragen.
-PN,15103
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/4
-OL,2,Q5]G                 Schweiz
 OL,3,CUrteil zu Aufteilung der Pensionskasse
 OL,4,FDas Bundesgericht hat ein Urteil bez}g-
 OL,5,Flich der Aufteilung der Pensionskasse
@@ -73,11 +49,11 @@ OL,20,FMillionen Franken entsprach. Ihr dama-
 OL,21,Fliger Mann hatte nach der Trennung zu-
 OL,22,Fs{tzlich Geld in die Pensionskasse ein-
 OL,23,Fgezahlt, was ebenfalls geteilt wird.
-PN,15104
-SC,0004
+PN,15103
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/4
+OL,1,Q5]G               ]ANachrichtenD 3/4
 OL,2,Q5]G                 Schweiz
 OL,3,CBauernverband: Alois Huber tritt zur}ck
 OL,4,FDer Aargauer SVP-Nationalrat Alois Hu-
@@ -97,3 +73,18 @@ OL,19,FAmtszeit beenden, obwohl ihn seine Par-
 OL,20,Ftei zum R}cktritt aufgefordert hatte.
 OL,21,FEine erneute Kandidatur hatte er be-
 OL,22,Freits ausgeschlossen.
+PN,15104
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 4/4
+OL,2,Q5]G                 Schweiz
+OL,3,CFR: Verletzte nach Unfall auf A12
+OL,4,FBei einem Unfall auf der A12 bei Ma-
+OL,5,Ftran/FR wurden ein 40-j{hriger Autolen-
+OL,6,Fker und seine 10-j{hrige Tochter ver-
+OL,7,Fletzt. Das M{dchen wurde per Helikopter
+OL,8,Fins Spital gebracht, sein Vater mit ei-
+OL,9,Fner Ambulanz. Beide Verletzten seien
+OL,10,Fausser Lebensgefahr, hiess es von der
+OL,11,FKantonspolizei Freiburg.

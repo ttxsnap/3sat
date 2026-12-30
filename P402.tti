@@ -1,5 +1,35 @@
 DE,3sat HD
 PN,40201
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AWetter
+OL,2,Q5]G                 D aktuell
+OL,3,KJ
+OL,4,FDeutschland heute
+OL,5,
+OL,6, AmFMittwochGscheint im S}den neben Wol-
+OL,7, kenfeldern zum Teil die Sonne. Beson-
+OL,8, ders s}dlich der Donau kommen 2 bis 6
+OL,9, Sonnenstunden zusammen, die meisten
+OL,10, sind es zwischen Garmisch-Partenkir-
+OL,11, chen, Rosenheim und Berchtesgaden. Auch
+OL,12, an der Nordsee ist immer wieder die
+OL,13, Sonne zu sehen. Eher regnerisch dagegen
+OL,14, verl{uft der Tag sonst im Norden und
+OL,15, Westen, wo es von Niedersachsen und
+OL,16, Nordrhein-Westfalen }ber den Hamburger
+OL,17, Raum bis nach Mecklenburg hinein am
+OL,18, nassesten wird mit bis zu 20 Liter pro
+OL,19, Quadratmeter. Sonst liegen die Regen-
+OL,20, mengen zwischen 1 und 5 Liter. Es
+OL,21, bleibt mild mit 5 Grad im Erzgebirge
+OL,22,KJ
+OL,23,A]G401 <-            Aussichten -> 403
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF
+PN,40202
 SC,0001
 PS,8240
 CT,8,T
@@ -26,7 +56,7 @@ OL,21, bleibt mild mit 5 Grad im Erzgebirge
 OL,22,KJ
 OL,23,A]G401 <-            Aussichten -> 403
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,40202
+PN,40203
 SC,0002
 PS,8240
 CT,8,T

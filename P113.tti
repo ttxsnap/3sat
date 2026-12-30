@@ -1,27 +1,28 @@
 DE,3sat HD
-PN,11300
+PN,11301
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G
 OL,3,D
-OL,4,FSteigende Spritpreise:GADAC r{t
-OL,5,  zum Tanken vor Neujahr ...........F126
+OL,4,FKundendaten betroffen:
+OL,5,  Cyberangriff auf Hanseatic Bank ..F126
 OL,6,
-OL,7,FKuba-Krise und Energieversorgung:
-OL,8,  Bund sieht bislang keine Folgen ..F127
+OL,7,FDialogprozess mit Washington:GKuba
+OL,8,  bestreitet Verhandlungen .........F127
 OL,9,
-OL,10,FAngriffe auf die Ukraine:G]ber
-OL,11,  420.000 Haushalte ohne Strom .....F128
+OL,10,FKuba nimmt Oppositionelle fest:
+OL,11,  Amnesty fordert Freilassung ......F128
 OL,12,
-OL,13,F8,34 Milliarden Menschen:
-OL,14,  Weltbev|lkerung w{chst weiter ....F129
+OL,13,FSteigende Spritpreise:GADAC r{t
+OL,14,  zum Tanken vor Neujahr ...........F129
 OL,15,
-OL,16,FFeuerwerkslager in Dortmund:GMehr
-OL,17,  als 81.000 B|ller und Raketen ....F130
+OL,16,FSturzfluten in der Bay Area:
+OL,17,  Schwerer Sturm trifft Kalifornien F130
 OL,18,
-OL,19,FSilvester in Deutschland:GWohl nur
-OL,20,  im Osten trocken .................F131
+OL,19,FFeuerwerkslager in Dortmund:GMehr
+OL,20,  als 81.000 B|ller und Raketen ....F131
 OL,21,
 OL,22,G
 OL,23,Q]G111 <-           ]bersicht 3 -> 114
@@ -29,3 +30,29 @@ OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,11302
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichten
+OL,2,Q5]G
+OL,3,D
+OL,4,FKundendaten betroffen:
+OL,5,FBKA-Bilanz f}r 2025:G109.494
+OL,6,  Gewalttaten gegen Beamte .........F132
+OL,7,FDialogprozess mit Washington:GKuba
+OL,8,FF|rderung neuer Solaranlagen:GNoch
+OL,9,  keine EU-Genehmigung .............F133
+OL,10,FKuba nimmt Oppositionelle fest:
+OL,11,FAngriffe auf Einsatzkr{fte:
+OL,12,  Schweitzer fordert Durchgreifen ..F134
+OL,13,FSteigende Spritpreise:GADAC r{t
+OL,14,FAsylverfahren im Flughafen:
+OL,15,  Karlsruhe gibt Klagen statt ......F135
+OL,17,FAnreize f}r freiwillige R}ckkehr:
+OL,18,  CDU will mehr Syrer zur}ckf}hren .F136
+OL,20,FVerfahren nehmen zu:
+OL,21,  Sozialgerichte beklagen KI-Antr{geF137
+OL,22,G
+OL,23,Q]G111 <-           ]bersicht 4 -> 115
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
