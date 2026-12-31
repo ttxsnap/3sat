@@ -1,31 +1,36 @@
 DE,3sat HD
-PN,32000
-SC,0000
+PN,32001
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMittwoch, 30. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  13:58 - 14:27 Uhr          EEVPSE1355G
-OL,5,FFZDF Comedy Sommer mit Till ReinersCUT
-OL,6,
-OL,7, In dieser Folge begr}~t Gastgeber Till
-OL,8, Reiners die Comedians Abdelkarim, Hele-
-OL,9, ne Bockhorst und Matilde Keizer auf der
-OL,10, K|lner Open-Air-B}hne.
-OL,11,
-OL,12,FSommer macht lustig: In sechs stim-
-OL,13,Fmungsvollen Shows unter freiem Himmel
-OL,14,Fpr{sentiert der erfolgreiche Satiriker
-OL,15,FTill Reiners die gr|~ten Stars und ta-
-OL,16,Flentiertesten Newcomer der deutschen
-OL,17,FStand-up-Comedy.
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  21:46 - 23:02 Uhr          EEVPSE2145G
+OL,5,FFThe Rolling Stones: Live at the Max
+OL,7, 1990 erobern die Stones Europa mit der
+OL,8, "Urban Jungle Tour". Drei Konzerte wer-
+OL,9, den im IMAX-Format gedreht. Kritiker
+OL,10, Gene Siskel schreibt: "Die Stones haben
+OL,11, nie besser ausgesehen und geklungen."
+OL,13,FEs ist der erste Film, der im hochauf-
+OL,14,Fl|senden Riesenbild gedreht wird. An-
+OL,15,Fgeblich verlie~ Ron Wood bei einer ers-
+OL,16,Ften Sichtung wegen der detailreichen
+OL,17,FNahaufnahmen den Saal. Regisseur Chri-
+OL,18,Fstopher Nolan nutzt das 70-mm-Format im
+OL,19,FJahr 2026 f}r den Film "Die Odyssee".
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  21:46 - 23:02 Uhr          EEVPSE2145G
+OL,5,FFThe Rolling Stones: Live at the Max
+OL,7,FRegie: Julien Temple, D. Kroitor
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -3,96 +3,7 @@ PN,53501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 1/7
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMittwoch, 30.12.
-OL,6,FKonzerthaus:
-OL,7,FMozart-Saal C
-OL,8,CH{ndel, Mozart,Schubert,Verdi,Kreisler
-OL,9, nexus now ensemble
-OL,10, Klavier: Ines Sch}ttengruber
-OL,11,GKunstpfeifen,GPuppenspiel, Gesang:
-OL,12, Nikolaus Habjan                 F19.00h
-OL,13,C"Bauernsilvester"
-OL,14, Frau Thomas & Herr Martin & BandF21.00h
-OL,15,FGro~er Saal
-OL,16,CBeethoven: 9.Symphonie
-OL,17, Wiener Symphoniker, Wiener Singakademie
-OL,18, Gesang:
-OL,19,GChristina Landshamer,GCatriona Morison,
-OL,20, Maximilian Schmitt, Tareq Nazmi
-OL,21, Dirigent: Manfred Honeck        F19.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 2/7
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMittwoch, 30.12.
-OL,6,FKapuzinerkircheG(1., Tegetthoffstr.2)
-OL,7,CBach, H{ndel, Vivaldi, Mozart, Corelli,
-OL,8,CBruckner, Schubert, Weihnachtslieder
-OL,9, Wiener Kaiserquartett & Friends F19.00h
-OL,11,FMusikverein (Brahms-Saal)
-OL,12,CSilvesterkonzert
-OL,13, Wiener Ring Ensemble            F19.30h
-OL,15,FSankt Stephan
-OL,16,CBach, Schubert, Mozart, Korngold
-OL,17, Riesenorgel: Konstantin ReymaierF20.30h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53503
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 3/7
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMittwoch, 30.12.
-OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
-OL,7, Harri Stojka & Band & Peter D}rrF20.30h
-OL,9,FJazzlandG(1., Franz-Josefs-Kai 29)
-OL,10, Marianne Mendt & Band           F21.00h
-OL,12,FRoter EngelG(1., Rabensteig 5)
-OL,13, 'sFUNKtioniert Reloaded         F21.00h
-OL,15,FJazzcafe zweG(2., Flo~g.4)
-OL,16,CLet's Groove Jam Session
-OL,17, Ray Aichinger u.a.              F20.00h
-OL,19,FViper RoomG(3, Landstra~er Hauptstr.38)
-OL,20, Shirenc Plays Pungent Stench
-OL,21, / Disharmonic Orchestra / Nekrodeus
-OL,22,                                 F19.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53504
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 4/7
-OL,2,Q5]G                 Konzerte Wien
-OL,3,P!G
-OL,4,FMittwoch, 30.12.
-OL,6,FLouisianaG(4., Prinz-Eugen-Str.4/2)
-OL,7,CSilvestersession
-OL,8, Hannes Kasehs                   F20.00h
-OL,10,FG'schamster DienerG(6., Stumperg.19)
-OL,11,CAmateurshow "Ihr Auftritt bitte!"
-OL,12,                                 F18.30h
-OL,13,FStadthalleG(15., Roland Rainer Pl.1)
-OL,14, Gernot & Stipsits               F19.30h
-OL,16,FG5 BarG(19., Heiligenst{dter Str.31)
-OL,17,CJam Session                     F19.00h
-OL,23,A]G525 <-   Konzerte \sterreich -> 536
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53505
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]AKultur     D 5/7
+OL,1,Q5]G               ]AKultur     D 1/6
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDonnerstag, 31.12.
@@ -107,11 +18,11 @@ OL,15, Wiener Chorm{dchen
 OL,16, Dirigent: Tugan Sokhiev         F19.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53506
-SC,0006
+PN,53502
+SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 6/7
+OL,1,Q5]G               ]AKultur     D 2/6
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDonnerstag, 31.12.
@@ -133,11 +44,11 @@ OL,20, Schlagzeug: Reinhold Schm|lzer
 OL,21, Dirigent: Gottfried Rabl        F22.30h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,53507
-SC,0007
+PN,53503
+SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AKultur     D 7/7
+OL,1,Q5]G               ]AKultur     D 3/6
 OL,2,Q5]G                 Konzerte Wien
 OL,3,P!G
 OL,4,FDonnerstag, 31.12.
@@ -152,5 +63,68 @@ OL,15,CSilvesterkonzert
 OL,16, Artpassion Orchester
 OL,17, Tenor: Valon Imeri
 OL,18, Dirigent: Carl Philipp Fromherz F18.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53504
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 4/6
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FFreitag, 01.01.
+OL,6,FMusikverein (Gro~er Saal)
+OL,7,CNeujahrskonzert (live in ORF2 & \1)
+OL,8, Wiener Philharmoniker
+OL,9, Wiener Chorm{dchen
+OL,10, Dirigent: Tugan Sokhiev         F11.15h
+OL,12,FKonzerthaus (Gro~er Saal)
+OL,13,CBeethoven: 9.Symphonie
+OL,14, Wiener Symphoniker
+OL,15, Wiener SingakademieG
+OL,16, Sopran:GChristina Landshamer
+OL,17, Mezzosopran:GCatriona Morison,G
+OL,18, Tenor: Maximilian Schmitt
+OL,19, Bass: Tareq NazmiG
+OL,20, Dirigent: Manfred Honeck        F19.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53505
+SC,0005
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 5/6
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FFreitag, 01.01.
+OL,6,FJazzclub Porgy & BessG(1., Riemerg.11)
+OL,7, Karl Ratzer Trio
+OL,8, & Sexteto Brazil & Extracello   F20.30h
+OL,10,FDunkelbunt StudiosG(2., Darwing.3/3)
+OL,11, Haider Khan & ECK & Dunkelbunt  F18.00h
+OL,13,FEhrbar SaalG(4., M}hlg.30)
+OL,14,CNeujahrskonzert
+OL,15, Ehrphilharmonie Wien
+OL,16, Dirigentin: Andrea G|tsch       F16.00h
+OL,23,A]G525 <-   Konzerte \sterreich -> 536
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,53506
+SC,0006
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AKultur     D 6/6
+OL,2,Q5]G                 Konzerte Wien
+OL,3,P!G
+OL,4,FFreitag, 01.01.
+OL,6,FVolkstheaterG(7., Schnitzler-Pl.1)
+OL,7, Wiener Tschuschenkapelle
+OL,8, Lesung: Dimitre Dinev           F18.00h
+OL,10,FStadthalleG(15., Roland Rainer Pl.1)
+OL,11,CThe Magic Of Hans Zimmer
+OL,12, Cinema Festival Symphonics
+OL,13, Dirigent: Stephen Ellery        F19.00h
+OL,15,FBockkellerG(16., Gallitzinstr.1)
+OL,16,CKleines Neujahrskonzert
+OL,17, Mischwerk & Robert Kolar        F16.00h
 OL,23,A]G525 <-   Konzerte \sterreich -> 536
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

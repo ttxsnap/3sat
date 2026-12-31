@@ -1,12 +1,64 @@
 DE,3sat HD
-PN,70600
-SC,0000
+PN,70601
+SC,0001
 PS,8240
-OL,1,Q5]G               ]AService
+CT,8,T
+OL,1,Q5]G               ]AService    D 1/3
+OL,2,Q5]G                 Schach
+OL,3,P!G
+OL,4,FBlitz-WM in Istanbul
+OL,6,FHerren, Finale
+OL,7,FMagnus Carlsen (NOR) -
+OL,8,  Ediz G}rel (TUR)           F2,5 : 0,5
+OL,9,FHalbfinale
+OL,10,FMagnus Carlsen (NOR) -
+OL,11,  Yu Yangyi (CHN)            F  3 : 2
+OL,12,FEdiz G}rel (TUR) -
+OL,13,  Hans Niemann (USA)         F2,5 : 0,5
+OL,15,FDamen, Finale
+OL,16,FZhu Jiner (CHN) -
+OL,17,  Bodhana Sivanandan (ENG)     F3 : 1
+OL,18,FHalbfinale
+OL,19,FZhu Jiner (CHN) -           F2,5 : 1,5
+OL,20,  Tan Zhongyi (CHN)
+OL,21,FBodhana Sivanandan (ENG) -
+OL,22,  Lu Miaoyi (CHN)            F2,5 : 0,5
+OL,23,A]G700 <-                Bridge -> 707
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,70602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 2/3
+OL,2,Q5]G                 Schach
+OL,3,P!G
+OL,4,FSchnell-WM in Istanbul
+OL,6,FHerren, Endstand nach 13 Runden
+OL,7,  1. Pranav Venkatesh    IND 2.594 10,0
+OL,8,  2. Magnus Carlsen      NOR 2.792  9,5
+OL,9,  3. Alexey Sarana       SVK 2.681  9,5
+OL,10,  4. N. Abdusattorow     AZE 2.701  9,5
+OL,11,  5. Fabio Caruana       USA 2.701  9,5
+OL,12,  6. Levon Aronian       USA 2.727  9,5
+OL,13,  7. Anish Giri          NED 2.664  9,5
+OL,15,FDamen, Endstandnach 11 Runden
+OL,16,  1. Lei Tingjie         CHN 2.488  9,0
+OL,17,  2. Kateryna Lagno      FID 2.412  8,5
+OL,18,  3. Maria Musytschuk    UKR 2.423  8,0
+OL,19,  4. Song Yuxin          CHN 2.343  8,0
+OL,20,  5. Humpy Koneru        IND 2.431  8,0
+OL,21,  6. Zhu Jiner           CHN 2.444  8,0
+OL,22,  7. Alexandra Kostenjuk SUI 2.431  8,0
+OL,23,A]G700 <-                Bridge -> 707
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,70603
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AService    D 3/3
 OL,2,Q5]G                 Schach
 OL,3,P!G
 OL,4,FWeltranglisten, 1.Dezember
-OL,5,
 OL,6,FHerren
 OL,7,   1   (1) Magnus Carlsen      NOR 2.804
 OL,8,   2   (3) Fabiano Caruana     USA 2.792
@@ -18,14 +70,10 @@ OL,13,   7  (10) Alireza Firouzja    FRA 2.756
 OL,14,   8  (11) Anish Giri          NED 2.756
 OL,15,F 93  (82) Kirill Alexejenko   AUT 2.630
 OL,16,F225 (225) Markus Ragger       AUT 2.571
-OL,17,
 OL,18,FDamen
 OL,19,   1   (1) Hou Yifan           CHN 2.596
 OL,20,   2   (2) Zhu Jiner           CHN 2.559
 OL,21,   3   (3) Ju Wenjun           CHN 2.553
 OL,22,F 46  (46) Olga Badelka        AUT 2.402
 OL,23,A]G700 <-                Bridge -> 707
-OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

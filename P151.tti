@@ -29,6 +29,31 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 2/5
 OL,2,Q5]G                 Schweiz
+OL,3,CBerner Polizist begeht Amtsmissbrauch
+OL,4,FEin Berner Kantonspolizist ist wegen
+OL,5,FAmtsmissbrauchs verurteilt worden. Der
+OL,6,FPolizist hat in seiner Freizeit eine
+OL,7,FVerkehrskontrolle durchgef}hrt.
+OL,9,GDer Polizist war in ziviler Kleidung
+OL,10,Gmit seiner Familie im privaten Auto un-
+OL,11,Gterwegs, als er sich von einer Handges-
+OL,12,Gte einer anderen Lenkerin provoziert
+OL,13,Gf}hlte, heisst es im Urteil des Berner
+OL,14,GObergerichts. Er zeigte ihr w{hrend der
+OL,15,GFahrt seinen Polizeiausweis und lotste
+OL,16,Gsie auf einen Polizeist}tzpunkt.
+OL,18,FGem{ss dem kantonalen Polizeigesetz
+OL,19,Fd}rfen Beamte in der dienstfreien Zeit
+OL,20,Fnur unter bestimmten Bedingungen ein-
+OL,21,Fgreifen, die in diesem Fall nicht er-
+OL,22,Ff}llt gewesen seien. Das Urteil kann
+OL,23,Fweitergezogen werden.
+PN,15103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ANachrichtenD 3/5
+OL,2,Q5]G                 Schweiz
 OL,3,CZ}rcher Staatsanw{lte bleiben
 OL,4,FDie Z}rcher Staatsanw{lte m}ssen im
 OL,5,FStrafverfahren um Ex-Raiffeisen-Chef
@@ -48,11 +73,11 @@ OL,20,FPierin Vincenz wird im Verfahren unter
 OL,21,Fanderem vorgeworfen, sich heimlich an
 OL,22,FFirmen beteiligt zu haben, welche die
 OL,23,FRaiffeisen-Bank sp{ter }bernommen hat.
-PN,15103
-SC,0003
+PN,15104
+SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 3/5
+OL,1,Q5]G               ]ANachrichtenD 4/5
 OL,2,Q5]G                 Schweiz
 OL,3,CUrteil zu Aufteilung der Pensionskasse
 OL,4,FDas Bundesgericht hat ein Urteil bez}g-
@@ -73,42 +98,28 @@ OL,20,FMillionen Franken entsprach. Ihr dama-
 OL,21,Fliger Mann hatte nach der Trennung zu-
 OL,22,Fs{tzlich Geld in die Pensionskasse ein-
 OL,23,Fgezahlt, was ebenfalls geteilt wird.
-PN,15104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 4/5
-OL,2,Q5]G                 Schweiz
-OL,3,CBauernverband: Alois Huber tritt zur}ck
-OL,4,FDer Aargauer SVP-Nationalrat Alois Hu-
-OL,5,Fber tritt als Vizepr{sident und Vor-
-OL,6,Fstandsmitglied des Schweizer Bauernver-
-OL,7,Fbands SBV zur}ck.
-OL,9,GAnfang Dezember war bekannt geworden,
-OL,10,Gdass Huber hohe Schulden hatte. F}r 1,4
-OL,11,GMillionen Franken wurden Betreibungen
-OL,12,Geingeleitet. Die Berichte h{tten ihn
-OL,13,Gund seine Familie stark belastet, be-
-OL,14,Ggr}ndet Huber seinen R}cktritt in der
-OL,15,GMitteilung des Schweizer Bauernver-
-OL,16,Gbands.
-OL,18,FEr will im Nationalrat seine laufende
-OL,19,FAmtszeit beenden, obwohl ihn seine Par-
-OL,20,Ftei zum R}cktritt aufgefordert hatte.
-OL,21,FEine erneute Kandidatur hatte er be-
-OL,22,Freits ausgeschlossen.
 PN,15105
 SC,0005
 PS,8240
 CT,8,T
 OL,1,Q5]G               ]ANachrichtenD 5/5
 OL,2,Q5]G                 Schweiz
-OL,3,CFR: Verletzte nach Unfall auf A12
-OL,4,FBei einem Unfall auf der A12 bei Ma-
-OL,5,Ftran/FR wurden ein 40-j{hriger Autolen-
-OL,6,Fker und seine 10-j{hrige Tochter ver-
-OL,7,Fletzt. Das M{dchen wurde per Helikopter
-OL,8,Fins Spital gebracht, sein Vater mit ei-
-OL,9,Fner Ambulanz. Beide Verletzten seien
-OL,10,Fausser Lebensgefahr, hiess es von der
-OL,11,FKantonspolizei Freiburg.
+OL,3,CBrand in Autowerkstatt in Aesch/BL
+OL,4,FIn einer Autowerkstatt im Dorfkern der
+OL,5,FBaselbieter Gemeinde Aesch ist am Don-
+OL,6,Fnerstagmorgen ein Brand ausgebrochen.
+OL,7,FDabei komme es zu einer starken Rauch-
+OL,8,Fentwicklung, melden die Beh|rden. Sie
+OL,9,Frufen die Anwohnerinnen und Anwohner
+OL,10,Fauf, Fenster und T}ren zu schliessen.
+OL,11,FDas betroffene Gebiet solle weitr{umig
+OL,12,Fumfahren werden.
+OL,14,CFR: Verletzte nach Unfall auf A12
+OL,15,GBei einem Unfall auf der A12 bei Ma-
+OL,16,Gtran/FR wurden ein 40-j{hriger Autolen-
+OL,17,Gker und seine 10-j{hrige Tochter ver-
+OL,18,Gletzt. Das M{dchen wurde per Helikopter
+OL,19,Gins Spital gebracht, sein Vater mit ei-
+OL,20,Gner Ambulanz. Beide Verletzten seien
+OL,21,Gausser Lebensgefahr, hiess es von der
+OL,22,GKantonspolizei Freiburg.

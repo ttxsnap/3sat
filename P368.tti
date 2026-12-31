@@ -1,38 +1,31 @@
 DE,3sat HD
-PN,36801
-SC,0001
+PN,36800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 1/2
-OL,2,Q5]GDonnerstag, 31. Dezember
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GFreitag, 1. Januar
 OL,3,                       EX1D107X010127Xss
-OL,4,  00:30 - 01:55 Uhr          EXVPSX0030G
-OL,5,FFSpice Girls: Live at Wembley Stadium
-OL,6,CC4:3
-OL,8, Im September 1998 feiern die Spice
-OL,9, Girls das Finale der "Spiceworld Tour"
-OL,10, mit einem Konzert im Londoner Wembley-
-OL,11, Stadion. Victoria Beckham, Mel B, Emma
-OL,12, Bunton und Melanie C sind in Topform.
-OL,14,FDas Finale der umsatzst{rksten Tour al-
-OL,15,Fler Zeiten einer Frauenband wird live
-OL,16,Fim TV }bertragen. Die "New York Times"
-OL,17,Fschreibt: "Die Songs sind mitrei~end
-OL,18,Fund haben aus hart arbeitenden, m{~ig
-OL,19,Fbegabten Darstellern Stars gemacht."
-OL,20,F50.000 Fans sind aus dem H{uschen.
+OL,4,  15:40 - 16:25 Uhr          EXVPSX1540G
+OL,5,FFPastorale
+OL,6,
+OL,7, Die franz|sische Dirigentin Ariane Ma-
+OL,8, tiakh war im Rahmen des Festivals "Fra-
+OL,9, topia" der Alten Oper beim hr-Sinfonie-
+OL,10, orchester Frankfurt zu Gast mit Beetho-
+OL,11, vens ber}hmter 6. Sinfonie.
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,A]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 2/2
-OL,2,Q5]GDonnerstag, 31. Dezember
-OL,3,                       EX1D107X010127Xss
-OL,4,  00:30 - 01:55 Uhr          EXVPSX0030G
-OL,5,FFSpice Girls: Live at Wembley Stadium
-OL,6,CC4:3
-OL,8,FRegie: Declan Lowney
-OL,23,A]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

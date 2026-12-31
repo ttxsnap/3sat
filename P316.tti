@@ -1,31 +1,40 @@
 DE,3sat HD
-PN,31600
-SC,0000
+PN,31601
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMittwoch, 30. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  10:44 - 11:14 Uhr          EEVPSE1045G
-OL,5,FFG|tz Frittrang: G|tzendienst
-OL,6,
-OL,7, Vielleicht kennt G|tz Frittrang den
-OL,8, Sinn des Lebens nicht, doch er ahnt
-OL,9, ihn. In "G|tzendienst" l{dt der Tr{ger
-OL,10, des Deutschen Kabarettpreises ein, die
-OL,11, Welt mit seinen Augen zu hinterfragen.
-OL,12,
-OL,13,FVon globalen Konflikten }ber Shitstorms
-OL,14,Fbis hin zur Frage, warum er schon wie-
-OL,15,Fder seinen eigenen Namen in den Pro-
-OL,16,Fgrammtitel eingebaut hat, spannt Frit-
-OL,17,Ftrang den Bogen und l{sst sein Publikum
-OL,18,Ff}r einen Abend das Gr}beln vergessen.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  15:45 - 16:59 Uhr          EXVPSX1545G
+OL,5,FFMetallica: Orgullo, Pasion, y Gloria -
+OL,6,FFLive in Mexico
+OL,8, Drei Tage im Juni 2009 machen Metallica
+OL,9, auf der "Wold Magnetic Tour" Station in
+OL,10, Mexico City. Der Star der Konzerte sind
+OL,11, die insgesamt 150.000 Fans, die mit
+OL,12, Leidenschaft jede Textzeile mitsingen.
+OL,14,F"Ein energetisierendes Juwel", jubelt
+OL,15,Fdie "Encyclopaedia Metallum". "Eine
+OL,16,Fnichtvorhandende B}hnendeko, aber eine
+OL,17,Fbeispiellose Stadion-Atmosph{re, exzel-
+OL,18,Flenter Sound und Metallica in Bestform
+OL,19,Fmit allen Hits. Mehr braucht man
+OL,20,Fnicht."
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@mDMZrw
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  15:45 - 16:59 Uhr          EXVPSX1545G
+OL,5,FFMetallica: Orgullo, Pasion, y Gloria -
+OL,6,FFLive in Mexico
+OL,8,FRegie: Wayne Isham
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@mDMZrw

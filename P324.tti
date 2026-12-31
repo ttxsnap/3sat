@@ -1,31 +1,36 @@
 DE,3sat HD
-PN,32400
-SC,0000
+PN,32401
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMittwoch, 30. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  16:00 - 17:01 Uhr          EXVPSX1600G
-OL,5,FF40 Jahre 3satFestival - Die
-OL,6,FFJubil{umssendung
-OL,7,
-OL,8, Zum 40. Jubil{um des "3satFestival" be-
-OL,9, gibt sich 3sat auf eine besondere Reise
-OL,10, durch vier Jahrzehnte Kabarett- und Co-
-OL,11, medy-Geschichte.
-OL,12,
-OL,13,FDie Jubil{umssendung zeigt legend{re
-OL,14,FAuftritte, fr}he Karrieremomente gro~er
-OL,15,FNamen und }berraschende Archivsch{tze,
-OL,16,Fdie unter anderem den Wandel von Humor
-OL,17,Fund Gesellschaft sichtbar machen. Durch
-OL,18,Fdie Sendung f}hren Tobias Mann und
-OL,19,FChristoph Sieber.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X010127Xss
+OL,4,  03:33 - 04:57 Uhr          EEVPSE0330G
+OL,5,FFUsher: Rendezvous in Paris
+OL,7, Ende September 2024 ist Usher zu Gast
+OL,8, in Paris. Als Artist in Residence
+OL,9, spielt er acht Shows im "La Seine Musi-
+OL,10, cale", gelegen auf einer Seine-Insel.
+OL,11, Parallel findet die Fashion Week statt.
+OL,13,F"Paris war eine besondere Erfahrung f}r
+OL,14,Fmich als Entertainer", urteilt Usher.
+OL,15,FStarregisseur Anthony Mandler dokumen-
+OL,16,Ftiert die Shows, und Ende 2024 kommt
+OL,17,Fder Konzertfilm in die Kinos. Die Plat-
+OL,18,Ftenfirma jubelt: "Schwarze Exzellenz,
+OL,19,FKunst und Innovation."
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X010127Xss
+OL,4,  03:33 - 04:57 Uhr          EEVPSE0330G
+OL,5,FFUsher: Rendezvous in Paris
+OL,7,FRegie: Anthony Mandler
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

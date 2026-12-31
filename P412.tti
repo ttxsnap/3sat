@@ -5,25 +5,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 1/2
 OL,2,Q5]G                  Extremwerte CH
-OL,3,F                  19:00 (neu ca. 08:30)
+OL,3,F                  07:00 (neu ca. 20:30)
 OL,4,CDie vergangenen 24 Stunden
 OL,5,C             TempMax   TempMin Niedersl
-OL,6,GAltdorf..........  6 .....  -2 ...   0
-OL,7,FBasel............  7 .....   1 ...   0
-OL,8,GBern.............  6 .....  -1 ...   0
-OL,9,FChur............. 11 .....   0 ...   0
-OL,10,GDisentis.........  7 .....  -3 ...   0
-OL,11,FGenf.............  8 .....  -1 ...   0
-OL,12,GJungfraujoch..... -5 ..... -10 ...   -
-OL,13,FLa-Chx-de-Fds....  7 .....  -2 ...   0
-OL,14,GLoc.-Magadino....  6 .....   2 ...   0
-OL,15,FLuzern...........  8 .....  -0 ...   0
-OL,16,GNeuenburg........  7 .....   2 ...   0
-OL,17,FS{ntis...........  0 .....  -5 ...   0
+OL,6,GAltdorf.......... 15 .....  -2 ...   0
+OL,7,FBasel............ 10 .....   1 ...   2
+OL,8,GBern.............  8 .....  -1 ...   1
+OL,9,FChur............. 11 .....   1 ...   0
+OL,10,GDisentis.........  7 .....  -2 ...   0
+OL,11,FGenf.............  9 .....  -1 ...   9
+OL,12,GJungfraujoch..... -5 ..... -12 ...   -
+OL,13,FLa-Chx-de-Fds....  7 .....  -2 ...   3
+OL,14,GLoc.-Magadino....  6 .....   2 ...   7
+OL,15,FLuzern...........  7 .....  -0 ...   1
+OL,16,GNeuenburg........  9 .....   2 ...   4
+OL,17,FS{ntis...........  0 .....  -6 ...   0
 OL,18,GSamedan..........  2 ..... -16 ...   0
-OL,19,FSitten...........  7 .....  -4 ...   0
+OL,19,FSitten...........  7 .....  -2 ...   4
 OL,20,GSt. Gallen.......  7 .....   1 ...   0
-OL,21,FZ}rich...........  7 .....   2 ...   0
+OL,21,FZ}rich...........  8 .....   2 ...   2
 OL,23,A]G401 <-          Extremwerte AUT >>>
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,41202
@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 05:00h
+OL,3,                           Stand: 11:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GPottschach (NOE 415m) .........  11,4`C
-OL,7,GBad Radkersburg (STM 207m) ....  11,0`C
-OL,8,GG}ssing (BGL 219m) ............  10,8`C
-OL,9,GReichenau/Rax (NOE 485m) ......  10,5`C
-OL,10,GLutzmannsburg (BGL 210m) ......  10,5`C
-OL,11,GF}rstenfeld (STM 270m) ........  10,1`C
-OL,12,GWagna-Leibnitz (STM 267m) .....   9,7`C
+OL,6,GReichenau/Rax (NOE 485m) ......  11,8`C
+OL,7,GBad Radkersburg (STM 207m) ....  11,7`C
+OL,8,GG}ssing (BGL 219m) ............  11,5`C
+OL,9,GDeutschlandsberg (STM 356m) ...  11,4`C
+OL,10,GPottschach (NOE 415m) .........  11,4`C
+OL,11,GWagna-Leibnitz (STM 267m) .....  11,0`C
+OL,12,GKleinzicken (BGL 267m) ........  11,0`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GRadstadt (SBG 836m) ...........  -1,6`C
-OL,16,GVirgen (TIR 1198m) ............  -1,5`C
-OL,17,GSt. Michael/Lungau (SBG 1094m).  -1,4`C
-OL,18,GFriesach (KAE 644m) ...........  -1,1`C
-OL,19,GZell am See (SBG 763m) ........  -1,0`C
-OL,20,GTamsweg (SBG 1022m) ...........  -1,0`C
-OL,21,GLiebenau-Gugu (OOE 845m) ......  -0,9`C
+OL,15,GVirgen (TIR 1198m) ............  -0,6`C
+OL,16,GFriesach (KAE 644m) ...........   0,3`C
+OL,17,GTannheim (TIR 1101m) ..........   0,3`C
+OL,18,GHall/Admont (STM 642m) ........   0,4`C
+OL,19,GSchoppernau (VBG 850m) ........   0,4`C
+OL,20,GSt. Andr{/Lavanttal (KAE 404m).   0,6`C
+OL,21,GRadstadt (SBG 836m) ...........   0,7`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

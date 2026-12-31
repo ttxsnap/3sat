@@ -5,22 +5,18 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis SilvesterG
 OL,6,CTessin und EngadinG
-OL,7,GIn der Nacht breitet sich der Regen
-OL,8,Gaus, Schnee f{llt ab 1000 bis 1400 m.
-OL,9,GTiefstwerte im Tessin um 3 Grad, im
-OL,10,GEngadin um -1 Grad.
-OL,12,GAn Silvester ist es wechselnd bew|lkt
-OL,13,Gmit weiteren Schauern, Schnee f{llt zum
-OL,14,GTeil bis 800 m. Am Nachmittag wird es
-OL,15,Gl{nger trocken mit sonnigen Phasen, im
-OL,16,GTessin zeigt sich die Sonne auch f}r
-OL,17,Gl{ngere Zeit.
-OL,19,GH|chstwerte im Tessin um 6 Grad, im
-OL,20,GEngadin etwa 1 Grad.
-OL,22,FJ}rg Zogg, SRF MeteoG
+OL,7,GHeute ist es wechselnd bew|lkt mit
+OL,8,Gweiteren Schauern, Schnee f{llt zum
+OL,9,GTeil bis 800 m. Am Nachmittag wird es
+OL,10,Gl{nger trocken mit sonnigen Phasen, im
+OL,11,GTessin zeigt sich die Sonne auch f}r
+OL,12,Gl{ngere Zeit.
+OL,14,GH|chstwerte im Tessin um 6 Grad, im
+OL,15,GEngadin etwa 1 Grad.
+OL,22,FChristoph Siegrist, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40702
@@ -29,7 +25,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis  Berchtoldstag, 2. Janua
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAn Neujahr ist es am Vormittag recht
@@ -47,7 +43,7 @@ OL,18,Gtags}ber unterhalb von etwa 1000 m
 OL,19,GRegen. Im Mittel- und S}dtessin wird es
 OL,20,Gnur selten nass. Bis 6 Grad im Tessin,
 OL,21,Gum -1 Grad im Engadin.
-OL,22,FJ}rg Zogg, SRF MeteoG
+OL,22,FChristoph Siegrist, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40703

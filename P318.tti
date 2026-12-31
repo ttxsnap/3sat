@@ -1,31 +1,36 @@
 DE,3sat HD
-PN,31800
-SC,0000
+PN,31801
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMittwoch, 30. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  11:58 - 13:29 Uhr          EEVPSE1155G
-OL,5,FFDeutscher Kleinkunstpreis 2026
-OL,6,
-OL,7, Der Deutsche Kleinkunstpreis wird 2026
-OL,8, zum 54. Mal verliehen. Tobias Mann
-OL,9, sorgt im Frankfurter Hof in Mainz er-
-OL,10, neut f}r einen w}rdigen, satirischen
-OL,11, Rahmen.
-OL,12,
-OL,13,FSeit 1972 w{hlt eine Fachjury unter der
-OL,14,FLeitung des Mainzer Kleinkunst-Theaters
-OL,15,F"unterhaus" die besten K}nstlerinnen
-OL,16,Fund K}nstler des Jahres - diesmal wie-
-OL,17,Fder in den Kategorien Kabarett, Musik,
-OL,18,FStand-up-Comedy, Kleinkunst, F|rder-
-OL,19,Fpreis und Ehrenpreis.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  18:30 - 20:16 Uhr          EXVPSX1830G
+OL,5,FFBryan Adams: Wembley 1996 Live
+OL,7, Am 27. Juli 1996 feiern 70.000 Fans
+OL,8, Bryan Adams im Wembley-Stadion. Das
+OL,9, Konzert wird weltweit im Radio }bertra-
+OL,10, gen und ist die erste Konzertaufzeich-
+OL,11, nung der Band.
+OL,13,F"Bryan Adams bricht 70.000 Herzen im
+OL,14,FWembley Stadium", schreibt Kritiker
+OL,15,FThomas Edward }ber das Konzert. "Ich
+OL,16,Fwusste gar nicht, dass wir auch Kameras
+OL,17,Fdabeihatten", berichtet Adams, als ihn
+OL,18,FFans nach einer Aufzeichnung fragen.
+OL,19,F2016 erscheint das 35mm-Konzert.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GDonnerstag, 31. Dezember
+OL,3,                       EX1D107X311226Xss
+OL,4,  18:30 - 20:16 Uhr          EXVPSX1830G
+OL,5,FFBryan Adams: Wembley 1996 Live
+OL,7,FRegie: Bryan Adams
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -5,9 +5,9 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CGrosswetterlageG
-OL,6,CAm Freitag kommt Sturmtief EricG
+OL,6,CAm Freitag kommt Sturmtief "Eric"G
 OL,7,GEin Tief zieht }ber Schottland hinweg
 OL,8,Gund liegt an Silvester }ber dem
 OL,9,GNordmeer. Es steuert in der Nacht und
@@ -18,11 +18,11 @@ OL,13,GSturmtief Eric von England Richtung
 OL,14,GDeutschland. Es sorgt zuerst in der
 OL,15,GH|he, am Abend auch im Flachland f}r
 OL,16,Gst}rmische Verh{ltnisse.
-OL,17,CTops und Flops morgenG
+OL,17,CTops und Flops heuteG
 OL,18,GAm windigsten: Chasseral/BE 100 km/h
 OL,19,GTemperatur zum Jahreswechsel: im
 OL,20,GFlachland zwischen 2 und 4 Grad
-OL,22,FJ}rg Zogg, SRF MeteoG
+OL,22,FChristoph Siegrist, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40602
@@ -31,23 +31,21 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis SilvesterG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GIm Laufe der Nacht breitet sich aus
-OL,8,GWesten Regen aus, ab etwa 1200 m f{llt
-OL,9,GSchnee. Tiefstwerte zwischen 3 und 5
-OL,10,GGrad.
-OL,12,GAn Silvester ziehen mehrere Staffeln
-OL,13,Gmit Regenschauern von West nach Ost,
-OL,14,Gdie Schneefallgrenze sinkt im Laufe des
-OL,15,GTages auf 1000 bis 600 m. Dazwischen
-OL,16,Ggibt es trockene und teils sonnige
-OL,17,GPhasen, vor allem am Nachmittag.
-OL,18,GH|chstwerte zwischen 6 und 8 Grad.
-OL,19,GWestwind mit starken B|en im Flachland
-OL,20,Gund Sturmb|en auf den Bergen.
-OL,22,FJ}rg Zogg, SRF MeteoG
+OL,7,GHeute wechseln sich Regenschauer mit
+OL,8,Gtrockenen und teilweise sonnigen
+OL,9,GAbschnitten ab. Die Schauer ziehen in
+OL,10,Gmehreren Staffeln von West nach Ost,
+OL,11,Gdazwischen gibt es besonders am
+OL,12,GNachmittag auch sonnige Auflockerungen.
+OL,13,GDie Schneefallgrenze sinkt im Laufe des
+OL,14,GTages auf 1000 bis 600 Meter.
+OL,16,GH|chstwerte zwischen 6 und 8 Grad.
+OL,17,GWestwind mit starken B|en im Flachland
+OL,18,Gund Sturmb|en auf den Bergen.
+OL,22,FChristoph Siegrist, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40603
@@ -56,22 +54,18 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CPrognosen bis SilvesterG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GIn der Nacht ist es in der Zentral- und
-OL,8,GOstschweiz sowie in Nordb}nden mit F|hn
-OL,9,Gnoch lange trocken. Sonst kommt Regen
-OL,10,Gauf, ab 1200 bis 1400 m f{llt Schnee.
-OL,11,GTiefstwerte zwischen 1 und 5 Grad.
-OL,13,GAn Silvester f{llt zeitweise Regen, die
-OL,14,GSchneefallgrenze sinkt im Laufe des
-OL,15,GTages auf 1000 bis 600 m. Vor allem am
-OL,16,GNachmittag ist es auch l{nger trocken
-OL,17,Gmit sonnigen Abschnitten. H|chstwerte
-OL,18,Gzwischen 4 und 8 Grad. Auf den Bergen
-OL,19,GS}dwestwind mit Sturmb|en.
-OL,22,FJ}rg Zogg, SRF MeteoG
+OL,7,GImmer wieder f{llt Regen, die
+OL,8,GSchneefallgrenze sinkt dabei im Laufe
+OL,9,Gdes Tages auf 1000 bis 600 Meter.
+OL,10,GDazwischen lockern die Wolken auf, und
+OL,11,Gvor allem am Nachmittag gibt es l{ngere
+OL,12,Gtrockene und teils sonnige Abschnitte.
+OL,14,GH|chstwerte zwischen 4 und 8 Grad. Auf
+OL,15,Gden Bergen S}dwestwind mit Sturmb|en.
+OL,22,FChristoph Siegrist, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40604
@@ -80,7 +74,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F18.00 (neu ca. 06.00)
+OL,4,G                 F06.00 (neu ca. 12.00)
 OL,5,CAussichten bis  Berchtoldstag, 2. Janua
 OL,6,CAlpennordseite und WallisG
 OL,7,GAn Neujahr im Osten vor}bergehend
@@ -98,6 +92,6 @@ OL,18,GAm Berchtoldstag flaut der Wind bald
 OL,19,Gab. Viele Wolken und zeitweise Regen
 OL,20,Gund ab 400 bis 900 m Schnee. 3 bis 7
 OL,21,GGrad.
-OL,22,FJ}rg Zogg, SRF MeteoG
+OL,22,FChristoph Siegrist, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

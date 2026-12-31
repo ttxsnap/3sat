@@ -36,21 +36,21 @@ OL,4,CGefahrenstufen f}r Gebiet 1,
 OL,5,Cg}ltig ab 30.12., 17:00
 OL,6,GGlocknergruppe - KtnF2-3
 OL,7,GGoldberggruppe - KtnF1-3
-OL,8,GSchobergruppe - KtnF1-2
+OL,8,GSchobergruppe - KtnF1-3
 OL,9,GAnkogelgruppe - KtnF1-3
 OL,10,GHafnergruppe - KtnF2-3
 OL,11,GNockberge - KtnF1-2
-OL,12,Gs}dliche Nockberge - KtnF1
-OL,13,GKreuzeckgruppeF1-2
+OL,12,Gs}dliche Nockberge - KtnF1-2
+OL,13,GKreuzeckgruppeF1-3
 OL,14,GLienzer Dolomiten - KtnF1-2
 OL,15,GGailtaler Alpen WestF1-2
-OL,16,GGailtaler Alpen MitteF1
+OL,16,GGailtaler Alpen MitteF1-2
 OL,17,GGoldeckgruppeF1-2
-OL,18,GVillacher AlpeF1
+OL,18,GVillacher AlpeF1-2
 OL,19,GKarnische Alpen WestF1-2
-OL,20,GKarnische Alpen MitteF1-2
-OL,21,GKarnische Alpen OstF1-2
-OL,22,GKarawanken WestF1
+OL,20,GKarnische Alpen MitteF1-3
+OL,21,GKarnische Alpen OstF1-3
+OL,22,GKarawanken WestF1-2
 OL,23,A]G                             -> 450
 PN,44203
 SC,0003
@@ -60,8 +60,8 @@ OL,1,Q5]G               ]ALawinen    D 3/18
 OL,2,Q5]G                \sterreich
 OL,3,KJ
 OL,4,CGefahrenstufen f}r Gebiet 1 (Forts.)
-OL,5,GKarawanken MitteF1
-OL,6,GKarawanken OstF1
+OL,5,GKarawanken MitteF1-2
+OL,6,GKarawanken OstF1-2
 OL,8,CLagebericht f}r Gebiet 1,
 OL,9,Cg}ltig ab 30.12., 17:00
 OL,10,GAnstieg der Lawinengefahr mit Neuschnee
@@ -308,7 +308,7 @@ OL,8,GSchobergruppeF1-2
 OL,10,CLagebericht f}r Gebiet 2,
 OL,11,Cg}ltig ab 30.12., 17:00
 OL,12,GSchwacher Altschnee oberhalb von rund
-OL,13,G2000 m.
+OL,13,G2000 m. Frischen Triebschnee beachten.
 OL,15,CGefahrenstufen f}r Gebiet 3,
 OL,16,Cg}ltig ab 30.12., 17:00
 OL,17,GBrandenberger AlpenF1-2
