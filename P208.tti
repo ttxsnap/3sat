@@ -1,45 +1,5 @@
 DE,3sat HD
 PN,20801
-SC,0000
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,COberstdorf: Schattenberg-Arena
-OL,8,FSchanzenrekord/M:GSigurd Pettersen/
-OL,9, Norwegen mit 143,5 m (2003)
-OL,10,FSchanzenrekord/F:GChiara H|lzl mit
-OL,11, 141,5 m (2020)
-OL,13,FMontag, 28.Dezember
-OL,14, 1.Tourneespringen/F .....FKvandal (NOR)
-OL,16,FDienstag, 29.Dezember
-OL,17, 1.Tourneespringen/M .....FLindvik (NOR)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
-PN,20802
-SC,0001
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/2
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,COberstdorf: Schattenberg-Arena
-OL,8,FSchanzenrekord/M:GSigurd Pettersen/
-OL,9, Norwegen mit 143,5 m (2003)
-OL,10,FSchanzenrekord/F:GChiara H|lzl mit
-OL,11, 141,5 m (2020)
-OL,13,FMontag, 28.Dezember
-OL,14, 1.Tourneespringen/F .....FKvandal (NOR)
-OL,16,FDienstag, 29.Dezember
-OL,17, 1.Tourneespringen/M .....FLindvik (NOR)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20803
 SC,0001
 PS,8240
 CT,8,T
@@ -58,29 +18,7 @@ OL,16,FDienstag, 29.Dezember
 OL,17, 1.Tourneespringen/M .....FLindvik (NOR)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
-PN,20804
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/3
-OL,2,Q5]G               Sport:FSkispringen
-OL,3,KJ
-OL,4,FDie Schanzen, Zeitplan und TV-Sender
-OL,6,CGarmisch-Partenkirchen: Olympiaschanze
-OL,8,FSchanzenrekord/M:GStephan Embacher/
-OL,9, \sterreich mit 145,5 m (2025)F
-OL,10,FSchanzenrekord/F:GEva Pinkelnig/
-OL,11, \sterreich mit 137,5 m (2024)
-OL,13,FDonnerstag, 31.Dezember
-OL,14, 12.15 Uhr: Qualifikation/F
-OL,15, 14.00 Uhr: 2.Tourneespringen/F
-OL,16, 16.30 Uhr: Qualifikation/M
-OL,18,FFreitag, 1.Januar
-OL,19, 16.30 Uhr: 2.Tourneespringen M{nner
-OL,20, (alles ARD und Eurosport)
-OL,22,KJ
-OL,23,A]G200 <-                       -> 209
-PN,20805
+PN,20802
 SC,0002
 PS,8240
 CT,8,T
@@ -102,7 +40,7 @@ OL,19, 16.30 Uhr: 2.Tourneespringen M{nner
 OL,20, (alles ARD und Eurosport)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
-PN,20806
+PN,20803
 SC,0003
 PS,8240
 CT,8,T
@@ -124,7 +62,7 @@ OL,19, 16.30 Uhr: 3.Tourneespringen M{nner
 OL,20, (alles ARD und Eurosport)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 209
-PN,20807
+PN,20804
 SC,0004
 PS,8240
 CT,8,T

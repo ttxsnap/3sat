@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 23:00h
+OL,3,                           Stand: 05:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GBludenz (VBG 571m) ............  14,0`C
-OL,7,GBrand (VBG 1040m) .............  10,8`C
-OL,8,GMittelberg (VBG 1215m) ........   9,8`C
-OL,9,GReichenau/Rax (NOE 485m) ......   9,7`C
-OL,10,GSt.Aegyd am Neuwal. (NOE 679m).   9,5`C
-OL,11,GSchr|cken (VBG 1260m) .........   9,2`C
-OL,12,GJauerling Gipfel (NOE 959m) ...   8,9`C
+OL,6,GPottschach (NOE 415m) .........  11,4`C
+OL,7,GBad Radkersburg (STM 207m) ....  11,0`C
+OL,8,GG}ssing (BGL 219m) ............  10,8`C
+OL,9,GReichenau/Rax (NOE 485m) ......  10,5`C
+OL,10,GLutzmannsburg (BGL 210m) ......  10,5`C
+OL,11,GF}rstenfeld (STM 270m) ........  10,1`C
+OL,12,GWagna-Leibnitz (STM 267m) .....   9,7`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GRadstadt (SBG 836m) ...........  -3,3`C
-OL,16,GMariapfarr (SBG 1153m) ........  -2,8`C
-OL,17,GTamsweg (SBG 1022m) ...........  -2,4`C
-OL,18,GSt. Michael/Lungau (SBG 1094m).  -2,1`C
-OL,19,GSaalbach (SBG 974m) ...........  -1,8`C
-OL,20,GKalwang (STM 744m) ............  -1,6`C
-OL,21,GGrossarltal (SBG 900m) ........  -1,5`C
+OL,15,GRadstadt (SBG 836m) ...........  -1,6`C
+OL,16,GVirgen (TIR 1198m) ............  -1,5`C
+OL,17,GSt. Michael/Lungau (SBG 1094m).  -1,4`C
+OL,18,GFriesach (KAE 644m) ...........  -1,1`C
+OL,19,GZell am See (SBG 763m) ........  -1,0`C
+OL,20,GTamsweg (SBG 1022m) ...........  -1,0`C
+OL,21,GLiebenau-Gugu (OOE 845m) ......  -0,9`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
