@@ -3,52 +3,65 @@ PN,21201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 1/2
+OL,1,Q5]G               ]ASport      D 1/3
 OL,2,Q5]G            Langlauf:FTour de Ski
 OL,3,KJ
-OL,4,FGesamtsiegerinnen seit 2007
-OL,5,F2007GVirpi Kuitunen (FIN)
-OL,6,F2008GCharlotte Kalla (SWE)
-OL,7,F2009GVirpi Kuitunen (FIN)
-OL,8,F2010-2013GJustyna Kowalczyk (POL)
-OL,9,F2014GTherese Johaug (NOR)
-OL,10,F2015GMarit Bj|rgen (NOR)
-OL,11,F2016GTherese Johaug (NOR)
-OL,12,F2017GHeidi Weng (NOR)
-OL,13,F2018GHeidi Weng (NOR)
-OL,14,F2019GIngvild Flugstad \stberg (NOR)
-OL,15,F2020GTherese Johaug (NOR)
-OL,16,F2021GJessie Diggins (USA)
-OL,17,F2022GNatalja Neprjajewa (RUS)
-OL,18,F2023GFrida Karlsson (SWE)
-OL,19,F2024GJessie Diggins (USA)
-OL,20,F2025GTherese Johaug (NOR)
-OL,21,F2026GJessie Diggins (USA)
+OL,4,F21.Tour de Ski: Die acht Etappen
+OL,6,FIn Les Rousses/FRA
+OL,7,CFreitag, 1.Januar
+OL,8, 14.15 Uhr: Sprint Klassik/M+F
+OL,9,FTV: ARD, ARD Mediathek, sportschau.de
+OL,11,CSamstag, 2.Januar
+OL,12, 10.25 Uhr: 20 km Klassik/F
+OL,13, 14.15 Uhr: 20 km Klassik/M
+OL,14,FTV: ZDF, ZDF-Stream
+OL,16,CSonntag, 3.Januar
+OL,17, 13.20 Uhr: Verfolgung 15 km Freistil/F
+OL,18, 15.30 Uhr: Verfolgung 15 km Freistil/M
+OL,19,FTV: ARD, ARD Mediathek, sportschau.de
+OL,21,CMontag, 4.Januar:GRuhetag
 OL,22,KJ
 OL,23,A]G200 <-                       -> 213
 PN,21202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
+OL,1,Q5]G               ]ASport      D 2/3
 OL,2,Q5]G            Langlauf:FTour de Ski
 OL,3,KJ
-OL,4,FGesamtsieger seit 2007
-OL,6,F2007GTobias Angerer (GER)
-OL,7,F2008GLukas Bauer (CZE)
-OL,8,F2009GDario Cologna (SUI)
-OL,9,F2010GLukas Bauer (CZE)
-OL,10,F2011 / 2012GDario Cologna (SUI)
-OL,11,F2013GAlexander Legkow (RUS)
-OL,12,F2014GMartin Johnsrud Sundby (NOR)
-OL,13,F2015GPetter Northug (NOR)
-OL,14,F2016GMartin Johnsrud Sundby (NOR)
-OL,15,F2017GSergej Ustjugow (RUS)
-OL,16,F2018GDario Cologna (SUI)
-OL,17,F2019GJohannes H|sflot Kl{bo (NOR)
-OL,18,F2020-2021GAlexander Bolschunow (RUS)
-OL,19,F2022-2023GJohannes H|sflot Kl{bo (NOR)
-OL,20,F2024GHarald \stberg Amundsen (NOR)
-OL,21,F2025-2026GJohannes H|sflot Kl{bo (NOR)
+OL,4,F21.Tour de Ski: Die acht Etappen
+OL,6,FIn Oberstdorf/GER
+OL,7,CDienstag, 5.Januar
+OL,8, 13.15 Uhr: 15 km Massenstart Klassik/M
+OL,9, 15.40 Uhr: 15 km Massenstart Klassik/F
+OL,10,FTV: ZDF, ZDF-Stream
+OL,12,CMittwoch, 6.Januar
+OL,13, 13.00 Uhr: 5 km Heats Freistil/F
+OL,14, 15.30 Uhr: 5 km Heats Freistil/M
+OL,15,FTV: ARD, ARD Mediathek, sportschau.de
+OL,17,CDonnerstag, 7.Januar
+OL,18, Ruhetag
+OL,22,KJ
+OL,23,A]G200 <-                       -> 213
+PN,21203
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/3
+OL,2,Q5]G            Langlauf:FTour de Ski
+OL,3,KJ
+OL,4,F21.Tour de Ski: Die acht Etappen
+OL,6,FIn Val di Fiemme/ITA
+OL,7,CFreitag, 8.Januar
+OL,8, 13.00 Uhr: Skiathlon 15 km/F
+OL,9, 15.30 Uhr: Skiathlon 15 km/M
+OL,10,FTV: ARD, ARD Mediathek, sportschau.de
+OL,12,CSamstag, 9.Januar
+OL,13, 15.00 Uhr: Sprint Freistil/M+F
+OL,14,FTV: ARD, ARD Mediathek, sportschau.de
+OL,16,CSonntag, 10.Januar
+OL,17, 12.35 Uhr: 10 km auf Alpe Cermis/M
+OL,18, 15.30 Uhr: 10 km auf Alpe Cermis/F
+OL,19,FTV: ARD, ARD Mediathek, sportschau.de
 OL,22,KJ
 OL,23,A]G200 <-                       -> 213

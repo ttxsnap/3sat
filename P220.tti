@@ -1,45 +1,30 @@
 DE,3sat HD
-PN,22001
-SC,0001
+PN,22000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/2
-OL,2,Q5]G                     Sport:FDarts
+OL,1,Q5]G               ]ASport
+OL,2,Q5]G                   Sport:FFu~ball
 OL,3,KJ
-OL,4,FWM: Achtelfinale
-OL,6, Luke Littler (ENG/1) -
-OL,7,  Cor Dekker (NOR) ................. 4:1
-OL,8, Rob Cross (ENG/24) -
-OL,9,  Beau Graves (ENG) ................ 4:2
-OL,10,FLuke Humphries (ENG/4) -
-OL,11, FJermaine Wattimena (NED/20) ...... 4:1
-OL,12,FAndrew Gilding (ENG/28) -
-OL,13, FMartin Schindler (GER/12) ........ 4:3
-OL,14, Gary Anderson (SCO/18) -
-OL,15,  Daryl Gurney (NIR/31) ............ 4:0
-OL,16, Ross Smith (ENG/7) -
-OL,17,  Stephen Bunting (ENG/10) ......... 4:2
-OL,18,FAlan Soutar (SCO) -
-OL,19, FCam Crabtree (ENG) ............... 4:3
-OL,20,FRyan Joyce (ENG/27) -
-OL,21, FDave Chisnall (ENG) .............. 4:3
+OL,4,FAchillessehnenriss bei 05er Hollerbach
+OL,5, Bundesligist Mainz muss f}r den Rest
+OL,6, der Saison auf St}rmer Benedict Holler-
+OL,7, bach verzichten. Laut den 05ern zog
+OL,8, sich der 25-J{hrige im Training einen
+OL,9, Riss der linken Achillessehne zu und
+OL,10, wurde in M}nchen erfolgreich operiert.
+OL,11, Hollerbach hatte sich erst vor elf
+OL,12, Monaten beim Duell in Leipzig die
+OL,13, rechte Achillessehne gerissen.
+OL,14,
+OL,15,FReal schnappt sich Toptalent Gabriel
+OL,16, Real Madrid hat sich die Dienste des
+OL,17, Toptalents JJ Gabriel gesichert. Der
+OL,18, Engl{nder (16) wechselt von Manchester
+OL,19, United zu den K|niglichen und soll dort
+OL,20, laut Medienberichten schon mit den Pro-
+OL,21, fis unter Coach Mourinho trainieren.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 221
-PN,22002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/2
-OL,2,Q5]G                     Sport:FDarts
-OL,3,KJ
-OL,4,FWM: Viertelfinale
-OL,6, Luke Littler (ENG/1) -
-OL,7,  Rob Cross (ENG/24) ............... -:-
-OL,9, Luke Humphries (ENG/4) -
-OL,10,  Andrew Gilding (ENG/28) .......... -:-
-OL,12, Gary Anderson (SCO/18) -
-OL,13,  Ross Smith (ENG/7) ............... -:-
-OL,15, Alan Soutar (SCO) -
-OL,16,  Ryan Joyce (ENG/27) .............. -:-
-OL,22,KJ
-OL,23,A]G200 <-                       -> 221
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

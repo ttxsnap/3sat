@@ -3,65 +3,99 @@ PN,21101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 1/3
+OL,1,Q5]G               ]ASport      D 1/4
 OL,2,Q5]G            Langlauf:FTour de Ski
 OL,3,KJ
-OL,4,F21.Tour de Ski: Die acht Etappen
-OL,6,FIn Les Rousses/FRA
-OL,7,CFreitag, 1.Januar
-OL,8, 14.15 Uhr: Sprint Klassik/M+F
-OL,9,FTV: ARD, ARD Mediathek, sportschau.de
-OL,11,CSamstag, 2.Januar
-OL,12, 10.25 Uhr: 20 km Klassik/F
-OL,13, 14.15 Uhr: 20 km Klassik/M
-OL,14,FTV: ZDF, ZDF-Stream
-OL,16,CSonntag, 3.Januar
-OL,17, 13.20 Uhr: Verfolgung 15 km Freistil/F
-OL,18, 15.30 Uhr: Verfolgung 15 km Freistil/M
-OL,19,FTV: ARD, ARD Mediathek, sportschau.de
-OL,21,CMontag, 4.Januar:GRuhetag
+OL,4,F21.Tour de Ski: Fragen und Antworten
+OL,6, Vom 1.-10-Januar findet die 21.Tour de
+OL,7, Ski statt. Es ist neben der WM der
+OL,8, H|hepunkt f}r die Langl{uferinnen und
+OL,9, Lang{ufer in dieser Saison. Im Kampf um
+OL,10, den Gesamtsieg geht es nach Frankreich,
+OL,11, Deutschland und Italien mit dem finalen
+OL,12, Anstieg auf die ber}chtigte Alpe Cermis
+OL,14, Acht Etappen stehen insgesamt auf dem
+OL,15, Programm, der Auftakt ist ein Klassik-
+OL,16, Sprint im franz|sischen Les Rousses.
+OL,17, Dort werden die ersten drei Rennen
+OL,18, ausgetragen. Anschlie~end geht es nach
+OL,19, Oberstdorf - erstmals seit vier Jahren
+OL,20, wieder Austragungsort - wo am 5. und 6.
+OL,21, Januar zwei Etappen stattfinden.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212
 PN,21102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 2/3
+OL,1,Q5]G               ]ASport      D 2/4
 OL,2,Q5]G            Langlauf:FTour de Ski
 OL,3,KJ
-OL,4,F21.Tour de Ski: Die acht Etappen
-OL,6,FIn Oberstdorf/GER
-OL,7,CDienstag, 5.Januar
-OL,8, 13.15 Uhr: 15 km Massenstart Klassik/M
-OL,9, 15.40 Uhr: 15 km Massenstart Klassik/F
-OL,10,FTV: ZDF, ZDF-Stream
-OL,12,CMittwoch, 6.Januar
-OL,13, 13.00 Uhr: 5 km Heats Freistil/F
-OL,14, 15.30 Uhr: 5 km Heats Freistil/M
-OL,15,FTV: ARD, ARD Mediathek, sportschau.de
-OL,17,CDonnerstag, 7.Januar
-OL,18, Ruhetag
+OL,4,F21.Tour de Ski: Fragen und Antworten
+OL,6,FWie funktioniert die Gesamtwertung?
+OL,7, Anders als bei einem gew|hnlichen
+OL,8, Weltcuprennen entscheidet bei der Tour
+OL,9, de Ski nicht ein einzelnes Ergebnis
+OL,10, }ber den Sieg. Ma~geblich ist die
+OL,11, Gesamtzeit }ber alle acht Etappen. Die
+OL,12, Rennzeiten werden addiert. Hinzu kommen
+OL,13, Zeitgutschriften, die u.a. bei Sprints
+OL,14, und Zwischenwertungen vergeben werden.
+OL,16, Wer nach dem letzten Rennen die
+OL,17, niedrigste Gesamtzeit aufweist, gewinnt
+OL,18, die Tour. Entscheidend sind deshalb
+OL,19, nicht nur einzelne Siege, sondern
+OL,20, m|glichst konstante Leistungen }ber
+OL,21, alle acht Etappen.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212
 PN,21103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]ASport      D 3/3
+OL,1,Q5]G               ]ASport      D 3/4
 OL,2,Q5]G            Langlauf:FTour de Ski
 OL,3,KJ
-OL,4,F21.Tour de Ski: Die acht Etappen
-OL,6,FIn Val di Fiemme/ITA
-OL,7,CFreitag, 8.Januar
-OL,8, 13.00 Uhr: Skiathlon 15 km/F
-OL,9, 15.30 Uhr: Skiathlon 15 km/M
-OL,10,FTV: ARD, ARD Mediathek, sportschau.de
-OL,12,CSamstag, 9.Januar
-OL,13, 15.00 Uhr: Sprint Freistil/M+F
-OL,14,FTV: ARD, ARD Mediathek, sportschau.de
-OL,16,CSonntag, 10.Januar
-OL,17, 12.35 Uhr: 10 km auf Alpe Cermis/M
-OL,18, 15.30 Uhr: 10 km auf Alpe Cermis/F
-OL,19,FTV: ARD, ARD Mediathek, sportschau.de
+OL,4,F21.Tour de Ski: Fragen und Antworten
+OL,6,FWer sind die Titelverteidiger?
+OL,7, Bei den M{nnern gewann Johannes H|sflot
+OL,8, Kl{bo (NOR) zum f}nften Mal und ist
+OL,9, alleiniger Rekordsieger. Bei den Frauen
+OL,10, setzte sich Jessie Diggins (Karriere-
+OL,11, ende) zum dritten Mal durch.
+OL,13,FWer z{hlt zu den Favoriten?
+OL,14, Bei den M{nnern f}hrt der Gesamtsieg
+OL,15, erneut }ber Kl{bo. Der Norweger vereint
+OL,16, Sprintst{rke und Ausdauer. Herausfor-
+OL,17, derer ist Landsmann Lars Heggen, der
+OL,18, seine St{rken im Sprint hat. Bei den
+OL,19, Frauen richtet sich der Blick vor allem
+OL,20, auf die starken Schwedinnen um Linn
+OL,21, Svahn. Sie gl{nzen vor allem im Sprint.
+OL,22,KJ
+OL,23,A]G200 <-                       -> 212
+PN,21104
+SC,0004
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 4/4
+OL,2,Q5]G            Langlauf:FTour de Ski
+OL,3,KJ
+OL,4,F21.Tour de Ski: Fragen und Antworten
+OL,6,FWelche Chancen haben die DSV-Starter?
+OL,7, Ein Podestplatz oder ein Tagessieg ist
+OL,8, den DSV-Assen zuzutrauen. Victoria Carl
+OL,9, und Katharina Hennig Dotzler (Distanz)
+OL,10, sowie Laura Gimmler (Sprint) sind Hoff-
+OL,11, nungstr{gerinnen. Bei den M{nnern
+OL,12, k|nnte Friedrich Moch }ber die l{ngeren
+OL,13, Strecken punkten. Auch Bruder Florian
+OL,14, sowie Janosch Brugger sind zu beachten.
+OL,16,FWas macht den Schlussanstieg besonders?
+OL,17, Der "Final Climb" ist das Markenzeichen
+OL,18, der Tour. Auf der 8.Etappe m}ssen 10 km
+OL,19, auf einem Teil der alpinen Skipiste an
+OL,20, der Alpe Cermis bew{ltigt werden. Der
+OL,21, Schlussanstieg hat }ber 25 % Steigung.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212

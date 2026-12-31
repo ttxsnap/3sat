@@ -5,24 +5,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
-OL,5,CPrognosen bis FreitagabendG
+OL,4,G                 F18.00 (neu ca. 06.00)
+OL,5,CPrognosen bis FreitagG
 OL,6,CTessin und EngadinG
-OL,7,GAm Nachmittag wird es zunehmend trocken
-OL,8,Gund es gibt sonnige Abschnitte, im
-OL,9,GTessin auch l{ngere sonnige Phasen.
-OL,10,GH|chstwerte im Tessin um 7 Grad, im
-OL,11,GEngadin um 1 Grad. Auf den Bergen
-OL,12,Gstarker Westwind.
-OL,13,GMorgen Vormittag ist es recht sonnig.
-OL,14,GAm Nachmittag ziehen aus Westen
-OL,15,Gzunehmend Wolken auf, gegen Abend kommt
-OL,16,Gbesonders entlang der Alpen und im
-OL,17,GEngadin Schneefall auf, unterhalb von
-OL,18,G300 bis 600 m auch Regen. H|chstwerte
-OL,19,Gim Tessin um 8 Grad, im Engadin um -3
-OL,20,GGrad. Auf den Bergen zunehmend
-OL,21,Gst}rmischer S}dwestwind.
+OL,7,GIn der Silvesternacht meist klar, im
+OL,8,GEngadin teils bew|lkt. Tiefstwerte im
+OL,9,GTessin zwischen -2 und +1 Grad, im
+OL,10,GEngadin -6 bis -15 Grad.
+OL,12,GAm Freitagvormittag ist es recht
+OL,13,Gsonnig. Am Nachmittag ziehen aus Westen
+OL,14,Gzunehmend Wolken auf, gegen Abend kommt
+OL,15,Gbesonders entlang der Alpen und im
+OL,16,GEngadin Schneefall auf, unterhalb von
+OL,17,G300 bis 600 m auch Regen. H|chstwerte
+OL,18,Gim Tessin um 8 Grad, im Engadin um -3
+OL,19,GGrad. Auf den Bergen zunehmend
+OL,20,Gst}rmischer S}dwestwind.
 OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-         Wetterwerte D -> 408
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
@@ -32,7 +30,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 18.00)
+OL,4,G                 F18.00 (neu ca. 06.00)
 OL,5,CAussichten bis Sonntag, 3. JanuarG
 OL,6,CAlpens}dseite und EngadinG
 OL,7,GAm Berchtoldstag ist es zun{chst noch
@@ -57,7 +55,7 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/3
 OL,2,Q5]G                 5-Tage-Wetter-CH
-OL,4,G                 F12.00 (neu ca. 21.45)
+OL,4,G                 F21.30 (neu ca. 12.00)
 OL,5,CTrend bis Donnerstag, 7. JanuarG
 OL,6,CEs wird milderG
 OL,7,GAm Montag ist es vielerorts trocken und

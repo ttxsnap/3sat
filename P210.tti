@@ -1,101 +1,30 @@
 DE,3sat HD
-PN,21001
-SC,0001
+PN,21000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 1/4
+OL,1,Q5]G               ]ASport
 OL,2,Q5]G            Langlauf:FTour de Ski
 OL,3,KJ
-OL,4,F21.Tour de Ski: Fragen und Antworten
-OL,6, Vom 1.-10-Januar findet die 21.Tour de
-OL,7, Ski statt. Es ist neben der WM der
-OL,8, H|hepunkt f}r die Langl{uferinnen und
-OL,9, Lang{ufer in dieser Saison. Im Kampf um
-OL,10, den Gesamtsieg geht es nach Frankreich,
-OL,11, Deutschland und Italien mit dem finalen
-OL,12, Anstieg auf die ber}chtigte Alpe Cermis
-OL,14, Acht Etappen stehen insgesamt auf dem
-OL,15, Programm, der Auftakt ist ein Klassik-
-OL,16, Sprint im franz|sischen Les Rousses.
-OL,17, Dort werden die ersten drei Rennen
-OL,18, ausgetragen. Anschlie~end geht es nach
-OL,19, Oberstdorf - erstmals seit vier Jahren
-OL,20, wieder Austragungsort - wo am 5. und 6.
-OL,21, Januar zwei Etappen stattfinden.
+OL,4,FCarl f}hrt deutsches Aufgebot an
+OL,5,
+OL,6, Angef}hrt von Olympiasiegerin Victoria
+OL,7, Carl gehen die deutschen Langl{ufer und
+OL,8, Langl{uferinnen in die 21.Tour de Ski.
+OL,9, Den Auftakt bilden am Neujahrstag die
+OL,10, Rennen im franz|sischen Les Rousses, am
+OL,11, 10.Januar ist in Val di Fiemme Schluss.
+OL,12,
+OL,13, Neben Carl gehen Coletta Rydzek, Katha-
+OL,14, rina Hennig Dotzler, Pia Fink, Theresa
+OL,15, F}rstenberg, Laura Gimmler, Kim Hager,
+OL,16, Helen Hoffmann, Katherine Sauerbrey und
+OL,17, Verena Veit f}r den DSV an den Start.
+OL,18, Bei den M{nnern sind Friedrich & Jakob
+OL,19, Moch, Janosch Brugger, Florian Notz,
+OL,20, Simon Jung, Jannis Grimmecke, Jan St|l-
+OL,21, ben und Anian Sossau-Daubermann dabei.
 OL,22,KJ
 OL,23,A]G200 <-                       -> 211
-PN,21002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 2/4
-OL,2,Q5]G            Langlauf:FTour de Ski
-OL,3,KJ
-OL,4,F21.Tour de Ski: Fragen und Antworten
-OL,6,FWie funktioniert die Gesamtwertung?
-OL,7, Anders als bei einem gew|hnlichen
-OL,8, Weltcuprennen entscheidet bei der Tour
-OL,9, de Ski nicht ein einzelnes Ergebnis
-OL,10, }ber den Sieg. Ma~geblich ist die
-OL,11, Gesamtzeit }ber alle acht Etappen. Die
-OL,12, Rennzeiten werden addiert. Hinzu kommen
-OL,13, Zeitgutschriften, die u.a. bei Sprints
-OL,14, und Zwischenwertungen vergeben werden.
-OL,16, Wer nach dem letzten Rennen die
-OL,17, niedrigste Gesamtzeit aufweist, gewinnt
-OL,18, die Tour. Entscheidend sind deshalb
-OL,19, nicht nur einzelne Siege, sondern
-OL,20, m|glichst konstante Leistungen }ber
-OL,21, alle acht Etappen.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 211
-PN,21003
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 3/4
-OL,2,Q5]G            Langlauf:FTour de Ski
-OL,3,KJ
-OL,4,F21.Tour de Ski: Fragen und Antworten
-OL,6,FWer sind die Titelverteidiger?
-OL,7, Bei den M{nnern gewann Johannes H|sflot
-OL,8, Kl{bo (NOR) zum f}nften Mal und ist
-OL,9, alleiniger Rekordsieger. Bei den Frauen
-OL,10, setzte sich Jessie Diggins (Karriere-
-OL,11, ende) zum dritten Mal durch.
-OL,13,FWer z{hlt zu den Favoriten?
-OL,14, Bei den M{nnern f}hrt der Gesamtsieg
-OL,15, erneut }ber Kl{bo. Der Norweger vereint
-OL,16, Sprintst{rke und Ausdauer. Herausfor-
-OL,17, derer ist Landsmann Lars Heggen, der
-OL,18, seine St{rken im Sprint hat. Bei den
-OL,19, Frauen richtet sich der Blick vor allem
-OL,20, auf die starken Schwedinnen um Linn
-OL,21, Svahn. Sie gl{nzen vor allem im Sprint.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 211
-PN,21004
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ASport      D 4/4
-OL,2,Q5]G            Langlauf:FTour de Ski
-OL,3,KJ
-OL,4,F21.Tour de Ski: Fragen und Antworten
-OL,6,FWelche Chancen haben die DSV-Starter?
-OL,7, Ein Podestplatz oder ein Tagessieg ist
-OL,8, den DSV-Assen zuzutrauen. Victoria Carl
-OL,9, und Katharina Hennig Dotzler (Distanz)
-OL,10, sowie Laura Gimmler (Sprint) sind Hoff-
-OL,11, nungstr{gerinnen. Bei den M{nnern
-OL,12, k|nnte Friedrich Moch }ber die l{ngeren
-OL,13, Strecken punkten. Auch Bruder Florian
-OL,14, sowie Janosch Brugger sind zu beachten.
-OL,16,FWas macht den Schlussanstieg besonders?
-OL,17, Der "Final Climb" ist das Markenzeichen
-OL,18, der Tour. Auf der 8.Etappe m}ssen 10 km
-OL,19, auf einem Teil der alpinen Skipiste an
-OL,20, der Alpe Cermis bew{ltigt werden. Der
-OL,21, Schlussanstieg hat }ber 25 % Steigung.
-OL,22,KJ
-OL,23,A]G200 <-                       -> 211
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF
