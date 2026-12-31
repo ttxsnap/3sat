@@ -5,24 +5,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
+OL,4,G                 F12.00 (neu ca. 18.00)
 OL,5,CGrosswetterlageG
-OL,6,CAm Freitag kommt Sturmtief "Eric"G
-OL,7,GEin Tief zieht }ber Schottland hinweg
-OL,8,Gund liegt an Silvester }ber dem
-OL,9,GNordmeer. Es steuert in der Nacht und
-OL,10,Gin den Morgenstunden eine Kaltfront zur
-OL,11,GSchweiz. Tags}ber folgt allm{hlich
-OL,12,Gk}hlere Schauerluft. Am Freitag rast
-OL,13,GSturmtief Eric von England Richtung
-OL,14,GDeutschland. Es sorgt zuerst in der
-OL,15,GH|he, am Abend auch im Flachland f}r
-OL,16,Gst}rmische Verh{ltnisse.
-OL,17,CTops und Flops heuteG
-OL,18,GAm windigsten: Chasseral/BE 100 km/h
-OL,19,GTemperatur zum Jahreswechsel: im
-OL,20,GFlachland zwischen 2 und 4 Grad
-OL,22,FChristoph Siegrist, SRF MeteoG
+OL,6,CSturmtief EricG
+OL,7,GHeute gelangt feuchte und k}hle Luft zu
+OL,8,Guns. Am Freitag zieht das Sturmtief
+OL,9,GEric n|rdlich der Schweiz ostw{rts und
+OL,10,Gf}hrt vor}bergehend mildere Luft heran.
+OL,11,GIn der Nacht auf Samstag folgt eine
+OL,12,GKaltfront mit deutlich k{lterer Luft.
+OL,13,GAm Sonntag gelangt mit einer
+OL,14,GNordweststr|mung weiterhin feuchte und
+OL,15,Gkalte Luft zur Alpennordseite.
+OL,17,CTops und Flops morgenG
+OL,18,GAm windigsten: Chasseral/BE 160 km/h
+OL,19,GAm mildesten: F|hnt{ler bis 11 Grad
+OL,20,GMeist trocken: Vormittag
+OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40602
@@ -31,21 +30,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis SilvesterG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis FreitagabendG
 OL,6,CBodensee bis Genfersee, Jura, BaselG
-OL,7,GHeute wechseln sich Regenschauer mit
-OL,8,Gtrockenen und teilweise sonnigen
-OL,9,GAbschnitten ab. Die Schauer ziehen in
-OL,10,Gmehreren Staffeln von West nach Ost,
-OL,11,Gdazwischen gibt es besonders am
-OL,12,GNachmittag auch sonnige Auflockerungen.
-OL,13,GDie Schneefallgrenze sinkt im Laufe des
-OL,14,GTages auf 1000 bis 600 Meter.
-OL,16,GH|chstwerte zwischen 6 und 8 Grad.
-OL,17,GWestwind mit starken B|en im Flachland
-OL,18,Gund Sturmb|en auf den Bergen.
-OL,22,FChristoph Siegrist, SRF MeteoG
+OL,7,GAm Nachmittag wechseln sich Schauer mit
+OL,8,Gtrockenen und teils sonnigen
+OL,9,GAbschnitten ab. Die Schneefallgrenze
+OL,10,Gsinkt auf rund 500 m. H|chstwerte um 6
+OL,11,GGrad. Dazu kr{ftiger Westwind mit B|en
+OL,12,Gvon 50 bis 70 km/h, an exponierten
+OL,13,GLagen Sturmb|en.
+OL,14,GMorgen Vormittag hat es viele Wolken,
+OL,15,Ges bleibt aber meist trocken. Im
+OL,16,GTagesverlauf zieht aus Westen neuer
+OL,17,GRegen auf, oberhalb von rund 1000 m
+OL,18,Gf{llt Schnee. H|chstwerte um 7 Grad.
+OL,19,GZunehmend st}rmischer Westwind mit B|en
+OL,20,Gvon 80 bis 100 km/h, auf den Jurah|hen
+OL,21,GOrkanb|en.
+OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40603
@@ -54,18 +57,25 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 3/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CPrognosen bis SilvesterG
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CPrognosen bis FreitagabendG
 OL,6,CVoralpen und Alpen mit WallisG
-OL,7,GImmer wieder f{llt Regen, die
-OL,8,GSchneefallgrenze sinkt dabei im Laufe
-OL,9,Gdes Tages auf 1000 bis 600 Meter.
-OL,10,GDazwischen lockern die Wolken auf, und
-OL,11,Gvor allem am Nachmittag gibt es l{ngere
-OL,12,Gtrockene und teils sonnige Abschnitte.
-OL,14,GH|chstwerte zwischen 4 und 8 Grad. Auf
-OL,15,Gden Bergen S}dwestwind mit Sturmb|en.
-OL,22,FChristoph Siegrist, SRF MeteoG
+OL,7,GAm Nachmittag f{llt stellenweise noch
+OL,8,GRegen und oberhalb von 500 bis 800 m
+OL,9,GSchnee. Dazwischen gibt es l{ngere
+OL,10,Gtrockene und teils sonnige Abschnitte.
+OL,11,GH|chstwerte zwischen 4 und 8 Grad. Auf
+OL,12,Gden Bergen Sturmb|en.
+OL,13,GMorgen Vormittag ist es zun{chst meist
+OL,14,Gtrocken, in den F|hngebieten auch
+OL,15,Gl{nger sonnig. Aus Westen kommt neuer
+OL,16,GNiederschlag auf. Schneefallgrenze
+OL,17,Gzwischen 800 m und 1200 m, im Berner
+OL,18,GOberland teils }ber 1500 m. H|chstwerte
+OL,19,Gum 7 Grad, auf 2000 m -3 Grad.
+OL,20,GZunehmend st}rmisch: auf den Bergen
+OL,21,GOrkanb|en.
+OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40604
@@ -74,24 +84,23 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]AWetter     D 4/4
 OL,2,Q5]G                 Lage Schweiz
-OL,4,G                 F06.00 (neu ca. 12.00)
-OL,5,CAussichten bis  Berchtoldstag, 2. Janua
+OL,4,G                 F12.00 (neu ca. 18.00)
+OL,5,CAussichten bis Sonntag, 3. JanuarG
 OL,6,CAlpennordseite und WallisG
-OL,7,GAn Neujahr im Osten vor}bergehend
-OL,8,Gtrocken und teils sonnig. Sonst nach
-OL,9,Geinigen Aufhellungen aus Westen bald
-OL,10,Gneue Regenwolken. Die Schneefallgrenze
-OL,11,Gsteigt auf 700 bis 1200 m. Tags}ber vor
-OL,12,Gallem auf den Bergen windig und in den
-OL,13,GAlpen immer st{rkerer F|hn. 5 bis 9
-OL,14,GGrad. Am Abend und in der Nacht auf
-OL,15,GSamstag im Flachland Sturmb|en mit 70
-OL,16,Gbis lokal 100 km/h, auf den Bergen 120
-OL,17,Gbis 170 km/h.
-OL,18,GAm Berchtoldstag flaut der Wind bald
-OL,19,Gab. Viele Wolken und zeitweise Regen
-OL,20,Gund ab 400 bis 900 m Schnee. 3 bis 7
-OL,21,GGrad.
-OL,22,FChristoph Siegrist, SRF MeteoG
+OL,7,GAm Berchtoldstag ist es stark bew|lkt
+OL,8,Gund besonders am Alpennordhang f{llt
+OL,9,Gh{ufig Regen oder Schnee. Im Flachland
+OL,10,Gbleibt es teils l{nger trocken,
+OL,11,Gbesonders am Nordrand der Schweiz. Die
+OL,12,GSchneefallgrenze liegt zwischen 400 und
+OL,13,G900 m. Der Sturm l{sst am Morgen rasch
+OL,14,Gnach. H|chstwerte um 4 Grad.
+OL,16,GAm Sonntag ist es oft bew|lkt, am
+OL,17,GAlpennordhang f{llt teilweise noch
+OL,18,Gl{nger Schnee. Im Flachland gibt es nur
+OL,19,Glokale Schneeschauer und zwischendurch
+OL,20,Gauch einige Aufhellungen. H|chstwerte
+OL,21,Gum 2 Grad.
+OL,22,FSina Lenggenhager, SRF MeteoG
 OL,23,A]G401 <-      5-Tage-Wetter-CH -> 407
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

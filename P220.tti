@@ -1,30 +1,45 @@
 DE,3sat HD
-PN,22000
-SC,0000
+PN,22001
+SC,0001
 PS,8240
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G           Sport:FKurznachrichten
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/2
+OL,2,Q5]G                     Sport:FDarts
 OL,3,KJ
-OL,4,FEishockey: U20-Junioren in Relegation
-OL,5, Die deutschen Eishockey-Junioren haben
-OL,6, den Einzug ins Viertelfinale der U20-WM
-OL,7, in Kanada verpasst. Im letzten Gruppen-
-OL,8, spiel unterlag das Team von U20-Bundes-
-OL,9, trainer Tobias Abstreiter der Slowakei
-OL,10, mit 2:3 nach Verl{ngerung. Als Tabel-
-OL,11, lenletzter der Gruppe A spielt die DEB-
-OL,12, Auswahl nun in der Relegation um den
-OL,13, Verbleib in der Top-Division.
-OL,14,
-OL,15,FEishockey: Schwenningen entl{sst Coach
-OL,16, Die Schwenninger Wild Wings haben die
-OL,17, Zusammenarbeit mit Cheftrainer Steve
-OL,18, Walker nach dreieinhalb Jahren beendet.
-OL,19, Wie der DEL-Klub mitteilte, }bernimmt
-OL,20, der bisherige Assistenzcoach Craig
-OL,21, Streu interimsweise die Verantwortung.
+OL,4,FWM: Achtelfinale
+OL,6, Luke Littler (ENG/1) -
+OL,7,  Cor Dekker (NOR) ................. 4:1
+OL,8, Rob Cross (ENG/24) -
+OL,9,  Beau Graves (ENG) ................ 4:2
+OL,10,FLuke Humphries (ENG/4) -
+OL,11, FJermaine Wattimena (NED/20) ...... 4:1
+OL,12,FAndrew Gilding (ENG/28) -
+OL,13, FMartin Schindler (GER/12) ........ 4:3
+OL,14, Gary Anderson (SCO/18) -
+OL,15,  Daryl Gurney (NIR/31) ............ 4:0
+OL,16, Ross Smith (ENG/7) -
+OL,17,  Stephen Bunting (ENG/10) ......... 4:2
+OL,18,FAlan Soutar (SCO) -
+OL,19, FCam Crabtree (ENG) ............... 4:3
+OL,20,FRyan Joyce (ENG/27) -
+OL,21, FDave Chisnall (ENG) .............. 4:3
 OL,22,KJ
 OL,23,A]G200 <-                       -> 221
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,22002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/2
+OL,2,Q5]G                     Sport:FDarts
+OL,3,KJ
+OL,4,FWM: Viertelfinale
+OL,6, Luke Littler (ENG/1) -
+OL,7,  Rob Cross (ENG/24) ............... -:-
+OL,9, Luke Humphries (ENG/4) -
+OL,10,  Andrew Gilding (ENG/28) .......... -:-
+OL,12, Gary Anderson (SCO/18) -
+OL,13,  Ross Smith (ENG/7) ............... -:-
+OL,15, Alan Soutar (SCO) -
+OL,16,  Ryan Joyce (ENG/27) .............. -:-
+OL,22,KJ
+OL,23,A]G200 <-                       -> 221

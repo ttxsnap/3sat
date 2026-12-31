@@ -3,6 +3,27 @@ PN,52101
 SC,0001
 PS,8240
 CT,8,T
+OL,1,Q5]G               ]AKultur
+OL,2,Q5]G                 \sterreich
+OL,3,KJ
+OL,4,FTheater
+OL,5, Wien .......................... 530/531
+OL,6, Bundesl{nder .................. 532/533
+OL,8,FFestspieleG......................C*G534
+OL,9, (Museumspl.5,GTel: 0662/84 26 53)
+OL,10,FMusik
+OL,11, Wien .............................. 535
+OL,12, Bundesl{nder ...................... 536
+OL,13, (Hellbrunner Str.3, Tel: 0662/84 22 94)
+OL,14,FKonzert-TermineG............... 537/538
+OL,15,
+OL,22,C       * nicht immer im Programm
+OL,23,Q]G
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,52102
+SC,0001
+PS,8240
+CT,8,T
 OL,1,Q5]G               ]AKultur     D 1/10
 OL,2,Q5]G                Ausstellungen A
 OL,3,KJ
@@ -19,7 +40,7 @@ OL,15,F31.12., 01.01. geschlossen
 OL,16,CAline Bouvy                    F-28.02.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,52102
+PN,52103
 SC,0002
 PS,8240
 CT,8,T
@@ -39,7 +60,7 @@ OL,15,CIrma Rafaela Toledo / Hermann Vaske
 OL,16,C/ Kokoschkas Hintergr}ndeF      -03.05.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,52103
+PN,52104
 SC,0003
 PS,8240
 CT,8,T
@@ -58,7 +79,7 @@ OL,13,F31.12.:G10-14h,F01.01. geschlossen
 OL,14,CUwe Bressnik / Meisterwerke   F -10.01.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,52104
+PN,52105
 SC,0004
 PS,8240
 CT,8,T
@@ -74,7 +95,7 @@ OL,9,FAlpen-Adria-GalerieG(Theaterpl.3)
 OL,10,CDrago Druskovic                F-31.01.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,52105
+PN,52106
 SC,0005
 PS,8240
 CT,8,T
@@ -92,7 +113,7 @@ OL,13,F01.01.-03.01. geschlossen
 OL,14,CWas Blasmusik sein kann        F-31.12.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,52106
+PN,52107
 SC,0006
 PS,8240
 CT,8,T
@@ -115,7 +136,7 @@ OL,19, t{glich au~er MoG09-17h
 OL,20,F31.12.:G09-14h,F01.01. geschlossen
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,52107
+PN,52108
 SC,0007
 PS,8240
 CT,8,T
@@ -137,7 +158,7 @@ OL,17,F31.12., 01.01.Fgeschlossen
 OL,18,Cdie acht freundinnen     F      -21.02.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,52108
+PN,52109
 SC,0008
 PS,8240
 CT,8,T
@@ -161,7 +182,7 @@ OL,19,F30.12.:G13-19h
 OL,20,CWalter Niedermayr              F-31.01.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,52109
+PN,52110
 SC,0009
 PS,8240
 CT,8,T
@@ -180,7 +201,7 @@ OL,13,F31.12., 01.01. geschlossen
 OL,14,CAlles vergessen                F-03.10.
 OL,23,A]G500 <-      Theater/Konzerte -> 525
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,52110
+PN,52111
 SC,0010
 PS,8240
 CT,8,T

@@ -6,21 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]ASport AUT  D 1/3
 OL,2,Q5]G                        Eishockey
 OL,4,FFinale
-OL,5, Fr|lunda    - US College  Do,12.10h
+OL,5, Fr|lunda    - US COLLEGE  4:5
 OL,7,FHalbfinale
-OL,8,FFr|lunda    - Ilves       4:0
-OL,9,FLangnau     - US College  1:5
+OL,8, Fr|lunda    - Ilves       4:0
+OL,9, Langnau     - US College  1:5
 OL,11,FViertelfinale
-OL,12,FIlves       - Davos       4:3
-OL,13,FUS College  - Mannheim    8:1
+OL,12, Ilves       - Davos       4:3
+OL,13, US College  - Mannheim    8:1
 OL,15,FGruppe A
-OL,16,FLangnau     - Mannheim    4:2
-OL,17,FIlves       - Mannheim    4:1
-OL,18,FLangnau     - Ilves       2:0
+OL,16, Langnau     - Mannheim    4:2
+OL,17, Ilves       - Mannheim    4:1
+OL,18, Langnau     - Ilves       2:0
 OL,19,FGruppe B
-OL,20,FFr|lunda    - US College  4:3
-OL,21,FDavos       - US College  1:11
-OL,22,FFr|lunda    - Davos       2:1
+OL,20, Fr|lunda    - US College  4:3
+OL,21, Davos       - US College  1:11
+OL,22, Fr|lunda    - Davos       2:1
 OL,23,A]G200 <-          Gewinnzahlen -> 280
 PN,27902
 SC,0002
@@ -28,23 +28,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G               ]ASport AUT  D 2/3
 OL,2,Q5]G                        Eishockey
-OL,4,FSalzburger Torgala gegen Innsbruck
-OL,6, Salzburg hat zum Jahreskehraus den Vor-
-OL,7, letzten Innsbruck mit 8:0 abgefertigt.
-OL,8, Nienhuis er|ffnete in der neunten Minu-
-OL,9, te per Shorthander den Torreigen. Nach
-OL,10, zwei Dritteln und einem Doppelpack von
-OL,11, Poisson war das Match bei 4:0 entschie-
-OL,12, den. Im Schlussabschnitt dominierten
-OL,13, die 'Bullen' das Spiel gegen die }ber-
-OL,14, forderten Haie nach Belieben und trafen
-OL,15, noch viermal. Mit M.Huber erzielte ein
-OL,16, weiterer Salzburger Crack zwei Treffer.
-OL,18, Der VSV }berraschte mit einem 3:2 nach
-OL,19, Verl{ngerung in Linz und feierte ebenso
-OL,20, einen Prestigesieg wie der KAC in Wien.
-OL,21, Die Klagenfurter zwangen die Caps vor
-OL,22, 7.000 Fans mit 3:2 n.V. in die Knie.
+OL,4,CMittwoch
+OL,6,FSalzburg   - Innsbruck  8:0G2:0 2:0 4:0
+OL,7, 3.400; Nienhuis 9./SH, Poisson 15.,
+OL,8, 39./SH, Rattie 29., M.Huber 45.,48.,
+OL,9, Nissner 51./SH, Lehter{ 60./PP;
+OL,10, Strafminuten: 26 bzw. 22
+OL,12,FVorarlberg - Pustertal  5:2G1:0 1:1 3:1
+OL,13, 1.500; Van Nes 6.,38./PP, Britt 42./PP,
+OL,14, Murray 46., Lam 59./EN;
+OL,15, Bardreau 37./PP, Fontaine 47.;
+OL,16, Strafminuten: 4 bzw. 32
+OL,18,FLjubljana  - Fehervar   2:5G0:2 0:2 2:1
+OL,19, 2.900; Jeglic 50., Lawrence 59.;
+OL,20, Kuralt 6.,34./PP, Vincze 20.,
+OL,21, Terbocs 38., Gerlach 59./EN;
+OL,22, Strafminuten: 10 bzw. 12
 OL,23,A]G200 <-          Gewinnzahlen -> 280
 PN,27903
 SC,0003

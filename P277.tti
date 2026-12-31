@@ -14,12 +14,13 @@ OL,9,GBiel    -SCL T.      GSA 19.45 Uhr
 OL,10,FKloten  -Freiburg    FSA 19.45 Uhr
 OL,11,GLakers  -Lugano      GSA 19.45 Uhr
 OL,12,FZSC L.  -Zug         FSA 19.45 Uhr
-OL,15,CSL (29.-30.12.)
-OL,16,FArosa   -Chur    BnPFI4:3 (2:0 1:2 0:1)
-OL,17,GVisp    -Sierre     GI5:3 (0:3 2:0 3:0)
-OL,18,FBasel   -Olten      FI2:4 (0:1 1:1 1:2)
-OL,19,GChur    -Arosa      GI5:0 (1:0 3:0 1:0)
-OL,22,CStand: 30.12.26 20:16
+OL,15,CSL (02.-03.01.)
+OL,16,FThurgau -Chur        FSA 16.00 Uhr
+OL,17,GSierre  -Arosa       GSO 16.00 Uhr
+OL,18,FChx-Fds -Basel       FSO 17.00 Uhr
+OL,19,GVisp    -GCK L.      GSO 17.00 Uhr
+OL,20,FOlten   -Thurgau     FSO 17.30 Uhr
+OL,22,CStand: 31.12.26 16:22
 OL,23,A]G200 <-           Eishockey D -> 278
 PN,27702
 SC,0002
@@ -82,11 +83,11 @@ OL,9,GLugano  -Ajoie       GSO 15.45 Uhr
 OL,10,FSCL T.  -Ambri       FSO 15.45 Uhr
 OL,11,GZug     -Genf        GSO 15.45 Uhr
 OL,12,FLausanne-ZSC L.      FMO 19.45 Uhr
-OL,15,CSL (02.-03.01.)
-OL,16,FThurgau -Chur        FSA 16.00 Uhr
-OL,17,GSierre  -Arosa       GSO 16.00 Uhr
-OL,18,FChx-Fds -Basel       FSO 17.00 Uhr
-OL,19,GVisp    -GCK L.      GSO 17.00 Uhr
-OL,20,FOlten   -Thurgau     FSO 17.30 Uhr
-OL,22,CStand: 28.12.26 15:36
+OL,15,CSL (05.01.)
+OL,16,FBellinz.-Sierre      FDI 19.00 Uhr
+OL,17,GArosa   -Visp        GDI 19.30 Uhr
+OL,18,FBasel   -Chur        FDI 19.45 Uhr
+OL,19,GOlten   -GCK L.      GDI 19.45 Uhr
+OL,20,FThurgau -Chx-Fds     FDI 19.45 Uhr
+OL,22,CStand: 31.12.26 16:23
 OL,23,A]G200 <-           Eishockey D -> 278

@@ -1,30 +1,54 @@
 DE,3sat HD
-PN,21200
-SC,0000
+PN,21201
+SC,0001
 PS,8240
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                   Sport:FFu~ball
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/2
+OL,2,Q5]G            Langlauf:FTour de Ski
 OL,3,KJ
-OL,4,FGladbach offenbar mit Vitik einig
-OL,5,
-OL,6, Borussia M|nchengladbach steht offenbar
-OL,7, kurz vor dem ersten Transfer f}r die
-OL,8, erhoffte Aufholjagd. Der "kicker" und
-OL,9, Sky berichten, das Bundesliga-Schluss-
-OL,10, licht habe mit dem tschechischen Innen-
-OL,11, verteidiger Martin Vitik eine grund-
-OL,12, s{tzliche Einigung erzielt. Im Gespr{ch
-OL,13, ist eine Leihe bis Saisonende ohne
-OL,14, Kaufoption.
-OL,15,
-OL,16, Beim FC Bologna kam Vitik, der im Som-
-OL,17, mer 2025 f}r rund zw|lf Millionen Euro
-OL,18, von Sparta Prag nach Italien gewechselt
-OL,19, war, in dieser Saison bislang nur auf
-OL,20, sechs Eins{tze in der Serie A. Die Ab-
-OL,21, wehr ist eine gro~e Baustelle bei BMG.
+OL,4,FGesamtsiegerinnen seit 2007
+OL,5,F2007GVirpi Kuitunen (FIN)
+OL,6,F2008GCharlotte Kalla (SWE)
+OL,7,F2009GVirpi Kuitunen (FIN)
+OL,8,F2010-2013GJustyna Kowalczyk (POL)
+OL,9,F2014GTherese Johaug (NOR)
+OL,10,F2015GMarit Bj|rgen (NOR)
+OL,11,F2016GTherese Johaug (NOR)
+OL,12,F2017GHeidi Weng (NOR)
+OL,13,F2018GHeidi Weng (NOR)
+OL,14,F2019GIngvild Flugstad \stberg (NOR)
+OL,15,F2020GTherese Johaug (NOR)
+OL,16,F2021GJessie Diggins (USA)
+OL,17,F2022GNatalja Neprjajewa (RUS)
+OL,18,F2023GFrida Karlsson (SWE)
+OL,19,F2024GJessie Diggins (USA)
+OL,20,F2025GTherese Johaug (NOR)
+OL,21,F2026GJessie Diggins (USA)
 OL,22,KJ
 OL,23,A]G200 <-                       -> 213
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,21202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/2
+OL,2,Q5]G            Langlauf:FTour de Ski
+OL,3,KJ
+OL,4,FGesamtsieger seit 2007
+OL,6,F2007GTobias Angerer (GER)
+OL,7,F2008GLukas Bauer (CZE)
+OL,8,F2009GDario Cologna (SUI)
+OL,9,F2010GLukas Bauer (CZE)
+OL,10,F2011 / 2012GDario Cologna (SUI)
+OL,11,F2013GAlexander Legkow (RUS)
+OL,12,F2014GMartin Johnsrud Sundby (NOR)
+OL,13,F2015GPetter Northug (NOR)
+OL,14,F2016GMartin Johnsrud Sundby (NOR)
+OL,15,F2017GSergej Ustjugow (RUS)
+OL,16,F2018GDario Cologna (SUI)
+OL,17,F2019GJohannes H|sflot Kl{bo (NOR)
+OL,18,F2020-2021GAlexander Bolschunow (RUS)
+OL,19,F2022-2023GJohannes H|sflot Kl{bo (NOR)
+OL,20,F2024GHarald \stberg Amundsen (NOR)
+OL,21,F2025-2026GJohannes H|sflot Kl{bo (NOR)
+OL,22,KJ
+OL,23,A]G200 <-                       -> 213

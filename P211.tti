@@ -1,30 +1,67 @@
 DE,3sat HD
-PN,21100
-SC,0000
+PN,21101
+SC,0001
 PS,8240
-OL,1,Q5]G               ]ASport
-OL,2,Q5]G                   Sport:FFu~ball
+CT,8,T
+OL,1,Q5]G               ]ASport      D 1/3
+OL,2,Q5]G            Langlauf:FTour de Ski
 OL,3,KJ
-OL,4,FENG:Leno Zweiter in deutscher Rangliste
-OL,5,
-OL,6, Spitzenreiter FC Arsenal hat sich gegen
-OL,7, den deutschen Premier-League-Rekordj{-
-OL,8, ger Bernd Leno und den FC Fulham keine
-OL,9, Bl|~e gegeben. Die Gunners drehten ei-
-OL,10, nen fr}hen R}ckstand gegen das Keller-
-OL,11, kind in ein 2:1 (2:1) und bauten dank
-OL,12, der Patzer der Konkurrenz am Vortag die
-OL,13, Tabellenf}hrung auf sechs Punkte aus.
-OL,14,
-OL,15, Leno absolvierte dabei sein 269.Spiel
-OL,16, in der englischen Elite-Liga und r}ckte
-OL,17, an Dietmar Hamann (268) vorbei auf Rang
-OL,18, zwei der deutschen Bestenliste. Robert
-OL,19, Huth liegt mit 322 Eins{tzen aber noch
-OL,20, ein gutes St}ck voraus, Leno k|nnte im
-OL,21,  bestens am Saisonende aufr}cken.@
+OL,4,F21.Tour de Ski: Die acht Etappen
+OL,6,FIn Les Rousses/FRA
+OL,7,CFreitag, 1.Januar
+OL,8, 14.15 Uhr: Sprint Klassik/M+F
+OL,9,FTV: ARD, ARD Mediathek, sportschau.de
+OL,11,CSamstag, 2.Januar
+OL,12, 10.25 Uhr: 20 km Klassik/F
+OL,13, 14.15 Uhr: 20 km Klassik/M
+OL,14,FTV: ZDF, ZDF-Stream
+OL,16,CSonntag, 3.Januar
+OL,17, 13.20 Uhr: Verfolgung 15 km Freistil/F
+OL,18, 15.30 Uhr: Verfolgung 15 km Freistil/M
+OL,19,FTV: ARD, ARD Mediathek, sportschau.de
+OL,21,CMontag, 4.Januar:GRuhetag
 OL,22,KJ
 OL,23,A]G200 <-                       -> 212
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+PN,21102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 2/3
+OL,2,Q5]G            Langlauf:FTour de Ski
+OL,3,KJ
+OL,4,F21.Tour de Ski: Die acht Etappen
+OL,6,FIn Oberstdorf/GER
+OL,7,CDienstag, 5.Januar
+OL,8, 13.15 Uhr: 15 km Massenstart Klassik/M
+OL,9, 15.40 Uhr: 15 km Massenstart Klassik/F
+OL,10,FTV: ZDF, ZDF-Stream
+OL,12,CMittwoch, 6.Januar
+OL,13, 13.00 Uhr: 5 km Heats Freistil/F
+OL,14, 15.30 Uhr: 5 km Heats Freistil/M
+OL,15,FTV: ARD, ARD Mediathek, sportschau.de
+OL,17,CDonnerstag, 7.Januar
+OL,18, Ruhetag
+OL,22,KJ
+OL,23,A]G200 <-                       -> 212
+PN,21103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]ASport      D 3/3
+OL,2,Q5]G            Langlauf:FTour de Ski
+OL,3,KJ
+OL,4,F21.Tour de Ski: Die acht Etappen
+OL,6,FIn Val di Fiemme/ITA
+OL,7,CFreitag, 8.Januar
+OL,8, 13.00 Uhr: Skiathlon 15 km/F
+OL,9, 15.30 Uhr: Skiathlon 15 km/M
+OL,10,FTV: ARD, ARD Mediathek, sportschau.de
+OL,12,CSamstag, 9.Januar
+OL,13, 15.00 Uhr: Sprint Freistil/M+F
+OL,14,FTV: ARD, ARD Mediathek, sportschau.de
+OL,16,CSonntag, 10.Januar
+OL,17, 12.35 Uhr: 10 km auf Alpe Cermis/M
+OL,18, 15.30 Uhr: 10 km auf Alpe Cermis/F
+OL,19,FTV: ARD, ARD Mediathek, sportschau.de
+OL,22,KJ
+OL,23,A]G200 <-                       -> 212

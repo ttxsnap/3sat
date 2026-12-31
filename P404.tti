@@ -6,20 +6,21 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 1/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FHeute NachmittagG}berwiegend bew|lkt
-OL,6,Gund }berall zeitweise Regen, im Osten
-OL,7,Gsp{testens am Abend. Schneefall ab
-OL,8,G800 bis 1400m H|he. Teils lebhafter
-OL,9,GWestwind. Die H|chstwerte: 1 bis 8
-OL,10,GGrad, im Osten und S}dosten bis 12
-OL,11,GGrad.
-OL,13,FIn der SilvesternachtGnur noch wenige
-OL,14,GSchauer, am ehesten im S}den und
-OL,15,GWesten. Im Flachland lebhafter
-OL,16,GW-Wind. Temperaturen um Mitternacht
-OL,17,Gmeist 0 bis 6 Grad, in den Alpen-
-OL,18,Gt{lern leichter Frost m|glich.
-OL,22,F                             ORF 10:00h
+OL,5,FIn der SilvesternachtGnur noch wenige
+OL,6,GSchauer, am ehesten im S}den und
+OL,7,GWesten. Im Flachland lebhafter
+OL,8,GW-Wind. Temperaturen um Mitternacht
+OL,9,Gmeist 0 bis 6 Grad, in den Alpen-
+OL,10,Gt{lern leichter Frost m|glich.
+OL,12,FMorgen, zu Neujahr,Ganfangs im S}den
+OL,13,Gund Westen Schauer. Dann zeitweise
+OL,14,GSonne. Lebhafter, allm{hlich auch
+OL,15,Gstarker Wind aus W bis S und maximal
+OL,16,Gund 1 bis 7 Grad, im Osten um 9 und
+OL,17,Gin 2000m -6 bis +3 Grad.
+OL,18,FAm AbendGim Westen Regen, ab 800m
+OL,19,GSchneefall, auf den Bergen F|hnsturm.
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40402
@@ -29,20 +30,20 @@ CT,8,T
 OL,1,Q5]G               ]AWetter     D 2/3
 OL,2,Q5]G                 \sterreich
 OL,3,G            5-Tage-Prognose
-OL,5,FFr, Neujahr:GAnfangs im S und W
-OL,6,GSchauer. Dann zeitweise Sonne. Windig
-OL,7,Gund 1 bis 7 Grad, im Osten um 9. Am
-OL,8,GAbend im W Regen, ab 800m Schneefall,
-OL,9,Gauf den Bergen F|hnsturm.
-OL,11,FSa:GIm W und S Schneefall, in tiefen
-OL,12,GLagen teils Regen. Im N etwas Sonne.
-OL,13,G-1 bis +6, im O um 8 Grad. Windig.
-OL,15,FSo:GZeitweise Schneefall oder Schnee-
-OL,16,Gregen, am h{ufigsten im Bergland.
-OL,17,GTrocken entlang der Donau und n|rd-
-OL,18,Glich davon. H|chstwerte: -3 bis +4
-OL,19,GGrad. Lebhafter W-/NW-Wind.
-OL,20,F                             ORF 10:00h
+OL,5,FSa:GIm Westen und S}den Schneefall,
+OL,6,Gin tiefen Lagen teils Regen.
+OL,7,GWeitgehend trocken mit etwas Sonnen-
+OL,8,Gschein entlang und n|rdlich der
+OL,9,GDonau. H|chstwerte: -1 bis +6, im
+OL,10,GOsten um +8 Grad. Dazu am Vormittag
+OL,11,Gnoch teils starker bis st}rmischer
+OL,12,GW-Wind.
+OL,14,FSo:GZeitweise Schneefall oder Schnee-
+OL,15,Gregen, am meisten im Bergland.
+OL,16,GTrocken entlang der Donau und n|rd-
+OL,17,Glich davon. H|chstwerte: -3 bis +4
+OL,18,GGrad. Lebhafter W- bis NW-Wind.
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,40403
@@ -66,6 +67,6 @@ OL,16,GWolken mit ein wenig Schneefall noch
 OL,17,Gvom Tennengau bis zum N-Burgenland.
 OL,18,GH|chstwerte: -4 bis +3 Grad.
 OL,19,GLebhafter NW-Wind.
-OL,21,F                             ORF 10:00h
+OL,22,F                             ORF 16:00h
 OL,23,A]G401 <-        Wetter Schweiz -> 406
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

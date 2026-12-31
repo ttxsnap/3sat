@@ -32,22 +32,22 @@ PS,8240
 CT,8,T
 OL,1,Q5]G                ]AWetter    D 2/2
 OL,2,Q5]G                 Extremwerte AUT
-OL,3,                           Stand: 11:00h
+OL,3,                           Stand: 17:00h
 OL,5,FH|chst-Temperaturen letzte Stunde
-OL,6,GReichenau/Rax (NOE 485m) ......  11,8`C
-OL,7,GBad Radkersburg (STM 207m) ....  11,7`C
-OL,8,GG}ssing (BGL 219m) ............  11,5`C
-OL,9,GDeutschlandsberg (STM 356m) ...  11,4`C
-OL,10,GPottschach (NOE 415m) .........  11,4`C
-OL,11,GWagna-Leibnitz (STM 267m) .....  11,0`C
-OL,12,GKleinzicken (BGL 267m) ........  11,0`C
+OL,6,GBad Radkersburg (STM 207m) ....  12,7`C
+OL,7,GG}ssing (BGL 219m) ............  12,3`C
+OL,8,GAndau (BGL 122m) ..............  12,2`C
+OL,9,GPodersdorf (BGL 116m) .........  12,2`C
+OL,10,GF}rstenfeld (STM 270m) ........  11,8`C
+OL,11,GLutzmannsburg (BGL 210m) ......  11,8`C
+OL,12,GEisenstadt/Nordost (BGL 192m) .  11,6`C
 OL,14,FTiefst-Temperaturen letzte Stunde
-OL,15,GVirgen (TIR 1198m) ............  -0,6`C
-OL,16,GFriesach (KAE 644m) ...........   0,3`C
-OL,17,GTannheim (TIR 1101m) ..........   0,3`C
-OL,18,GHall/Admont (STM 642m) ........   0,4`C
-OL,19,GSchoppernau (VBG 850m) ........   0,4`C
-OL,20,GSt. Andr{/Lavanttal (KAE 404m).   0,6`C
-OL,21,GRadstadt (SBG 836m) ...........   0,7`C
+OL,15,GHolzgau (TIR 1110m) ...........  -1,3`C
+OL,16,GKolomannsberg (OOE 1114m) .....  -1,3`C
+OL,17,GSeefeld (TIR 1182m) ...........  -1,1`C
+OL,18,GBrand (VBG 1040m) .............  -0,9`C
+OL,19,GGaschurn (VBG 975m) ...........  -0,6`C
+OL,20,GTannheim (TIR 1101m) ..........  -0,5`C
+OL,21,GSchoppernau (VBG 850m) ........  -0,3`C
 OL,23,A]G401 <-      Reisewetter int. -> 413
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

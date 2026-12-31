@@ -1,7 +1,8 @@
 DE,3sat HD
-PN,36700
+PN,36701
 SC,0000
 PS,8240
+CT,8,T
 OL,1,Q5]GProgramm       ]AMorgen
 OL,2,Q5]GFreitag, 1. Januar
 OL,3,                       EX1D107X010127Xss
@@ -29,3 +30,21 @@ OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@mDP`Oh
 FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36702
+SC,0000
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GFreitag, 1. Januar
+OL,3,                       EX1D107X010127Xss
+OL,4,  15:40 - 16:25 Uhr          EXVPSX1540G
+OL,5,FFPastorale
+OL,6,FFBeethoven heute
+OL,7, Die franz|sische Dirigentin Ariane Ma-
+OL,8, tiakh war im Rahmen des Festivals "Fra-
+OL,9, topia" der Alten Oper beim hr-Sinfonie-
+OL,10, orchester Frankfurt zu Gast mit Beetho-
+OL,11, vens ber}hmter 6. Sinfonie.
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@mDP`Oh

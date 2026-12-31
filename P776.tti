@@ -3,7 +3,7 @@ PN,77601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 1/8
+OL,1,Q5]G               ]AUntertitel D 1/9
 OL,2,Q5]G                 Vorschau
 OL,4,       CFreitag, 1. Januar
 OL,5, 12:45  Beethoven - Louis Philippson
@@ -32,7 +32,7 @@ PN,77602
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 2/8
+OL,1,Q5]G               ]AUntertitel D 2/9
 OL,2,Q5]G                 Vorschau
 OL,4,       CSamstag, 2. Januar
 OL,5, 13:00  ZIB
@@ -53,15 +53,15 @@ OL,19,       FMutzenbacher"
 OL,20, 02:00  Roncalli - Macht der Manege
 OL,21,F03:30  Die Ardeche
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@ndGOqr}dGOqr}hcqIAmjIHF@njIHfJoJJHF@qjJ
-OL,26,AHFXrJKHF@sjKHFXtjLHF@uJPHF@uKPHfJvjPHfb
-OL,26,BwjQHfJqiAxj@HfBzj@HFh|JAHF@}jAHFX}KBHfJ
+OL,26,@ndGOqr}hcqIAmjIHF@njIHfJoJJHF@qjJHFXrJK
+OL,26,AHF@sjKHFXtjLHF@uJPHF@uKPHfJvjPHfbwjQHfJ
+OL,26,BqiAxj@HfBzj@HFh|JAHF@|kAHFX
 OL,26,C
 PN,77603
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 3/8
+OL,1,Q5]G               ]AUntertitel D 3/9
 OL,2,Q5]G                 Vorschau
 OL,4,       CSamstag, 2. Januar
 OL,5, 04:15  Die Bretagne - Frankreichs rauer
@@ -91,7 +91,7 @@ PN,77604
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 4/8
+OL,1,Q5]G               ]AUntertitel D 4/9
 OL,2,Q5]G                 Vorschau
 OL,4,       CMontag, 4. Januar
 OL,5, 07:00  Im Reich des Watzmann - Winter
@@ -119,7 +119,7 @@ PN,77605
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 5/8
+OL,1,Q5]G               ]AUntertitel D 5/9
 OL,2,Q5]G                 Vorschau
 OL,4,       CMontag, 4. Januar
 OL,5, 01:50  Im Zauber der Wildnis - Die
@@ -148,7 +148,7 @@ PN,77606
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 6/8
+OL,1,Q5]G               ]AUntertitel D 6/9
 OL,2,Q5]G                 Vorschau
 OL,4,       CDienstag, 5. Januar
 OL,5, 20:00  Tagesschau
@@ -176,7 +176,7 @@ PN,77607
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 7/8
+OL,1,Q5]G               ]AUntertitel D 7/9
 OL,2,Q5]G                 Vorschau
 OL,4,       CMittwoch, 6. Januar
 OL,5, 10:00  Friesenwinter auf den Halligen -
@@ -205,7 +205,7 @@ PN,77608
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 8/8
+OL,1,Q5]G               ]AUntertitel D 8/9
 OL,2,Q5]G                 Vorschau
 OL,4,       CMittwoch, 6. Januar
 OL,5, 00:50  Wo in Paris die Sonne aufgeht
@@ -223,7 +223,32 @@ OL,16, 08:30  ZIB
 OL,17,F09:00  ZIB
 OL,18, 10:10  Die f}nf Geparde - Gemeinsam
 OL,19,        durch die Serengeti
+OL,20,F10:55  Wildes Marokko - Der gr}ne
+OL,21,       FNorden
 OL,23,A]G Teletext-Untertitel auf Seite 777
 OL,26,@}hcqiCmJ@HFhnJAHfjpjAHFhrJBHFhrkBHFhujC
-OL,26,AHfBwJDHF@xJDHFXyjDHF@ykDHfBzJHHFHzKHHfj
-OL,26,B
+OL,26,AHfBwJDHF@xJDHFXyjDHF@ykDHfBzJHHFH|JHHfj
+OL,26,B|kHHfZ
+PN,77609
+SC,0009
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AUntertitel D 9/9
+OL,2,Q5]G                 Vorschau
+OL,4,       CDonnerstag, 7. Januar
+OL,5, 11:35  Wildes Marokko - Der goldene
+OL,6,        S}den
+OL,7,F12:20  Wildes S}dafrika - Kap der
+OL,8,       FExtreme
+OL,9, 13:05  Wildes S}dafrika - Zwischen
+OL,10,        Tropen und Savanne
+OL,11,F13:50  Wildes S}dafrika - Wo die W}ste
+OL,12,       Fbl}ht
+OL,13, 14:35  Naturwunder Okawango (1/3)
+OL,14,F15:20  Naturwunder Okawango (2/3)
+OL,15, 16:00  Naturwunder Okawango (3/3)
+OL,16,F16:45  Afrikas geheimnisvolle Welten
+OL,17,       F(1/3)
+OL,23,A]G Teletext-Untertitel auf Seite 777
+OL,26,@}hcqiCmjHHfZoJIHFPqjIHfBsjIHFhuJJHfZvjJ
+OL,26,AHFPwJKHF@xJKHfbxkKHFX
