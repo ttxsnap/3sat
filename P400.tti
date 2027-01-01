@@ -3,28 +3,28 @@ PN,40000
 SC,0000
 PS,8240
 OL,1,Q5]G               ]AWetter
-OL,2,Q5]G                 ]bersicht
-OL,3,W|||||||||||||||||||||||||||||||||||||||
-OL,4,G]@Wetter ......................... 401
-OL,5,G]APrognosen/Wetterwerte/
-OL,6,G]AEuropawetter/Weltwetter/
-OL,7,G]AExtremwerte
-OL,8,G]
-OL,9,G]@Wintersport .................... 420
-OL,10,G]ASchneeh|hen/Schneeberichte
-OL,11,G]
-OL,12,G]
-OL,13,G]
-OL,14,G]
-OL,15,G]
-OL,16,G]
-OL,17,G]
-OL,18,G]
-OL,19,G]
-OL,20,G]
-OL,21,G]
-OL,22,G]
-OL,23,A]G                             -> 401
+OL,2,Q5]G
+OL,3,
+OL,4, Aktuelle Wetterinformationen in den
+OL,5, Online-Angeboten der 3sat-Partner
+OL,6,
+OL,7,FZDFG      zdfheute.de/wetter
+OL,8,
+OL,9,FORFG      wetter.orf.at
+OL,10,
+OL,11,FSRGG      srf.ch/meteo
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
+OL,23,A]G101 <-               Service -> 600
 OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

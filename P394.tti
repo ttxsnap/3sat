@@ -3,6 +3,29 @@ PN,39401
 SC,0001
 PS,8240
 CT,8,T
+OL,1,Q5]GProgramm       ]AVorschau   D 3/4
+OL,2,Q5]GFreitag, 8. Januar
+OL,4, 17:30  Die Eifelpraxis - Eine Frage des
+OL,5,        MutsCUT AD 5.1
+OL,6,F19:00  heuteCUT
+OL,7, 19:18  3sat-Wetter
+OL,8,F19:20  Metropolen des Pop: Prag
+OL,9, 20:00  TagesschauCUT
+OL,10,F20:15  Beate Uhse - Das Recht auf Liebe
+OL,11,       CUT
+OL,12, 22:05  ZIB 2CUT
+OL,13,F22:35  Visions - T|dliches VerlangenCUT
+OL,14,       CAD 5.1 2K
+OL,15, 00:20  10 vor 10
+OL,16,F00:50  Reschke FernsehenCUT
+OL,17, 01:20  Gute Nacht \sterreich - Der Gute
+OL,18,        Nacht-Topf 26CUT
+OL,23,Q]G300 <-          ab 02:10 Uhr -> 395/4
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,39402
+SC,0001
+PS,8240
+CT,8,T
 OL,1,Q5]GProgramm       ]AVorschau   D 1/4
 OL,2,Q5]GDonnerstag, 7. Januar
 OL,4, 05:50  Erlebnisreisen: Irland
@@ -23,7 +46,7 @@ OL,18, 10:55  Wildes Marokko - Der gr}ne
 OL,19,        NordenCUT
 OL,23,Q]G300 <-          ab 11:35 Uhr -> 394/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,39402
+PN,39403
 SC,0002
 PS,8240
 CT,8,T
@@ -46,7 +69,7 @@ OL,17, 17:30  Afrikas geheimnisvolle Welten
 OL,18,        (2/3)CUT
 OL,23,Q]G300 <-          ab 18:15 Uhr -> 394/3
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,39403
+PN,39404
 SC,0003
 PS,8240
 CT,8,T
@@ -68,7 +91,7 @@ OL,16,F01:25  Die Nordreportage: Voll auf
 OL,17,       FK}rbisseCUT
 OL,23,Q]G300 <-          ab 01:55 Uhr -> 394/4
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,39404
+PN,39405
 SC,0004
 PS,8240
 CT,8,T

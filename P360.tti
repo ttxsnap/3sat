@@ -1,31 +1,38 @@
 DE,3sat HD
-PN,36000
-SC,0000
+PN,36001
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GFreitag, 1. Januar
-OL,3,                       EX1D107X010127Xss
-OL,4,  09:50 - 10:40 Uhr          EXVPSX0950G
-OL,5,FFHeldensinfonie
-OL,6,
-OL,7, Beethovens 3. Sinfonie, die "Eroica",
-OL,8, gilt als eine seiner genialsten Sch|p-
-OL,9, fungen. Um ihre urspr}nglich geplante
-OL,10, Widmung an Napoleon rankt sich eine po-
-OL,11, pul{re Anekdote.
-OL,12,
-OL,13,FBeethoven soll das Werk Napoleon Bona-
-OL,14,Fparte gewidmet, die Widmung aber ent-
-OL,15,Ft{uscht zur}ckgenommen haben, nachdem
-OL,16,Fdieser sich selbst zum Kaiser erkl{rt
-OL,17,Fhatte. Die "Eroica" spiegelt eine Epo-
-OL,18,Fche voller politischer und gesell-
-OL,19,Fschaftlicher Umw{lzungen.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSamstag, 2. Januar
+OL,3,                       EX1D107X020127Xss
+OL,4,  09:35 - 10:00 Uhr          EXVPSX0935G
+OL,5,FFBilder aus S}dtirol
+OL,7,V(FMehrgenerationenhaus in Truden
+OL,8,   Wertet das Bergdorf auf
+OL,9,V(FGem}se im Winter
+OL,10,   Robust selbst bei Minusgraden
+OL,11,V(FJasmin Ladurner: Mut bei Krebs
+OL,12,   Zuspruch in sozialen Medien
+OL,13,V(FMusiknachwuchs in S}dtirol
+OL,14,   F|rderung durch das Land
+OL,15,V(FZeitkapsel aus dem Meraner Pfarrturm
+OL,16,   Geheimnis um den Inhalt gel}ftet
+OL,17,V(FLederherstellung im Vinschgau
+OL,18,   Verwertung ganzer Schlachttiere
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSamstag, 2. Januar
+OL,3,                       EX1D107X020127Xss
+OL,4,  09:35 - 10:00 Uhr          EXVPSX0935G
+OL,5,FFBilder aus S}dtirol
+OL,7,V(FNachwuchs im Wintersport
+OL,8,   Kr{ftezehrender Weg an die Spitze
+OL,10,FModeration: Simone Lackner-Raffeiner
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

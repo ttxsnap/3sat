@@ -1,37 +1,31 @@
 DE,3sat HD
-PN,31901
-SC,0001
+PN,31900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 1/2
-OL,2,Q5]GDonnerstag, 31. Dezember
-OL,3,                       EX1D107X311226Xss
-OL,4,  20:16 - 21:46 Uhr          EEVPSE2015G
-OL,5,FFQueen: Rock Montreal
-OL,7, 1981 dreht Regisseur Saul Swimmer zwei
-OL,8, vision{re Queen-Konzerte in Montreal.
-OL,9, Es ist das erste vollst{ndige Rockkon-
-OL,10, zert auf 35mm-Film. "Queen - We Will
-OL,11, Rock You" wird 1983 zum Kinoerfolg.
-OL,13,FEs ist das letzte Konzert in der legen-
-OL,14,Fd{ren Viererbesetzung mit Freddie Mer-
-OL,15,Fcury, Brian May, Roger Taylor und John
-OL,16,FDeacon. 25 Jahre sp{ter erwerben Queen
-OL,17,Fdie Rechte am Film und feiern 2024 mit
-OL,18,Fder restaurierten Fassung "Queen Rock
-OL,19,FMontreal" ein gro~es Comeback.
+OL,1,Q5]GProgramm       ]AHeute
+OL,2,Q5]GFreitag, 1. Januar
+OL,3,                       EX1D107X010127Xss
+OL,4,  13:33 - 13:43 Uhr          EEVPSE1330G
+OL,5,FFBeethoven - Louis Philippson trifft DJ
+OL,6,FFWoraklsCUT
+OL,7,
+OL,8, In Amsterdam trifft Louis Philippson DJ
+OL,9, und Musikproduzent Kevin Rodrigues ali-
+OL,10, as Worakls, der klassische Musik mit
+OL,11, elektronischen Kl{ngen verbindet.
+OL,12,
+OL,13,FZusammen erarbeiten Worakls und Louis
+OL,14,FPhilippson mit Beethovens 5. Sinfonie
+OL,15,FDancefloor-Musik.
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rDN\Oh
-PN,31902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 2/2
-OL,2,Q5]GDonnerstag, 31. Dezember
-OL,3,                       EX1D107X311226Xss
-OL,4,  20:16 - 21:46 Uhr          EEVPSE2015G
-OL,5,FFQueen: Rock Montreal
-OL,7,FRegie: Saul Swimmer
-OL,23,Q]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

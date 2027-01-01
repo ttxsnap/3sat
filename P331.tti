@@ -1,31 +1,38 @@
 DE,3sat HD
-PN,33100
-SC,0000
+PN,33101
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GMittwoch, 30. Dezember
-OL,3,                       EX1D107X301226Xss
-OL,4,  22:57 - 00:28 Uhr          EEVPSE2255G
-OL,5,FFMitternachtsspitzenCUT
-OL,6,
-OL,7, Es gibt noch ein paar Oasen, in denen
-OL,8, sich Kabarettfreunde an Spitzz}ngigem
-OL,9, laben k|nnen wie D}rstende an der k}h-
-OL,10, len Quelle. Eine davon hei~t "Mitter-
-OL,11, nachtsspitzen".
-OL,12,
-OL,13,FMit den G{sten Daphne de Luxe, Susanne
-OL,14,FP{tzold, Simon und Jan, Timo Wopp, mit
-OL,15,FLeonie Houber und Heiko Seidel vom
-OL,16,F"D}sseldorfer Kom(m)|dchen" sowie na-
-OL,17,Ft}rlich mit Gastgeber Christoph Sieber,
-OL,18,Fmit Charlotte H}bsch, Martin Maier-Bode
-OL,19,Fund Philip Simon
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GFreitag, 1. Januar
+OL,3,                       EX1D107X020127Xss
+OL,4,  03:07 - 04:14 Uhr          EEVPSE0305G
+OL,5,FFBeethovens Wien - Die Welt wollte ich
+OL,6,FFumspannen .
+OL,8, Mit 22 Jahren kam Beethoven nach Wien,
+OL,9, wo er den Rest seines Lebens verbringen
+OL,10, sollte. Der Pianist Rudolf Buchbinder
+OL,11, und Barbara Rett sp}ren dem Leben des
+OL,12, Komponisten in diesem Zweiteiler nach.
+OL,14,FWer offenen Auges durch Wien geht, ent-
+OL,15,Fdeckt - entlang der vielen Gedenktafeln
+OL,16,Fund Denkm{ler - auch heute noch }berall
+OL,17,FHinweise auf den Komponisten. Der erste
+OL,18,FTeil des Films zeigt Beethovens Wohnun-
+OL,19,Fgen und Wirkungsst{tten in den inneren
+OL,20,FBezirken der Hauptstadt.
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,33102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GFreitag, 1. Januar
+OL,3,                       EX1D107X020127Xss
+OL,4,  03:07 - 04:14 Uhr          EEVPSE0305G
+OL,5,FFBeethovens Wien - Die Welt wollte ich
+OL,6,FFumspannen .
+OL,8, .................. Barbara Rett
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

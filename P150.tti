@@ -1,285 +1,30 @@
 DE,3sat HD
-PN,15001
-SC,0001
+PN,15000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 1/10
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4, FVerst|~e gegen Ukraine-Waffenruhe
-OL,6, GDie Ukraine hat dem russischen
-OL,7, GMilit{r massive Verst|~e gegen die
-OL,8, GNeujahrswaffenruhe vorgeworfen. Im
-OL,9, GTagesverlauf habe es bis zum Abend
-OL,10, Gfast 4.000 Verst|~e gegeben, teilte
-OL,11, Gder Generalstab in Kiew mit. "Als
-OL,12, GErgebnis dieser Verst|~e gegen die
-OL,13, GFeuerpause wurden 3 Menschen get|tet
-OL,14, Gund 11 weitere verletzt", hie~ es.
-OL,16, GZuvor hatte das russische Verteidi-
-OL,17, Ggungsministerium der Ukraine einzelne
-OL,18, GVerst|~e gegen die seit vergangener
-OL,19, GNacht geltende Waffenruhe zum Jahres-
-OL,20, Gwechsel vorgeworfen.F
-OL,23,A]G111 <-               Schweiz -> 151
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,15002
-SC,0002
-PS,8240
-CT,8,T
 OL,1,Q5]G               ]ANachrichten
 OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4, InFOber|sterreichGundFTirolGfinden
-OL,5, heuer im HerbstFLandtagswahlenGstatt.
-OL,6, In Ober|sterreich wird voraussichtlich
-OL,7, am 26.September gew{hlt. Gleichzeitig
-OL,8, findenFGemeinderats- und B}rgermeister-
-OL,9,FwahlenGstatt. Die Tiroler Landtagswahl
-OL,10,Gk|nnte zwei Wochen sp{ter vermutlich
-OL,11,Grund um den 10.Oktober folgen.
-OL,12,
-OL,13, Den Anfang im Wahljahr 2027 macht
-OL,14,FWaidhofen an der Ybbs,Gwo am 24.J{nner
-OL,15, die Gemeinderatswahl stattfindet. In
-OL,16,FK{rntenGfolgt am 28.Februar die erste
-OL,17, gr|~ere Wahl - in allen 132 K{rntner
-OL,18, Gemeinden findenFGemeinderats- und
-OL,19,FB}rgermeisterwahlenGstatt. Auch im
-OL,20,FBurgenlandGfindenFGemeinderatswahlen
-OL,21,Gim Herbst statt - der genaue Termin
-OL,22,Gist allerdings noch offen.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15003
-SC,0003
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4, DieFPensionenGwerden um 2,95 Prozent
-OL,5, erh|ht. Bei Pensionen }ber 6.930 Euro
-OL,6, gibt es den Fixbetrag von 204,44 Euro.
-OL,7, Der Richtsatz f}rFMindestpensionenG
-OL,8, steigt auf 1.351,57 Euro. DasFFrauen-
-OL,9,FpensionsalterGund das Antrittsalter
-OL,10,GderFKorridorpensionGwerden angehoben.
-OL,11,FAltersteilzeitGkann nur noch 4 Jahre
-OL,12, genutzt werden.
-OL,13,
-OL,14, Neu ist dieF"Aktivpension",Gdie Steuer-
-OL,15, beg}nstigungen hat. Das gilt f}r jene,
-OL,16, die neben der Pension weiterarbeiten
-OL,17, oder ihren Pensionsantritt aufschieben.
-OL,18, Auch Teilpensionisten k|nnen profitie-
-OL,19, ren. DerFPensionsversicherungs-Beitrag
-OL,20,Fentf{llt.GHinzu kommt einFSteuerfrei-
-OL,21,FbetragGvon bis zu 1.250 Euro pro Monat
-OL,22, bzw 15.000 Euro im Jahr.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15004
-SC,0004
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4, DasFPflegegeldGwird mit Jahreswechsel
-OL,5, um 3,4 % erh|ht. Angepasst wird auch
-OL,6, derFBonus f}r pflegende Angeh|rigeG-
-OL,7, dieser betr{gt 138,90 Euro pro Monat.
-OL,8, DieFRezeptgeb}hrGsteigt auf 7,90 Euro.
-OL,9,GDasFService-EntgeltGf}r dieFE-CardGvon
-OL,10,G28,10 Euro wird erstmals auch f}r Pen-
-OL,11,Gsionistinnen und Pensionisten f{llig.
-OL,12,
-OL,13, Ab heuer ist dasFImpfen in ApothekenG
-OL,14,Gm|glich. Welche Impfungen durchgef}hrt
-OL,15,Gwerden, wird aber noch festgelegt.
-OL,16,
-OL,17, Das kostenloseFKinder-ImpfprogrammGwird
-OL,18,Gausgebaut: DieGFeuchtblattern-Impfung
-OL,19,Gist ab M{rz gratis. Die Meningokokken-
-OL,20,GImpfung ist bis Ende der Schulpflicht
-OL,21,Ggratis. Zudem ist eine neue |ffentliche
-OL,22,FGesundheits-AppGf}r heuer in Planung.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15005
-SC,0005
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 5/10
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4, FJahreswechsel rund um den Globus
-OL,5, GDas Jahr 2027 hat begonnen - zumin-
-OL,6, Gdest im Inselstaat Kiribati im S}d-
-OL,7, Gpazifik, wo der Jahreswechsel bereits
-OL,8, Gum 11 Uhr MEZ stattgefunden hat. Auch
-OL,9, GNeuseeland folgte um 12 Uhr MEZ.
-OL,11, GIn der australischen Metropole Sydney
-OL,12, Gwurde um 14 Uhr MEZ mit dem Feuerwerk
-OL,13, G}ber dem Opernhaus der Jahreswechsel
-OL,14, Gbegangen. Erst morgen um 6 Uhr MEZ
-OL,15, Gfindet am New Yorker Times Square der
-OL,16, G"Ball Drop" statt - eine blaue Kugel
-OL,17, Gsenkt sich zur Erde. Den Abschluss
-OL,18, Gmachen um 13 Uhr die Baker- und die
-OL,19, GHowlandinseln.FWiener City
-OL,23,A]G111 <-               Schweiz -> 151
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,15006
-SC,0006
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4,FVolles Programm beim 35.Silvesterpfad
-OL,5, Zwei Stunden vor Mitternacht ist in der
-OL,6, Wiener Innenstadt ausgiebig gefeiert
-OL,7, worden. Seit 22 Uhr wurde laut Stadt
-OL,8, Wien Marketing auch der Rathausplatz
-OL,9, bespielt. Damit waren alle 8 Standorte
-OL,10, aktiv. Die Stimmung wurde als "weiter-
-OL,11, hin ruhig, fr|hlich und friedlich" be-
-OL,12, schrieben. Das Programm l{uft bis 2 Uhr
-OL,13, fr}h. S{mtliche B}hnen innerhalb des
-OL,14, Rings sind bereits voll ausgelastet,
-OL,15, dort wird niemand mehr eingelassen.
-OL,16,
-OL,17, Der Regen des Nachmittags klang bis
-OL,18, zum Abend ab. Er hatte den Andrang zum
-OL,19, Wiener Silvesterpfad aber nicht tr}ben
-OL,20, k|nnen: In den ersten 4 Stunden waren
-OL,21, rund 250.000 Besucher in der Innenstadt
-OL,22, unterwegs, {hnlich wie im Vorjahr.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15007
-SC,0007
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD 7/10
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4, FUS-Importverbot f}r China-Autos
-OL,5, GUS-Pr{sident Trump hat ein Import-
-OL,6, Gverbot f}r chinesische Autos in
-OL,7, GKraft gesetzt. Das Gesetz war
-OL,8, GMitte Dezember partei}bergreifend
-OL,9, Gvom Kongress beschlossen worden und
-OL,10, Gverbietet f}r mindestens 15 Jahre
-OL,11, Gdie Einfuhr, Herstellung und den
-OL,12, GVerkauf von Autos mit China-Bezug.
-OL,14, GPeking bekundete umgehend "tiefe Un-
-OL,15, Gzufriedenheit". Die USA h{tten damit
-OL,16, Ggegen die Gesetze der Marktwirtschaft
-OL,17, Gversto~en und w}rden Wirtschafts- und
-OL,18, GHandelsfragen zur politischen Waffe
-OL,19, Gmachen, hie~ es.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,15008
-SC,0008
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4,FTrump verh{ngt Z|lle auf Kupfer
+OL,3,
+OL,4, Aktuelle Nachrichten:Fnews.orf.at
 OL,5,
-OL,6, US-Pr{sident Trump hat einen Zoll von
-OL,7, 15 Prozent auf Einfuhren von raffi-
-OL,8, niertem Kupfer in die USA ab morgen
-OL,9, verh{ngt. Mit Anfang 2028 soll der
-OL,10, Satz dann auf 30 Prozent steigen.
+OL,6,
+OL,7,
+OL,8,
+OL,9,
+OL,10,
 OL,11,
-OL,12, Mit einer entsprechenden Verordnung
-OL,13, beendete Trump gestern Spekulationen
-OL,14, dar}ber, ob er die angedrohten Abgaben
-OL,15, tats{chlich umsetzt. Die Nachricht lie~
-OL,16, den Kupferpreis in London um bis zu
-OL,17, 9 Prozent steigen. Trump hatte im
-OL,18, Februar 2025 eine Untersuchung zu
-OL,19, Kupferimporten aus Gr}nden der natio-
-OL,20, nalen Sicherheit eingeleitet. Handels-
-OL,21, minister Lutnick habe ihm nun zu dem
-OL,22, Schritt geraten, so der US-Pr{sident.
-OL,23,A]G111 <-               Schweiz -> 151
-OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15009
-SC,0009
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichten
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4,FWeniger Geld f}r Silvesterfeier
-OL,5,
-OL,6,G\sterreichweit werden f}r Silvester-
-OL,7,GEink{ufe durchschnittlich 123 Euro
-OL,8,Gausgegeben - um 30 Euro weniger als
-OL,9,Gim Vorjahr. Das zeigt eine Umfrage
-OL,10,Gf}r den Handelsverband. "Jeder Zweite
-OL,11,Gfeiert zu Hause", sagte die Wiener
-OL,12,GHandelsobfrau Gumprecht in \3. Vor
-OL,13, allem f}r Lebensmittel, Getr{nke und
-OL,14,GGl}cksbringer wird Geld ausgegeben.
+OL,12,
+OL,13,
+OL,14,
 OL,15,
-OL,16,GNur ein kleiner Teil der Befragten
-OL,17,Gfeiert Silvester im Restaurant oder
-OL,18,Gauf einer Urlaubsreise, 12 Prozent
-OL,19,Gsind weniger in Feierlaune.
+OL,16,
+OL,17,
+OL,18,
+OL,19,
 OL,20,
 OL,21,
 OL,22,
-OL,23,A]G111 <-               Schweiz -> 151
+OL,23,A]G101 <-               Schweiz -> 151
 OL,24,
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,15010
-SC,0010
-PS,8240
-CT,8,T
-OL,1,Q5]G               ]ANachrichtenD10/10
-OL,2,Q5]G                 \sterreich
-OL,3,JK
-OL,4, FNeujahrskonzert mit Chorm{dchen
-OL,6, GEine gro~e B}hne f}r die Wiener
-OL,7, GChorm{dchen gibt es morgen beim
-OL,8, GNeujahrskonzert der Wiener Philhar-
-OL,9, Gmoniker, wenn Millionen Menschen
-OL,10, Gweltweit dabei sein werden.
-OL,12, GEs ist ein vielf{ltiges Repertoire,
-OL,13, Gdas sich die Wiener Chorm{dchen in
-OL,14, Gden vergangenen zwei Jahrzehnten
-OL,15, Gerarbeitet haben und jetzt auch auf
-OL,16, Gihrem Debutalbum pr{sentieren, be-
-OL,17, Grichtet die "Zeit im Bild". Morgen
-OL,18, Gsind sie aber mit Musik von Johann
-OL,19, GStrauss zu h|ren.
-OL,20,KJ
-OL,21,KJ
-OL,22,KJ
-OL,23,A]G111 <-               Schweiz -> 151
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

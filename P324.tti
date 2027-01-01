@@ -1,36 +1,31 @@
 DE,3sat HD
-PN,32401
-SC,0001
+PN,32400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 1/2
-OL,2,Q5]GDonnerstag, 31. Dezember
+OL,1,Q5]GProgramm       ]AHeute
+OL,2,Q5]GFreitag, 1. Januar
 OL,3,                       EX1D107X010127Xss
-OL,4,  03:33 - 04:57 Uhr          EEVPSE0330G
-OL,5,FFUsher: Rendezvous in Paris
-OL,7, Ende September 2024 ist Usher zu Gast
-OL,8, in Paris. Als Artist in Residence
-OL,9, spielt er acht Shows im "La Seine Musi-
-OL,10, cale", gelegen auf einer Seine-Insel.
-OL,11, Parallel findet die Fashion Week statt.
-OL,13,F"Paris war eine besondere Erfahrung f}r
-OL,14,Fmich als Entertainer", urteilt Usher.
-OL,15,FStarregisseur Anthony Mandler dokumen-
-OL,16,Ftiert die Shows, und Ende 2024 kommt
-OL,17,Fder Konzertfilm in die Kinos. Die Plat-
-OL,18,Ftenfirma jubelt: "Schwarze Exzellenz,
-OL,19,FKunst und Innovation."
+OL,4,  16:38 - 17:19 Uhr          EEVPSE1635G
+OL,5,FFFreudent{nze
+OL,6,
+OL,7, Die R}ckkehr Manfred Honecks an das Di-
+OL,8, rigentenpult des hr-Sinfonieorchesters
+OL,9, im Oktober 2023 ist Beethovens lebens-
+OL,10, bejahender 7. Sinfonie gewidmet.
+OL,11,
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,32402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 2/2
-OL,2,Q5]GDonnerstag, 31. Dezember
-OL,3,                       EX1D107X010127Xss
-OL,4,  03:33 - 04:57 Uhr          EEVPSE0330G
-OL,5,FFUsher: Rendezvous in Paris
-OL,7,FRegie: Anthony Mandler
-OL,23,Q]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
