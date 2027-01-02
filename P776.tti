@@ -3,66 +3,63 @@ PN,77601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 1/11
+OL,1,Q5]G               ]AUntertitel D 1/12
 OL,2,Q5]G                 Vorschau
-OL,4,       CFreitag, 1. Januar
-OL,5, 00:06  Louis van Beethoven
-OL,6,       CSamstag, 2. Januar
-OL,7,F07:00  Loipenlust - Der finnische
-OL,8,       FNationalsport erobert Vorarlberg
-OL,9, 09:00  ZIB
-OL,10,F10:00  Das \tztal im Kreis der
-OL,11,       FJahreszeiten: Winter
-OL,12, 10:45  Winter rund um die Seetaler
-OL,13,        Alpen
-OL,14,F12:15  Rund um den Glockner - Von Fusch
-OL,15,       Fnach Heiligenblut
-OL,16, 13:00  ZIB
-OL,17,F13:15  Die Ardeche
-OL,18, 14:00  Die Bretagne - Frankreichs rauer
-OL,19,        Westen
-OL,20,F15:30  Reisezeit - Traumhafte Ziele
-OL,21, 16:00  Katie Fforde: Geschenkte Jahre
-OL,22,F17:30  Katie Fforde: Du und ich
+OL,4,       CSamstag, 2. Januar
+OL,5, 07:03  Loipenlust - Der finnische
+OL,6,        Nationalsport erobert Vorarlberg
+OL,7,F09:00  ZIB
+OL,8, 10:02  Das \tztal im Kreis der
+OL,9,        Jahreszeiten: Winter
+OL,10,F10:46  Winter rund um die Seetaler
+OL,11,       FAlpen
+OL,12, 12:16  Rund um den Glockner - Von Fusch
+OL,13,        nach Heiligenblut
+OL,14,F13:00  ZIB
+OL,15, 13:18  Die Ardeche
+OL,16,F14:03  Die Bretagne - Frankreichs rauer
+OL,17,       FWesten
+OL,18, 15:33  Reisezeit - Traumhafte Ziele
+OL,19,F16:00  Katie Fforde: Geschenkte Jahre
+OL,20, 17:30  Katie Fforde: Du und ich
+OL,21,F19:00  heute
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@ydGOqr}hcqIAmJ@HfBmKAHFCojCHF@okCHFXqjD
-OL,26,AHF@rJHHF@tJHHfbvJIHfJxjIHF@yjIHfJzJJHF@
-OL,26,B|jJHFX}JKHF@~jKHFX~kLHF@
+OL,26,@wdGOqr}hcqIAmjCHF@mkCHfSojDHF@pJHHF@rJH
+OL,26,AHfbtJIHfJvjIHF@wjIHfJxJJHF@zjJHFX{JKHF@
+OL,26,B|jKHFX}jLHF@}kLHfP
 PN,77602
 SC,0002
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 2/11
+OL,1,Q5]G               ]AUntertitel D 2/12
 OL,2,Q5]G                 Vorschau
 OL,4,       CSamstag, 2. Januar
-OL,5, 19:00  heute
-OL,6,F20:00  Tagesschau
-OL,7, 21:45  Roncalli - Macht der Manege
-OL,8,F23:15  Nymphomaniac 1
-OL,9, 01:05  Die Blutgr{fin und Tempelritter
-OL,10,        auf der Burg Lockenhaus
-OL,11,F01:50  Der Roman "Josefine
-OL,12,       FMutzenbacher"
-OL,13, 02:00  Roncalli - Macht der Manege
-OL,14,F03:30  Die Ardeche
-OL,15, 04:15  Die Bretagne - Frankreichs rauer
-OL,16,        Westen
-OL,17,       CSonntag, 3. Januar
-OL,18,F09:00  ZIB
-OL,19, 10:45  Giganten der Kunst -
-OL,20,        Michelangelo
-OL,21,F11:30  Giganten der Kunst - Rembrandt
-OL,22, 12:15  Giganten der Kunst - Van Gogh
+OL,5, 20:00  Tagesschau
+OL,6,F21:46  Roncalli - Macht der Manege
+OL,7, 23:16  Nymphomaniac 1
+OL,8,F01:07  Die Blutgr{fin und Tempelritter
+OL,9,       Fauf der Burg Lockenhaus
+OL,10, 01:51  Der Roman "Josefine
+OL,11,        Mutzenbacher"
+OL,12,F02:02  Roncalli - Macht der Manege
+OL,13, 03:31  Die Ardeche
+OL,14,F04:15  Die Bretagne - Frankreichs rauer
+OL,15,       FWesten
+OL,16,       CSonntag, 3. Januar
+OL,17, 09:00  ZIB
+OL,18,F10:45  Giganten der Kunst -
+OL,19,       FMichelangelo
+OL,20, 11:30  Giganten der Kunst - Rembrandt
+OL,21,F12:15  Giganten der Kunst - Van Gogh
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@vdGOqr}hcqIAmjLHF@nJPHF@nKPHfJojPHfbpjQ
-OL,26,AHfJqiAqj@HfBsj@HFhuJAHF@vjAHFXwJBHfJwkB
-OL,26,BHfbzjDHF@zkDHfB{JHHfb}jHHFX~JIHfJ~kIHF@
-OL,26,C
+OL,26,@udGOqr}hcqIAmJPHF@mKPHfJnjPHfbojQHfJqiA
+OL,26,Apj@HfBrj@HFhtJAHF@ujAHFXvJBHfJvkBHfbyjD
+OL,26,BHF@ykDHfBzJHHfb|jHHFX}JIHfJ}kIHF@
 PN,77603
 SC,0003
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 3/11
+OL,1,Q5]G               ]AUntertitel D 3/12
 OL,2,Q5]G                 Vorschau
 OL,4,       CSonntag, 3. Januar
 OL,5, 13:00  ZIB
@@ -90,7 +87,7 @@ PN,77604
 SC,0004
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 4/11
+OL,1,Q5]G               ]AUntertitel D 4/12
 OL,2,Q5]G                 Vorschau
 OL,4,       CMontag, 4. Januar
 OL,5, 11:35  Im Zauber der Wildnis -
@@ -119,7 +116,7 @@ PN,77605
 SC,0005
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 5/11
+OL,1,Q5]G               ]AUntertitel D 5/12
 OL,2,Q5]G                 Vorschau
 OL,4,       CMontag, 4. Januar
 OL,5, 04:50  Nordamerikas versteckte
@@ -138,178 +135,200 @@ OL,17,       FAkkord
 OL,18, 21:45  Madeira - Juwel im Atlantik
 OL,19,F22:00  ZIB 2
 OL,20, 22:25  La Maison - Haus der Lust
-OL,21,F00:20  Erzgebirgskrimi - T|dlicher
-OL,22,       FAkkord
 OL,23,A]G Teletext-Untertitel auf Seite 777
 OL,26,@}hcqiBmjBHF@mkBHfjpjCHF@pkCHFXqjDHF@qkD
 OL,26,AHfBrJHHfJsjHHF@tjHHfbuJIHfRukIHFHvjLHF@
-OL,26,BwJPHF@xJPHfJzjPHfb{JQHF@|JQHfRqIC}J@HFP
-OL,26,C}k@HFh
+OL,26,BwJPHF@xJPHfJzjPHfb{JQHF@|JQHfR|kQHfj
+OL,26,C
 PN,77606
 SC,0006
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 6/11
+OL,1,Q5]G               ]AUntertitel D 6/12
 OL,2,Q5]G                 Vorschau
 OL,4,       CDienstag, 5. Januar
-OL,5, 01:50  La Maison - Haus der Lust
-OL,6,F03:15  Weltst{dte: London
-OL,7, 04:00  Weltst{dte: Rom
-OL,8,F04:45  Weltst{dte: Istanbul
-OL,9, 05:25  Weltst{dte: New York
-OL,10,       CMittwoch, 6. Januar
-OL,11,F07:05  Arbeit, Gebet und Social Media -
-OL,12,       FVom Klosterleben
-OL,13, 09:00  ZIB
-OL,14,F10:00  Friesenwinter auf den Halligen -
-OL,15,       FHerzlich, herb und ohne Hektik
-OL,16, 10:45  Ferien in Zeeland
-OL,17,F11:30  Land zwischen Belt und Bodden
-OL,18,       F(1/3)
-OL,19, 12:30  Land zwischen Belt und Bodden
-OL,20,        (2/3)
-OL,21,F13:30  Land zwischen Belt und Bodden
-OL,22,       F(3/3)
+OL,5, 00:20  Erzgebirgskrimi - T|dlicher
+OL,6,        Akkord
+OL,7,F01:50  La Maison - Haus der Lust
+OL,8, 03:15  Weltst{dte: London
+OL,9,F04:00  Weltst{dte: Rom
+OL,10, 04:45  Weltst{dte: Istanbul
+OL,11,F05:25  Weltst{dte: New York
+OL,12,       CMittwoch, 6. Januar
+OL,13, 07:05  Arbeit, Gebet und Social Media -
+OL,14,        Vom Klosterleben
+OL,15,F09:00  ZIB
+OL,16, 10:00  Friesenwinter auf den Halligen -
+OL,17,        Herzlich, herb und ohne Hektik
+OL,18,F10:45  Ferien in Zeeland
+OL,19, 11:30  Land zwischen Belt und Bodden
+OL,20,        (1/3)
+OL,21,F12:30  Land zwischen Belt und Bodden
+OL,22,       F(2/3)
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@vdSgOh}hcqICmj@HFhnjAHfJoJBHF@pJBHfbqjB
-OL,26,AHfRsjCHfBskCHFXujDHF@vJHHF@xJHHfbyjHHFX
-OL,26,B{JIHFX}jIHFX}KJHFX
+OL,26,@xdSgOh}hcqICmJ@HFPoj@HFhpjAHfJqJBHF@rJB
+OL,26,AHfbsjBHfRujCHfBukCHFXwjDHF@xJHHF@zJHHfb
+OL,26,B{jHHFX}JIHFX}kIHFX
 PN,77607
 SC,0007
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 7/11
+OL,1,Q5]G               ]AUntertitel D 7/12
 OL,2,Q5]G                 Vorschau
 OL,4,       CMittwoch, 6. Januar
-OL,5, 14:30  Land zwischen den Meeren (1/3)
-OL,6,F16:00  Land zwischen den Meeren (2/3)
-OL,7, 17:30  Land zwischen den Meeren (3/3)
-OL,8,F19:00  heute
-OL,9, 20:00  Tagesschau
-OL,10,F20:15  Schneekind (1/2) - Ein
-OL,11,       FSchwarzwaldkrimi
-OL,12, 21:45  Schneekind (2/2) - Ein
+OL,5, 13:30  Land zwischen Belt und Bodden
+OL,6,        (3/3)
+OL,7,F14:30  Land zwischen den Meeren (1/3)
+OL,8, 16:00  Land zwischen den Meeren (2/3)
+OL,9,F17:30  Land zwischen den Meeren (3/3)
+OL,10, 19:00  heute
+OL,11,F20:00  Tagesschau
+OL,12, 20:15  Schneekind (1/2) - Ein
 OL,13,        Schwarzwaldkrimi
-OL,14,F00:50  Wo in Paris die Sonne aufgeht
-OL,15, 02:55  Land zwischen Belt und Bodden
-OL,16,        (1/3)
-OL,17,F03:50  Land zwischen Belt und Bodden
-OL,18,       F(2/3)
-OL,19, 04:50  Land zwischen Belt und Bodden
-OL,20,        (3/3)
+OL,14,F21:45  Schneekind (2/2) - Ein
+OL,15,       FSchwarzwaldkrimi
+OL,16, 00:50  Wo in Paris die Sonne aufgeht
+OL,17,F02:55  Land zwischen Belt und Bodden
+OL,18,       F(1/3)
+OL,19, 03:50  Land zwischen Belt und Bodden
+OL,20,        (2/3)
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hcqICmJJHFXnJKHF@ojKHFXpjLHF@qJPHF@rJP
-OL,26,AHfJtjPHfbqiCvJ@HFhwJAHfjyjAHFh{JBHFh{kB
+OL,26,@}hcqICmjIHFXoJJHFXpJKHF@qjKHFXrjLHF@sJP
+OL,26,AHF@tJPHfJvjPHfbqiCxJ@HFhyJAHfj{jAHFh{KB
 OL,26,BHFh
 PN,77608
 SC,0008
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 8/11
+OL,1,Q5]G               ]AUntertitel D 8/12
 OL,2,Q5]G                 Vorschau
-OL,4,       CDonnerstag, 7. Januar
-OL,5, 07:05  Winteridylle in Vorarlberg: Auf
-OL,6,        Skiern }ber Berg und Tal
-OL,7,F08:00  ZIB
-OL,8, 08:30  ZIB
-OL,9,F09:00  ZIB
-OL,10, 10:10  Die f}nf Geparde - Gemeinsam
-OL,11,        durch die Serengeti
-OL,12,F10:55  Wildes Marokko - Der gr}ne
-OL,13,       FNorden
-OL,14, 11:35  Wildes Marokko - Der goldene
-OL,15,        S}den
-OL,16,F12:20  Wildes S}dafrika - Kap der
-OL,17,       FExtreme
-OL,18, 13:05  Wildes S}dafrika - Zwischen
-OL,19,        Tropen und Savanne
-OL,20,F13:50  Wildes S}dafrika - Wo die W}ste
-OL,21,       Fbl}ht
-OL,22, 14:35  Naturwunder Okawango (1/3)
+OL,4,       CMittwoch, 6. Januar
+OL,5, 04:50  Land zwischen Belt und Bodden
+OL,6,        (3/3)
+OL,7,       CDonnerstag, 7. Januar
+OL,8,F07:05  Winteridylle in Vorarlberg: Auf
+OL,9,       FSkiern }ber Berg und Tal
+OL,10, 08:00  ZIB
+OL,11,F08:30  ZIB
+OL,12, 09:00  ZIB
+OL,13,F10:10  Die f}nf Geparde - Gemeinsam
+OL,14,       Fdurch die Serengeti
+OL,15, 10:55  Wildes Marokko - Der gr}ne
+OL,16,        Norden
+OL,17,F11:35  Wildes Marokko - Der goldene
+OL,18,       FS}den
+OL,19, 12:20  Wildes S}dafrika - Kap der
+OL,20,        Extreme
+OL,21,F13:05  Wildes S}dafrika - Zwischen
+OL,22,       FTropen und Savanne
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hcqiCmjCHfBoJDHF@pJDHFXqjDHF@qkDHfBrJH
-OL,26,AHFHtJHHfjvjHHfZxJIHFPzjIHfB|jIHFh~JJHfZ
-OL,26,B~kJHFP
+OL,26,@}hcqiCmJBHFhmkBHFhpjCHfBrJDHF@sJDHFXtjD
+OL,26,AHF@tkDHfBuJHHFHwJHHfjyjHHfZ{JIHFP}jIHfB
+OL,26,B}kIHFh
 PN,77609
 SC,0009
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D 9/11
+OL,1,Q5]G               ]AUntertitel D 9/12
 OL,2,Q5]G                 Vorschau
 OL,4,       CDonnerstag, 7. Januar
-OL,5, 15:20  Naturwunder Okawango (2/3)
-OL,6,F16:00  Naturwunder Okawango (3/3)
-OL,7, 16:45  Afrikas geheimnisvolle Welten
-OL,8,        (1/3)
-OL,9,F17:30  Afrikas geheimnisvolle Welten
-OL,10,       F(2/3)
-OL,11, 18:15  Afrikas geheimnisvolle Welten
-OL,12,        (3/3)
-OL,13,F19:00  heute
-OL,14, 20:00  Tagesschau
-OL,15,F20:15  Vogelfrei - Ein Schwarzwaldkrimi
-OL,16,       F(1/2)
-OL,17, 21:45  Vogelfrei - Ein Schwarzwaldkrimi
-OL,18,        (2/2)
-OL,19,F23:15  Pleasure
-OL,20, 01:25  Die Nordreportage: Voll auf
-OL,21,        K}rbisse
+OL,5, 13:50  Wildes S}dafrika - Wo die W}ste
+OL,6,        bl}ht
+OL,7,F14:35  Naturwunder Okawango (1/3)
+OL,8, 15:20  Naturwunder Okawango (2/3)
+OL,9,F16:00  Naturwunder Okawango (3/3)
+OL,10, 16:45  Afrikas geheimnisvolle Welten
+OL,11,        (1/3)
+OL,12,F17:30  Afrikas geheimnisvolle Welten
+OL,13,       F(2/3)
+OL,14, 18:15  Afrikas geheimnisvolle Welten
+OL,15,        (3/3)
+OL,16,F19:00  heute
+OL,17, 20:00  Tagesschau
+OL,18,F20:15  Vogelfrei - Ein Schwarzwaldkrimi
+OL,19,       F(1/2)
+OL,20, 21:45  Vogelfrei - Ein Schwarzwaldkrimi
+OL,21,        (2/2)
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hcqiCmjJHFPnJKHF@oJKHfbqjKHFXsJLHfJujL
-OL,26,AHF@vJPHF@wJPHfJyjPHfb{jQHfJqID|j@HfR|k@
-OL,26,BHfj
+OL,26,@}hcqiCmjIHFhoJJHfZpjJHFPqJKHF@rJKHfbtjK
+OL,26,AHFXvJLHfJxjLHF@yJPHF@zJPHfJ|jPHfb|kQHfJ
+OL,26,B
 PN,77610
 SC,0010
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D10/11
+OL,1,Q5]G               ]AUntertitel D10/12
 OL,2,Q5]G                 Vorschau
 OL,4,       CDonnerstag, 7. Januar
-OL,5, 01:55  Wildes Marokko - Der gr}ne
-OL,6,        Norden
-OL,7,F02:40  Wildes Marokko - Der goldene
-OL,8,       FS}den
-OL,9, 03:20  Wildes S}dafrika - Kap der
-OL,10,        Extreme
-OL,11,F04:05  Wildes S}dafrika - Zwischen
-OL,12,       FTropen und Savanne
-OL,13, 04:50  Wildes S}dafrika - Wo die W}ste
-OL,14,        bl}ht
-OL,15,       CFreitag, 8. Januar
-OL,16,F07:05  Schnee auf Knopfdruck - Mehr als
-OL,17,       Fnur eine
-OL,18, 08:00  ZIB
-OL,19,F08:30  ZIB
-OL,20, 09:00  ZIB
-OL,21,F09:55  Mesnerinnen und Mesner - Die
-OL,22,       Frechten H{nde Gottes
+OL,5, 23:15  Pleasure
+OL,6,F01:25  Die Nordreportage: Voll auf
+OL,7,       FK}rbisse
+OL,8, 01:55  Wildes Marokko - Der gr}ne
+OL,9,        Norden
+OL,10,F02:40  Wildes Marokko - Der goldene
+OL,11,       FS}den
+OL,12, 03:20  Wildes S}dafrika - Kap der
+OL,13,        Extreme
+OL,14,F04:05  Wildes S}dafrika - Zwischen
+OL,15,       FTropen und Savanne
+OL,16, 04:50  Wildes S}dafrika - Wo die W}ste
+OL,17,        bl}ht
+OL,18,       CFreitag, 8. Januar
+OL,19,F07:05  Schnee auf Knopfdruck - Mehr als
+OL,20,       Fnur eine
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hcqIDmj@HfjoJAHF`qjAHFPsJBHfBuJBHFhukB
-OL,26,AHfZxjCHfBzJDHF@{JDHFX|jDHF@}jDHfj}KHHFP
-OL,26,B
+OL,26,@}hcqiCmjQHfJqIDnj@HfRpj@HfjrJAHF`tjAHFP
+OL,26,AvJBHfBxJBHFhxkBHfZ{jCHfB{kCHFX
 PN,77611
 SC,0011
 PS,8240
 CT,8,T
-OL,1,Q5]G               ]AUntertitel D11/11
+OL,1,Q5]G               ]AUntertitel D11/12
 OL,2,Q5]G                 Vorschau
 OL,4,       CFreitag, 8. Januar
-OL,5, 10:20  Der sch|nste Tag im Leben
-OL,6,F11:50  37`Leben
-OL,7, 12:20  Wasserparadiese in Europa (1/5)
-OL,8,F13:05  Wasserparadiese in Europa (2/5)
-OL,9, 13:50  Wasserparadiese in Europa (3/5)
-OL,10,F14:30  Wasserparadiese in Europa (4/5)
-OL,11, 15:15  Wasserparadiese in Europa (5/5)
-OL,12,F16:00  Die Eifelpraxis - V{ter und
-OL,13,       FS|hne
-OL,14, 17:30  Die Eifelpraxis - Eine Frage des
-OL,15,        Muts
-OL,16,F19:00  heute
-OL,17, 20:00  Tagesschau
-OL,18,F20:15  Beate Uhse - Das Recht auf Liebe
-OL,19, 22:05  ZIB 2
+OL,5, 08:00  ZIB
+OL,6,F08:30  ZIB
+OL,7, 09:00  ZIB
+OL,8,F09:55  Mesnerinnen und Mesner - Die
+OL,9,       Frechten H{nde Gottes
+OL,10, 10:20  Der sch|nste Tag im Leben
+OL,11,F11:50  37`Leben
+OL,12, 12:20  Wasserparadiese in Europa (1/5)
+OL,13,F13:05  Wasserparadiese in Europa (2/5)
+OL,14, 13:50  Wasserparadiese in Europa (3/5)
+OL,15,F14:30  Wasserparadiese in Europa (4/5)
+OL,16, 15:15  Wasserparadiese in Europa (5/5)
+OL,17,F16:00  Die Eifelpraxis - V{ter und
+OL,18,       FS|hne
+OL,19, 17:30  Die Eifelpraxis - Eine Frage des
+OL,20,        Muts
+OL,21,F19:00  heute
 OL,23,A]G Teletext-Untertitel auf Seite 777
-OL,26,@}hcqIDmJHHFPnjHHFhoJIHFPpjIHfBqjIHFhrJJ
-OL,26,AHFXsjJHfJtJKHF@vjKHFXxjLHF@yJPHF@zJPHfJ
-OL,26,B{JQHfB{KQHfZ
+OL,26,@}hcqIDmJDHF@nJDHFXojDHF@pjDHfjrJHHFPsjH
+OL,26,AHFhtJIHFPujIHfBvjIHFhwJJHFXxjJHfJyJKHF@
+OL,26,B{jKHFX}jLHF@}kLHFL
+PN,77612
+SC,0012
+PS,8240
+CT,8,T
+OL,1,Q5]G               ]AUntertitel D12/12
+OL,2,Q5]G                 Vorschau
+OL,4,       CFreitag, 8. Januar
+OL,5, 20:00  Tagesschau
+OL,6,F20:15  Beate Uhse - Das Recht auf Liebe
+OL,7, 22:05  ZIB 2
+OL,8,F22:35  Visions - T|dliches Verlangen
+OL,9, 00:50  Reschke Fernsehen
+OL,10,F01:20  Gute Nacht \sterreich - Der Gute
+OL,11,       FNacht-Topf 26
+OL,12, 02:10  Nuhr im Ersten 2026 - Best of
+OL,13,        G{ste
+OL,14,F02:55  Django As}l: R}ckspiegel 2026
+OL,15, 03:50  Nachsitzen mit Christine
+OL,16,        Eixenberger
+OL,17,F04:35  Gags - Comedy Deluxe
+OL,18, 04:50  Gags - Comedy Deluxe
+OL,23,A]G Teletext-Untertitel auf Seite 777
+OL,26,@}hcqIDmJPHF@nJPHfJoJQHfBpJQHfZqiDqJ@HFh
+OL,26,Arj@HFPtJAHfDvjAHFHwJBHfByJBHFhzjBHfBzkB
+OL,26,BHfR

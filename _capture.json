@@ -2,7 +2,7 @@
  "service": "3sat HD",
  "pid": 6530,
  "pages": 100,
- "subpages": 141,
+ "subpages": 142,
  "hex_pages": [
   "1EE",
   "1EF",
@@ -14,12 +14,12 @@
   "7B0",
   "7B4"
  ],
- "saved": "2027-01-01T22:24:33+0000",
+ "saved": "2027-01-02T04:22:23+0000",
  "header": {
   "page": "100",
-  "raw": "100 \u00013SatText \u000701.01.27\u000223:24:20"
+  "raw": "100 \u00013SatText \u000702.01.27\u000205:22:10"
  },
- "x26_pages": 96,
+ "x26_pages": 97,
  "rolling_pages": [],
  "data_pages": {
   "1EE": "PF,2,2",
@@ -32,7 +32,7 @@
  },
  "dvr_overflows": 0,
  "partial": true,
- "cn_db": 30.98,
+ "cn_db": 30.56,
  "mhz": 298,
  "kept_missing": {
   "101": {
