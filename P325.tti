@@ -1,42 +1,31 @@
 DE,3sat HD
-PN,32501
-SC,0001
+PN,32500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 1/2
-OL,2,Q5]GFreitag, 1. Januar
-OL,3,                       EX1D107X010127Xss
-OL,4,  17:19 - 19:36 Uhr          EEVPSE1715G
-OL,5,FFFidelioC5.1
-OL,7, "Fidelio" ist Ludwig van Beethovens
-OL,8, einzige Oper. In Salzburg ist das be-
-OL,9, liebte und aufw}hlende Werk des gro~en
-OL,10, Komponisten mit Stars wie Jonas Kauf-
-OL,11, mann und Adrianne Pieczonka besetzt.
-OL,13,FDas ber}hmte Singspiel nach realen Mo-
-OL,14,Ftiven um die sch|ne Leonore, die ihren
-OL,15,Fzu Unrecht inhaftierten Mann Florestan
-OL,16,Fals Mann namens Fidelio verkleidet aus
-OL,17,Fdem Gef{ngnis befreien will, hat bis
-OL,18,Fheute nichts von seiner Aktualit{t ver-
-OL,19,Floren.
+OL,1,Q5]GProgramm       ]AHeute
+OL,2,Q5]GSamstag, 2. Januar
+OL,3,                       EX1D107X020127Xss
+OL,4,  19:21 - 19:22 Uhr          EEVPSE1918G
+OL,5,FF3sat-Wetter
+OL,6,
+OL,7, 3sat zeigt das Wetter aus den 3sat-L{n-
+OL,8, dern Deutschland, \sterreich und der
+OL,9, Schweiz.
+OL,10,
+OL,11,
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,32502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AHeute      D 2/2
-OL,2,Q5]GFreitag, 1. Januar
-OL,3,                       EX1D107X010127Xss
-OL,4,  17:19 - 19:36 Uhr          EEVPSE1715G
-OL,5,FFFidelioC5.1
-OL,7, Florestan ......... Jonas Kaufmann
-OL,8, Leonore ........... Adrianne Pieczonka
-OL,9, Don Fernando ...... Ludovic Tezier
-OL,10, Don Pizarro ....... Tomasz Konieczny
-OL,11, Rocco ............. Hans-Peter K|nig
-OL,12, Marzelline ........ Olga Bezsmertna
-OL,23,Q]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDO^rr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

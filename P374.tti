@@ -1,31 +1,43 @@
 DE,3sat HD
-PN,37400
-SC,0000
+PN,37401
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GSamstag, 2. Januar
-OL,3,                       EX1D107X020127Xss
-OL,4,  19:22 - 20:00 Uhr          EEVPSE1920G
-OL,5,FFKaminer Inside: Friedrichstadt-Palast
-OL,6,
-OL,7, Berlins "Broadway" liegt an der Fried-
-OL,8, richstra~e: Der legend{re Friedrich-
-OL,9, stadt-Palast, das gr|~te Revuetheater
-OL,10, Europas, feierte 2019 seine 100-j{hrige
-OL,11, B}hnengeschichte.
-OL,12,
-OL,13,FDer Schriftsteller Wladimir Kaminer be-
-OL,14,Fsuchte den Palast das erste Mal 1984
-OL,15,Fals junger Student. Jetzt ist er wieder
-OL,16,Fhier, "Inside: Friedrichstadt-Palast",
-OL,17,Fauf gr}ndlicher Entdeckungstour. Sechs
-OL,18,FMonate lang schaut er sich hinter den
-OL,19,FKulissen des Theaters um.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSonntag, 3. Januar
+OL,3,                       EX1D107X030127Xss
+OL,4,  23:15 - 01:10 Uhr          EXVPSX2315G
+OL,5,FFNymphomaniac 2CUT 5.1
+OL,6,FFErotikdrama DK/2013
+OL,8, In "Nymphomaniac 2" erz{hlt die sex-
+OL,9, s}chtige Joe ihrem Retter Seligman ihre
+OL,10, Lebensgeschichte weiter und sinniert
+OL,11, mit ihm }ber Scheinheiligkeit, Sadis-
+OL,12, mus, Orgasmus, Gewalt und Einsamkeit.
+OL,14,FDabei treibt Regisseur Lars von Trier
+OL,15,Fdie Leidensgeschichte der Nymphomanin
+OL,16,FJoe auf die Spitze. Und das extreme
+OL,17,FLiebesspiel der Protagonistin mutiert
+OL,18,Fzu einem provokativ-philosophischen
+OL,19,FEssay zu Sex und Gewalt.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,37402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSonntag, 3. Januar
+OL,3,                       EX1D107X030127Xss
+OL,4,  23:15 - 01:10 Uhr          EXVPSX2315G
+OL,5,FFNymphomaniac 2CUT 5.1
+OL,6,FFErotikdrama DK/2013
+OL,8, Joe ............... C. Gainsbourg
+OL,9, Seligman .......... Stellan Skarsgard
+OL,10, Die junge Joe ..... Stacy Martin
+OL,11, Jerome ............ Shia LaBeouf
+OL,12, u. a.
+OL,14,FRegie: Lars von Trier
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qdQczpsDBDsw

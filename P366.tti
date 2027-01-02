@@ -1,31 +1,46 @@
 DE,3sat HD
-PN,36600
-SC,0000
+PN,36601
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GSamstag, 2. Januar
-OL,3,                       EX1D107X020127Xss
-OL,4,  13:11 - 13:18 Uhr          EEVPSE1310G
-OL,5,FFNotizen aus dem Ausland
-OL,6,FFStark trotz Handicap - Der Kampf der
-OL,7,FFukrainischen Frauen
-OL,8,
-OL,9, "Notizen aus dem Ausland" ist das Aus-
-OL,10, landsmagazin von 3sat.
-OL,11,
-OL,12,FMonothematische, kurze Beitr{ge geben
-OL,13,FEinblicke in die gesellschaftliche oder
-OL,14,Fpolitische Situation in einem Land der
-OL,15,FWelt.
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSonntag, 3. Januar
+OL,3,                       EX1D107X030127Xss
+OL,4,  14:40 - 16:05 Uhr          EXVPSX1440G
+OL,5,FFTom Sawyers und Huckleberry Finns
+OL,6,FFAbenteuer (2/4)C4:3
+OL,7,FFFernsehfilm ROM/FRA/BRD/1968
+OL,9, Tom und Huck belauschen auf der Jack-
+OL,10, son-Insel drei M{nner, unter denen sie
+OL,11, Indianer-Joe erkennen. In St. Peters-
+OL,12, burg findet die Trauerfeier f}r die als
+OL,13, ertrunken geltenden Jungen statt.
+OL,15,FAls diese jedoch entdeckt werden, be-
+OL,16,Fgr}~t man sie freudig. F}r Tom beginnt
+OL,17,Fwieder ein anderes Leben, nur vers}~t
+OL,18,Fdurch Becky Thatcher. - Zweite Folge
+OL,19,Fder vierteiligen Literaturverfilmung,
+OL,20,Fdie in die Welt Mark Twains zur}ck-
+OL,21,Ff}hrt.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@ndKWOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSonntag, 3. Januar
+OL,3,                       EX1D107X030127Xss
+OL,4,  14:40 - 16:05 Uhr          EXVPSX1440G
+OL,5,FFTom Sawyers und Huckleberry Finns
+OL,6,FFAbenteuer (2/4)C4:3
+OL,7,FFFernsehfilm ROM/FRA/BRD/1968
+OL,9, Tom Sawyer ........ Roland Demongeot
+OL,10, Huckleberry Finn .. Marc di Napoli
+OL,11, Tante Polly ....... Lina Carstens
+OL,12, Muff Potter ....... Otto Ambros
+OL,13, Jim ............... Serge Nubret
+OL,15,FRegie: Wolfgang Liebeneiner
+OL,16,FBuch/Autor: Walter Ulbrich
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

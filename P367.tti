@@ -1,31 +1,45 @@
 DE,3sat HD
-PN,36700
-SC,0000
+PN,36701
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GSamstag, 2. Januar
-OL,3,                       EX1D107X020127Xss
-OL,4,  13:18 - 14:03 Uhr          EEVPSE1315G
-OL,5,FFDie ArdecheCUT
-OL,6,
-OL,7, Im S}den Frankreichs liegt die Ardeche,
-OL,8, eine Landschaft, die von dem gleichna-
-OL,9, migen Fluss gepr{gt wurde. Dessen wilde
-OL,10, Stromschnellen sind das Revier von Theo
-OL,11, Brun und Coline Charel.
-OL,12,
-OL,13,FDie beiden Kanuten sind dort aufgewach-
-OL,14,Fsen und auf dem Sprung zu gr|~eren Er-
-OL,15,Ffolgen. Aber am liebsten trainieren sie
-OL,16,Fimmer noch in ihrer Heimat.
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSonntag, 3. Januar
+OL,3,                       EX1D107X030127Xss
+OL,4,  16:05 - 17:30 Uhr          EXVPSX1605G
+OL,5,FFTom Sawyers und Huckleberry Finns
+OL,6,FFAbenteuer (3/4)C4:3
+OL,7,FFFernsehfilm ROM/FRA/BRD/1968
+OL,9, Der mordverd{chtige Potter soll h{ngen.
+OL,10, Doch Tom und Huck }berf}hren Indianer-
+OL,11, Joe, der daraufhin flieht. Tom wird ge-
+OL,12, feiert, lebt aber fortan in Angst vor
+OL,13, Rache.
+OL,15,FBei einem Schulausflug in die McDuff-
+OL,16,FH|hle verlaufen sich Tom und Becky. Auf
+OL,17,Fder Suche nach dem Ausgang trifft Tom
+OL,18,Fauf Indianer-Joe. - Dritte Folge der
+OL,19,Fvierteiligen Literaturverfilmung, die
+OL,20,Fin die Welt Mark Twains zur}ckf}hrt.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@mdDIqrodQcqrrDSfrr
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSonntag, 3. Januar
+OL,3,                       EX1D107X030127Xss
+OL,4,  16:05 - 17:30 Uhr          EXVPSX1605G
+OL,5,FFTom Sawyers und Huckleberry Finns
+OL,6,FFAbenteuer (3/4)C4:3
+OL,7,FFFernsehfilm ROM/FRA/BRD/1968
+OL,9, Tom Sawyer ........ Roland Demongeot
+OL,10, Huckleberry Finn .. Marc di Napoli
+OL,11, Tante Polly ....... Lina Carstens
+OL,12, Muff Potter ....... Otto Ambros
+OL,13, Jim ............... Serge Nubret
+OL,15,FRegie: Wolfgang Liebeneiner
+OL,16,FBuch/Autor: Walter Ulbrich
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

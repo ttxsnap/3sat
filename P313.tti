@@ -1,31 +1,38 @@
 DE,3sat HD
-PN,31300
-SC,0000
+PN,31301
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AHeute
-OL,2,Q5]GFreitag, 1. Januar
-OL,3,
-OL,4,F10 vor 10
-OL,5,
-OL,6, Das Schweizer News-Magazin "10 vor 10"
-OL,7, berichtet von Montag bis Freitag }ber
-OL,8, die Hintergr}nde zu den Schlagzeilen
-OL,9, des Tages aus dem In- und Ausland.
-OL,10,
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 1/2
+OL,2,Q5]GSamstag, 2. Januar
+OL,3,                       EX1D107X020127Xss
+OL,4,  09:37 - 10:02 Uhr          EEVPSE0935G
+OL,5,FFBilder aus S}dtirol
+OL,7,V(FMehrgenerationenhaus in Truden
+OL,8,   Wertet das Bergdorf auf
+OL,9,V(FGem}se im Winter
+OL,10,   Robust selbst bei Minusgraden
+OL,11,V(FJasmin Ladurner: Mut bei Krebs
+OL,12,   Zuspruch in sozialen Medien
+OL,13,V(FMusiknachwuchs in S}dtirol
+OL,14,   F|rderung durch das Land
+OL,15,V(FZeitkapsel aus dem Meraner Pfarrturm
+OL,16,   Geheimnis um den Inhalt gel}ftet
+OL,17,V(FLederherstellung im Vinschgau
+OL,18,   Verwertung ganzer Schlachttiere
 OL,23,Q]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AHeute      D 2/2
+OL,2,Q5]GSamstag, 2. Januar
+OL,3,                       EX1D107X020127Xss
+OL,4,  09:37 - 10:02 Uhr          EEVPSE0935G
+OL,5,FFBilder aus S}dtirol
+OL,7,V(FNachwuchs im Wintersport
+OL,8,   Kr{ftezehrender Weg an die Spitze
+OL,10,FModeration: Simone Lackner-Raffeiner
+OL,23,Q]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

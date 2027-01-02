@@ -1,31 +1,46 @@
 DE,3sat HD
-PN,36500
-SC,0000
+PN,36501
+SC,0001
 PS,8240
-OL,1,Q5]GProgramm       ]AMorgen
-OL,2,Q5]GSamstag, 2. Januar
-OL,3,                       EX1D107X020127Xss
-OL,4,  13:00 - 13:11 Uhr          EXVPSX1300G
-OL,5,FFZIBCUT
-OL,6,
-OL,7, Die Kurzausgaben der |sterreichischen
-OL,8, Nachrichtensendung "Zeit im Bild" (ZIB)
-OL,9, liefern neben klassischen Nachrichten
-OL,10, Informationen }ber Entwicklungen auf
-OL,11, den Finanzm{rkten und Expertenanalysen.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 1/2
+OL,2,Q5]GSonntag, 3. Januar
+OL,3,                       EX1D107X030127Xss
+OL,4,  13:10 - 14:40 Uhr          EXVPSX1310G
+OL,5,FFTom Sawyers und Huckleberry Finns
+OL,6,FFAbenteuer (1/4)C4:3
+OL,7,FFFernsehfilm ROM/FRA/BRD/1968
+OL,9, Tom Sawyer und Huckleberry Finn, zwei
+OL,10, unzertrennliche Freunde, leben in einem
+OL,11, St{dtchen am Mississippi. Beim Herum-
+OL,12, stromern werden sie zuf{llig Zeugen ei-
+OL,13, nes Mordes, den Indianer-Joe begeht.
+OL,15,FDieser schiebt den Mord jedoch dem be-
+OL,16,Ftrunkenen Sargmacher Potter in die
+OL,17,FSchuhe. Von ihrem dunklen Geheimnis ge-
+OL,18,Fplagt, fl}chten Tom und Huck zur Jack-
+OL,19,Fson-Insel. - Erste Folge der vierteili-
+OL,20,Fgen Literaturverfilmung, die in die
+OL,21,FWelt Mark Twains zur}ckf}hrt.
 OL,23,A]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,Q5]GProgramm       ]AMorgen     D 2/2
+OL,2,Q5]GSonntag, 3. Januar
+OL,3,                       EX1D107X030127Xss
+OL,4,  13:10 - 14:40 Uhr          EXVPSX1310G
+OL,5,FFTom Sawyers und Huckleberry Finns
+OL,6,FFAbenteuer (1/4)C4:3
+OL,7,FFFernsehfilm ROM/FRA/BRD/1968
+OL,9, Tom Sawyer ........ Roland Demongeot
+OL,10, Huckleberry Finn .. Marc di Napoli
+OL,11, Tante Polly ....... Lina Carstens
+OL,12, Muff Potter ....... Otto Ambros
+OL,13, Jim ............... Serge Nubret
+OL,15,FRegie: Wolfgang Liebeneiner
+OL,16,FBuch/Autor: Walter Ulbrich
+OL,23,A]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

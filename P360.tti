@@ -1,38 +1,31 @@
 DE,3sat HD
-PN,36001
-SC,0001
+PN,36000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 1/2
-OL,2,Q5]GSamstag, 2. Januar
-OL,3,                       EX1D107X020127Xss
-OL,4,  09:37 - 10:02 Uhr          EEVPSE0935G
-OL,5,FFBilder aus S}dtirol
-OL,7,V(FMehrgenerationenhaus in Truden
-OL,8,   Wertet das Bergdorf auf
-OL,9,V(FGem}se im Winter
-OL,10,   Robust selbst bei Minusgraden
-OL,11,V(FJasmin Ladurner: Mut bei Krebs
-OL,12,   Zuspruch in sozialen Medien
-OL,13,V(FMusiknachwuchs in S}dtirol
-OL,14,   F|rderung durch das Land
-OL,15,V(FZeitkapsel aus dem Meraner Pfarrturm
-OL,16,   Geheimnis um den Inhalt gel}ftet
-OL,17,V(FLederherstellung im Vinschgau
-OL,18,   Verwertung ganzer Schlachttiere
+OL,1,Q5]GProgramm       ]AMorgen
+OL,2,Q5]GSonntag, 3. Januar
+OL,3,                       EX1D107X030127Xss
+OL,4,  10:10 - 10:45 Uhr          EXVPSX1010G
+OL,5,FFKunst f}r die Ewigkeit: Raffael
+OL,6,
+OL,7, Raffael steht wie kaum ein anderer
+OL,8, K}nstler f}r das Ideal der Renaissance.
+OL,9, Seine Kunst vereint Harmonie, Anmut und
+OL,10, zeitlose Sch|nheit, die bis heute fas-
+OL,11, ziniert.
+OL,12,
+OL,13,FZwischen Florenz und Rom entstehen sei-
+OL,14,Fne gr|~ten Werke: Madonnen, Fresken und
+OL,15,FPortr{ts von au~ergew|hnlicher Pr{zisi-
+OL,16,Fon. Sie zeigen meisterhafte Perspekti-
+OL,17,Fven, subtile Lichtf}hrung und eine
+OL,18,Fk}nstlerische Klarheit, die Ma~st{be
+OL,19,Ff}r Generationen von K}nstlern setzt.
+OL,20,
+OL,21,
+OL,22,
 OL,23,A]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,Q5]GProgramm       ]AMorgen     D 2/2
-OL,2,Q5]GSamstag, 2. Januar
-OL,3,                       EX1D107X020127Xss
-OL,4,  09:37 - 10:02 Uhr          EEVPSE0935G
-OL,5,FFBilder aus S}dtirol
-OL,7,V(FNachwuchs im Wintersport
-OL,8,   Kr{ftezehrender Weg an die Spitze
-OL,10,FModeration: Simone Lackner-Raffeiner
-OL,23,A]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
